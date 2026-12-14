@@ -1,0 +1,194 @@
+{
+ "arquivo": "826408_america-mg-x-flamengo-rj_166101672b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "15656",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "AMERICA SAF - MG X FLAMENGO - RJ",
+ "mandante": "AMERICA SAF - MG",
+ "visitante": "FLAMENGO - RJ",
+ "data": "2024-05-06",
+ "horario": "21:00",
+ "rodada": "9",
+ "num_jogo": "72",
+ "estadio": "INDEPENDÊNCIA",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA VISITANTE - CADEIRA VISITANTE PORTAO 10 - INTEIRA",
+   "disponivel": 27,
+   "devolvidos": 0,
+   "vendidos": 27,
+   "preco": "10.00",
+   "arrecadacao": "270.00"
+  },
+  {
+   "localizacao": "CADEIRA VISITANTE - CADEIRA VISITANTE PORTAO 10 - MEIA",
+   "disponivel": 27,
+   "devolvidos": 0,
+   "vendidos": 27,
+   "preco": "5.00",
+   "arrecadacao": "135.00"
+  },
+  {
+   "localizacao": "PITANGUI ASSENTO ESPECIAL - CONVENIOS/SERVIÇOS/AUTORIDADES - MEIA",
+   "disponivel": 102,
+   "devolvidos": 0,
+   "vendidos": 102,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "PITANGUI ASSENTO ESPECIAL - ESPECIAL PITANAGUI / PORTAO 03 - MEIA",
+   "disponivel": 141,
+   "devolvidos": 0,
+   "vendidos": 141,
+   "preco": "5.00",
+   "arrecadacao": "705.00"
+  },
+  {
+   "localizacao": "PITANGUI ASSENTO ESPECIAL - ESPECIAL PITANAGUI / PORTAO 03 - INTEIRA",
+   "disponivel": 129,
+   "devolvidos": 0,
+   "vendidos": 129,
+   "preco": "10.00",
+   "arrecadacao": "1290.00"
+  },
+  {
+   "localizacao": "PITANGUI ASSENTO ESPECIAL - ESPECIAL PITANAGUI / PORTAO 03 - MEIA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "5.00",
+   "arrecadacao": "250.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 476,
+  "devolvidos": 0,
+  "vendidos": 476
+ },
+ "receita_bruta": "2650.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "15.23"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "3% - ISS [RENDA BRUTA] CLUBE",
+   "valor": "79.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "132.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "953.24"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "452.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "4766.18"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "1260.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "3398.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2260.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "17204.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1017.62"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "15.23",
+  "B2": "212.00",
+  "B3": "31311.20"
+ },
+ "total_despesas": "31538.43",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-28888.43",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "447.59"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "248.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "18.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "98.00"
+  }
+ ],
+ "total_descontos": "812.19",
+ "divisao": [
+  {
+   "clube": "AMERICA SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-28888.43"
+  },
+  {
+   "clube": "FLAMENGO - RJ",
+   "cnpj": "33.649.575/0001-99",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/05/2024 17:36:33",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

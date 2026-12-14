@@ -1,0 +1,132 @@
+{
+ "arquivo": "832342_mixto-mt-x-fluminense-rj_166101672b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "19689",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "MIXTO - MT X FLUMINENSE - RJ",
+ "mandante": "MIXTO - MT",
+ "visitante": "FLUMINENSE - RJ",
+ "data": "2026-04-26",
+ "horario": "16:00",
+ "rodada": "8",
+ "num_jogo": "72",
+ "estadio": "DUTRINHA",
+ "cidade": "CUIABA",
+ "estadio_uf": "MT",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 169,
+   "devolvidos": 0,
+   "vendidos": 169,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 169,
+  "devolvidos": 0,
+  "vendidos": 169
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "16.50"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.41"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "460.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "226.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "821.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS (PJ) - NOTAS FISCAIS",
+   "valor": "2336.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "1130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "HOSPEDAGEM, ALIMENTAÇÃO E TRANSPORTE COM COMPROVANTES",
+   "valor": "440.39"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "4105.01"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "21.91",
+  "B3": "11818.80"
+ },
+ "total_despesas": "11840.71",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11840.71",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "279.91"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "124.30"
+  }
+ ],
+ "total_descontos": "404.21",
+ "divisao": [
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11840.71"
+  },
+  {
+   "clube": "FLUMINENSE - RJ",
+   "cnpj": "33.647.553/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2026 16:49:55",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

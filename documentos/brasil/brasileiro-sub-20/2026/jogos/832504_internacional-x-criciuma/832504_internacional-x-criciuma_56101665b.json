@@ -1,0 +1,134 @@
+{
+ "arquivo": "832504_internacional-x-criciuma_56101665b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "19404",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "INTERNACIONAL - RS X CRICIÚMA - SC",
+ "mandante": "INTERNACIONAL - RS",
+ "visitante": "CRICIÚMA - SC",
+ "data": "2026-04-05",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "65",
+ "estadio": "CT FUTVIDA",
+ "cidade": "VIAMAO",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 56,
+   "devolvidos": 0,
+   "vendidos": 56,
+   "preco": "10.00",
+   "arrecadacao": "560.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 56,
+  "devolvidos": 0,
+  "vendidos": 56
+ },
+ "receita_bruta": "560.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.79"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "28.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "28.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "749.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "1030.93"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3745.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "6228.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "5154.66"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE BOMBEIRO",
+   "valor": "380.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2891.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.79",
+  "B2": "56.00",
+  "B3": "20178.59"
+ },
+ "total_despesas": "20236.38",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-19676.38",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "411.95"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "257.73"
+  }
+ ],
+ "total_descontos": "669.68",
+ "divisao": [
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": "92.894.500/0001-32",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-19676.38"
+  },
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/04/2026 17:50:43",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,143 @@
+{
+ "arquivo": "826420_saopaulo-x-flamengo-rj_166101684b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "84/2024",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "São Paulo x Flamengo (RJ)",
+ "mandante": "São Paulo",
+ "visitante": "Flamengo (RJ)",
+ "data": "2024-05-20",
+ "horario": "20:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": "Cotia",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA LOCAL - VENDA PROIBIDA",
+   "disponivel": 180,
+   "devolvidos": 0,
+   "vendidos": 180,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 180,
+  "devolvidos": 0,
+  "vendidos": 180
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "5.76"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1168.68"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "4600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "1288.09"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5843.41"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "764.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "723.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "1128.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "2372.53"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.76",
+  "B2": "1168.68",
+  "B3": "16719.03"
+ },
+ "total_despesas": "17893.47",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-17893.47",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "400.34"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-17893.47",
+   "desconto": "0.00",
+   "liquido": "-17893.47"
+  },
+  {
+   "clube": "Flamengo (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/05/2024 15:05",
+ "extras": {
+  "codigo_bf": "014452"
+ },
+ "avisos": [
+  "cabeçalho: nome do estádio não encontrado"
+ ],
+ "conferencia": []
+}

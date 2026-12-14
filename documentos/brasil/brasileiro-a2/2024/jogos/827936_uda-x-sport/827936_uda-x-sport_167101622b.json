@@ -1,0 +1,108 @@
+{
+ "arquivo": "827936_uda-x-sport_167101622b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "15588",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "UDA - AL X SPORT - PE",
+ "mandante": "UDA - AL",
+ "visitante": "SPORT - PE",
+ "data": "2024-04-29",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "22",
+ "estadio": "REI PELÉ",
+ "cidade": "MACEIO",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "3500.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "470.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "2200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "7125.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "590.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "716.06"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3500.00",
+  "B3": "13451.06"
+ },
+ "total_despesas": "16951.06",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16951.06",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "137.50"
+  }
+ ],
+ "total_descontos": "137.50",
+ "divisao": [
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-16951.06"
+  },
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/04/2024 18:39:54",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

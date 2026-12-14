@@ -1,0 +1,136 @@
+{
+ "arquivo": "822451_saojose-x-cresspom_166101617b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "17/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "São José EC x Cresspom (DF)",
+ "mandante": "São José EC",
+ "visitante": "Cresspom (DF)",
+ "data": "2022-03-20",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Martins Pereira",
+ "cidade": "São José dos Campos",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Setor 1 - Venda Proibida",
+   "disponivel": 166,
+   "devolvidos": 0,
+   "vendidos": 166,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 166,
+  "devolvidos": 0,
+  "vendidos": 166
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO PÚBLICO PAGANTE - CBF",
+   "valor": "6.64"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "796.96"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "3800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "3984.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO",
+   "valor": "673.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "531.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA, HIGIENIZAÇÃO E SANITIZAÇÃO",
+   "valor": "1470.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PRESTADORES DE SERVICOS",
+   "valor": "2450.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.64",
+  "B2": "796.96",
+  "B3": "12909.80"
+ },
+ "total_despesas": "13713.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13713.40",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS - QUADRO MOVEL FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "119.39"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São José EC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-13713.40",
+   "desconto": null,
+   "liquido": "-13713.40"
+  },
+  {
+   "clube": "Cresspom (DF)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/03/2022 15:48",
+ "extras": {
+  "codigo_bf": "000417"
+ },
+ "avisos": [],
+ "conferencia": []
+}

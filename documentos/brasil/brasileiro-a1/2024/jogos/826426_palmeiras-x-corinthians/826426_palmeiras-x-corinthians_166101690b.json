@@ -1,0 +1,223 @@
+{
+ "arquivo": "826426_palmeiras-x-corinthians_166101690b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "90/2024",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x Corinthians",
+ "mandante": "Palmeiras",
+ "visitante": "Corinthians",
+ "data": "2024-06-09",
+ "horario": "18:30",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Jayme Pinheiro de Ulhoa Cintra",
+ "cidade": "Jundiaí",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA - Inteira",
+   "disponivel": 257,
+   "devolvidos": 0,
+   "vendidos": 257,
+   "preco": "30.00",
+   "arrecadacao": "7710.00"
+  },
+  {
+   "localizacao": "CADEIRA - Meia",
+   "disponivel": 266,
+   "devolvidos": 0,
+   "vendidos": 266,
+   "preco": "15.00",
+   "arrecadacao": "3990.00"
+  },
+  {
+   "localizacao": "CADEIRA - VENDA PROIBIDA",
+   "disponivel": 210,
+   "devolvidos": 0,
+   "vendidos": 210,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CATIVA - Inteira",
+   "disponivel": 71,
+   "devolvidos": 0,
+   "vendidos": 71,
+   "preco": "30.00",
+   "arrecadacao": "2130.00"
+  },
+  {
+   "localizacao": "CATIVA - Meia",
+   "disponivel": 77,
+   "devolvidos": 0,
+   "vendidos": 77,
+   "preco": "15.00",
+   "arrecadacao": "1155.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 881,
+  "devolvidos": 0,
+  "vendidos": 881
+ },
+ "receita_bruta": "14985.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "28.19"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1062.89"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "345.72"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "749.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "2130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3021.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "1537.03"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5314.47"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "789.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Bilheteiros",
+   "valor": "1499.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "814.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "773.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "5310.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "2400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "2214.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "2592.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL - ARENA",
+   "valor": "3060.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "1728.58"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "28.19",
+  "B2": "2157.86",
+  "B3": "33882.88"
+ },
+ "total_despesas": "36068.93",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-21083.93",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "482.81"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-21083.93",
+   "desconto": "0.00",
+   "liquido": "-21083.93"
+  },
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/06/2024 14:23",
+ "extras": {
+  "codigo_bf": "015362"
+ },
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,146 @@
+{
+ "arquivo": "835136_corinthians-x-ferroviaria_96101683b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "83/2026",
+ "competicao": "Brasileiro Feminino Sub17 - Amador",
+ "jogo": "Corinthians x Ferroviária",
+ "mandante": "Corinthians",
+ "visitante": "Ferroviária",
+ "data": "2026-08-16",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": "de Parnaíba",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "NORTE - VENDA PROIBIDA",
+   "disponivel": 37,
+   "devolvidos": 0,
+   "vendidos": 37,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "OESTE - VENDA PROIBIDA",
+   "disponivel": 126,
+   "devolvidos": 0,
+   "vendidos": 126,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 163,
+  "devolvidos": 0,
+  "vendidos": 163
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "8860.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "5.22"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "34.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "2405.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6038.88"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "866.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "773.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "350.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8865.22",
+  "B2": "34.00",
+  "B3": "13594.04"
+ },
+ "total_despesas": "22493.26",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-22493.26",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "18.70"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-22493.26",
+   "desconto": "0.00",
+   "liquido": "-22493.26"
+  },
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/08/2026 14:56",
+ "extras": {
+  "codigo_bf": "034805"
+ },
+ "avisos": [
+  "cabeçalho: nome do estádio não encontrado"
+ ],
+ "conferencia": []
+}

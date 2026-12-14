@@ -1,0 +1,144 @@
+{
+ "arquivo": "813377_vitoria-ba-x-saofrancisco_1661016104b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "8858",
+ "competicao": "BRASILEIRO FEMININO A-1 FEMININO",
+ "jogo": "VITÓRIA - BA X SÃO FRANCISCO - BA",
+ "mandante": "VITÓRIA - BA",
+ "visitante": "SÃO FRANCISCO - BA",
+ "data": "2019-07-22",
+ "horario": "15:00",
+ "rodada": "13",
+ "num_jogo": "104",
+ "estadio": "CENTRO ESPORTIVO PRAIA DO FORTE",
+ "cidade": "MATA DE SAO JOAO",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA PROMOCIONAL - INTEIRA",
+   "disponivel": 40,
+   "devolvidos": 0,
+   "vendidos": 40,
+   "preco": "1.00",
+   "arrecadacao": "40.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 40,
+  "devolvidos": 0,
+  "vendidos": 40
+ },
+ "receita_bruta": "40.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "2.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "2.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "2.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "754.67"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3773.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "80.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "137.46"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL + DESPESAS",
+   "valor": "759.25"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.00",
+  "B2": "6.00",
+  "B3": "5604.74"
+ },
+ "total_despesas": "5612.74",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5572.74",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "81.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "55.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "98.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "25.00"
+  }
+ ],
+ "total_descontos": "259.90",
+ "divisao": [
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5572.74"
+  },
+  {
+   "clube": "SÃO FRANCISCO - BA",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/07/2019 20:37:23",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

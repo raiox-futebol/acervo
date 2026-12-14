@@ -1,0 +1,98 @@
+{
+ "arquivo": "824764_gremio-x-santos_56101684b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "14413",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "GRÊMIO - RS X SANTOS - SP",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "SANTOS - SP",
+ "data": "2023-05-24",
+ "horario": "15:00",
+ "rodada": "9",
+ "num_jogo": "84",
+ "estadio": "VIEIRÃO",
+ "cidade": "GRAVATAI",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "604.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "51.62"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3020.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2630.30"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "6305.92"
+ },
+ "total_despesas": "6305.92",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6305.92",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "360.58"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "196.41"
+  }
+ ],
+ "total_descontos": "556.99",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6305.92"
+  },
+  {
+   "clube": "SANTOS - SP",
+   "cnpj": "58.196.684/0001-29",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/05/2023 17:07:48",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

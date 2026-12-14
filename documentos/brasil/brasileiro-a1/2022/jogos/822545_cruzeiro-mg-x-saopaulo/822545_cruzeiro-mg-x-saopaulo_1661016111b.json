@@ -1,0 +1,142 @@
+{
+ "arquivo": "822545_cruzeiro-mg-x-saopaulo_1661016111b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "13578",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO SAF - MG X SÃO PAULO - SP",
+ "mandante": "CRUZEIRO SAF - MG",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2022-08-03",
+ "horario": "21:30",
+ "rodada": "14",
+ "num_jogo": "111",
+ "estadio": "SESC ALTEROSAS",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 315,
+   "devolvidos": 0,
+   "vendidos": 315,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 315,
+  "devolvidos": 0,
+  "vendidos": 315
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "4386.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "12.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "553.06"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "352.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2765.32"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1760.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1680.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "282.28"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4398.60",
+  "B3": "9792.66"
+ },
+ "total_despesas": "14191.26",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14191.26",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "269.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "163.35"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "62.74"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "49.50"
+  }
+ ],
+ "total_descontos": "545.19",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO SAF - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-14191.26"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": "60.517.984/0001-04",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/08/2022 18:50:05",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

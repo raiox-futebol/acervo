@@ -1,0 +1,193 @@
+{
+ "arquivo": "823691_ferroviaria-x-flamengo-rj_166101676b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "76/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Ferroviária x Flamengo (RJ)",
+ "mandante": "Ferroviária",
+ "visitante": "Flamengo (RJ)",
+ "data": "2023-05-07",
+ "horario": "16:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Fonte Luminosa",
+ "cidade": "Araraquara",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - Visitante - Inteira",
+   "disponivel": 225,
+   "devolvidos": 0,
+   "vendidos": 225,
+   "preco": "10.00",
+   "arrecadacao": "2250.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - Visitante - Meia",
+   "disponivel": 48,
+   "devolvidos": 0,
+   "vendidos": 48,
+   "preco": "5.00",
+   "arrecadacao": "240.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Inteira",
+   "disponivel": 98,
+   "devolvidos": 0,
+   "vendidos": 98,
+   "preco": "10.00",
+   "arrecadacao": "980.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Meia",
+   "disponivel": 534,
+   "devolvidos": 0,
+   "vendidos": 534,
+   "preco": "5.00",
+   "arrecadacao": "2670.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Sócio",
+   "disponivel": 2484,
+   "devolvidos": 0,
+   "vendidos": 2484,
+   "preco": "5.00",
+   "arrecadacao": "12420.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 3389,
+  "devolvidos": 0,
+  "vendidos": 3389
+ },
+ "receita_bruta": "18560.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "108.45"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1071.24"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "928.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "543.62"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5356.18"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Controladores de Acesso",
+   "valor": "967.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "1030.55"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "6780.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "225.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1800.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "108.45",
+  "B2": "1999.24",
+  "B3": "18152.35"
+ },
+ "total_despesas": "20260.04",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1700.04",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "589.17"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-1700.04",
+   "desconto": "0.00",
+   "liquido": "-1700.04"
+  },
+  {
+   "clube": "Flamengo (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/05/2023 14:55",
+ "extras": {
+  "codigo_bf": "007090"
+ },
+ "avisos": [],
+ "conferencia": []
+}

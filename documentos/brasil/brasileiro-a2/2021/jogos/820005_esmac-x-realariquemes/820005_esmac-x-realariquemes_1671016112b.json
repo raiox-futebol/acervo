@@ -1,0 +1,138 @@
+{
+ "arquivo": "820005_esmac-x-realariquemes_1671016112b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "11811",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ESMAC - PA X REAL ARIQUEMES - RO",
+ "mandante": "ESMAC - PA",
+ "visitante": "REAL ARIQUEMES - RO",
+ "data": "2021-07-18",
+ "horario": "10:00",
+ "rodada": "2",
+ "num_jogo": "112",
+ "estadio": "BAENÃO",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "276.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "89.88"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "1300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES E ASSESSORES",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1380.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA FEDERAÇÃO [MANDANTE] ART.80, § UNÍCO, II (RGC)",
+   "valor": "449.44"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS DA ARBITRAGEM",
+   "valor": "380.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "3350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "547.17"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE CLUBE MANDANTE",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "365.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "10137.69"
+ },
+ "total_despesas": "10137.69",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10137.69",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "85.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "49.44"
+  }
+ ],
+ "total_descontos": "135.24",
+ "divisao": [
+  {
+   "clube": "ESMAC - PA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-10137.69"
+  },
+  {
+   "clube": "REAL ARIQUEMES - RO",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/07/2021 16:34:43",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,119 @@
+{
+ "arquivo": "830804_saojose-x-atletico-mg_167101628b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "28/2025",
+ "competicao": "BRASILEIRO FEMININO A-2 - Amador",
+ "jogo": "São José EC SAF x Atlético Mineiro SAF (MG)",
+ "mandante": "São José EC SAF",
+ "visitante": "Atlético Mineiro SAF (MG)",
+ "data": "2025-05-18",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "João do Pulo",
+ "cidade": "José dos Campos",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1072.61"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "540.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5363.04"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "1085.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "740.18"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "2000.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "1072.61",
+  "B3": "12028.72"
+ },
+ "total_despesas": "13101.33",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13101.33",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "589.93"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São José EC SAF",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-13101.33",
+   "desconto": "0.00",
+   "liquido": "-13101.33"
+  },
+  {
+   "clube": "Atlético Mineiro SAF (MG)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/05/2025 14:15",
+ "extras": {
+  "codigo_bf": "021446",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

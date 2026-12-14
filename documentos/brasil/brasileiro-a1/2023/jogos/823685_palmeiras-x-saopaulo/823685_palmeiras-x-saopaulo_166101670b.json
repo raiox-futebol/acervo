@@ -1,0 +1,216 @@
+{
+ "arquivo": "823685_palmeiras-x-saopaulo_166101670b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "70/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x São Paulo",
+ "mandante": "Palmeiras",
+ "visitante": "São Paulo",
+ "data": "2023-04-29",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Allianz Parque",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CENTRAL LESTE - Inteira",
+   "disponivel": 894,
+   "devolvidos": 0,
+   "vendidos": 894,
+   "preco": "20.00",
+   "arrecadacao": "17880.00"
+  },
+  {
+   "localizacao": "CENTRAL LESTE - Meia",
+   "disponivel": 850,
+   "devolvidos": 0,
+   "vendidos": 850,
+   "preco": "10.00",
+   "arrecadacao": "8500.00"
+  },
+  {
+   "localizacao": "CENTRAL LESTE - Carnê de Relacionamento",
+   "disponivel": 211,
+   "devolvidos": 0,
+   "vendidos": 211,
+   "preco": "20.00",
+   "arrecadacao": "4220.00"
+  },
+  {
+   "localizacao": "CENTRAL LESTE - Avanti - 50% Desconto",
+   "disponivel": 250,
+   "devolvidos": 0,
+   "vendidos": 250,
+   "preco": "10.00",
+   "arrecadacao": "2500.00"
+  },
+  {
+   "localizacao": "CENTRAL LESTE - P.C.D. - Meia",
+   "disponivel": 39,
+   "devolvidos": 0,
+   "vendidos": 39,
+   "preco": "10.00",
+   "arrecadacao": "390.00"
+  },
+  {
+   "localizacao": "CENTRAL OESTE - Carnê de Relacionamento",
+   "disponivel": 135,
+   "devolvidos": 0,
+   "vendidos": 135,
+   "preco": "20.00",
+   "arrecadacao": "2700.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2379,
+  "devolvidos": 0,
+  "vendidos": 2379
+ },
+ "receita_bruta": "36190.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "76.13"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "900.24"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "303.81"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "1809.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1626.58"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "196.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4501.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "685.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "980.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "662.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "6750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "2083.44"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "4880.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "1519.04"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1833.28"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "76.13",
+  "B2": "3013.55",
+  "B3": "26422.14"
+ },
+ "total_despesas": "29511.82",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "6678.18",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "367.54"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "6678.18",
+   "desconto": "0.00",
+   "liquido": "6678.18"
+  },
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/05/2023 14:26",
+ "extras": {
+  "codigo_bf": "006677"
+ },
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,132 @@
+{
+ "arquivo": "824727_botafogo-pb-x-cresspom_56101647b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PB",
+ "federacao": "FEDERACAO PARAIBANA DE FUTEBOL",
+ "numero": "14185",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "BOTAFOGO - PB X CRESSPOM - DF",
+ "mandante": "BOTAFOGO - PB",
+ "visitante": "CRESSPOM - DF",
+ "data": "2023-04-27",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "47",
+ "estadio": "ALMEIDÃO",
+ "cidade": "JOAO PESSOA",
+ "estadio_uf": "PB",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 45,
+   "vendidos": 55,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 100,
+  "devolvidos": 45,
+  "vendidos": 55
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "262.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADAS DE APOIO",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "358.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1310.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "4296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE APOIO DA FEDERAÇÃO",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1790.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.20",
+  "B3": "9576.00"
+ },
+ "total_despesas": "9578.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9578.20",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "144.10"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "88.00"
+  }
+ ],
+ "total_descontos": "232.10",
+ "divisao": [
+  {
+   "clube": "BOTAFOGO - PB",
+   "cnpj": "08.951.311/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9578.20"
+  },
+  {
+   "clube": "CRESSPOM - DF",
+   "cnpj": "00.097.386/0001-00",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/04/2023 18:38:21",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

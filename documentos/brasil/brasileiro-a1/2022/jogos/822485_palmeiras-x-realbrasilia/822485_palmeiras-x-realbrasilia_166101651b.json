@@ -1,0 +1,175 @@
+{
+ "arquivo": "822485_palmeiras-x-realbrasilia_166101651b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "51/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x Real Brasília (DF)",
+ "mandante": "Palmeiras",
+ "visitante": "Real Brasília (DF)",
+ "data": "2022-04-24",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Oswaldo Teixeira Duarte",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Arquibancada - Inteira",
+   "disponivel": 120,
+   "devolvidos": 0,
+   "vendidos": 120,
+   "preco": "20.00",
+   "arrecadacao": "2400.00"
+  },
+  {
+   "localizacao": "Arquibancada - Meia",
+   "disponivel": 139,
+   "devolvidos": 0,
+   "vendidos": 139,
+   "preco": "10.00",
+   "arrecadacao": "1390.00"
+  },
+  {
+   "localizacao": "Arquibancada Visitante - Inteira",
+   "disponivel": 22,
+   "devolvidos": 0,
+   "vendidos": 22,
+   "preco": "20.00",
+   "arrecadacao": "440.00"
+  },
+  {
+   "localizacao": "Arquibancada Visitante - Meia",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "10.00",
+   "arrecadacao": "60.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 287,
+  "devolvidos": 0,
+  "vendidos": 287
+ },
+ "receita_bruta": "4290.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO PÚBLICO PAGANTE - CBF",
+   "valor": "11.48"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "974.66"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL- CLUBE",
+   "valor": "345.71"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "1300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "1935.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "4873.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO",
+   "valor": "639.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EMISSÃO DE INGRESSOS",
+   "valor": "1559.95"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "409.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "FUNCIONÁRIOS",
+   "valor": "1620.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "1728.57"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "11.48",
+  "B2": "1320.37",
+  "B3": "14064.82"
+ },
+ "total_despesas": "15396.67",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11106.67",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS - QUADRO MOVEL FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "450.15"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-11106.67",
+   "desconto": "4130.00",
+   "liquido": "-15236.67"
+  },
+  {
+   "clube": "Real Brasília (DF)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/04/2022 16:05",
+ "extras": {
+  "codigo_bf": "000885"
+ },
+ "avisos": [],
+ "conferencia": []
+}

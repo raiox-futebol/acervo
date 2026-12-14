@@ -1,0 +1,128 @@
+{
+ "arquivo": "817324_cruzeiro-mg-x-realbrasilia_16610162b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "11270",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO - MG X REAL BRASÍLIA - DF",
+ "mandante": "CRUZEIRO - MG",
+ "visitante": "REAL BRASÍLIA - DF",
+ "data": "2021-04-18",
+ "horario": "17:00",
+ "rodada": "1",
+ "num_jogo": "2",
+ "estadio": "SESC ALTEROSAS",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "16.76"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "737.32"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "452.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3686.59"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2260.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "424.81"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "16.76",
+  "B3": "9760.72"
+ },
+ "total_despesas": "9777.48",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9777.48",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "405.53"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "248.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "74.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "166.46"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "16.96"
+  }
+ ],
+ "total_descontos": "911.80",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO - MG",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9777.48"
+  },
+  {
+   "clube": "REAL BRASÍLIA - DF",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/04/2021 17:05:18",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

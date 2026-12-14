@@ -1,0 +1,138 @@
+{
+ "arquivo": "832507_rbbragantino-x-taubate_56101668b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "68/2026",
+ "competicao": "Brasileiro Feminino Sub20 - Amador",
+ "jogo": "Red Bull Bragantino x Taubaté Futebol Feminino",
+ "mandante": "Red Bull Bragantino",
+ "visitante": "Taubaté Futebol Feminino",
+ "data": "2026-04-05",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": "de Parnaíba",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "OESTE - VENDA PROIBIDA",
+   "disponivel": 29,
+   "devolvidos": 0,
+   "vendidos": 29,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 29,
+  "devolvidos": 0,
+  "vendidos": 29
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "5500.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "0.93"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "158.96"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6333.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "1100.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "773.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "7396.70"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5500.93",
+  "B2": "158.96",
+  "B3": "19104.60"
+ },
+ "total_despesas": "24764.49",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-24764.49",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Red Bull Bragantino",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-24764.49",
+   "desconto": "0.00",
+   "liquido": "-24764.49"
+  },
+  {
+   "clube": "Taubaté Futebol Feminino",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/04/2026 16:46",
+ "extras": {
+  "codigo_bf": "028878"
+ },
+ "avisos": [
+  "cabeçalho: nome do estádio não encontrado"
+ ],
+ "conferencia": []
+}

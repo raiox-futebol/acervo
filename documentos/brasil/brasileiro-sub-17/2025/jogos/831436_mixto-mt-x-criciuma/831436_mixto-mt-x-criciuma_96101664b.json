@@ -1,0 +1,139 @@
+{
+ "arquivo": "831436_mixto-mt-x-criciuma_96101664b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "18397",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "MIXTO - MT X CRICIÚMA - SC",
+ "mandante": "MIXTO - MT",
+ "visitante": "CRICIÚMA - SC",
+ "data": "2025-07-19",
+ "horario": "16:00",
+ "rodada": "6",
+ "num_jogo": "64",
+ "estadio": "DITO SOUZA",
+ "cidade": "VARZEA GRANDE",
+ "estadio_uf": "MT",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA GERAL - CORTESIA - INTEIRA",
+   "disponivel": 80,
+   "devolvidos": 0,
+   "vendidos": 80,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 80,
+  "devolvidos": 0,
+  "vendidos": 80
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.56"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "290.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "70.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "625.21"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "HOSPEDAGEM, ALIMENTAÇÃO E TRANSPORTE COM COMPROVANTES",
+   "valor": "368.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "380.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3126.04"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "13.56",
+  "B2": "0.00",
+  "B3": "6660.01"
+ },
+ "total_despesas": "6673.57",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6673.57",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "417.56"
+  }
+ ],
+ "total_descontos": "417.56",
+ "divisao": [
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6673.57"
+  },
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/07/2025 16:50:59",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

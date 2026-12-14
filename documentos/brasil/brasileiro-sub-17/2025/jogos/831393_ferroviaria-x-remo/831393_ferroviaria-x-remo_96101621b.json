@@ -1,0 +1,161 @@
+{
+ "arquivo": "831393_ferroviaria-x-remo_96101621b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "21/2025",
+ "competicao": "BRASILEIRO FEMININO SUB 17 - Amador",
+ "jogo": "Ferroviária x Remo (PA)",
+ "mandante": "Ferroviária",
+ "visitante": "Remo (PA)",
+ "data": "2025-06-21",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Adail Nunes da Silva",
+ "cidade": "Taquaritinga",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA MANDANTE - 16 E 17 - VENDA PROIBIDA",
+   "disponivel": 54,
+   "devolvidos": 0,
+   "vendidos": 54,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 54,
+  "devolvidos": 0,
+  "vendidos": 54
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "1.73"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "252.53"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "385.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "3843.38"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "2202.65"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "869.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "820.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "560.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "100.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2001.73",
+  "B2": "252.53",
+  "B3": "13860.73"
+ },
+ "total_despesas": "16114.99",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16114.99",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "138.89"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-16114.99",
+   "desconto": "0.00",
+   "liquido": "-16114.99"
+  },
+  {
+   "clube": "Remo (PA)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/06/2025 17:29",
+ "extras": {
+  "codigo_bf": "023479"
+ },
+ "avisos": [],
+ "conferencia": []
+}

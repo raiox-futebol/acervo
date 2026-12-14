@@ -1,0 +1,102 @@
+{
+ "arquivo": "822968_alianca-x-minasbrasilia_16710162b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "13151",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ALIANÇA - GO X MINAS BRASILIA - DF",
+ "mandante": "ALIANÇA - GO",
+ "visitante": "MINAS BRASILIA - DF",
+ "data": "2022-06-11",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "2",
+ "estadio": "OLÍMPICO PEDRO LUDOVICO",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS DIARIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR, QUALITY MANAGER, TSE SEM COMPROVANTE",
+   "valor": "143.64"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS TAXA DE ARBITRAGENS, ASSISTENTES, ANALISTA CAMPO, VAR, QUALITY MANAGER E TSE",
+   "valor": "236.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIARIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR, QUALITY MANAGER E TSE SEM COMPROVANTE",
+   "valor": "718.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ARBITRAGENS, ASSISTENTES, ANALISTA CAMPO, VAR, QUALITY MANAGER E TSE",
+   "valor": "1180.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "2637.84"
+ },
+ "total_despesas": "2637.84",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2637.84",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ALIANÇA - GO",
+   "cnpj": "00.167.460/0001-09",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2637.84"
+  },
+  {
+   "clube": "MINAS BRASILIA - DF",
+   "cnpj": "00.039.248/0001-66",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "13/06/2022 14:57:56",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,174 @@
+{
+ "arquivo": "829411_palmeiras-x-instituto3b_166101680b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "80/2025",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x 3B Sport (AM)",
+ "mandante": "Palmeiras",
+ "visitante": "3B Sport (AM)",
+ "data": "2025-05-10",
+ "horario": "18:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Barueri",
+ "cidade": "Barueri",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "A1 - INFERIOR AZUL - VENDA PROIBIDA",
+   "disponivel": 61,
+   "devolvidos": 0,
+   "vendidos": 61,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "D1 - INFERIOR - VENDA PROIBIDA",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 62,
+  "devolvidos": 0,
+  "vendidos": 62
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "1.98"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "445.33"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "631.43"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "4569.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3103.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "479.78"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "7344.05"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "783.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1433.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "4410.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "5279.62"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "3300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "3157.14"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "4675.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.98",
+  "B2": "1076.76",
+  "B3": "38535.39"
+ },
+ "total_despesas": "39614.13",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-39614.13",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "244.93"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-39614.13",
+   "desconto": "0.00",
+   "liquido": "-39614.13"
+  },
+  {
+   "clube": "3B Sport (AM)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "12/05/2025 18:08",
+ "extras": {
+  "codigo_bf": "021080"
+ },
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,175 @@
+{
+ "arquivo": "823617_santos-x-flamengo-rj_16610162b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "2/2023",
+ "competicao": null,
+ "jogo": "Santos x Flamengo (RJ)",
+ "mandante": "Santos",
+ "visitante": "Flamengo (RJ)",
+ "data": "2023-02-24",
+ "horario": "20:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Urbano Caldeira",
+ "cidade": "Santos",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA PRINCESA ISABEL/VISITANTE - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 83,
+   "devolvidos": 0,
+   "vendidos": 83,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA TIRADENTES - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 552,
+   "devolvidos": 0,
+   "vendidos": 552,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA CATIVA ESPECIAL - PRINCESA ISABEL - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 2505,
+   "devolvidos": 0,
+   "vendidos": 2505,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA ESPECIAL - PRINCESA ISABEL - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 493,
+   "devolvidos": 0,
+   "vendidos": 493,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE DIRETORIA VISITANTE - P23 - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 3,
+   "devolvidos": 0,
+   "vendidos": 3,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE INFERIOR DEFENSORES - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 47,
+   "devolvidos": 0,
+   "vendidos": 47,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 3683,
+  "devolvidos": 0,
+  "vendidos": 3683
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "147.32"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1089.32"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3612.58"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5446.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "759.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "8395.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "8686.49"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "147.32",
+  "B2": "1089.32",
+  "B3": "31305.27"
+ },
+ "total_despesas": "32541.91",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-32541.91",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "599.13"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-32541.91",
+   "desconto": "0.00",
+   "liquido": "-32541.91"
+  }
+ ],
+ "emissao": "27/02/2023 15:13",
+ "extras": {
+  "codigo_bf": "005829"
+ },
+ "avisos": [
+  "divisão: linha não reconhecida: Flamengo (RJ) - (%) 0,00 0,000 0,000 0,00"
+ ],
+ "conferencia": []
+}

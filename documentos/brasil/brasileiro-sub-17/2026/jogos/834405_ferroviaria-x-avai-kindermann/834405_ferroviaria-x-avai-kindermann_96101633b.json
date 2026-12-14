@@ -1,0 +1,129 @@
+{
+ "arquivo": "834405_ferroviaria-x-avai-kindermann_96101633b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "33/2026",
+ "competicao": "Brasileiro Feminino Sub17 - Amador",
+ "jogo": "Ferroviária x A.E. Kindermann (SC)",
+ "mandante": "Ferroviária",
+ "visitante": "A.E. Kindermann (SC)",
+ "data": "2026-06-14",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "CT I9",
+ "cidade": "Ribeirão Preto",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B3",
+   "descricao": "ALUGUEL DE CAMPO E DESPESAS OPERACIONAIS",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "4019.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "1510.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "931.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "2100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "1080.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1120.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "16090.60"
+ },
+ "total_despesas": "16090.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16090.60",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-16090.60",
+   "desconto": "0.00",
+   "liquido": "-16090.60"
+  },
+  {
+   "clube": "A.E. Kindermann (SC)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/06/2026 15:24",
+ "extras": {
+  "codigo_bf": "032227",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

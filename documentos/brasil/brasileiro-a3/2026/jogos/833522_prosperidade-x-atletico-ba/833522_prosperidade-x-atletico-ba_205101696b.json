@@ -1,0 +1,180 @@
+{
+ "arquivo": "833522_prosperidade-x-atletico-ba_205101696b.pdf",
+ "layout": "sistema_comum",
+ "uf": "ES",
+ "federacao": "FEDERACAO DE FUTEBOL DO ESTADO DO ESPIRITO SANTO",
+ "numero": "19882",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PROSPERIDADE F. C. - ES X ATLÉTICO DE ALAGOINHAS - BA",
+ "mandante": "PROSPERIDADE F. C. - ES",
+ "visitante": "ATLÉTICO DE ALAGOINHAS - BA",
+ "data": "2026-05-02",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "96",
+ "estadio": "MUNICIPAL ALMIRO OFRANTI",
+ "cidade": "VARGEM ALTA",
+ "estadio_uf": "ES",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA GERAL - CORTESIA - PACOTE",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA GERAL - INTEIRA - INTEIRA",
+   "disponivel": 500,
+   "devolvidos": 463,
+   "vendidos": 37,
+   "preco": "10.00",
+   "arrecadacao": "370.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA GERAL - MEIA - MEIA",
+   "disponivel": 500,
+   "devolvidos": 420,
+   "vendidos": 80,
+   "preco": "5.00",
+   "arrecadacao": "400.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1100,
+  "devolvidos": 883,
+  "vendidos": 217
+ },
+ "receita_bruta": "770.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.94"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "38.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "38.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONFECÇÃO DE INGRESSOS INTEIRA E MEIA - R$0,60 CADA",
+   "valor": "70.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS DA EQUIPE DE ARBITRAGEM",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE A REMUNERAÇÃO DA EQUIPE DE ARBITRAGEM",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE DIÁRIA DA EQUIPE DE ARBITRAGEM",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE O TRANSPORTE DA EQUIPE DE ARBITRAGEM",
+   "valor": "46.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE O QUADRO MÓVEL DA FES",
+   "valor": "284.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DA FES",
+   "valor": "1424.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REEMBOLSO DE TRANSPORTE / HOSPEDAGEM / ALIMENTAÇÃO DA EQUIPE DE ARBITRAGEM - COMPROVADOS",
+   "valor": "2123.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERAÇÃO DA EQUIPE DE ARBITRAGEM",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE [FEDERAÇÃO]",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DA EQUIPE DE ARBITRAGEM",
+   "valor": "230.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.94",
+  "B2": "77.00",
+  "B3": "8230.00"
+ },
+ "total_despesas": "8313.94",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7543.94",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS 11% DE DESCONTO SOBRE A REMUNERAÇÃO + DIÁRIAS DA EQUIPE DE ARBITRAGEM",
+   "valor": "325.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS 11% DE DESCONTO SOBRE A REMUNERAÇÃO DO TRANSPORTE DA EQUIPE DE ARBITRAGEM",
+   "valor": "25.30"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS 11% DE DESCONTO SOBRE A REMUNERAÇÃO DO QUADRO MÓVEL DA FES",
+   "valor": "100.21"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DO QUADRO MÓVEL DA FES E DA EQUIPE DE ARBITRAGEM",
+   "valor": "141.07"
+  }
+ ],
+ "total_descontos": "592.18",
+ "divisao": [
+  {
+   "clube": "PROSPERIDADE F. C. - ES",
+   "cnpj": "46.840.669/0001-92",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7543.94"
+  },
+  {
+   "clube": "ATLÉTICO DE ALAGOINHAS - BA",
+   "cnpj": "13.247.747/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/05/2026 16:42:53",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

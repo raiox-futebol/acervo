@@ -1,0 +1,133 @@
+{
+ "arquivo": "825501_rbbragantino-x-minasbrasilia_167101649b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "49/2023",
+ "competicao": "BRASILEIRO FEMININO A-2 - Amador",
+ "jogo": "Red Bull Bragantino x Minas Icesp (DF)",
+ "mandante": "Red Bull Bragantino",
+ "visitante": "Minas Icesp (DF)",
+ "data": "2023-05-28",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": "de Parnaíba",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "LESTE - VENDA PROIBIDA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 50,
+  "devolvidos": 0,
+  "vendidos": 50
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "5491.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "1.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "831.64"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "5800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4158.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "734.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "482.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5492.60",
+  "B2": "831.64",
+  "B3": "11175.40"
+ },
+ "total_despesas": "17499.64",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-17499.64",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "457.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Red Bull Bragantino",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-17499.64",
+   "desconto": "0.00",
+   "liquido": "-17499.64"
+  },
+  {
+   "clube": "Minas Icesp (DF)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/05/2023 14:55",
+ "extras": {
+  "codigo_bf": "007933"
+ },
+ "avisos": [
+  "cabeçalho: nome do estádio não encontrado"
+ ],
+ "conferencia": []
+}

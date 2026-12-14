@@ -1,0 +1,129 @@
+{
+ "arquivo": "831276_brasildefarroupilha-x-perolasnegras_205101651b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "17694",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "BRASIL DE FARROUPILHA - RS X PÉROLAS NEGRAS - RJ",
+ "mandante": "BRASIL DE FARROUPILHA - RS",
+ "visitante": "PÉROLAS NEGRAS - RJ",
+ "data": "2025-05-18",
+ "horario": "15:30",
+ "rodada": "1",
+ "num_jogo": "51",
+ "estadio": "CASTANHEIRAS",
+ "cidade": "FARROUPILHA",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 300,
+   "devolvidos": 279,
+   "vendidos": 21,
+   "preco": "10.00",
+   "arrecadacao": "210.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 300,
+  "devolvidos": 279,
+  "vendidos": 21
+ },
+ "receita_bruta": "210.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.67"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "10.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "10.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "507.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "94.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2535.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3487.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.67",
+  "B2": "21.00",
+  "B3": "9644.20"
+ },
+ "total_despesas": "9665.87",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9455.87",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "228.58"
+  }
+ ],
+ "total_descontos": "228.58",
+ "divisao": [
+  {
+   "clube": "BRASIL DE FARROUPILHA - RS",
+   "cnpj": "87.500.278/0001-06",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9455.87"
+  },
+  {
+   "clube": "PÉROLAS NEGRAS - RJ",
+   "cnpj": "00.343.941/0001-28",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/05/2025 17:15:57",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

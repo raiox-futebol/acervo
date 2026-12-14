@@ -1,0 +1,144 @@
+{
+ "arquivo": "825739_internacional-x-fluminense-rj_561016105b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "14602",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "INTERNACIONAL - RS X FLUMINENSE - RJ",
+ "mandante": "INTERNACIONAL - RS",
+ "visitante": "FLUMINENSE - RJ",
+ "data": "2023-06-15",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "105",
+ "estadio": "ESTÁDIO DO VALE",
+ "cidade": "NOVO HAMBURGO",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 22,
+   "devolvidos": 0,
+   "vendidos": 22,
+   "preco": "10.00",
+   "arrecadacao": "220.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 22,
+  "devolvidos": 0,
+  "vendidos": 22
+ },
+ "receita_bruta": "220.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.88"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "604.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "35.05"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "200.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3020.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2867.44"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "1000.53"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE BOMBEIRO",
+   "valor": "380.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "204.27"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.88",
+  "B2": "22.00",
+  "B3": "8311.39"
+ },
+ "total_despesas": "8334.27",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8114.27",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "351.47"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "50.02"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "144.07"
+  }
+ ],
+ "total_descontos": "545.56",
+ "divisao": [
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": "92.894.500/0001-32",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8114.27"
+  },
+  {
+   "clube": "FLUMINENSE - RJ",
+   "cnpj": "33.647.553/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/06/2023 17:29:53",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

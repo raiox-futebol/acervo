@@ -1,0 +1,129 @@
+{
+ "arquivo": "816798_santos-x-saopaulo_1661016126b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "126/2020",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Santos x São Paulo",
+ "mandante": "Santos",
+ "visitante": "São Paulo",
+ "data": "2020-11-01",
+ "horario": "16:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Barueri",
+ "cidade": "Barueri",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "732.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "3037.98"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "2844.77"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "695.18"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "3660.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, ARRECADADOR E SUPERVISOR",
+   "valor": "633.38"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "382.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "3900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO",
+   "valor": "4400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE-PESSOAL À SERVICO",
+   "valor": "1400.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "732.10",
+  "B3": "20954.51"
+ },
+ "total_despesas": "21686.61",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-21686.61",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "235.29"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-21686.61",
+   "desconto": null,
+   "liquido": "-21686.61"
+  },
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/11/2020 08:55",
+ "extras": {
+  "codigo_bf": "000978",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

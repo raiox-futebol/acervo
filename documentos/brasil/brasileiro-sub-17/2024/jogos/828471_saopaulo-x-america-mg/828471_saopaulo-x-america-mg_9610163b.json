@@ -1,0 +1,151 @@
+{
+ "arquivo": "828471_saopaulo-x-america-mg_9610163b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "3/2024",
+ "competicao": "BRASILEIRO FEMININO SUB 17 - Amador",
+ "jogo": "São Paulo x América FC SAF (MG)",
+ "mandante": "São Paulo",
+ "visitante": "América FC SAF (MG)",
+ "data": "2024-07-27",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Francisco Ribeiro Nogueira",
+ "cidade": "Mogi das Cruzes",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "SETOR C - MANDANTE - VENDA PROIBIDA",
+   "disponivel": 43,
+   "devolvidos": 0,
+   "vendidos": 43,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 43,
+  "devolvidos": 0,
+  "vendidos": 43
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "7583.12"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "1.38"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1154.06"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "153.48"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "4600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5770.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "740.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "783.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "1579.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "767.39"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "2346.36"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "7584.50",
+  "B2": "1307.54",
+  "B3": "16756.05"
+ },
+ "total_despesas": "25648.09",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-25648.09",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "396.21"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "84.41"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-25648.09",
+   "desconto": "0.00",
+   "liquido": "-25648.09"
+  },
+  {
+   "clube": "América FC SAF (MG)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/07/2024 17:41",
+ "extras": {
+  "codigo_bf": "016612"
+ },
+ "avisos": [],
+ "conferencia": []
+}

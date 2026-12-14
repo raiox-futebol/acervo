@@ -1,0 +1,149 @@
+{
+ "arquivo": "832808_docemel-x-instituto3b_167101693b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "20319",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "DOCE MEL - BA X INSTITUTO 3B - AM",
+ "mandante": "DOCE MEL - BA",
+ "visitante": "INSTITUTO 3B - AM",
+ "data": "2026-05-31",
+ "horario": "15:00",
+ "rodada": "12",
+ "num_jogo": "93",
+ "estadio": "WALDOMIRO BORGES",
+ "cidade": "JEQUIE",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ASSENTO - INGRESSO PROMOCIONAL - MEIA",
+   "disponivel": 113,
+   "devolvidos": 0,
+   "vendidos": 113,
+   "preco": "1.00",
+   "arrecadacao": "113.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 113,
+  "devolvidos": 0,
+  "vendidos": 113
+ },
+ "receita_bruta": "113.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.62"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - ISS SOBRE RENDA BRUTA",
+   "valor": "4.52"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "5.65"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "5.65"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "326.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "310.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "1630.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM LOGISTICAS DE ABITRAGEM",
+   "valor": "5641.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "2952.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "385.68"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1550.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.62",
+  "B2": "15.82",
+  "B3": "12795.18"
+ },
+ "total_despesas": "12814.62",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12701.62",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "60.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "170.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "4% ISS ARBITRAGEM",
+   "valor": "65.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "4% ISS Q. MOVEL",
+   "valor": "62.00"
+  }
+ ],
+ "total_descontos": "358.20",
+ "divisao": [
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12701.62"
+  },
+  {
+   "clube": "INSTITUTO 3B - AM",
+   "cnpj": "28.542.248/0001-01",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/06/2026 14:50:32",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

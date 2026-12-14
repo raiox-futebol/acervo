@@ -1,0 +1,143 @@
+{
+ "arquivo": "832405_saopaulo-x-rbbragantino_1661016135b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "135/2026",
+ "competicao": "Brasileiro Feminino A-1 - Amador",
+ "jogo": "São Paulo x Red Bull Bragantino",
+ "mandante": "São Paulo",
+ "visitante": "Red Bull Bragantino",
+ "data": "2026-08-09",
+ "horario": "18:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": "de Parnaíba",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "OESTE - VENDA PROIBIDA",
+   "disponivel": 112,
+   "devolvidos": 0,
+   "vendidos": 112,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 112,
+  "devolvidos": 0,
+  "vendidos": 112
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "9700.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "3.58"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "5760.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "7578.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "867.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "773.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "593.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "3400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "7048.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "9703.58",
+  "B2": "0.00",
+  "B3": "26020.50"
+ },
+ "total_despesas": "35724.08",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-35724.08",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-35724.08",
+   "desconto": "0.00",
+   "liquido": "-35724.08"
+  },
+  {
+   "clube": "Red Bull Bragantino",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/08/2026 17:14",
+ "extras": {
+  "codigo_bf": "034557"
+ },
+ "avisos": [
+  "cabeçalho: nome do estádio não encontrado"
+ ],
+ "conferencia": []
+}

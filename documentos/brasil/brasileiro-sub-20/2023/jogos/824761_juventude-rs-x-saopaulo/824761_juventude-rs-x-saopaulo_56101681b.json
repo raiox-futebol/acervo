@@ -1,0 +1,93 @@
+{
+ "arquivo": "824761_juventude-rs-x-saopaulo_56101681b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "14411",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "JUVENTUDE - RS X SÃO PAULO - SP",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2023-05-24",
+ "horario": "15:00",
+ "rodada": "9",
+ "num_jogo": "81",
+ "estadio": "MONTANHA DOS VINHEDOS",
+ "cidade": "BENTO GONCALVES",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "604.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3020.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "4600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "4263.70"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "12487.70"
+ },
+ "total_despesas": "12487.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12487.70",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "286.00"
+  }
+ ],
+ "total_descontos": "286.00",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12487.70"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": "60.517.984/0001-04",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/05/2023 17:04:14",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

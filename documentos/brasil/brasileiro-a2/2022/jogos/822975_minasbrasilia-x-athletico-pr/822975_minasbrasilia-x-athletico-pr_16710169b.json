@@ -1,0 +1,125 @@
+{
+ "arquivo": "822975_minasbrasilia-x-athletico-pr_16710169b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "13264",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "MINAS BRASILIA - DF X ATHLETICO PARANAENSE - PR",
+ "mandante": "MINAS BRASILIA - DF",
+ "visitante": "ATHLETICO PARANAENSE - PR",
+ "data": "2022-06-18",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "9",
+ "estadio": "DEFELÊ",
+ "cidade": "BRASILIA",
+ "estadio_uf": "DF",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS (RENDA BRUTA)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "236.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "748.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "2764.40"
+ },
+ "total_despesas": "2764.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2764.40",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "26.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "55.00"
+  }
+ ],
+ "total_descontos": "81.40",
+ "divisao": [
+  {
+   "clube": "MINAS BRASILIA - DF",
+   "cnpj": "00.039.248/0001-66",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2764.40"
+  },
+  {
+   "clube": "ATHLETICO PARANAENSE - PR",
+   "cnpj": "76.710.649/0001-68",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/06/2022 16:41:07",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

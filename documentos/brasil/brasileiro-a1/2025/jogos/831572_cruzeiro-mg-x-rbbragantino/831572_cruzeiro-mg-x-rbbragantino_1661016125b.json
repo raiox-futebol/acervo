@@ -1,0 +1,205 @@
+{
+ "arquivo": "831572_cruzeiro-mg-x-rbbragantino_1661016125b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "18634",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO SAF - MG X RED BULL BRAGANTINO - SP",
+ "mandante": "CRUZEIRO SAF - MG",
+ "visitante": "RED BULL BRAGANTINO - SP",
+ "data": "2025-08-17",
+ "horario": "10:30",
+ "rodada": "2",
+ "num_jogo": "125",
+ "estadio": "INDEPENDÊNCIA",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA VISITANTE - CONVENIOS, AUTORIDADES E SERVIÇOS - INTEIRA",
+   "disponivel": 1977,
+   "devolvidos": 0,
+   "vendidos": 1977,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ISMÊNIA ASSENTO ESPECIAL - SÓCIOS - PACOTE",
+   "disponivel": 134,
+   "devolvidos": 0,
+   "vendidos": 134,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - CADEIRA ISMENIA VISITANTE - INTEIRA",
+   "disponivel": 3,
+   "devolvidos": 0,
+   "vendidos": 3,
+   "preco": "40.00",
+   "arrecadacao": "120.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - CADEIRA ISMENIA VISITANTE - INTEIRA",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "20.00",
+   "arrecadacao": "80.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - CAMAROTE - INTEIRA",
+   "disponivel": 224,
+   "devolvidos": 0,
+   "vendidos": 224,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - ESPECIAL PITANGUI/MINAS/ISMENIA - INTEIRA",
+   "disponivel": 452,
+   "devolvidos": 0,
+   "vendidos": 452,
+   "preco": "40.00",
+   "arrecadacao": "18080.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - ESPECIAL PITANGUI/MINAS/ISMENIA - INTEIRA",
+   "disponivel": 2943,
+   "devolvidos": 0,
+   "vendidos": 2943,
+   "preco": "20.00",
+   "arrecadacao": "58860.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 62,
+   "devolvidos": 0,
+   "vendidos": 62,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 5799,
+  "devolvidos": 0,
+  "vendidos": 5799
+ },
+ "receita_bruta": "77140.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "185.57"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "3% - ISS [RENDA BRUTA] CLUBE",
+   "valor": "2314.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "3857.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2457.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "512.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "12288.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2560.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SUPERVISOR DE PROTOCOLO [CBF]",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2087.15"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "185.57",
+  "B2": "6171.20",
+  "B3": "21404.75"
+ },
+ "total_despesas": "27761.52",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "49378.48",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1351.67"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "281.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "68.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "97.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "11.25"
+  }
+ ],
+ "total_descontos": "1810.27",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO SAF - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "49378.48"
+  },
+  {
+   "clube": "RED BULL BRAGANTINO - SP",
+   "cnpj": "51.315.976/0001-94",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/08/2025 14:36:11",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

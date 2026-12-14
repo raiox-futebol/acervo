@@ -1,0 +1,161 @@
+{
+ "arquivo": "832291_palmeiras-x-corinthians_166101621b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "21/2026",
+ "competicao": "Brasileiro Feminino A-1 - Amador",
+ "jogo": "Palmeiras x Corinthians",
+ "mandante": "Palmeiras",
+ "visitante": "Corinthians",
+ "data": "2026-03-13",
+ "horario": "21:30",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Crefisa Barueri",
+ "cidade": "Barueri",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "C1 - INFERIOR AMARELO - VENDA PROIBIDA",
+   "disponivel": 697,
+   "devolvidos": 0,
+   "vendidos": 697,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 697,
+  "devolvidos": 0,
+  "vendidos": 697
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "22.30"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "615.38"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "2647.91"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "8116.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "783.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "743.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "4050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "2754.01"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "3076.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "2320.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "2250.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "22.30",
+  "B2": "615.38",
+  "B3": "28092.82"
+ },
+ "total_despesas": "28730.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-28730.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-28730.50",
+   "desconto": "0.00",
+   "liquido": "-28730.50"
+  },
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/03/2026 16:39",
+ "extras": {
+  "codigo_bf": "028401"
+ },
+ "avisos": [],
+ "conferencia": []
+}

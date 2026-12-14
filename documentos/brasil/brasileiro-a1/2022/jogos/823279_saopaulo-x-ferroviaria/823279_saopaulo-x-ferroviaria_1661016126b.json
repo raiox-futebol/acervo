@@ -1,0 +1,141 @@
+{
+ "arquivo": "823279_saopaulo-x-ferroviaria_1661016126b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "126/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "São Paulo x Ferroviária",
+ "mandante": "São Paulo",
+ "visitante": "Ferroviária",
+ "data": "2022-08-21",
+ "horario": "20:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Barueri",
+ "cidade": "Barueri",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "A- Superior Azul - Venda Proibida",
+   "disponivel": 128,
+   "devolvidos": 0,
+   "vendidos": 128,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 128,
+  "devolvidos": 0,
+  "vendidos": 128
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "5.12"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "786.37"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2595.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "550.27"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "3931.83"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "644.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "414.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "6500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "18386.41"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.12",
+  "B2": "786.37",
+  "B3": "33023.01"
+ },
+ "total_despesas": "33814.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-33814.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "317.76"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-33814.50",
+   "desconto": null,
+   "liquido": "-33814.50"
+  },
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/08/2022 12:14",
+ "extras": {
+  "codigo_bf": "004058"
+ },
+ "avisos": [],
+ "conferencia": []
+}

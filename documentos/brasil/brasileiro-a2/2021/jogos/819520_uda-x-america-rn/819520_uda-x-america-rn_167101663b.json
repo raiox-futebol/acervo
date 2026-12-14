@@ -1,0 +1,97 @@
+{
+ "arquivo": "819520_uda-x-america-rn_167101663b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "11464",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "UDA - AL X AMÉRICA - RN",
+ "mandante": "UDA - AL",
+ "visitante": "AMÉRICA - RN",
+ "data": "2021-06-06",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "63",
+ "estadio": "REI PELÉ",
+ "cidade": "MACEIO",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "5000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "336.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1680.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA ADMINISTRATIVA",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "64.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5000.00",
+  "B3": "3980.00"
+ },
+ "total_despesas": "8980.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8980.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "UDA - AL",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8980.00"
+  },
+  {
+   "clube": "AMÉRICA - RN",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/06/2021 15:59:17",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

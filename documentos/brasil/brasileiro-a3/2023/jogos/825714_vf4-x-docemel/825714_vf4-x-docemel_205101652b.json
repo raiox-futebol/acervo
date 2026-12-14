@@ -1,0 +1,127 @@
+{
+ "arquivo": "825714_vf4-x-docemel_205101652b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PB",
+ "federacao": "FEDERACAO PARAIBANA DE FUTEBOL",
+ "numero": "14380",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "VF4 - PB X DOCE MEL - BA",
+ "mandante": "VF4 - PB",
+ "visitante": "DOCE MEL - BA",
+ "data": "2023-05-21",
+ "horario": "19:00",
+ "rodada": "1",
+ "num_jogo": "52",
+ "estadio": "ALMEIDÃO",
+ "cidade": "JOAO PESSOA",
+ "estadio_uf": "PB",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 74,
+   "devolvidos": 0,
+   "vendidos": 74,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 74,
+  "devolvidos": 0,
+  "vendidos": 74
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.96"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "256.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "240.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADAS DE APOIO",
+   "valor": "160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "254.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA E TRANSPORTE DE APOIO",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE APOIO DA FEDERAÇÃO",
+   "valor": "1200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1270.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.96",
+  "B3": "5460.00"
+ },
+ "total_despesas": "5462.96",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5462.96",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "113.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "132.00"
+  }
+ ],
+ "total_descontos": "245.40",
+ "divisao": [
+  {
+   "clube": "VF4 - PB",
+   "cnpj": "29.753.151/0001-00",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5462.96"
+  },
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/05/2023 17:03:07",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

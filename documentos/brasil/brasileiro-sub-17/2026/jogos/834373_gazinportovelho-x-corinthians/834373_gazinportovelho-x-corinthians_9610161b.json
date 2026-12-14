@@ -1,0 +1,108 @@
+{
+ "arquivo": "834373_gazinportovelho-x-corinthians_9610161b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RO",
+ "federacao": "FEDERACAO DE FUTEBOL DO ESTADO DE RONDONIA",
+ "numero": "20408",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "GAZIN PORTO VELHO - RO X CORINTHIANS - SP",
+ "mandante": "GAZIN PORTO VELHO - RO",
+ "visitante": "CORINTHIANS - SP",
+ "data": "2026-05-30",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "1",
+ "estadio": "CDF - HEITOR COSTA",
+ "cidade": "PORTO VELHO",
+ "estadio_uf": "RO",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1216.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "210.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "6083.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "1050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA ADMINISTRATIVA",
+   "valor": "1150.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "9710.32"
+ },
+ "total_despesas": "9710.32",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9710.32",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "35.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "38.50"
+  }
+ ],
+ "total_descontos": "73.70",
+ "divisao": [
+  {
+   "clube": "GAZIN PORTO VELHO - RO",
+   "cnpj": "30.636.194/0001-87",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9710.32"
+  },
+  {
+   "clube": "CORINTHIANS - SP",
+   "cnpj": "61.902.722/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/06/2026 12:05:19",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

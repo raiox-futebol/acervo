@@ -1,0 +1,92 @@
+{
+ "arquivo": "832741_uda-x-rionegro_167101626b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "19458",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "UDA - AL X ATLETICO RIO NEGRO CLUBE - RR",
+ "mandante": "UDA - AL",
+ "visitante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "data": "2026-04-04",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "26",
+ "estadio": "REI PELÉ",
+ "cidade": "MACEIO",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "508.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "3800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2540.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "3950.55"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "667.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "11466.15"
+ },
+ "total_despesas": "11466.15",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11466.15",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11466.15"
+  },
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/04/2026 15:06:37",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

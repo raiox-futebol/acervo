@@ -1,0 +1,144 @@
+{
+ "arquivo": "831563_vitoria-ba-x-atletico-mg_167101662b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "18196",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "VITÓRIA - BA X ATLÉTICO MINEIRO SAF - MG",
+ "mandante": "VITÓRIA - BA",
+ "visitante": "ATLÉTICO MINEIRO SAF - MG",
+ "data": "2025-07-05",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "62",
+ "estadio": "MANOEL BARRADAS",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - ARQUIBANCADA PROMOCIONAL - MEIA",
+   "disponivel": 203,
+   "devolvidos": 0,
+   "vendidos": 203,
+   "preco": "1.00",
+   "arrecadacao": "203.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 203,
+  "devolvidos": 0,
+  "vendidos": 203
+ },
+ "receita_bruta": "203.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "5.08"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "10.15"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "10.15"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1302.45"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "252.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "6512.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "551.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "276.93"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1260.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.50",
+  "B2": "25.38",
+  "B3": "10155.23"
+ },
+ "total_despesas": "10187.11",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9984.11",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "97.68"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "138.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "78.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "63.00"
+  }
+ ],
+ "total_descontos": "377.78",
+ "divisao": [
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": "15.217.003/0001-59",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9984.11"
+  },
+  {
+   "clube": "ATLÉTICO MINEIRO SAF - MG",
+   "cnpj": "52.177.416/0001-83",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/07/2025 09:38:53",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

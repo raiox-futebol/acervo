@@ -1,0 +1,87 @@
+{
+ "arquivo": "835002_ajap-x-vascodagama_96101674b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "20799",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "SOCIEDADADE ESPORTIVA E RECREATIVA AJAP - SC X VASCO DA GAMA SAF - RJ",
+ "mandante": "SOCIEDADADE ESPORTIVA E RECREATIVA AJAP - SC",
+ "visitante": "VASCO DA GAMA SAF - RJ",
+ "data": "2026-07-26",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "74",
+ "estadio": "ARENA CONDÁ",
+ "cidade": "CHAPECO",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 78,
+   "devolvidos": 0,
+   "vendidos": 78,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 78,
+  "devolvidos": 0,
+  "vendidos": 78
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "600.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.50",
+  "B3": "600.00"
+ },
+ "total_despesas": "602.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-602.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "18.70"
+  }
+ ],
+ "total_descontos": "18.70",
+ "divisao": [
+  {
+   "clube": "SOCIEDADADE ESPORTIVA E RECREATIVA AJAP - SC",
+   "cnpj": "83.524.082/0001-09",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-602.50"
+  },
+  {
+   "clube": "VASCO DA GAMA SAF - RJ",
+   "cnpj": "47.589.413/0001-17",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/07/2026 14:58:26",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

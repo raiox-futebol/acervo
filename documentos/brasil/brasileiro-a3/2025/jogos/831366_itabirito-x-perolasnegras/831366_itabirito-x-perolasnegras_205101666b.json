@@ -1,0 +1,117 @@
+{
+ "arquivo": "831366_itabirito-x-perolasnegras_205101666b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "17952",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ITABIRITO SAF - MG X PÉROLAS NEGRAS - RJ",
+ "mandante": "ITABIRITO SAF - MG",
+ "visitante": "PÉROLAS NEGRAS - RJ",
+ "data": "2025-06-07",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "66",
+ "estadio": "CAMPO USINA ESPERANÇA",
+ "cidade": "ITABIRITO",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 300,
+   "devolvidos": 0,
+   "vendidos": 300,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 300,
+  "devolvidos": 0,
+  "vendidos": 300
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "9.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "543.94"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "540.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2719.71"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "168.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2702.58"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "942.69"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "9.60",
+  "B3": "7617.44"
+ },
+ "total_despesas": "7627.04",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7627.04",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "299.18"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "297.30"
+  }
+ ],
+ "total_descontos": "596.48",
+ "divisao": [
+  {
+   "clube": "ITABIRITO SAF - MG",
+   "cnpj": "46.474.560/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7627.04"
+  },
+  {
+   "clube": "PÉROLAS NEGRAS - RJ",
+   "cnpj": "00.343.941/0001-28",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/06/2025 18:52:05",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

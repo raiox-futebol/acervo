@@ -1,0 +1,184 @@
+{
+ "arquivo": "832364_palmeiras-x-botafogo-rj_166101694b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "94/2026",
+ "competicao": "Brasileiro Feminino A-1 - Amador",
+ "jogo": "Palmeiras x SAF Botafogo (RJ)",
+ "mandante": "Palmeiras",
+ "visitante": "SAF Botafogo (RJ)",
+ "data": "2026-05-18",
+ "horario": "21:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Crefisa Barueri",
+ "cidade": "Barueri",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "C - AMARELO SUPERIOR - VENDA PROIBIDA",
+   "disponivel": 85,
+   "devolvidos": 0,
+   "vendidos": 85,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "D- SUPERIOR - VENDA PROIBIDA",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 91,
+  "devolvidos": 0,
+  "vendidos": 91
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "2.91"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "558.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "615.38"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3558.09"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3660.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "593.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "7598.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "783.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "973.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ESTACIONAMENTO",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "3217.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "2200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "6016.04"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "3076.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "5762.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "5700.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.91",
+  "B2": "1173.38",
+  "B3": "45139.49"
+ },
+ "total_despesas": "46315.78",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-46315.78",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "306.90"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-46315.78",
+   "desconto": "0.00",
+   "liquido": "-46315.78"
+  },
+  {
+   "clube": "SAF Botafogo (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/05/2026 16:22",
+ "extras": {
+  "codigo_bf": "031010"
+ },
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,123 @@
+{
+ "arquivo": "822943_estanciano-x-docemel_20510169b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SE",
+ "federacao": "FEDERACAO SERGIPANA DE FUTEBOL",
+ "numero": "13167",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ESTANCIANO - SE X DOCE MEL - BA",
+ "mandante": "ESTANCIANO - SE",
+ "visitante": "DOCE MEL - BA",
+ "data": "2022-06-12",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "9",
+ "estadio": "AUGUSTO FRANCO",
+ "cidade": "ESTANCIA",
+ "estadio_uf": "SE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "206.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "217.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "40.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1030.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "3800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "240.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1085.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "10118.00"
+ },
+ "total_despesas": "10118.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10118.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADOS",
+   "valor": "22.00"
+  }
+ ],
+ "total_descontos": "22.00",
+ "divisao": [
+  {
+   "clube": "ESTANCIANO - SE",
+   "cnpj": "13.003.017/0001-44",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-10118.00"
+  },
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "13/06/2022 17:16:15",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

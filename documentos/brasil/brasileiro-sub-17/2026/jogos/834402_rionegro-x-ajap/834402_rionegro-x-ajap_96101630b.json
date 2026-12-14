@@ -1,0 +1,121 @@
+{
+ "arquivo": "834402_rionegro-x-ajap_96101630b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RR",
+ "federacao": "FEDERACAO RORAIMENSE DE FUTEBOL",
+ "numero": "20400",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "ATLETICO RIO NEGRO CLUBE - RR X SOCIEDADADE ESPORTIVA E RECREATIVA AJAP - SC",
+ "mandante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "visitante": "SOCIEDADADE ESPORTIVA E RECREATIVA AJAP - SC",
+ "data": "2026-06-13",
+ "horario": "16:00",
+ "rodada": "3",
+ "num_jogo": "30",
+ "estadio": "CANARINHO",
+ "cidade": "BOA VISTA",
+ "estadio_uf": "RR",
+ "receitas": [
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - PROMOCIONAL 1 KL DE ALIMENTO - MEIA",
+   "disponivel": 1000,
+   "devolvidos": 940,
+   "vendidos": 60,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1000,
+  "devolvidos": 940,
+  "vendidos": 60
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "3237.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTROS DELEGADOS",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "590.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "700.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.92",
+  "B3": "8107.00"
+ },
+ "total_despesas": "8108.92",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8108.92",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8108.92"
+  },
+  {
+   "clube": "SOCIEDADADE ESPORTIVA E RECREATIVA AJAP - SC",
+   "cnpj": "83.524.082/0001-09",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/06/2026 17:42:20",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

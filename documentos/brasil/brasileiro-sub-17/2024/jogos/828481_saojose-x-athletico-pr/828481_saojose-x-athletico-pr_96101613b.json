@@ -1,0 +1,121 @@
+{
+ "arquivo": "828481_saojose-x-athletico-pr_96101613b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "13/2024",
+ "competicao": "BRASILEIRO FEMININO SUB 17 - Amador",
+ "jogo": "São José EC SAF x Athletico Paranaense (PR)",
+ "mandante": "São José EC SAF",
+ "visitante": "Athletico Paranaense (PR)",
+ "data": "2024-07-31",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "João do Pulo",
+ "cidade": "José dos Campos",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - VENDA PROIBIDA",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1,
+  "devolvidos": 0,
+  "vendidos": 1
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "0.03"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "806.47"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "146.15"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4032.37"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "816.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "862.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.03",
+  "B2": "806.47",
+  "B3": "5856.52"
+ },
+ "total_despesas": "6663.02",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6663.02",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "147.24"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São José EC SAF",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-6663.02",
+   "desconto": "0.00",
+   "liquido": "-6663.02"
+  },
+  {
+   "clube": "Athletico Paranaense (PR)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/08/2024 10:48",
+ "extras": {
+  "codigo_bf": "016711"
+ },
+ "avisos": [],
+ "conferencia": []
+}

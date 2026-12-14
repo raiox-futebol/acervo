@@ -1,0 +1,118 @@
+{
+ "arquivo": "833446_vge-x-pantanal_205101620b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "19298",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "VÁRZEA GRANDE - MT X PANTANAL SAF - MS",
+ "mandante": "VÁRZEA GRANDE - MT",
+ "visitante": "PANTANAL SAF - MS",
+ "data": "2026-03-29",
+ "horario": "16:00",
+ "rodada": "2",
+ "num_jogo": "20",
+ "estadio": "DITO SOUZA",
+ "cidade": "VARZEA GRANDE",
+ "estadio_uf": "MT",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "718.34"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "146.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "980.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS (PJ) - NOTAS FISCAIS",
+   "valor": "1070.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2611.70"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "11.00",
+  "B3": "6256.04"
+ },
+ "total_despesas": "6267.04",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6267.04",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "140.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "80.30"
+  }
+ ],
+ "total_descontos": "221.10",
+ "divisao": [
+  {
+   "clube": "VÁRZEA GRANDE - MT",
+   "cnpj": "05.273.381/0001-04",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6267.04"
+  },
+  {
+   "clube": "PANTANAL SAF - MS",
+   "cnpj": "57.823.430/0001-20",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "31/03/2026 14:08:46",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

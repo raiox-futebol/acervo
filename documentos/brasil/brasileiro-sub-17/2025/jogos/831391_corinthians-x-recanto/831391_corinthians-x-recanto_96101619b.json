@@ -1,0 +1,203 @@
+{
+ "arquivo": "831391_corinthians-x-recanto_96101619b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "19/2025",
+ "competicao": "BRASILEIRO FEMININO SUB 17 - Amador",
+ "jogo": "Corinthians x Gremio Esportivo Recanto da Criança",
+ "mandante": "Corinthians",
+ "visitante": "Gremio Esportivo Recanto da Criança",
+ "data": "2025-06-20",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Alfredo Schürig",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "SETOR LESTE - VENDA PROIBIDA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Inteira",
+   "disponivel": 17,
+   "devolvidos": 0,
+   "vendidos": 17,
+   "preco": "20.00",
+   "arrecadacao": "340.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Meia",
+   "disponivel": 3,
+   "devolvidos": 0,
+   "vendidos": 3,
+   "preco": "10.00",
+   "arrecadacao": "30.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - VENDA PROIBIDA",
+   "disponivel": 272,
+   "devolvidos": 0,
+   "vendidos": 272,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Fiel Torcedor",
+   "disponivel": 268,
+   "devolvidos": 0,
+   "vendidos": 268,
+   "preco": "16.00",
+   "arrecadacao": "4288.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 590,
+  "devolvidos": 0,
+  "vendidos": 590
+ },
+ "receita_bruta": "4658.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "18.88"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "190.78"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "232.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1789.07"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5413.94"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "769.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "729.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1930.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "430.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Transporte - Pessoal à Serviço",
+   "valor": "38.71"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "18.88",
+  "B2": "423.68",
+  "B3": "16819.72"
+ },
+ "total_despesas": "17262.28",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12604.28",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "156.62"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-12604.28",
+   "desconto": "0.00",
+   "liquido": "-12604.28"
+  },
+  {
+   "clube": "Gremio Esportivo Recanto da Criança",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/06/2025 10:58",
+ "extras": {
+  "codigo_bf": "023477"
+ },
+ "avisos": [],
+ "conferencia": []
+}

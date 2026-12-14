@@ -1,0 +1,176 @@
+{
+ "arquivo": "829238_cruzeiro-mg-x-gremio_16610164b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "17194",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO SAF - MG X GRÊMIO - RS",
+ "mandante": "CRUZEIRO SAF - MG",
+ "visitante": "GRÊMIO - RS",
+ "data": "2025-03-23",
+ "horario": "18:30",
+ "rodada": "1",
+ "num_jogo": "4",
+ "estadio": "CASTOR CIFUENTES",
+ "cidade": "NOVA LIMA",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 38,
+   "devolvidos": 0,
+   "vendidos": 38,
+   "preco": "30.00",
+   "arrecadacao": "1140.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 191,
+   "devolvidos": 0,
+   "vendidos": 191,
+   "preco": "15.00",
+   "arrecadacao": "2865.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - TORCIDA ORGANIZADA CRUZEIRO - INTEIRA",
+   "disponivel": 15,
+   "devolvidos": 0,
+   "vendidos": 15,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA CONVENIO ARQUIBANCADA - ARQUIBANCADA CONVÊNIO - INTEIRA",
+   "disponivel": 496,
+   "devolvidos": 0,
+   "vendidos": 496,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 60,
+   "devolvidos": 0,
+   "vendidos": 60,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 800,
+  "devolvidos": 0,
+  "vendidos": 800
+ },
+ "receita_bruta": "4005.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "7060.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "25.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - FEDERAÇÃO LOCAL",
+   "valor": "160.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "1% - LIGA LOCAL",
+   "valor": "40.05"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "778.93"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "427.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3894.63"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2139.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2147.77"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "7085.60",
+  "B2": "160.20",
+  "B3": "12028.42"
+ },
+ "total_despesas": "19274.22",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-15269.22",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "428.41"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "176.49"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "114.78"
+  }
+ ],
+ "total_descontos": "719.68",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO SAF - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-15269.22"
+  },
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/03/2025 16:54:23",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

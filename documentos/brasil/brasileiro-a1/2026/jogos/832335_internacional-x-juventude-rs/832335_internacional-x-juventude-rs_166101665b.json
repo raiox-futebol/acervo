@@ -1,0 +1,134 @@
+{
+ "arquivo": "832335_internacional-x-juventude-rs_166101665b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "19708",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "INTERNACIONAL - RS X JUVENTUDE - RS",
+ "mandante": "INTERNACIONAL - RS",
+ "visitante": "JUVENTUDE - RS",
+ "data": "2026-04-25",
+ "horario": "19:00",
+ "rodada": "8",
+ "num_jogo": "65",
+ "estadio": "SESC PROTÁSIO ALVES",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 151,
+   "devolvidos": 0,
+   "vendidos": 151,
+   "preco": "10.00",
+   "arrecadacao": "1510.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 151,
+  "devolvidos": 0,
+  "vendidos": 151
+ },
+ "receita_bruta": "1510.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.83"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "75.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "75.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "939.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "1035.91"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4695.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "6228.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "5179.56"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE BOMBEIRO",
+   "valor": "380.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3833.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.83",
+  "B2": "151.00",
+  "B3": "22290.47"
+ },
+ "total_despesas": "22446.30",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-20936.30",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "516.45"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "258.98"
+  }
+ ],
+ "total_descontos": "775.43",
+ "divisao": [
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": "92.894.500/0001-32",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-20936.30"
+  },
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/04/2026 15:59:29",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,202 @@
+{
+ "arquivo": "823652_santos-x-palmeiras_166101637b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "37/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Santos x Palmeiras",
+ "mandante": "Santos",
+ "visitante": "Palmeiras",
+ "data": "2023-03-27",
+ "horario": "20:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Urbano Caldeira",
+ "cidade": "Santos",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA TIRADENTES - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 319,
+   "devolvidos": 0,
+   "vendidos": 319,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA CATIVA ESPECIAL - PRINCESA ISABEL - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 398,
+   "devolvidos": 0,
+   "vendidos": 398,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA CATIVA ESPECIAL - PRINCESA ISABEL - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 909,
+   "devolvidos": 0,
+   "vendidos": 909,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA COBERTA DOM PEDRO - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 194,
+   "devolvidos": 0,
+   "vendidos": 194,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA FAMÍLIA ATLETA - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 56,
+   "devolvidos": 0,
+   "vendidos": 56,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE DIRETORIA VISITANTE - P23 - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE ESPECIAL P.C.R. - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE INFERIOR DEFENSORES - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 43,
+   "devolvidos": 0,
+   "vendidos": 43,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1932,
+  "devolvidos": 0,
+  "vendidos": 1932
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "57.96"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1142.58"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3344.54"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5712.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "802.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "759.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "8395.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Prestadores de Serviços",
+   "valor": "7580.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "7610.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "57.96",
+  "B2": "1142.58",
+  "B3": "37904.64"
+ },
+ "total_despesas": "39105.18",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-39105.18",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-39105.18",
+   "desconto": "0.00",
+   "liquido": "-39105.18"
+  },
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/03/2023 11:44",
+ "extras": {
+  "codigo_bf": "006039"
+ },
+ "avisos": [],
+ "conferencia": []
+}

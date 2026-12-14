@@ -1,0 +1,131 @@
+{
+ "arquivo": "814805_palmeiras-x-santos_166101677b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "77/2020",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x Santos",
+ "mandante": "Palmeiras",
+ "visitante": "Santos",
+ "data": "2020-09-24",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Allianz Parque",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "893.16"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL- CLUBE",
+   "valor": "274.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "979.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "883.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "4465.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO/BOMBEIRO",
+   "valor": "245.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, ARRECADADOR E SUPERVISOR",
+   "valor": "631.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "396.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "1373.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO",
+   "valor": "1000.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "1167.88",
+  "B3": "9973.70"
+ },
+ "total_despesas": "11141.58",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11141.58",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "451.64"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-31445.92",
+   "desconto": "41092.28",
+   "liquido": "-72538.20"
+  },
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/09/2020 13:01",
+ "extras": {
+  "codigo_bf": "000730",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": [
+  "divisão: soma líquido+desconto -31445.92 != renda líquida -11141.58"
+ ]
+}

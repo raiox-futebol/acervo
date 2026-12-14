@@ -1,0 +1,173 @@
+{
+ "arquivo": "828496_mixto-mt-x-instituto3b_167101659b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "16162",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "MIXTO - MT X INSTITUTO 3B - AM",
+ "mandante": "MIXTO - MT",
+ "visitante": "INSTITUTO 3B - AM",
+ "data": "2024-06-30",
+ "horario": "18:00",
+ "rodada": "1",
+ "num_jogo": "59",
+ "estadio": "DUTRINHA",
+ "cidade": "CUIABA",
+ "estadio_uf": "MT",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - \"PORTÕES A E B\" - INTEIRA",
+   "disponivel": 560,
+   "devolvidos": 458,
+   "vendidos": 102,
+   "preco": "20.00",
+   "arrecadacao": "2040.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - \"PORTÕES A E B\" - MEIA",
+   "disponivel": 240,
+   "devolvidos": 53,
+   "vendidos": 187,
+   "preco": "10.00",
+   "arrecadacao": "1870.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - CORTESIAS - INTEIRA",
+   "disponivel": 104,
+   "devolvidos": 0,
+   "vendidos": 104,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 208,
+   "devolvidos": 102,
+   "vendidos": 106,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1112,
+  "devolvidos": 613,
+  "vendidos": 499
+ },
+ "receita_bruta": "3910.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "15.97"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "195.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "195.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "134.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "255.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "330.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "670.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "12500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1275.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "26.97",
+  "B2": "391.00",
+  "B3": "18940.00"
+ },
+ "total_despesas": "19357.97",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-15447.97",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "303.05"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "38.50"
+  }
+ ],
+ "total_descontos": "341.55",
+ "divisao": [
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-15447.97"
+  },
+  {
+   "clube": "INSTITUTO 3B - AM",
+   "cnpj": "28.542.248/0001-01",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/07/2024 17:18:47",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

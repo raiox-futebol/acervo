@@ -1,0 +1,139 @@
+{
+ "arquivo": "832407_internacional-x-ferroviaria_1661016137b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "20921",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "INTERNACIONAL - RS X FERROVIÁRIA - SP",
+ "mandante": "INTERNACIONAL - RS",
+ "visitante": "FERROVIÁRIA - SP",
+ "data": "2026-08-15",
+ "horario": "19:00",
+ "rodada": "16",
+ "num_jogo": "137",
+ "estadio": "SESC PROTÁSIO ALVES",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 149,
+   "devolvidos": 0,
+   "vendidos": 149,
+   "preco": "10.00",
+   "arrecadacao": "1490.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 149,
+  "devolvidos": 0,
+  "vendidos": 149
+ },
+ "receita_bruta": "1490.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.77"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "74.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "74.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "765.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "1008.23"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3825.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "6228.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "5041.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "3276.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE BOMBEIRO",
+   "valor": "380.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1635.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.77",
+  "B2": "149.00",
+  "B3": "22159.19"
+ },
+ "total_despesas": "22312.96",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-20822.96",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "420.75"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "252.06"
+  }
+ ],
+ "total_descontos": "672.81",
+ "divisao": [
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": "92.894.500/0001-32",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-20822.96"
+  },
+  {
+   "clube": "FERROVIÁRIA - SP",
+   "cnpj": "06.020.811/0001-30",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/08/2026 16:47:19",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

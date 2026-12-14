@@ -1,0 +1,86 @@
+{
+ "arquivo": "832448_alianca-x-ferroviaria_5610169b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "19134",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "ALIANÇA - GO X FERROVIÁRIA - SP",
+ "mandante": "ALIANÇA - GO",
+ "visitante": "FERROVIÁRIA - SP",
+ "data": "2026-03-08",
+ "horario": "15:30",
+ "rodada": "1",
+ "num_jogo": "9",
+ "estadio": "OLÍMPICO PEDRO LUDOVICO",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 47,
+   "devolvidos": 0,
+   "vendidos": 47,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 47,
+  "devolvidos": 0,
+  "vendidos": 47
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.50",
+  "B3": "600.00"
+ },
+ "total_despesas": "601.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-601.50",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ALIANÇA - GO",
+   "cnpj": "00.167.460/0001-09",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-601.50"
+  },
+  {
+   "clube": "FERROVIÁRIA - SP",
+   "cnpj": "06.020.811/0001-30",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/03/2026 13:35:40",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

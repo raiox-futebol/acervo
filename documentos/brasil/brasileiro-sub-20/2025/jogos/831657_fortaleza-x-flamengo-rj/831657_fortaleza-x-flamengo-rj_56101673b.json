@@ -1,0 +1,79 @@
+{
+ "arquivo": "831657_fortaleza-x-flamengo-rj_56101673b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "18494",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "FORTALEZA EC SAF - CE X FLAMENGO - RJ",
+ "mandante": "FORTALEZA EC SAF - CE",
+ "visitante": "FLAMENGO - RJ",
+ "data": "2025-07-31",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "73",
+ "estadio": "PRESIDENTE VARGAS",
+ "cidade": "FORTALEZA",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "8% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "6594.04"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "6594.04"
+ },
+ "total_despesas": "6594.04",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6594.04",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "FORTALEZA EC SAF - CE",
+   "cnpj": "53.406.952/0001-76",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6594.04"
+  },
+  {
+   "clube": "FLAMENGO - RJ",
+   "cnpj": "33.649.575/0001-99",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/08/2025 15:02:25",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

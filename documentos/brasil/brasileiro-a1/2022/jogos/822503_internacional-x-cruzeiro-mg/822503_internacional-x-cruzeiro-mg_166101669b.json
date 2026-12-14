@@ -1,0 +1,144 @@
+{
+ "arquivo": "822503_internacional-x-cruzeiro-mg_166101669b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "12993",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "INTERNACIONAL - RS X CRUZEIRO SAF - MG",
+ "mandante": "INTERNACIONAL - RS",
+ "visitante": "CRUZEIRO SAF - MG",
+ "data": "2022-05-16",
+ "horario": "17:30",
+ "rodada": "9",
+ "num_jogo": "69",
+ "estadio": "SESC PROTÁSIO ALVES",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - INFERIOR - INTEIRA",
+   "disponivel": 112,
+   "devolvidos": 0,
+   "vendidos": 112,
+   "preco": "10.00",
+   "arrecadacao": "1120.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 112,
+  "devolvidos": 0,
+  "vendidos": 112
+ },
+ "receita_bruta": "1120.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.48"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "56.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "56.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "681.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "136.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "110.87"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3405.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "1941.74"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "530.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2200.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.48",
+  "B2": "112.00",
+  "B3": "10805.91"
+ },
+ "total_despesas": "10922.39",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9802.39",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "310.43"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "213.59"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "17.40"
+  }
+ ],
+ "total_descontos": "541.42",
+ "divisao": [
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9802.39"
+  },
+  {
+   "clube": "CRUZEIRO SAF - MG",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/05/2022 13:29:31",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

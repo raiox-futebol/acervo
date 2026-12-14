@@ -1,0 +1,160 @@
+{
+ "arquivo": "831554_itabirito-x-vilanova-go_205101673b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "18092",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ITABIRITO SAF - MG X VILA NOVA - GO",
+ "mandante": "ITABIRITO SAF - MG",
+ "visitante": "VILA NOVA - GO",
+ "data": "2025-06-21",
+ "horario": "11:00",
+ "rodada": "1",
+ "num_jogo": "73",
+ "estadio": "CASTOR CIFUENTES",
+ "cidade": "NOVA LIMA",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - P1/P2 ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 400,
+   "devolvidos": 394,
+   "vendidos": 6,
+   "preco": "20.00",
+   "arrecadacao": "120.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - P1/P2 ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 400,
+   "devolvidos": 391,
+   "vendidos": 9,
+   "preco": "10.00",
+   "arrecadacao": "90.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - P1/P2 ARQUIBANCADA - ARQUIBANCADA - CORTESIA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 28,
+   "vendidos": 172,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1000,
+  "devolvidos": 813,
+  "vendidos": 187
+ },
+ "receita_bruta": "210.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.98"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - FEDERAÇÃO LOCAL",
+   "valor": "8.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "1% - LIGA LOCAL",
+   "valor": "2.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "516.49"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "460.87"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "470.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2582.43"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "560.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2304.33"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "547.07"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.98",
+  "B2": "8.40",
+  "B3": "7443.29"
+ },
+ "total_despesas": "7457.67",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7247.67",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "205.91"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "194.65"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "312.67"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "207.28"
+  }
+ ],
+ "total_descontos": "920.51",
+ "divisao": [
+  {
+   "clube": "ITABIRITO SAF - MG",
+   "cnpj": "46.474.560/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7247.67"
+  },
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/06/2025 16:32:48",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

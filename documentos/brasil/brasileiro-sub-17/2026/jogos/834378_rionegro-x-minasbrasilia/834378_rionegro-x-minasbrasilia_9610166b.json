@@ -1,0 +1,121 @@
+{
+ "arquivo": "834378_rionegro-x-minasbrasilia_9610166b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RR",
+ "federacao": "FEDERACAO RORAIMENSE DE FUTEBOL",
+ "numero": "20420",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "ATLETICO RIO NEGRO CLUBE - RR X MINAS BRASÍLIA - DF",
+ "mandante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "visitante": "MINAS BRASÍLIA - DF",
+ "data": "2026-06-01",
+ "horario": "18:00",
+ "rodada": "1",
+ "num_jogo": "6",
+ "estadio": "CANARINHO",
+ "cidade": "BOA VISTA",
+ "estadio_uf": "RR",
+ "receitas": [
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - PROMOCIONAL 1 KL DE ALIMENTO - MEIA",
+   "disponivel": 1000,
+   "devolvidos": 937,
+   "vendidos": 63,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1000,
+  "devolvidos": 937,
+  "vendidos": 63
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.02"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS [VISITANTE]",
+   "valor": "3237.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTROS DELEGADOS",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "690.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "320.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "360.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.02",
+  "B3": "7747.00"
+ },
+ "total_despesas": "7749.02",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7749.02",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7749.02"
+  },
+  {
+   "clube": "MINAS BRASÍLIA - DF",
+   "cnpj": "00.039.248/0001-66",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/06/2026 16:19:17",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

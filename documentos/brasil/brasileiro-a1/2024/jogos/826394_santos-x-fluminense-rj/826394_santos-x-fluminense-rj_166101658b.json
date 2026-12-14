@@ -1,0 +1,200 @@
+{
+ "arquivo": "826394_santos-x-fluminense-rj_166101658b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "58/2024",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Santos x Fluminense (RJ)",
+ "mandante": "Santos",
+ "visitante": "Fluminense (RJ)",
+ "data": "2024-05-02",
+ "horario": "21:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Ulrico Mursa",
+ "cidade": "Santos",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "SEÇÃO 06 - VISITANTE - Inteira",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "10.00",
+   "arrecadacao": "10.00"
+  },
+  {
+   "localizacao": "SEÇÃO 06 - VISITANTE - Meia",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "5.00",
+   "arrecadacao": "10.00"
+  },
+  {
+   "localizacao": "SETOR OESTE - ARQUIBANCADA COBERTA - Inteira",
+   "disponivel": 48,
+   "devolvidos": 0,
+   "vendidos": 48,
+   "preco": "10.00",
+   "arrecadacao": "480.00"
+  },
+  {
+   "localizacao": "SETOR OESTE - ARQUIBANCADA COBERTA - Meia",
+   "disponivel": 75,
+   "devolvidos": 0,
+   "vendidos": 75,
+   "preco": "5.00",
+   "arrecadacao": "375.00"
+  },
+  {
+   "localizacao": "SETOR OESTE - ARQUIBANCADA COBERTA - Pacote Smart",
+   "disponivel": 13,
+   "devolvidos": 0,
+   "vendidos": 13,
+   "preco": "0.00",
+   "arrecadacao": "70.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 139,
+  "devolvidos": 0,
+  "vendidos": 139
+ },
+ "receita_bruta": "945.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "4.45"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1144.15"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "47.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "2418.42"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2850.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "1209.74"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5720.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "735.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Emissão de Ingressos",
+   "valor": "225.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1251.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "6558.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "60.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "5540.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "2810.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.45",
+  "B2": "1191.40",
+  "B3": "29378.52"
+ },
+ "total_despesas": "30574.37",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-29629.37",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "590.98"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-29629.37",
+   "desconto": "0.00",
+   "liquido": "-29629.37"
+  },
+  {
+   "clube": "Fluminense (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "03/05/2024 12:26",
+ "extras": {
+  "codigo_bf": "013652"
+ },
+ "avisos": [],
+ "conferencia": [
+  "receita \"SETOR OESTE - ARQUIBANCADA COBERTA - Pacote Smart\": 13 x 0.00 != 70.00"
+ ]
+}

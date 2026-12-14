@@ -1,0 +1,118 @@
+{
+ "arquivo": "830959_atletico-pi-x-ceara_205101628b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "17515",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "C.A.P. - PI X CEARÁ - CE",
+ "mandante": "C.A.P. - PI",
+ "visitante": "CEARÁ - CE",
+ "data": "2025-05-03",
+ "horario": "16:00",
+ "rodada": "2",
+ "num_jogo": "28",
+ "estadio": "ALBERTÃO",
+ "cidade": "TERESINA",
+ "estadio_uf": "PI",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - CABINE - MEIA",
+   "disponivel": 5000,
+   "devolvidos": 2000,
+   "vendidos": 3000,
+   "preco": "1.00",
+   "arrecadacao": "3000.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 5000,
+  "devolvidos": 2000,
+  "vendidos": 3000
+ },
+ "receita_bruta": "3000.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "96.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "150.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "TAXA FFP",
+   "valor": "150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "FUNDESPI",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "560.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "96.00",
+  "B2": "300.00",
+  "B3": "2710.00"
+ },
+ "total_despesas": "3106.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-106.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "C.A.P. - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-106.00"
+  },
+  {
+   "clube": "CEARÁ - CE",
+   "cnpj": "07.369.226/0001-03",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "05/05/2025 10:23:11",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

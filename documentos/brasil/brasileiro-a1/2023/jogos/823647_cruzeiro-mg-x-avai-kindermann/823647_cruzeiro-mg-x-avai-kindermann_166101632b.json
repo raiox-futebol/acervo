@@ -1,0 +1,152 @@
+{
+ "arquivo": "823647_cruzeiro-mg-x-avai-kindermann_166101632b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "14050",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO SAF - MG X KINDERMANN - SC",
+ "mandante": "CRUZEIRO SAF - MG",
+ "visitante": "KINDERMANN - SC",
+ "data": "2023-03-19",
+ "horario": "17:00",
+ "rodada": "4",
+ "num_jogo": "32",
+ "estadio": "ARENA DO JACARÉ",
+ "cidade": "SETE LAGOAS",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 500,
+   "devolvidos": 268,
+   "vendidos": 232,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 500,
+  "devolvidos": 268,
+  "vendidos": 232
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "4720.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "9.28"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "729.57"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "476.96"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3647.86"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "245.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2384.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "1720.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "632.94"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4729.28",
+  "B3": "13587.13"
+ },
+ "total_despesas": "18316.41",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-18316.41",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "229.32"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "262.32"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "488.78"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "96.91"
+  }
+ ],
+ "total_descontos": "1077.33",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO SAF - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-18316.41"
+  },
+  {
+   "clube": "KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/03/2023 17:11:19",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

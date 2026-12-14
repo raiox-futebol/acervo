@@ -1,0 +1,807 @@
+{
+ "arquivo": "827917_taubate-x-docemel_16710163se.pdf",
+ "campeonato": "Brasileiro Feminino - A2/2024",
+ "rodada": "1",
+ "num_jogo": 3,
+ "data": "2024-04-14",
+ "horario": "15:00",
+ "estadio": "Dario Rodrigues Leite",
+ "cidade": "Guaratingueta",
+ "mandante": {
+  "clube": {
+   "nome": "Associação Desportiva Taubaté",
+   "uf": "SP"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Baiana",
+    "nome": "Iolanda Ramos Santos",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "357684",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Carol Franco",
+    "nome": "Caroline de Abreu Franco",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "580883",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Neguinha",
+    "nome": "Jerica Gomes Rodrigues",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "403573",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Laura",
+    "nome": "Laura Marin Caetano",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540892",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Giovana",
+    "nome": "Giovana Fernanda Soa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "682836",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Cacá",
+    "nome": "Carleilane Costa da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "429246",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Karol Lins",
+    "nome": "Ane Karoline de Alme ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "389021",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Lene",
+    "nome": "Edilene de França Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "310941",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Isabela",
+    "nome": "Isabela Ribeiro de O ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "542625",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Ji",
+    "nome": "Jissele Agnes Machado",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "556030",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "JOICE",
+    "nome": "Joiceane Santos das ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "687360",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Naressi",
+    "nome": "Adriana Naressi da Silva",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "651157",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Jeniffer",
+    "nome": "Jeniffer Oliveira Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "693500",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Alexia",
+    "nome": "Alexia Fernanda da R ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "558541",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Rebeca",
+    "nome": "Ana Rebeca Soares Maciel",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "587614",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Larisse",
+    "nome": "Maria Larisse Ferrei ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "583783",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Bianca",
+    "nome": "Bianca Norohana de S ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "429619",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "Pamela Bar ...",
+    "nome": "Pamela Sabrina Barbosa",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "784816",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "LANA SANTOS",
+    "nome": "Lana Kawecki Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "824945",
+    "nome_truncado": false
+   },
+   {
+    "numero": 24,
+    "apelido": "ANA JULIA",
+    "nome": "Ana Julia Rayne dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "798954",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Arismar Alves Da Costa Junior"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Vilmar Regis Duarte"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Thais Carvalho De Almeida Guarnieri"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Francisco Carlos Tavares Rezende"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Rafael Vinicius Antunes"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Natalia Rodrigues Da Silva"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Doce Mel",
+   "uf": "BA"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Van",
+    "nome": "Vandinubia Dantas Silva",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "190770",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Milena",
+    "nome": "Milena Oliveira da Rocha",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672715",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "RAQUEL",
+    "nome": "Raquel Santos Barros",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "695695",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Marcia",
+    "nome": "Marcia Eduarda Neris ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "701092",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "LIVIA",
+    "nome": "Livia Lopes dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "696465",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "ALANA",
+    "nome": "Alana Costa Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "645550",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "MANUELA",
+    "nome": "Manuela de Jesus",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "785766",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "LORENA",
+    "nome": "Lorena Santos Gouveia",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "683702",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Cristina",
+    "nome": "Cristina Lima Souza",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "704480",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "AMANDA",
+    "nome": "Amanda dos Santos Dias",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "787279",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Rafaela",
+    "nome": "Rafaela Moreira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "397430",
+    "nome_truncado": false
+   },
+   {
+    "numero": 1,
+    "apelido": "MARCELA",
+    "nome": "Marcela Cruz Barros ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "795932",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Juliana Pe ...",
+    "nome": "Juliana dos Santos P ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "397780",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Aline",
+    "nome": "Aline Santos Brandao",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "845748",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "TAIANE",
+    "nome": "Taiane Suzaste Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "724798",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Samara",
+    "nome": "Samara Dias de Pinho",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "305256",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "DUDA",
+    "nome": "Maria Eduarda de Jes ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "708530",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "REBECA",
+    "nome": "Rebeca Matos de Oliveira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "845740",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Pithula",
+    "nome": "Francisnai Felix dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "519672",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Thaina Bar ...",
+    "nome": "Thaina Barbosa dos Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "520198",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "SILMARA",
+    "nome": "Silmara de Oliveira ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "687374",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "Bel",
+    "nome": "Isabela Silva Santos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "785559",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Emanuel Campos Silva"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Tamires Doridio De Oliveira"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Jersonias Santos Figueredo Junior"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Marta Luiza Sampaio Meira"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Tiago Souza Dos Santos"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Fernanda dos Santos Ignacio de Souza",
+   "categoria": "CD",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Gabriel Alexandre Tostes Fleming",
+   "categoria": "BAS",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Gabriel Rodrigues Santos",
+   "categoria": "BAS",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Murilo Tarrega Victor",
+   "categoria": "BAS",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Delegado Local",
+   "nome": "Jose Alves Neto",
+   "categoria": "FD",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Renato de Carlos",
+   "categoria": "CBF",
+   "uf": "SP"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:05"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:06"
+  },
+  "termino": {
+   "1T": "15:48",
+   "2T": "16:56"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "4 min",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "3 min"
+  },
+  "acrescimo": {
+   "1T": "3 min",
+   "2T": "5 min"
+  },
+  "placar_1t": [
+   3,
+   0
+  ],
+  "placar_final": [
+   4,
+   0
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "08:00",
+    "periodo": "1T",
+    "minuto": 8,
+    "acrescimo": null
+   },
+   "numero": 7,
+   "tipo": "NR",
+   "jogadora": "Giovana Fernanda Soares dos Santos",
+   "equipe": "Associação Desportiva Taubaté/SP"
+  },
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "1T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Ane Karoline de Almeida Lins",
+   "equipe": "Associação Desportiva Taubaté/SP"
+  },
+  {
+   "momento": {
+    "tempo": "+2",
+    "periodo": "1T",
+    "minuto": null,
+    "acrescimo": 2
+   },
+   "numero": 7,
+   "tipo": "NR",
+   "jogadora": "Giovana Fernanda Soares dos Santos",
+   "equipe": "Associação Desportiva Taubaté/SP"
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "2T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "numero": 10,
+   "tipo": "NR",
+   "jogadora": "Edilene de França Santos",
+   "equipe": "Associação Desportiva Taubaté/SP"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "11:00",
+    "periodo": "1T",
+    "minuto": 11,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 17,
+   "pessoa": "Rafaela Moreira",
+   "equipe": "Doce Mel/BA",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por atingir de maneira temerária sua adversária na disputa da bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "14:00",
+    "periodo": "1T",
+    "minuto": 14,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 6,
+   "pessoa": "Laura Marin Caetano",
+   "equipe": "Associação Desportiva Taubaté/SP",
+   "motivo": "A1.14. Atuar de maneira a mostrar desrespeito ao jogo - Por conduta antidesportiva, agarrar de forma acintosa sua adversária",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "43:00",
+    "periodo": "2T",
+    "minuto": 43,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 7,
+   "pessoa": "Manuela de Jesus",
+   "equipe": "Doce Mel/BA",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por atingir de maneira temerária sua adversária na disputa da bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Associação Desportiva Taub...",
+   "entrou_numero": 15,
+   "entrou": "Ana Rebeca Soares Maciel",
+   "saiu_numero": 6,
+   "saiu": "Laura Marin Caetano"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Doce Mel/BA",
+   "entrou_numero": 15,
+   "entrou": "Samara Dias de Pinho",
+   "saiu_numero": 8,
+   "saiu": "Lorena Santos Gouveia"
+  },
+  {
+   "momento": {
+    "tempo": "07:00",
+    "periodo": "2T",
+    "minuto": 7,
+    "acrescimo": null
+   },
+   "equipe": "Doce Mel/BA",
+   "entrou_numero": 18,
+   "entrou": "Rebeca Matos de Oliveira",
+   "saiu_numero": 10,
+   "saiu": "Amanda dos Santos Dias"
+  },
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "2T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "equipe": "Doce Mel/BA",
+   "entrou_numero": 13,
+   "entrou": "Aline Santos Brandao",
+   "saiu_numero": 4,
+   "saiu": "Marcia Eduarda Neris Ferreira"
+  },
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "2T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "equipe": "Doce Mel/BA",
+   "entrou_numero": 11,
+   "entrou": "Juliana dos Santos Pereira",
+   "saiu_numero": 9,
+   "saiu": "Cristina Lima Souza"
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "equipe": "Associação Desportiva Taub...",
+   "entrou_numero": 17,
+   "entrou": "Maria Larisse Ferreira de So...",
+   "saiu_numero": 19,
+   "saiu": "Joiceane Santos das Virgens"
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "equipe": "Associação Desportiva Taub...",
+   "entrou_numero": 5,
+   "entrou": "Alexia Fernanda da Rocha Mar...",
+   "saiu_numero": 16,
+   "saiu": "Isabela Ribeiro de Oliveira"
+  },
+  {
+   "momento": {
+    "tempo": "25:00",
+    "periodo": "2T",
+    "minuto": 25,
+    "acrescimo": null
+   },
+   "equipe": "Associação Desportiva Taub...",
+   "entrou_numero": 20,
+   "entrou": "Bianca Norohana de Souza Bar...",
+   "saiu_numero": 7,
+   "saiu": "Giovana Fernanda Soares dos ..."
+  },
+  {
+   "momento": {
+    "tempo": "39:00",
+    "periodo": "2T",
+    "minuto": 39,
+    "acrescimo": null
+   },
+   "equipe": "Associação Desportiva Taub...",
+   "entrou_numero": 24,
+   "entrou": "Ana Julia Rayne dos Santos",
+   "saiu_numero": 9,
+   "saiu": "Ane Karoline de Almeida Lins"
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "equipe": "Doce Mel/BA",
+   "entrou_numero": 14,
+   "entrou": "Taiane Suzaste Santos",
+   "saiu_numero": 13,
+   "saiu": "Aline Santos Brandao"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal",
+ "motivo_atraso_acrescimos": "Atraso no reinicio da partida devido a entrada ao campo da equipe visitante doce mel esporte clube.\nacréscimos devido às substituições e atendimentos médico às atletas lesionadas",
+ "observacoes_eventuais": "Nada houve de anormal",
+ "relatorio_assistente": "Nada a relatar",
+ "publicacao": "14/04/2024 18:03",
+ "emissao": "14/04/2024 18:03",
+ "avisos": []
+}

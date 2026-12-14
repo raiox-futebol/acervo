@@ -1,0 +1,164 @@
+{
+ "arquivo": "832479_litoralnorte-x-uda_56101640b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "19272",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "LITORAL NORTE F. C. - BA X UDA - AL",
+ "mandante": "LITORAL NORTE F. C. - BA",
+ "visitante": "UDA - AL",
+ "data": "2026-03-26",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "40",
+ "estadio": "PITUAÇU",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "OESTE ARQUIBANCADA - PROMOCIONAL - MEIA",
+   "disponivel": 163,
+   "devolvidos": 0,
+   "vendidos": 163,
+   "preco": "1.00",
+   "arrecadacao": "163.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 163,
+  "devolvidos": 0,
+  "vendidos": 163
+ },
+ "receita_bruta": "163.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.22"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "4.08"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "8.15"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "8.15"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1053.24"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "410.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "5266.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM APOIO/ASSESSOR CEAF",
+   "valor": "15.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "678.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "192.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SUPERVISOR DE ARBITRAGEM CEAF/BA",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.22",
+  "B2": "20.38",
+  "B3": "10025.28"
+ },
+ "total_despesas": "10050.88",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9887.88",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "103.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "225.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "75.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A REMUNERAÇÃO DO(S) DESIGNADOS DA CBF/FBF",
+   "valor": "15.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "102.50"
+  }
+ ],
+ "total_descontos": "521.90",
+ "divisao": [
+  {
+   "clube": "LITORAL NORTE F. C. - BA",
+   "cnpj": "61.534.787/0001-66",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9887.88"
+  },
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/03/2026 14:36:57",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

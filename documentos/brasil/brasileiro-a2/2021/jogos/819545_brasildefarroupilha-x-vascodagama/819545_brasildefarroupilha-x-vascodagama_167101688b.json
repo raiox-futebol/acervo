@@ -1,0 +1,98 @@
+{
+ "arquivo": "819545_brasildefarroupilha-x-vascodagama_167101688b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "11557",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "BRASIL DE FARROUPILHA - RS X VASCO DA GAMA - RJ",
+ "mandante": "BRASIL DE FARROUPILHA - RS",
+ "visitante": "VASCO DA GAMA - RJ",
+ "data": "2021-06-18",
+ "horario": "16:30",
+ "rodada": "5",
+ "num_jogo": "88",
+ "estadio": "CASTANHEIRAS",
+ "cidade": "FARROUPILHA",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "22.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2281.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4463.40"
+ },
+ "total_despesas": "4463.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4463.40",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "193.82"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "20.83"
+  }
+ ],
+ "total_descontos": "214.65",
+ "divisao": [
+  {
+   "clube": "BRASIL DE FARROUPILHA - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4463.40"
+  },
+  {
+   "clube": "VASCO DA GAMA - RJ",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/06/2021 18:16:39",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,126 @@
+{
+ "arquivo": "835139_portuguesa-ap-x-juventude-se_2051016122b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AP",
+ "federacao": "FEDERACAO AMAPAENSE DE FUTEBOL",
+ "numero": "20917",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PORTUGUESA - AP X JUVENTUDE - SE",
+ "mandante": "PORTUGUESA - AP",
+ "visitante": "JUVENTUDE - SE",
+ "data": "2026-08-15",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "122",
+ "estadio": "AUGUSTO ANTUNES",
+ "cidade": "SANTANA",
+ "estadio_uf": "AP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA INTEIRA CADEIRA - INTEIRA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 196,
+   "vendidos": 4,
+   "preco": "10.00",
+   "arrecadacao": "40.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA MEIA CADEIRA - MEIA ENTRADA - MEIA",
+   "disponivel": 100,
+   "devolvidos": 97,
+   "vendidos": 3,
+   "preco": "5.00",
+   "arrecadacao": "15.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 300,
+  "devolvidos": 293,
+  "vendidos": 7
+ },
+ "receita_bruta": "55.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.22"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "2.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "581.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2905.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "980.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.22",
+  "B2": "2.75",
+  "B3": "4866.00"
+ },
+ "total_despesas": "4868.97",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4813.97",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "PORTUGUESA - AP",
+   "cnpj": "21.498.518/0001-77",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4813.97"
+  },
+  {
+   "clube": "JUVENTUDE - SE",
+   "cnpj": "04.663.729/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/08/2026 14:23:23",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

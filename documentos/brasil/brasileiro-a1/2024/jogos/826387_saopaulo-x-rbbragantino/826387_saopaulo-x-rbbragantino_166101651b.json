@@ -1,0 +1,148 @@
+{
+ "arquivo": "826387_saopaulo-x-rbbragantino_166101651b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "51/2024",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "São Paulo x Red Bull Bragantino",
+ "mandante": "São Paulo",
+ "visitante": "Red Bull Bragantino",
+ "data": "2024-04-28",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": "Cotia",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA LOCAL - VENDA PROIBIDA",
+   "disponivel": 270,
+   "devolvidos": 0,
+   "vendidos": 270,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 270,
+  "devolvidos": 0,
+  "vendidos": 270
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "8.64"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1222.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "96.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "4600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "882.65"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6461.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "735.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "723.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "1128.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "2372.53"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8.64",
+  "B2": "1222.25",
+  "B3": "16998.43"
+ },
+ "total_despesas": "18229.32",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-18229.32",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "489.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-18229.32",
+   "desconto": "0.00",
+   "liquido": "-18229.32"
+  },
+  {
+   "clube": "Red Bull Bragantino",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2024 15:04",
+ "extras": {
+  "codigo_bf": "013571"
+ },
+ "avisos": [
+  "cabeçalho: nome do estádio não encontrado"
+ ],
+ "conferencia": []
+}

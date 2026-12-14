@@ -1,0 +1,145 @@
+{
+ "arquivo": "828214_vilanova-go-x-alianca_20510162b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "15439",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "VILA NOVA - GO X ALIANÇA - GO",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "ALIANÇA - GO",
+ "data": "2024-04-13",
+ "horario": "15:30",
+ "rodada": "1",
+ "num_jogo": "2",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - SETOR A - INTEIRA",
+   "disponivel": 39,
+   "devolvidos": 0,
+   "vendidos": 39,
+   "preco": "20.00",
+   "arrecadacao": "780.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - SETOR A - MEIA",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "10.00",
+   "arrecadacao": "1000.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 42,
+   "devolvidos": 0,
+   "vendidos": 42,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 181,
+  "devolvidos": 0,
+  "vendidos": 181
+ },
+ "receita_bruta": "1780.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.79"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "89.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "89.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "293.28"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS DE TAXA DE ARBITRAGENS, ASSISTENTES, QUARTO ARBITRO E ANALISTA CAMPO",
+   "valor": "268.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE O QUADRO MÓVEL [FGF]",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS E TRANSPORTE ARBITRAGENS, ASSISTENTES E QUARTO ÁRBITRO.",
+   "valor": "1466.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FISCAL",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ARBITRAGENS, ASSISTENTES, QUARTO ARBITRO E ANALISTA CAMPO",
+   "valor": "1340.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.79",
+  "B2": "178.00",
+  "B3": "4027.68"
+ },
+ "total_despesas": "4211.47",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2431.47",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE ARBITRAGEM, ASSISTENTES E QUARTO ARBITRO",
+   "valor": "69.34"
+  }
+ ],
+ "total_descontos": "69.34",
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2431.47"
+  },
+  {
+   "clube": "ALIANÇA - GO",
+   "cnpj": "00.167.460/0001-09",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/04/2024 10:14:32",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

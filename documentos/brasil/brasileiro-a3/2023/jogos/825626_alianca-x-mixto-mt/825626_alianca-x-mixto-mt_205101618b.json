@@ -1,0 +1,93 @@
+{
+ "arquivo": "825626_alianca-x-mixto-mt_205101618b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "14192",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ALIANÇA - GO X MIXTO - MT",
+ "mandante": "ALIANÇA - GO",
+ "visitante": "MIXTO - MT",
+ "data": "2023-04-29",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "18",
+ "estadio": "OLÍMPICO PEDRO LUDOVICO",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE TAXAS E DIÁRIAS ARBITRAGENS, ASSISTENTES E QUARTO ÁRBITRO.",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIARIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR, QUALITY MANAGER E TSE COM COMPROVANTE",
+   "valor": "80.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FS",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ARBITRAGEM, ASSISTENTES E OBSERVADOR",
+   "valor": "2250.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "3380.00"
+ },
+ "total_despesas": "3380.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3380.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - SOBRE ARBITRAGENS, ASSISTENTES, ANALISTA CAMPO, VAR, QUALITY MANAGER E TSE",
+   "valor": "50.60"
+  }
+ ],
+ "total_descontos": "50.60",
+ "divisao": [
+  {
+   "clube": "ALIANÇA - GO",
+   "cnpj": "00.167.460/0001-09",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3380.00"
+  },
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/05/2023 11:45:37",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,85 @@
+{
+ "arquivo": "831465_fortaleza-x-ceara_56101621b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "18176",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "FORTALEZA EC SAF - CE X CEARÁ - CE",
+ "mandante": "FORTALEZA EC SAF - CE",
+ "visitante": "CEARÁ - CE",
+ "data": "2025-06-18",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "21",
+ "estadio": "PRESIDENTE VARGAS",
+ "cidade": "FORTALEZA",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "8% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "6119.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "6119.00"
+ },
+ "total_despesas": "6119.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6119.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "124.30"
+  }
+ ],
+ "total_descontos": "124.30",
+ "divisao": [
+  {
+   "clube": "FORTALEZA EC SAF - CE",
+   "cnpj": "53.406.952/0001-76",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6119.00"
+  },
+  {
+   "clube": "CEARÁ - CE",
+   "cnpj": "07.369.226/0001-03",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/07/2025 13:51:42",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

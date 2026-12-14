@@ -1,0 +1,93 @@
+{
+ "arquivo": "825678_juventude-rs-x-toledo_205101644b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "14329",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "JUVENTUDE - RS X TOLEDO - PR",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "TOLEDO - PR",
+ "data": "2023-05-14",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "44",
+ "estadio": "ALFREDO JACONI",
+ "cidade": "CAXIAS DO SUL",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "508.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2540.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "4600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "4126.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "11774.80"
+ },
+ "total_despesas": "11774.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11774.80",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "279.40"
+  }
+ ],
+ "total_descontos": "279.40",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11774.80"
+  },
+  {
+   "clube": "TOLEDO - PR",
+   "cnpj": "06.088.675/0001-10",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/05/2023 17:40:46",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

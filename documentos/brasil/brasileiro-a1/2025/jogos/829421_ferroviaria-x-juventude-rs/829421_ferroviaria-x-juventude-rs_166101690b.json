@@ -1,0 +1,192 @@
+{
+ "arquivo": "829421_ferroviaria-x-juventude-rs_166101690b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "90/2025",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Ferroviária x Juventude (RS)",
+ "mandante": "Ferroviária",
+ "visitante": "Juventude (RS)",
+ "data": "2025-05-21",
+ "horario": "19:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Fonte Luminosa",
+ "cidade": "Araraquara",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA 04 - Inteira",
+   "disponivel": 22,
+   "devolvidos": 0,
+   "vendidos": 22,
+   "preco": "30.00",
+   "arrecadacao": "660.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Meia",
+   "disponivel": 36,
+   "devolvidos": 0,
+   "vendidos": 36,
+   "preco": "15.00",
+   "arrecadacao": "540.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Sócio",
+   "disponivel": 128,
+   "devolvidos": 0,
+   "vendidos": 128,
+   "preco": "5.00",
+   "arrecadacao": "640.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 186,
+  "devolvidos": 0,
+  "vendidos": 186
+ },
+ "receita_bruta": "1840.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "5.95"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1316.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "1280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "5210.88"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "2830.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "769.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Emissão de Ingressos",
+   "valor": "224.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "2840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gradeamento",
+   "valor": "1520.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "720.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "3230.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "2450.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.95",
+  "B2": "0.00",
+  "B3": "25570.48"
+ },
+ "total_despesas": "25576.43",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-23736.43",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-23736.43",
+   "desconto": "0.00",
+   "liquido": "-23736.43"
+  },
+  {
+   "clube": "Juventude (RS)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/05/2025 11:47",
+ "extras": {
+  "codigo_bf": "021571"
+ },
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,118 @@
+{
+ "arquivo": "827963_bahia-x-saojose_167101649b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "16106",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "BAHIA - BA X SÃO JOSE ESPORTE CLUBE SAF - SP",
+ "mandante": "BAHIA - BA",
+ "visitante": "SÃO JOSE ESPORTE CLUBE SAF - SP",
+ "data": "2024-06-23",
+ "horario": "15:00",
+ "rodada": "7",
+ "num_jogo": "49",
+ "estadio": "PITUAÇU",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "NORTE ARQUIBANCADA - ARQUIBANCADA PROMOCIONAL - INTEIRA",
+   "disponivel": 57,
+   "devolvidos": 0,
+   "vendidos": 57,
+   "preco": "1.00",
+   "arrecadacao": "57.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 57,
+  "devolvidos": 0,
+  "vendidos": 57
+ },
+ "receita_bruta": "57.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.82"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "1.43"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "2.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "591.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "572.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2955.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "807.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "352.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2860.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.82",
+  "B2": "4.28",
+  "B3": "8137.68"
+ },
+ "total_despesas": "8143.78",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8086.78",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8086.78"
+  },
+  {
+   "clube": "SÃO JOSE ESPORTE CLUBE SAF - SP",
+   "cnpj": "48.888.578/0001-52",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/06/2024 13:22:11",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

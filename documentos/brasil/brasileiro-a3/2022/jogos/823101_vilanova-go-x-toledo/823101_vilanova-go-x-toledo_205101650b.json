@@ -1,0 +1,140 @@
+{
+ "arquivo": "823101_vilanova-go-x-toledo_205101650b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "13440",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "VILA NOVA - GO X TOLEDO - PR",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "TOLEDO - PR",
+ "data": "2022-07-16",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "50",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - SETOR A - INTEIRA",
+   "disponivel": 33,
+   "devolvidos": 0,
+   "vendidos": 33,
+   "preco": "10.00",
+   "arrecadacao": "330.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - SETOR A - MEIA",
+   "disponivel": 27,
+   "devolvidos": 0,
+   "vendidos": 27,
+   "preco": "5.00",
+   "arrecadacao": "135.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 16,
+   "devolvidos": 0,
+   "vendidos": 16,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 76,
+  "devolvidos": 0,
+  "vendidos": 76
+ },
+ "receita_bruta": "465.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.04"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "23.25"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "23.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS DIARIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR, QUALITY MANAGER, TSE SEM COMPROVANTE",
+   "valor": "116.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE A TAXA DE ARBITRAGEM, ASSISTENTES E OBSERVADOR",
+   "valor": "206.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIARIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR, QUALITY MANAGER E TSE SEM COMPROVANTE",
+   "valor": "580.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ARBITRAGEM, ASSISTENTES E OBSERVADOR",
+   "valor": "1030.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.04",
+  "B2": "46.50",
+  "B3": "2292.96"
+ },
+ "total_despesas": "2342.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1877.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - SOBRE ARBITRAGENS, ASSISTENTES, ANALISTA CAMPO, VAR, QUALITY MANAGER E TSE",
+   "valor": "25.30"
+  }
+ ],
+ "total_descontos": "25.30",
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1877.50"
+  },
+  {
+   "clube": "TOLEDO - PR",
+   "cnpj": "06.088.675/0001-10",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/07/2022 11:12:24",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

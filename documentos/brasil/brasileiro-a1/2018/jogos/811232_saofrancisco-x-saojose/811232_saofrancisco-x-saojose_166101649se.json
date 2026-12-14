@@ -1,0 +1,511 @@
+{
+ "arquivo": "811232_saofrancisco-x-saojose_166101649se.pdf",
+ "campeonato": "Brasileiro Feminino - A1/2018",
+ "rodada": "7",
+ "num_jogo": 49,
+ "data": "2018-06-20",
+ "horario": "15:00",
+ "estadio": "Junqueira Ayres",
+ "cidade": "Sao Francisco do Conde",
+ "mandante": {
+  "clube": {
+   "nome": "São Francisco",
+   "uf": "BA"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Mirian Sil ...",
+    "nome": "Mirian Silva da Paixao",
+    "titular": true,
+    "goleira": true,
+    "profissional": false,
+    "cbf": "190790",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Franciele",
+    "nome": "Franciele Cristina S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": false,
+    "cbf": "402870",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Dany",
+    "nome": "Daniela dos Santos R ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": false,
+    "cbf": "334007",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Lais",
+    "nome": "Lais Elena da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": false,
+    "cbf": "397408",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Andreza",
+    "nome": "Andreza Aparecida de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": false,
+    "cbf": "393048",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "MAYARA",
+    "nome": "Mayara Goncalves Santana",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "457904",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Macarena Deichler Celedon"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Bruno Argollo"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Jairo Borges Teixeira Dos Santos"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "São José Ec",
+   "uf": "SP"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Taty Amaro",
+    "nome": "Tatyane Amaro Santos",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "428951",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Lira",
+    "nome": "Gabrielle Stephanie Lira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357253",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Edna",
+    "nome": "Edna Maria Silva dos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "335184",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Lê",
+    "nome": "Letícia Henrique Seabra",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "526052",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Tipa",
+    "nome": "Fernanda Vieira Baptista",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "403593",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Rita Bove",
+    "nome": "Rita de Cassia Bove",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191147",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Michele",
+    "nome": "Michele Cristina Gom ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191011",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Franciele",
+    "nome": "Franciele Carla Bonfanti",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "311032",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Lulu",
+    "nome": "Joseane de Freitas A ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "184619",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Gabi Portilho",
+    "nome": "Gabrielle Jordão Por ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "380373",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "Daiane",
+    "nome": "Daiane Menezes Rodrigues",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191210",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Michelle",
+    "nome": "Michelle Aparecida d ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "356883",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Carlinha",
+    "nome": "Carla Cassia Souza Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357201",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Samia",
+    "nome": "Samia Pryscila dos S ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "403747",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Rafaela So ...",
+    "nome": "Rafaela Soares de Sousa",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "567524",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "POLLY",
+    "nome": "Polyana Gomes da Mot ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "612255",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "LELE",
+    "nome": "Leticia Ferreira Leme",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "612264",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "Zizi",
+    "nome": "Roseane Aparecida Ol ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "356964",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Cleber Arildo Da Silva"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Paulo Cesar Da Silva"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Lucas Guimaraes Arruda"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Felipe Dos Santos Soleo"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Thayslane de Melo Costa",
+   "categoria": "FIFA",
+   "uf": "SE"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Fernanda F Lima da Silva",
+   "categoria": "CBF",
+   "uf": "SE"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Vanessa Santos Azevedo",
+   "categoria": "AB",
+   "uf": "SE"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Bruno Pereira Vasconcelos",
+   "categoria": "AB",
+   "uf": "BA"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Kleber Moradillo da Silva",
+   "categoria": "CBF",
+   "uf": "BA"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:01"
+  },
+  "termino": {
+   "1T": "15:46",
+   "2T": "16:50"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "01 min",
+   "2T": "04 min"
+  },
+  "placar_1t": [
+   0,
+   0
+  ],
+  "placar_final": [
+   0,
+   0
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "08:00",
+    "periodo": "1T",
+    "minuto": 8,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 14,
+   "pessoa": "Joseane de Freitas Azevedo",
+   "equipe": "São José Ec/SP",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por impedir um ataque promissor com falta.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+01:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "cor": "amarelo",
+   "numero": 10,
+   "pessoa": "Rita de Cassia Bove",
+   "equipe": "São José Ec/SP",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Por reclamar de maneira deliberada da marcação da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "2:00",
+    "periodo": "2T",
+    "minuto": 2,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 17,
+   "pessoa": "ELLEN SANTANA SILVA",
+   "equipe": "São Francisco/BA",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por impedir um ataque promissor com falta.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "1T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": null,
+   "pessoa": "DOS SANTOS REZENDE",
+   "equipe": "São Francisco/BA",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar de forma temerária sua adversária.",
+   "tipo_vermelho": null,
+   "comissao": "DANIELA"
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "2T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "cor": "vermelho",
+   "numero": 1,
+   "pessoa": "Tatyane Amaro Santos",
+   "equipe": "São José Ec/SP",
+   "motivo": "V4. Impedir um gol ou acabar com uma oportunidade clara de gol, com uso intencional de mão na bola - Por calçar a sua adversária (n°19 a sra. gabrielle da silva santos, da equipe são francisco do conde), na disputa da bola, fora da área penal, impedindo uma possibilidade clara e manifesta de gol. a atleta atingida precisou de atendimento e depois retornou ao campo de jogo, a atleta expulsa saiu do campo sem oferecer resistência.",
+   "tipo_vermelho": "Cartão Vermelho Direto",
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "equipe": "São Francisco/BA - Elizangela Maria dos Santos",
+   "entrou_numero": null,
+   "entrou": "",
+   "saiu_numero": 2,
+   "saiu": "Franciele Cristina Soares Cu..."
+  },
+  {
+   "momento": {
+    "tempo": "28:00",
+    "periodo": "2T",
+    "minuto": 28,
+    "acrescimo": null
+   },
+   "equipe": "São José Ec/SP",
+   "entrou_numero": 7,
+   "entrou": "Carla Cassia Souza Silva",
+   "saiu_numero": 11,
+   "saiu": "Michele Cristina Gomes da Si..."
+  },
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "2T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "equipe": "São José Ec/SP",
+   "entrou_numero": 12,
+   "entrou": "Michelle Aparecida de Grandi...",
+   "saiu_numero": 17,
+   "saiu": "Gabrielle Jordão Portilho"
+  },
+  {
+   "momento": {
+    "tempo": "43:00",
+    "periodo": "2T",
+    "minuto": 43,
+    "acrescimo": null
+   },
+   "equipe": "São José Ec/SP",
+   "entrou_numero": 15,
+   "entrou": "Rafaela Soares de Sousa",
+   "saiu_numero": 2,
+   "saiu": "Gabrielle Stephanie Lira"
+  }
+ ],
+ "ocorrencias": "Expulsei a atleta tatyane amaro santos, número 01 da equipe são josé, com a aplicação do cartão vermelho direto. por calçar a sua\nadversária (n°19 a sra. gabrielle da silva santos, da equipe são francisco do conde), na disputa da bola, fora da área penal, impedindo uma\npossibilidade clara e manifesta de gol. a atleta atingida precisou de atendimento e depois retornou ao campo de jogo, a atleta expulsa saiu do\ncampo sem oferecer resistência.\nesclareço que a equipe do são francisco do conde não realizou a pré-lista de atletas e comissão técnica.\nvale ressaltar que apenas a equipe do são francisco do conde apresentou médico, o sr. dr bruno argollo, crm 16791.",
+ "motivo_atraso_acrescimos": "Não houveram atraso. tempo acrescido no primeiro e segundo tempo foram dados por reposição de bola, retirada dos lesionados do campo e substituições.",
+ "observacoes_eventuais": "Condições do gramado e instalações: dentro da normalidade.",
+ "relatorio_assistente": "Nada houve.",
+ "publicacao": "06/20/2018 15:00",
+ "emissao": "06/20/2018 15:00",
+ "avisos": [
+  "substituições: linha não reconhecida: 45:00 INT São Francisco/BA - Ellen Santana Silva - Maria Patricia da Silva Barb...",
+  "substituições: linha não reconhecida: 10:00 2T São Francisco/BA - Gabrielle da Silva Santos - Monica Lima dos Santos"
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "arquivo": "814824_saojose-x-flamengo-rj_166101696b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "96/2020",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "São José EC x Flamengo (RJ)",
+ "mandante": "São José EC",
+ "visitante": "Flamengo (RJ)",
+ "data": "2020-10-01",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Martins Pereira",
+ "cidade": "São José dos Campos",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "824.24"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "3600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "4121.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLADORES DE ACESSO",
+   "valor": "1930.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, ARRECADADOR E SUPERVISOR",
+   "valor": "687.94"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "540.48"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PRESTADORES DE SERVICOS",
+   "valor": "1176.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "824.24",
+  "B3": "12356.22"
+ },
+ "total_despesas": "13180.46",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13180.46",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "453.33"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São José EC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-13180.46",
+   "desconto": null,
+   "liquido": "-13180.46"
+  },
+  {
+   "clube": "Flamengo (RJ)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/10/2020 11:39",
+ "extras": {
+  "codigo_bf": "000746",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

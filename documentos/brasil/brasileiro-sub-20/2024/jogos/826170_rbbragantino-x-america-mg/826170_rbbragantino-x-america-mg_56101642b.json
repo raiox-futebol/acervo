@@ -1,0 +1,143 @@
+{
+ "arquivo": "826170_rbbragantino-x-america-mg_56101642b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "42/2024",
+ "competicao": "BRASILEIRO FEMININO SUB 20 - Amador",
+ "jogo": "Red Bull Bragantino x América FC SAF (MG)",
+ "mandante": "Red Bull Bragantino",
+ "visitante": "América FC SAF (MG)",
+ "data": "2024-03-28",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": "de Parnaíba",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "OESTE - VENDA PROIBIDA",
+   "disponivel": 26,
+   "devolvidos": 0,
+   "vendidos": 26,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 26,
+  "devolvidos": 0,
+  "vendidos": 26
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "3000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "0.83"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "988.61"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "4800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "251.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4943.05"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "774.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "733.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "6633.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3000.83",
+  "B2": "988.61",
+  "B3": "18134.80"
+ },
+ "total_despesas": "22124.24",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-22124.24",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "241.26"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Red Bull Bragantino",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-22124.24",
+   "desconto": "0.00",
+   "liquido": "-22124.24"
+  },
+  {
+   "clube": "América FC SAF (MG)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/04/2024 16:27",
+ "extras": {
+  "codigo_bf": "012835"
+ },
+ "avisos": [
+  "cabeçalho: nome do estádio não encontrado"
+ ],
+ "conferencia": []
+}

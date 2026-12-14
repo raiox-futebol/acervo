@@ -1,0 +1,189 @@
+{
+ "arquivo": "831575_palmeiras-x-flamengo-rj_1661016128b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "128/2025",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x Flamengo (RJ)",
+ "mandante": "Palmeiras",
+ "visitante": "Flamengo (RJ)",
+ "data": "2025-08-17",
+ "horario": "10:30",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Barueri",
+ "cidade": "Barueri",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "C1 - INFERIOR AMARELO - - - VENDA PROIBIDA",
+   "disponivel": 1584,
+   "devolvidos": 0,
+   "vendidos": 1584,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "D- SUPERIOR - - - Visitante - Inteira",
+   "disponivel": 513,
+   "devolvidos": 0,
+   "vendidos": 513,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2097,
+  "devolvidos": 0,
+  "vendidos": 2097
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "67.10"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1428.39"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "631.43"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1844.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2889.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "3634.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "15783.59"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1203.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "4950.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "1990.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "4174.69"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "2300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OFICIAIS CBF (SUPERVISOR E COORDENADOR)",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "3157.14"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "6125.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "6000.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "67.10",
+  "B2": "2059.82",
+  "B3": "56391.68"
+ },
+ "total_despesas": "58518.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-58518.60",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "785.62"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-58518.60",
+   "desconto": "0.00",
+   "liquido": "-58518.60"
+  },
+  {
+   "clube": "Flamengo (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/08/2025 11:37",
+ "extras": {
+  "codigo_bf": "025682"
+ },
+ "avisos": [],
+ "conferencia": []
+}

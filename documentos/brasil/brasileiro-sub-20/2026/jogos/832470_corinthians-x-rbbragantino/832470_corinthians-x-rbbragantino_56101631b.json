@@ -1,0 +1,211 @@
+{
+ "arquivo": "832470_corinthians-x-rbbragantino_56101631b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "31/2026",
+ "competicao": "Brasileiro Feminino Sub20 - Amador",
+ "jogo": "Corinthians x Red Bull Bragantino",
+ "mandante": "Corinthians",
+ "visitante": "Red Bull Bragantino",
+ "data": "2026-03-19",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Alfredo Schürig",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "SETOR LESTE - Visitante - Inteira",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "22.00",
+   "arrecadacao": "88.00"
+  },
+  {
+   "localizacao": "SETOR LESTE - VENDA PROIBIDA",
+   "disponivel": 31,
+   "devolvidos": 0,
+   "vendidos": 31,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Inteira",
+   "disponivel": 22,
+   "devolvidos": 0,
+   "vendidos": 22,
+   "preco": "22.00",
+   "arrecadacao": "484.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Meia",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "11.00",
+   "arrecadacao": "22.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - VENDA PROIBIDA",
+   "disponivel": 174,
+   "devolvidos": 0,
+   "vendidos": 174,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Fiel Torcedor",
+   "disponivel": 290,
+   "devolvidos": 0,
+   "vendidos": 290,
+   "preco": "18.00",
+   "arrecadacao": "5220.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 523,
+  "devolvidos": 0,
+  "vendidos": 523
+ },
+ "receita_bruta": "5814.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "16.74"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2% ISS",
+   "valor": "116.28"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "121.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "290.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1210.87"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5984.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "769.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1189.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "960.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "1989.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "16.74",
+  "B2": "527.98",
+  "B3": "18362.67"
+ },
+ "total_despesas": "18907.39",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13093.39",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "66.55"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-13093.39",
+   "desconto": "0.00",
+   "liquido": "-13093.39"
+  },
+  {
+   "clube": "Red Bull Bragantino",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/03/2026 16:52",
+ "extras": {
+  "codigo_bf": "028501"
+ },
+ "avisos": [],
+ "conferencia": []
+}

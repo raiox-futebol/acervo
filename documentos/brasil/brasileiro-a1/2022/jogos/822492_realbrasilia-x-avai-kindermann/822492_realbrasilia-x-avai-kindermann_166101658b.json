@@ -1,0 +1,120 @@
+{
+ "arquivo": "822492_realbrasilia-x-avai-kindermann_166101658b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "12886",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "REAL BRASÍLIA - DF X KINDERMANN - SC",
+ "mandante": "REAL BRASÍLIA - DF",
+ "visitante": "KINDERMANN - SC",
+ "data": "2022-05-01",
+ "horario": "15:00",
+ "rodada": "8",
+ "num_jogo": "58",
+ "estadio": "DEFELÊ",
+ "cidade": "BRASILIA",
+ "estadio_uf": "DF",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "438.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2190.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "886.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "4114.60"
+ },
+ "total_despesas": "4114.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4114.60",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "79.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "55.00"
+  }
+ ],
+ "total_descontos": "134.20",
+ "divisao": [
+  {
+   "clube": "REAL BRASÍLIA - DF",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4114.60"
+  },
+  {
+   "clube": "KINDERMANN - SC",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/05/2022 16:25:40",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

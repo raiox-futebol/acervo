@@ -1,0 +1,102 @@
+{
+ "arquivo": "815050_napoli-x-fluminense-rj_167101670b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "10828",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ASSOCIAÇÃO NAPOLI CACADORENSE - SC X FLUMINENSE - RJ",
+ "mandante": "ASSOCIAÇÃO NAPOLI CACADORENSE - SC",
+ "visitante": "FLUMINENSE - RJ",
+ "data": "2020-11-08",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "70",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 15,
+   "devolvidos": 0,
+   "vendidos": 15,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 15,
+  "devolvidos": 0,
+  "vendidos": 15
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "330.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "1650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2670.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.60",
+  "B3": "4650.00"
+ },
+ "total_despesas": "4650.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4650.60",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "101.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "60.50"
+  }
+ ],
+ "total_descontos": "161.70",
+ "divisao": [
+  {
+   "clube": "ASSOCIAÇÃO NAPOLI CACADORENSE - SC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4650.60"
+  },
+  {
+   "clube": "FLUMINENSE - RJ",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/12/2020 16:18:16",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,237 @@
+{
+ "arquivo": "826386_ferroviaria-x-palmeiras_166101650b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "50/2024",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Ferroviária x Palmeiras",
+ "mandante": "Ferroviária",
+ "visitante": "Palmeiras",
+ "data": "2024-04-28",
+ "horario": "16:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Fonte Luminosa",
+ "cidade": "Araraquara",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA 01 - Inteira",
+   "disponivel": 32,
+   "devolvidos": 0,
+   "vendidos": 32,
+   "preco": "10.00",
+   "arrecadacao": "320.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 01 - Meia",
+   "disponivel": 26,
+   "devolvidos": 0,
+   "vendidos": 26,
+   "preco": "5.00",
+   "arrecadacao": "130.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - Inteira",
+   "disponivel": 54,
+   "devolvidos": 0,
+   "vendidos": 54,
+   "preco": "10.00",
+   "arrecadacao": "540.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - Meia",
+   "disponivel": 89,
+   "devolvidos": 0,
+   "vendidos": 89,
+   "preco": "5.00",
+   "arrecadacao": "445.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Inteira",
+   "disponivel": 160,
+   "devolvidos": 0,
+   "vendidos": 160,
+   "preco": "20.00",
+   "arrecadacao": "3200.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Meia",
+   "disponivel": 221,
+   "devolvidos": 0,
+   "vendidos": 221,
+   "preco": "10.00",
+   "arrecadacao": "2210.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Sócio",
+   "disponivel": 238,
+   "devolvidos": 0,
+   "vendidos": 238,
+   "preco": "5.00",
+   "arrecadacao": "1190.00"
+  },
+  {
+   "localizacao": "CAMAROTE INFERIOR - Sócio",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "5.00",
+   "arrecadacao": "30.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 826,
+  "devolvidos": 0,
+  "vendidos": 826
+ },
+ "receita_bruta": "8065.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "26.43"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1153.40"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "403.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "260.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "2073.95"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5767.01"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Controladores de Acesso",
+   "valor": "1057.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "1106.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "2920.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gerente de Operações",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gradeamento",
+   "valor": "525.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "2520.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "240.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "26.43",
+  "B2": "1556.65",
+  "B3": "18478.96"
+ },
+ "total_despesas": "20062.04",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11997.04",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "557.11"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-11997.04",
+   "desconto": "0.00",
+   "liquido": "-11997.04"
+  },
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2024 15:03",
+ "extras": {
+  "codigo_bf": "013570"
+ },
+ "avisos": [],
+ "conferencia": []
+}

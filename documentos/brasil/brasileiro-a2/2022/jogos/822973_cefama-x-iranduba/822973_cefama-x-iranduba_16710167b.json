@@ -1,0 +1,127 @@
+{
+ "arquivo": "822973_cefama-x-iranduba_16710167b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MA",
+ "federacao": "FEDERACAO MARANHENSE DE FUTEBOL",
+ "numero": "13183",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "CEFAMA - MA X IRANDUBA - AM",
+ "mandante": "CEFAMA - MA",
+ "visitante": "IRANDUBA - AM",
+ "data": "2022-06-11",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "7",
+ "estadio": "NHOZINHO SANTOS",
+ "cidade": "SAO LUIS",
+ "estadio_uf": "MA",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 48,
+   "vendidos": 52,
+   "preco": "0.01",
+   "arrecadacao": "0.52"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 100,
+  "devolvidos": 48,
+  "vendidos": 52
+ },
+ "receita_bruta": "0.52",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "16.76"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "88.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA E SERVIÇO MÉDICO (PAGO PELA FEDERAÇÃO)",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "2800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTROS DELEGADOS",
+   "valor": "230.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "440.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SUPERVISOR DE IMPRENSA",
+   "valor": "180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1756.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "18.84",
+  "B3": "6994.00"
+ },
+ "total_despesas": "7012.84",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7012.32",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O 4º ÁRBITRO",
+   "valor": "16.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "48.40"
+  }
+ ],
+ "total_descontos": "64.90",
+ "divisao": [
+  {
+   "clube": "CEFAMA - MA",
+   "cnpj": "15.063.252/0001-37",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7012.32"
+  },
+  {
+   "clube": "IRANDUBA - AM",
+   "cnpj": "13.521.104/0001-93",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "13/07/2022 14:33:27",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,255 @@
+{
+ "arquivo": "823619_palmeiras-x-realariquemes_16610164b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "4/2023",
+ "competicao": null,
+ "jogo": "Palmeiras x Real Ariquemes (RO)",
+ "mandante": "Palmeiras",
+ "visitante": "Real Ariquemes (RO)",
+ "data": "2023-02-26",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Allianz Parque",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CENTRAL LESTE - Inteira",
+   "disponivel": 985,
+   "devolvidos": 0,
+   "vendidos": 985,
+   "preco": "20.00",
+   "arrecadacao": "19700.00"
+  },
+  {
+   "localizacao": "CENTRAL LESTE - Meia",
+   "disponivel": 747,
+   "devolvidos": 0,
+   "vendidos": 747,
+   "preco": "10.00",
+   "arrecadacao": "7470.00"
+  },
+  {
+   "localizacao": "CENTRAL LESTE - Carnê de Relacionamento",
+   "disponivel": 170,
+   "devolvidos": 0,
+   "vendidos": 170,
+   "preco": "20.00",
+   "arrecadacao": "3400.00"
+  },
+  {
+   "localizacao": "CENTRAL LESTE - Avanti - 50% Desconto",
+   "disponivel": 379,
+   "devolvidos": 0,
+   "vendidos": 379,
+   "preco": "10.00",
+   "arrecadacao": "3790.00"
+  },
+  {
+   "localizacao": "CENTRAL OESTE - Meia",
+   "disponivel": 120,
+   "devolvidos": 0,
+   "vendidos": 120,
+   "preco": "10.00",
+   "arrecadacao": "1200.00"
+  },
+  {
+   "localizacao": "GOL NORTE - Inteira",
+   "disponivel": 202,
+   "devolvidos": 0,
+   "vendidos": 202,
+   "preco": "20.00",
+   "arrecadacao": "4040.00"
+  },
+  {
+   "localizacao": "GOL NORTE - Meia",
+   "disponivel": 136,
+   "devolvidos": 0,
+   "vendidos": 136,
+   "preco": "10.00",
+   "arrecadacao": "1360.00"
+  },
+  {
+   "localizacao": "GOL NORTE - Avanti - 50% Desconto",
+   "disponivel": 46,
+   "devolvidos": 0,
+   "vendidos": 46,
+   "preco": "10.00",
+   "arrecadacao": "460.00"
+  },
+  {
+   "localizacao": "SUPERIOR SUL - Visitante - Inteira",
+   "disponivel": 27,
+   "devolvidos": 0,
+   "vendidos": 27,
+   "preco": "20.00",
+   "arrecadacao": "540.00"
+  },
+  {
+   "localizacao": "SUPERIOR SUL - Carnê de Relacionamento",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "20.00",
+   "arrecadacao": "20.00"
+  },
+  {
+   "localizacao": "SUPERIOR SUL - Visitante - Meia",
+   "disponivel": 12,
+   "devolvidos": 0,
+   "vendidos": 12,
+   "preco": "10.00",
+   "arrecadacao": "120.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2825,
+  "devolvidos": 0,
+  "vendidos": 2825
+ },
+ "receita_bruta": "42100.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "113.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1005.56"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "330.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1776.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2740.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5027.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "685.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "2405.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1080.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "8595.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "568.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "3520.26"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "3194.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "1649.99"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "9124.01"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "113.00",
+  "B2": "1335.56",
+  "B3": "41570.50"
+ },
+ "total_despesas": "43019.06",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-919.06",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "446.36"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-919.06",
+   "desconto": "0.00",
+   "liquido": "-919.06"
+  }
+ ],
+ "emissao": "27/02/2023 18:26",
+ "extras": {
+  "codigo_bf": "005831"
+ },
+ "avisos": [
+  "divisão: linha não reconhecida: Real Ariquemes (RO) - (%) 0,00 0,000 0,000 0,00"
+ ],
+ "conferencia": []
+}

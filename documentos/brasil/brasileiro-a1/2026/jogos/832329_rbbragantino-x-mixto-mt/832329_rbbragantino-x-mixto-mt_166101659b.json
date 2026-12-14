@@ -1,0 +1,154 @@
+{
+ "arquivo": "832329_rbbragantino-x-mixto-mt_166101659b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "59/2026",
+ "competicao": "Brasileiro Feminino A-1 - Amador",
+ "jogo": "Red Bull Bragantino x Mixto (MT)",
+ "mandante": "Red Bull Bragantino",
+ "visitante": "Mixto (MT)",
+ "data": "2026-04-21",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Benito Agnelo Castellano",
+ "cidade": "Rio Claro",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA COBERTA - VENDA PROIBIDA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA DESCOBERTA LESTE* - VENDA PROIBIDA",
+   "disponivel": 10,
+   "devolvidos": 0,
+   "vendidos": 10,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 60,
+  "devolvidos": 0,
+  "vendidos": 60
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "6000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "1.92"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "661.74"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "4740.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "2378.49"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "7195.57"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "1261.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1091.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "3560.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "3100.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6001.92",
+  "B2": "661.74",
+  "B3": "23327.06"
+ },
+ "total_despesas": "29990.72",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-29990.72",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "200.87"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Red Bull Bragantino",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-29990.72",
+   "desconto": "0.00",
+   "liquido": "-29990.72"
+  },
+  {
+   "clube": "Mixto (MT)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/04/2026 14:58",
+ "extras": {
+  "codigo_bf": "029533"
+ },
+ "avisos": [],
+ "conferencia": []
+}

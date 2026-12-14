@@ -1,0 +1,141 @@
+{
+ "arquivo": "831282_galvez-x-operario-ms_205101657b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AC",
+ "federacao": "FEDERACAO DE FUTEBOL DO ACRE",
+ "numero": "17782",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "GALVEZ - AC X OPERÁRIO - MS",
+ "mandante": "GALVEZ - AC",
+ "visitante": "OPERÁRIO - MS",
+ "data": "2025-05-25",
+ "horario": "18:00",
+ "rodada": "2",
+ "num_jogo": "57",
+ "estadio": "ARENA DA FLORESTA",
+ "cidade": "RIO BRANCO",
+ "estadio_uf": "AC",
+ "receitas": [
+  {
+   "localizacao": "INGRESSO INTEIRO CADEIRA - - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 50,
+   "vendidos": 0,
+   "preco": "20.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "INGRESSO MEIA CADEIRA - - MEIA",
+   "disponivel": 250,
+   "devolvidos": 229,
+   "vendidos": 21,
+   "preco": "10.00",
+   "arrecadacao": "210.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 300,
+  "devolvidos": 279,
+  "vendidos": 21
+ },
+ "receita_bruta": "210.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.67"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "10.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "10.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "554.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "128.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2770.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "860.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA COM ÁGUA PARA POLICIAMENTOS E BOMBEIROS",
+   "valor": "188.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "640.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.67",
+  "B2": "21.00",
+  "B3": "6040.40"
+ },
+ "total_despesas": "6062.07",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5852.07",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "GALVEZ - AC",
+   "cnpj": "16.807.105/0001-97",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5852.07"
+  },
+  {
+   "clube": "OPERÁRIO - MS",
+   "cnpj": "03.124.229/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/05/2025 19:10:29",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,157 @@
+{
+ "arquivo": "827968_remo-x-recanto_167101654b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "16092",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "REMO - PA X GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+ "mandante": "REMO - PA",
+ "visitante": "GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+ "data": "2024-06-23",
+ "horario": "15:00",
+ "rodada": "7",
+ "num_jogo": "54",
+ "estadio": "BAENÃO",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 34,
+   "vendidos": 66,
+   "preco": "10.00",
+   "arrecadacao": "660.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 120,
+  "devolvidos": 34,
+  "vendidos": 86
+ },
+ "receita_bruta": "660.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "33.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "33.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "842.82"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "80.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "192.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES, ASSESSORES E INSPETORES",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA FEDERAÇÃO [MANDANTE] ART.80, § UNÍCO, II (RGC)",
+   "valor": "960.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS DA ARBITRAGEM",
+   "valor": "1170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "RÁDIO E LANCHE",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1894.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.75",
+  "B2": "66.00",
+  "B3": "7568.82"
+ },
+ "total_despesas": "7637.57",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6977.57",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "414.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "105.60"
+  }
+ ],
+ "total_descontos": "520.20",
+ "divisao": [
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6977.57"
+  },
+  {
+   "clube": "GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+   "cnpj": "07.851.620/0001-83",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/06/2024 15:28:43",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,115 @@
+{
+ "arquivo": "826217_fortaleza-x-cefama_56101689b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "15915",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "FORTALEZA - CE X CEFAMA - MA",
+ "mandante": "FORTALEZA - CE",
+ "visitante": "CEFAMA - MA",
+ "data": "2024-06-05",
+ "horario": "15:00",
+ "rodada": "9",
+ "num_jogo": "89",
+ "estadio": "CT RIBAMAR BEZERRA",
+ "cidade": "MARACANAU",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "4.55"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "8% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "546.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "1788.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SÓCIO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1525.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.55",
+  "B2": "0.00",
+  "B3": "6589.00"
+ },
+ "total_despesas": "6593.55",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6593.55",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "178.20"
+  }
+ ],
+ "total_descontos": "178.20",
+ "divisao": [
+  {
+   "clube": "FORTALEZA - CE",
+   "cnpj": "07.319.551/0001-61",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6593.55"
+  },
+  {
+   "clube": "CEFAMA - MA",
+   "cnpj": "15.063.252/0001-37",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/06/2024 16:08:34",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

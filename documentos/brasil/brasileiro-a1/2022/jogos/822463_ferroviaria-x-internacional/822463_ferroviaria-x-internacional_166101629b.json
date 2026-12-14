@@ -1,0 +1,164 @@
+{
+ "arquivo": "822463_ferroviaria-x-internacional_166101629b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "29/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Ferroviária x Internacional (RS)",
+ "mandante": "Ferroviária",
+ "visitante": "Internacional (RS)",
+ "data": "2022-03-27",
+ "horario": "18:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Fonte Luminosa",
+ "cidade": "Araraquara",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Arquibancada 03 - Venda Proibida",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Arquibancada 04 - Venda Proibida",
+   "disponivel": 409,
+   "devolvidos": 0,
+   "vendidos": 409,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 413,
+  "devolvidos": 0,
+  "vendidos": 413
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO PÚBLICO PAGANTE - CBF",
+   "valor": "16.52"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "899.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "4497.99"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - DIARIA/TRANSPORTE",
+   "valor": "203.01"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO/BOMBEIRO",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLADORES DE ACESSO",
+   "valor": "678.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO",
+   "valor": "639.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "FUNCIONÁRIOS",
+   "valor": "2140.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GANDULAS E MAQUEIROS",
+   "valor": "570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "880.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO",
+   "valor": "120.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "16.52",
+  "B2": "899.60",
+  "B3": "10448.00"
+ },
+ "total_despesas": "11364.12",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11364.12",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS - QUADRO MOVEL FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "494.78"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-11364.12",
+   "desconto": null,
+   "liquido": "-11364.12"
+  },
+  {
+   "clube": "Internacional (RS)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/03/2022 14:25",
+ "extras": {
+  "codigo_bf": "000450"
+ },
+ "avisos": [],
+ "conferencia": []
+}

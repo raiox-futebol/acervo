@@ -1,0 +1,154 @@
+{
+ "arquivo": "822482_atletico-mg-x-internacional_166101648b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "12805",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "ATLÉTICO MINEIRO - MG X INTERNACIONAL - RS",
+ "mandante": "ATLÉTICO MINEIRO - MG",
+ "visitante": "INTERNACIONAL - RS",
+ "data": "2022-04-18",
+ "horario": "17:30",
+ "rodada": "6",
+ "num_jogo": "48",
+ "estadio": "CASTOR CIFUENTES",
+ "cidade": "NOVA LIMA",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 500,
+   "devolvidos": 204,
+   "vendidos": 296,
+   "preco": "5.00",
+   "arrecadacao": "1480.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 500,
+  "devolvidos": 204,
+  "vendidos": 296
+ },
+ "receita_bruta": "1480.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "2500.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "11.84"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - FEDERAÇÃO LOCAL",
+   "valor": "59.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "74.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "1% - LIGA LOCAL",
+   "valor": "14.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "622.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "333.28"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3111.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA ADMINISTRATIVA",
+   "valor": "6050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1666.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1311.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "50.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2511.84",
+  "B2": "133.20",
+  "B3": "15209.64"
+ },
+ "total_despesas": "17854.68",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16374.68",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "342.30"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "183.32"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "29.81"
+  }
+ ],
+ "total_descontos": "555.43",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO MINEIRO - MG",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-16374.68"
+  },
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/04/2022 18:08:19",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

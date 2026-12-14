@@ -1,0 +1,118 @@
+{
+ "arquivo": "830816_vitoria-ba-x-remo_167101640b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "17788",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "VITÓRIA - BA X REMO - PA",
+ "mandante": "VITÓRIA - BA",
+ "visitante": "REMO - PA",
+ "data": "2025-05-24",
+ "horario": "20:00",
+ "rodada": "5",
+ "num_jogo": "40",
+ "estadio": "CT MANOEL BARRADAS",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "678.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "252.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3392.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "551.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "276.93"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1260.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "6411.65"
+ },
+ "total_despesas": "6411.65",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6411.65",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "109.67"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "138.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "78.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "63.00"
+  }
+ ],
+ "total_descontos": "389.77",
+ "divisao": [
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": "15.217.003/0001-59",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6411.65"
+  },
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/05/2025 11:27:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

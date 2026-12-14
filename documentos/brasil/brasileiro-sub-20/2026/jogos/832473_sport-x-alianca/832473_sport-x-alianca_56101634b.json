@@ -1,0 +1,126 @@
+{
+ "arquivo": "832473_sport-x-alianca_56101634b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "19208",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "SPORT RECIFE - PE X ALIANÇA - GO",
+ "mandante": "SPORT RECIFE - PE",
+ "visitante": "ALIANÇA - GO",
+ "data": "2026-03-19",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "34",
+ "estadio": "ILHA DO RETIRO",
+ "cidade": "RECIFE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "SOCIAIS SOCIAIS - CREDENCIAMENTO - INTEIRA",
+   "disponivel": 15,
+   "devolvidos": 0,
+   "vendidos": 15,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 95,
+   "devolvidos": 0,
+   "vendidos": 95,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 110,
+  "devolvidos": 0,
+  "vendidos": 110
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.52"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "FPF",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "302.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIA E TRANSPORTE DA ARBITRAGEM, AUXILIARES E FISCAIS - SEM COMPROVAÇÃO",
+   "valor": "94.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1510.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "5705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "3010.53"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "3360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2933.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.52",
+  "B2": "0.00",
+  "B3": "16914.53"
+ },
+ "total_despesas": "16918.05",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16918.05",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "SPORT RECIFE - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-16918.05"
+  },
+  {
+   "clube": "ALIANÇA - GO",
+   "cnpj": "00.167.460/0001-09",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/03/2026 15:47:03",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

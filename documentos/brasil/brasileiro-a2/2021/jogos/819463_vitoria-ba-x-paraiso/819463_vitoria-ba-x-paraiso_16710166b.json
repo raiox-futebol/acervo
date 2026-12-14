@@ -1,0 +1,108 @@
+{
+ "arquivo": "819463_vitoria-ba-x-paraiso_16710166b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "11308",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "VITÓRIA - BA X PARAÍSO ESPORTE CLUBE - TO",
+ "mandante": "VITÓRIA - BA",
+ "visitante": "PARAÍSO ESPORTE CLUBE - TO",
+ "data": "2021-05-16",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "6",
+ "estadio": "MANOEL BARRADAS",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "729.95"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "162.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3649.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS QUADRO MÓVEL [F]",
+   "valor": "1189.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "206.19"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "5937.50"
+ },
+ "total_despesas": "5937.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5937.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "89.10"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "59.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "40.50"
+  }
+ ],
+ "total_descontos": "188.60",
+ "divisao": [
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5937.50"
+  },
+  {
+   "clube": "PARAÍSO ESPORTE CLUBE - TO",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/05/2021 17:31:00",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

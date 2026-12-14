@@ -1,0 +1,123 @@
+{
+ "arquivo": "830941_manaus-x-tunaluso_205101610b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AM",
+ "federacao": "FEDERACAO AMAZONENSE DE FUTEBOL",
+ "numero": "17443",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "MANAUS - AM X TUNA LUSO - PA",
+ "mandante": "MANAUS - AM",
+ "visitante": "TUNA LUSO - PA",
+ "data": "2025-04-28",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "10",
+ "estadio": "CARLOS ZAMITH",
+ "cidade": "MANAUS",
+ "estadio_uf": "AM",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 47,
+   "devolvidos": 0,
+   "vendidos": 47,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 47,
+  "devolvidos": 0,
+  "vendidos": 47
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "554.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2770.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.50",
+  "B2": "0.00",
+  "B3": "4924.00"
+ },
+ "total_despesas": "4925.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4925.50",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "MANAUS - AM",
+   "cnpj": "18.367.669/0001-81",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4925.50"
+  },
+  {
+   "clube": "TUNA LUSO - PA",
+   "cnpj": "04.972.956/0001-06",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/04/2025 17:01:27",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

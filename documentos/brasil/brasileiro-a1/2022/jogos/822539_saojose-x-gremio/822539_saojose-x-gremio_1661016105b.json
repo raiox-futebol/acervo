@@ -1,0 +1,146 @@
+{
+ "arquivo": "822539_saojose-x-gremio_1661016105b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "105/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "São José EC x Grêmio (RS)",
+ "mandante": "São José EC",
+ "visitante": "Grêmio (RS)",
+ "data": "2022-08-03",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Martins Pereira",
+ "cidade": "São José dos Campos",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Setor 1 - Venda Proibida",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 100,
+  "devolvidos": 0,
+  "vendidos": 100
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "4.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "821.46"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "337.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "160.17"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4107.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "673.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "531.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Prestadores de Serviços",
+   "valor": "2375.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.00",
+  "B2": "821.46",
+  "B3": "13484.47"
+ },
+ "total_despesas": "14309.93",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14309.93",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "377.01"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São José EC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-14309.93",
+   "desconto": null,
+   "liquido": "-14309.93"
+  },
+  {
+   "clube": "Grêmio (RS)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/08/2022 15:50",
+ "extras": {
+  "codigo_bf": "003550"
+ },
+ "avisos": [],
+ "conferencia": []
+}

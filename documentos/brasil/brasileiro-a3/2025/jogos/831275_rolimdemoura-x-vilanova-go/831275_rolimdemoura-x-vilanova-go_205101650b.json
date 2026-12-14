@@ -1,0 +1,103 @@
+{
+ "arquivo": "831275_rolimdemoura-x-vilanova-go_205101650b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RO",
+ "federacao": "FEDERACAO DE FUTEBOL DO ESTADO DE RONDONIA",
+ "numero": "17729",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ROLIM DE MOURA - RO X VILA NOVA - GO",
+ "mandante": "ROLIM DE MOURA - RO",
+ "visitante": "VILA NOVA - GO",
+ "data": "2025-05-17",
+ "horario": "17:00",
+ "rodada": "1",
+ "num_jogo": "50",
+ "estadio": "CASSOLÃO",
+ "cidade": "ROLIM DE MOURA",
+ "estadio_uf": "RO",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1188.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "363.22"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "5943.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "1816.10"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "9311.52"
+ },
+ "total_despesas": "9311.52",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9311.52",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "80.30"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "22.00"
+  }
+ ],
+ "total_descontos": "102.30",
+ "divisao": [
+  {
+   "clube": "ROLIM DE MOURA - RO",
+   "cnpj": "06.116.374/0001-53",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9311.52"
+  },
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/05/2025 10:17:00",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

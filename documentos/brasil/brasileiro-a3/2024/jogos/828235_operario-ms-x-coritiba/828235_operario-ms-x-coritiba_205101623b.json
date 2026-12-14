@@ -1,0 +1,149 @@
+{
+ "arquivo": "828235_operario-ms-x-coritiba_205101623b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MS",
+ "federacao": "FEDERACAO DE FUTEBOL DO MATO GROSSO DO SUL",
+ "numero": "15552",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "OPERÁRIO - MS X CORITIBA S.A.F. - PR",
+ "mandante": "OPERÁRIO - MS",
+ "visitante": "CORITIBA S.A.F. - PR",
+ "data": "2024-04-27",
+ "horario": "16:00",
+ "rodada": "2",
+ "num_jogo": "23",
+ "estadio": "JACQUES DA LUZ",
+ "cidade": "CAMPO GRANDE",
+ "estadio_uf": "MS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA INTEIRA - INTEIRA",
+   "disponivel": 500,
+   "devolvidos": 347,
+   "vendidos": 153,
+   "preco": "10.00",
+   "arrecadacao": "1530.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA MEIA - MEIA",
+   "disponivel": 100,
+   "devolvidos": 94,
+   "vendidos": 6,
+   "preco": "5.00",
+   "arrecadacao": "30.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 18,
+   "devolvidos": 0,
+   "vendidos": 18,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 618,
+  "devolvidos": 441,
+  "vendidos": 177
+ },
+ "receita_bruta": "1560.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.66"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "10% - FEDERAÇÃO LOCAL",
+   "valor": "156.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "78.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BILHETEIROS / PORTEIROS",
+   "valor": "280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GANDULAS",
+   "valor": "840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MAQUEIROS",
+   "valor": "280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "3500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO / LOCUÇÃO / FOTO / FILMAGEM",
+   "valor": "800.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.66",
+  "B2": "234.00",
+  "B3": "8980.00"
+ },
+ "total_despesas": "9219.66",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7659.66",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "OPERÁRIO - MS",
+   "cnpj": "03.124.229/0001-26",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7659.66"
+  },
+  {
+   "clube": "CORITIBA S.A.F. - PR",
+   "cnpj": "45.240.156/0001-88",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2024 15:41:59",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

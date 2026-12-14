@@ -1,0 +1,101 @@
+{
+ "arquivo": "826358_realbrasilia-x-avai-kindermann_166101622b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "15373",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "REAL BRASÍLIA - DF X AVAÍ-KINDERMANN - SC",
+ "mandante": "REAL BRASÍLIA - DF",
+ "visitante": "AVAÍ-KINDERMANN - SC",
+ "data": "2024-03-23",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "22",
+ "estadio": "DEFELÊ",
+ "cidade": "BRASILIA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 27,
+   "devolvidos": 0,
+   "vendidos": 27,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 27,
+  "devolvidos": 0,
+  "vendidos": 27
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.86"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "540.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2170.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.86",
+  "B3": "6010.20"
+ },
+ "total_despesas": "6011.06",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6011.06",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "REAL BRASÍLIA - DF",
+   "cnpj": "00.069.949/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6011.06"
+  },
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/03/2024 18:40:40",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

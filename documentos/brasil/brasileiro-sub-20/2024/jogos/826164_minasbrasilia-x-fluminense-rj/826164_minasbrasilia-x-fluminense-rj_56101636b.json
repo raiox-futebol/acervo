@@ -1,0 +1,106 @@
+{
+ "arquivo": "826164_minasbrasilia-x-fluminense-rj_56101636b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "15390",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "MINAS BRASILIA - DF X FLUMINENSE - RJ",
+ "mandante": "MINAS BRASILIA - DF",
+ "visitante": "FLUMINENSE - RJ",
+ "data": "2024-03-21",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "36",
+ "estadio": "VALMIR BEZERRA",
+ "cidade": "GAMA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 60,
+   "devolvidos": 0,
+   "vendidos": 60,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 60,
+  "devolvidos": 0,
+  "vendidos": 60
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "460.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "80.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "1700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "400.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2001.92",
+  "B3": "4940.00"
+ },
+ "total_despesas": "6941.92",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6941.92",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "MINAS BRASILIA - DF",
+   "cnpj": "00.039.248/0001-66",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6941.92"
+  },
+  {
+   "clube": "FLUMINENSE - RJ",
+   "cnpj": "33.647.553/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/03/2024 17:18:50",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

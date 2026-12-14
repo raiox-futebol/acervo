@@ -1,0 +1,732 @@
+{
+ "arquivo": "830934_cresspom-x-vilanova-go_20510163se.pdf",
+ "campeonato": "Brasileiro Feminino - A3/2025",
+ "rodada": "1",
+ "num_jogo": 3,
+ "data": "2025-04-26",
+ "horario": "15:00",
+ "estadio": "Ciro Machado",
+ "cidade": "Brasilia",
+ "mandante": {
+  "clube": {
+   "nome": "Cresspom",
+   "uf": "DF"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "LIVIA LEAL",
+    "nome": "Livia Leal Morisawa ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "670807",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "BRUNA",
+    "nome": "Bruna Mezalira Agostini",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "595662",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Nataly",
+    "nome": "Nataly Sabrina Silva ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "791326",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "FRANCIANE",
+    "nome": "Franciane de Jesus G ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "752174",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "NAIARA",
+    "nome": "Naiara Isabele Silva ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671758",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Poli",
+    "nome": "Poliana Rangerio Cor ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "637389",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Mavi",
+    "nome": "Maria Vitoria Campos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "699201",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Andressinha",
+    "nome": "Andressa de Paiva Cu ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "457575",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "MARCELLE",
+    "nome": "Marcelle de Oliveira ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "825169",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "SILVANIA",
+    "nome": "Silvania Rodrigues A ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "454291",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Mariana",
+    "nome": "Mariana Angelo de Araújo",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "716813",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "AMANDA",
+    "nome": "Amanda Caroline Atta Tomm",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "835429",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Tatiane",
+    "nome": "Tatiane da Silva Antonio",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "322486",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Leticia",
+    "nome": "Leticia Nataly dos Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "588833",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Ana Ferreira",
+    "nome": "Ana Clara Pereira Fe ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "708241",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "MARYZINHA",
+    "nome": "Mariana Ferreira Teodoro",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "652485",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "GIOVANNA",
+    "nome": "Giovanna Ferreira Caputo",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "716209",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "ROBERTA",
+    "nome": "Estefania Roberta Go ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "710251",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Ana Keyla",
+    "nome": "Ana Keyla Morais Alb ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "529946",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Thatiely S ...",
+    "nome": "Thatiely Souza dos Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "457610",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "Flavia",
+    "nome": "Flavia Aquino da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "721626",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Pablo Alejandro Rizza Machado"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Walter Rios Zambrana"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Mateus Ferreira Da Silva"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Rafael Cardoso Santos"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Eloina Vieira De Souza"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Vila Nova",
+   "uf": "GO"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "TETÉ",
+    "nome": "Stefane Jamisla Soar ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "600564",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Naty",
+    "nome": "Natalia Diogo dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "685142",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Rafaela",
+    "nome": "Rafaela Sousa Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "556676",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "ELEN",
+    "nome": "Elen Baptista Carval ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "673068",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Tete",
+    "nome": "Estefane Rossetto de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "669249",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "YASMIN",
+    "nome": "Yasmin Oliveira da Rosa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672340",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "ELISVANIA",
+    "nome": "Elisvania de Paz de Sousa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "737324",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Idalana",
+    "nome": "Idalana Lima Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "586592",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Naytielle",
+    "nome": "Naytielle Costa Correia",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "517683",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Samara",
+    "nome": "Samara Chaves dos Sa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "400494",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Carioca",
+    "nome": "Amanda Gomes Helena",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "650925",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Ana",
+    "nome": "Ana Carolina da Cunh ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "703580",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Lais",
+    "nome": "Lais Soares Alves Ca ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "653806",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Clara",
+    "nome": "Anna Clara Porto Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "616650",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Jhulian",
+    "nome": "Jhulian Alves de Faria",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "589231",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Maria",
+    "nome": "Maria Clara Lima da ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "781870",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "K1",
+    "nome": "Karolyne Bolonini Baiense",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "820804",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "JOANA",
+    "nome": "Joana Mirelly Goncal ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "818255",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "KAROLINY",
+    "nome": "Karoliny Silva dos Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "873344",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Ana",
+    "nome": "Ana Leticia Rodrigue ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "722443",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Robson Freitas Vieira"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Thiago Aguiar Carvalho"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Rodrygo Freitas Vieira"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Leyrielton Moura De Moraes"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Pedro Henrique Vaz Ferreira"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Allysson De Souza Zilse",
+   "categoria": "ASPIRANTE",
+   "uf": "DF"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Milton Jeronimo Souza Alves",
+   "categoria": "CD",
+   "uf": "DF"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Marconi de Souza Goncalo",
+   "categoria": "CD",
+   "uf": "DF"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Maguielson Lima Barbosa",
+   "categoria": "AB",
+   "uf": "DF"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:04"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:04"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:07"
+  },
+  "termino": {
+   "1T": "15:52",
+   "2T": "16:58"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "7 min",
+   "2T": "6 min"
+  },
+  "placar_1t": [
+   0,
+   0
+  ],
+  "placar_final": [
+   0,
+   1
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "2T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Naytielle Costa Correia",
+   "equipe": "Vila Nova/GO"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "27:00",
+    "periodo": "1T",
+    "minuto": 27,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 6,
+   "pessoa": "Poliana Rangerio Correia Simoes",
+   "equipe": "Cresspom/DF",
+   "motivo": "A1.14. Atuar de maneira a mostrar desrespeito ao jogo - Por segurar a sua adversária de forma acintosa.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "33:00",
+    "periodo": "2T",
+    "minuto": 33,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Estefane Rossetto de Sousa",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A1.14. Atuar de maneira a mostrar desrespeito ao jogo - Por segurar a sua adversária de forma acintosa.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "2T",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 8,
+   "pessoa": "Andressa de Paiva Cunha Almeida",
+   "equipe": "Cresspom/DF",
+   "motivo": "A1.14. Atuar de maneira a mostrar desrespeito ao jogo - Por tocar a bola com a mão de forma deliberada.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "36:00",
+    "periodo": "1T",
+    "minuto": 36,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 15,
+   "entrou": "Jhulian Alves de Faria",
+   "saiu_numero": 10,
+   "saiu": "Samara Chaves dos Santos Gui..."
+  },
+  {
+   "momento": {
+    "tempo": "42:00",
+    "periodo": "1T",
+    "minuto": 42,
+    "acrescimo": null
+   },
+   "equipe": "Cresspom/DF",
+   "entrou_numero": 20,
+   "entrou": "Thatiely Souza dos Santos",
+   "saiu_numero": 10,
+   "saiu": "Silvania Rodrigues Armelos"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Cresspom/DF",
+   "entrou_numero": 13,
+   "entrou": "Tatiane da Silva Antonio",
+   "saiu_numero": 3,
+   "saiu": "Nataly Sabrina Silva das Cha..."
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "2T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "equipe": "Cresspom/DF",
+   "entrou_numero": 19,
+   "entrou": "Ana Keyla Morais Albino Pere...",
+   "saiu_numero": 5,
+   "saiu": "Naiara Isabele Silva de Carv..."
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "2T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 19,
+   "entrou": "Karoliny Silva dos Santos",
+   "saiu_numero": 6,
+   "saiu": "Yasmin Oliveira da Rosa"
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "2T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 14,
+   "entrou": "Anna Clara Porto Santos",
+   "saiu_numero": 8,
+   "saiu": "Idalana Lima Silva"
+  },
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "2T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "equipe": "Cresspom/DF",
+   "entrou_numero": 18,
+   "entrou": "Estefania Roberta Gomes dos ...",
+   "saiu_numero": 7,
+   "saiu": "Maria Vitoria Campos Fraga"
+  },
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "2T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "equipe": "Cresspom/DF",
+   "entrou_numero": 16,
+   "entrou": "Mariana Ferreira Teodoro",
+   "saiu_numero": 9,
+   "saiu": "Marcelle de Oliveira Julio"
+  },
+  {
+   "momento": {
+    "tempo": "42:00",
+    "periodo": "2T",
+    "minuto": 42,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 17,
+   "entrou": "Karolyne Bolonini Baiense",
+   "saiu_numero": 15,
+   "saiu": "Jhulian Alves de Faria"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal",
+ "motivo_atraso_acrescimos": "Acréscimo em virtude de substituições, retirada de atletas do campo de jogo pela maca e comemoração de gol.",
+ "observacoes_eventuais": "Foi respeitado um minuto de silêncio em homenagem póstuma ao papa francisco",
+ "relatorio_assistente": "Nada a relatar",
+ "publicacao": "26/04/2025 17:50",
+ "emissao": "26/04/2025 17:50",
+ "avisos": []
+}

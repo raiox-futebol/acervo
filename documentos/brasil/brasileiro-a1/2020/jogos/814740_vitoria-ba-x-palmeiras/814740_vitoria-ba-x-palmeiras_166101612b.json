@@ -1,0 +1,139 @@
+{
+ "arquivo": "814740_vitoria-ba-x-palmeiras_166101612b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "9802",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "VITÓRIA - BA X PALMEIRAS - SP",
+ "mandante": "VITÓRIA - BA",
+ "visitante": "PALMEIRAS - SP",
+ "data": "2020-02-12",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "12",
+ "estadio": "MANOEL BARRADAS",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - - INTEIRA",
+   "disponivel": 84,
+   "devolvidos": 0,
+   "vendidos": 84,
+   "preco": "1.00",
+   "arrecadacao": "84.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 84,
+  "devolvidos": 0,
+  "vendidos": 84
+ },
+ "receita_bruta": "84.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "8.40"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.36"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "2.10"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "4.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "4.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "703.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "138.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3517.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "274.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "836.50"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "11.76",
+  "B2": "10.50",
+  "B3": "5469.82"
+ },
+ "total_despesas": "5492.08",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5408.08",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "75.90"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "102.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "34.50"
+  }
+ ],
+ "total_descontos": "212.90",
+ "divisao": [
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5408.08"
+  },
+  {
+   "clube": "PALMEIRAS - SP",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "13/02/2020 11:26:39",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

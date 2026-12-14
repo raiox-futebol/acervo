@@ -1,0 +1,175 @@
+{
+ "arquivo": "829327_america-mg-x-palmeiras_166101611b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "17212",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "AMERICA SAF - MG X PALMEIRAS - SP",
+ "mandante": "AMERICA SAF - MG",
+ "visitante": "PALMEIRAS - SP",
+ "data": "2025-03-26",
+ "horario": "16:00",
+ "rodada": "2",
+ "num_jogo": "11",
+ "estadio": "INDEPENDÊNCIA",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "PITANGUI ASSENTO ESPECIAL - ESPECIAL PITANAGUI / PORTAO 03 - INTEIRA",
+   "disponivel": 13,
+   "devolvidos": 0,
+   "vendidos": 13,
+   "preco": "10.00",
+   "arrecadacao": "130.00"
+  },
+  {
+   "localizacao": "PITANGUI ASSENTO ESPECIAL - ESPECIAL PITANAGUI / PORTAO 03 - MEIA",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "5.00",
+   "arrecadacao": "20.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 187,
+   "devolvidos": 0,
+   "vendidos": 187,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 204,
+  "devolvidos": 0,
+  "vendidos": 204
+ },
+ "receita_bruta": "150.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.53"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "3% - ISS [RENDA BRUTA] CLUBE",
+   "valor": "4.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "7.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "392.89"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "569.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "2939.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1964.47"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "2480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2846.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "7626.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "641.53"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.53",
+  "B2": "12.00",
+  "B3": "19909.99"
+ },
+ "total_despesas": "19928.52",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-19778.52",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "216.09"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "313.06"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "123.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "41.17"
+  }
+ ],
+ "total_descontos": "693.32",
+ "divisao": [
+  {
+   "clube": "AMERICA SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-19778.52"
+  },
+  {
+   "clube": "PALMEIRAS - SP",
+   "cnpj": "61.750.345/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/03/2025 16:21:07",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

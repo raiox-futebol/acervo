@@ -1,0 +1,124 @@
+{
+ "arquivo": "829447_gremio-x-flamengo-rj_1661016113b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "18082",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "GRÊMIO - RS X FLAMENGO - RJ",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "FLAMENGO - RJ",
+ "data": "2025-06-18",
+ "horario": "15:00",
+ "rodada": "15",
+ "num_jogo": "113",
+ "estadio": "AIRTON FERREIRA DA SILVA",
+ "cidade": "ELDORADO DO SUL",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 28,
+   "devolvidos": 0,
+   "vendidos": 28,
+   "preco": "5.00",
+   "arrecadacao": "140.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 28,
+  "devolvidos": 0,
+  "vendidos": 28
+ },
+ "receita_bruta": "140.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.90"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "7.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "7.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "896.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "285.95"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "530.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3885.30"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.90",
+  "B2": "14.00",
+  "B3": "10077.25"
+ },
+ "total_despesas": "10092.15",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9952.15",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "307.66"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "71.57"
+  }
+ ],
+ "total_descontos": "379.23",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9952.15"
+  },
+  {
+   "clube": "FLAMENGO - RJ",
+   "cnpj": "33.649.575/0001-99",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/06/2025 14:37:21",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

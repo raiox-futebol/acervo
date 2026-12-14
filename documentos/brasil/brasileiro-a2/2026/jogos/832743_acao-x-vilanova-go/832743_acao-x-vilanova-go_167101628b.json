@@ -1,0 +1,144 @@
+{
+ "arquivo": "832743_acao-x-vilanova-go_167101628b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "19352",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "AÇÃO - MT X VILA NOVA - GO",
+ "mandante": "AÇÃO - MT",
+ "visitante": "VILA NOVA - GO",
+ "data": "2026-04-04",
+ "horario": "16:00",
+ "rodada": "4",
+ "num_jogo": "28",
+ "estadio": "DITO SOUZA",
+ "cidade": "VARZEA GRANDE",
+ "estadio_uf": "MT",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA GERAL - CORTESIA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 173,
+   "vendidos": 27,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 200,
+  "devolvidos": 173,
+  "vendidos": 27
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.86"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "146.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "359.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS (PJ) - NOTAS FISCAIS",
+   "valor": "1450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1796.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "11.86",
+  "B2": "0.00",
+  "B3": "5441.20"
+ },
+ "total_despesas": "5453.06",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5453.06",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "122.10"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "80.30"
+  }
+ ],
+ "total_descontos": "202.40",
+ "divisao": [
+  {
+   "clube": "AÇÃO - MT",
+   "cnpj": "08.614.084/0001-65",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5453.06"
+  },
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/04/2026 18:41:30",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

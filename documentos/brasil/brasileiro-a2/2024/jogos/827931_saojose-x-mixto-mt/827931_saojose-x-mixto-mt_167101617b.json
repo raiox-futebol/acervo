@@ -1,0 +1,134 @@
+{
+ "arquivo": "827931_saojose-x-mixto-mt_167101617b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "17/2024",
+ "competicao": "BRASILEIRO FEMININO A-2 - Amador",
+ "jogo": "São José EC SAF x Mixto (MT)",
+ "mandante": "São José EC SAF",
+ "visitante": "Mixto (MT)",
+ "data": "2024-04-28",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "João do Pulo",
+ "cidade": "José dos Campos",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1217.65"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "525.55"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "6500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "110.97"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6088.23"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "1028.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "862.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "1469.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1959.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "1217.65",
+  "B3": "20344.40"
+ },
+ "total_despesas": "21562.05",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-21562.05",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "495.36"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São José EC SAF",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-21562.05",
+   "desconto": "0.00",
+   "liquido": "-21562.05"
+  },
+  {
+   "clube": "Mixto (MT)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2024 15:06",
+ "extras": {
+  "codigo_bf": "013617",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

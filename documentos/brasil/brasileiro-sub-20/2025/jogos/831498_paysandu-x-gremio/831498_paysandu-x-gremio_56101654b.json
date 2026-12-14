@@ -1,0 +1,108 @@
+{
+ "arquivo": "831498_paysandu-x-gremio_56101654b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "18331",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "PAYSANDU - PA X GRÊMIO - RS",
+ "mandante": "PAYSANDU - PA",
+ "visitante": "GRÊMIO - RS",
+ "data": "2025-07-16",
+ "horario": "15:30",
+ "rodada": "5",
+ "num_jogo": "54",
+ "estadio": "FRANCISCO VASQUES",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "138.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE",
+   "valor": "308.39"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "690.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "2356.39"
+ },
+ "total_despesas": "2356.39",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2356.39",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "66.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "75.90"
+  }
+ ],
+ "total_descontos": "141.90",
+ "divisao": [
+  {
+   "clube": "PAYSANDU - PA",
+   "cnpj": "04.982.484/0001-72",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2356.39"
+  },
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/07/2025 10:50:02",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

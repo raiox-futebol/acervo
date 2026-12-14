@@ -1,0 +1,153 @@
+{
+ "arquivo": "823629_ferroviaria-x-internacional_166101614b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "14/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Ferroviária x Internacional (RS)",
+ "mandante": "Ferroviária",
+ "visitante": "Internacional (RS)",
+ "data": "2023-03-04",
+ "horario": "16:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Fonte Luminosa",
+ "cidade": "Araraquara",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - VENDA PROIBIDA",
+   "disponivel": 15,
+   "devolvidos": 0,
+   "vendidos": 15,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - VENDA PROIBIDA",
+   "disponivel": 425,
+   "devolvidos": 0,
+   "vendidos": 425,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 440,
+  "devolvidos": 0,
+  "vendidos": 440
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "17.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1227.88"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6139.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Controladores de Acesso",
+   "valor": "967.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "3150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "400.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "17.60",
+  "B2": "1227.88",
+  "B3": "14611.40"
+ },
+ "total_despesas": "15856.88",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-15856.88",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "675.34"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-15856.88",
+   "desconto": "0.00",
+   "liquido": "-15856.88"
+  }
+ ],
+ "emissao": "07/03/2023 11:56",
+ "extras": {
+  "codigo_bf": "005858"
+ },
+ "avisos": [
+  "divisão: linha não reconhecida: Internacional (RS) - (%) 0,00 0,000 0,000 0,00"
+ ],
+ "conferencia": []
+}

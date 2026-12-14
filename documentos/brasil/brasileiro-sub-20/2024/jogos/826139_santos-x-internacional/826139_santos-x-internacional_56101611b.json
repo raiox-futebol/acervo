@@ -1,0 +1,129 @@
+{
+ "arquivo": "826139_santos-x-internacional_56101611b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "11/2024",
+ "competicao": "BRASILEIRO FEMININO SUB 20 - Amador",
+ "jogo": "Santos x Internacional (RS)",
+ "mandante": "Santos",
+ "visitante": "Internacional (RS)",
+ "data": "2024-02-14",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "CT Rei Pelé - Campo I",
+ "cidade": "Santos",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1079.94"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "641.09"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2850.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "246.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5399.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "735.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "813.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "1840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "480.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "1079.94",
+  "B3": "13005.59"
+ },
+ "total_despesas": "14085.53",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14085.53",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "462.67"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-14085.53",
+   "desconto": "0.00",
+   "liquido": "-14085.53"
+  },
+  {
+   "clube": "Internacional (RS)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/02/2024 12:03",
+ "extras": {
+  "codigo_bf": "012430",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

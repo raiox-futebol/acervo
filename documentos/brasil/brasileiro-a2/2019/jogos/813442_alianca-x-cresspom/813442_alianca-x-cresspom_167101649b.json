@@ -1,0 +1,98 @@
+{
+ "arquivo": "813442_alianca-x-cresspom_167101649b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "7013",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "ALIANÇA - GO X CRESSPOM - DF",
+ "mandante": "ALIANÇA - GO",
+ "visitante": "CRESSPOM - DF",
+ "data": "2019-04-18",
+ "horario": "15:30",
+ "rodada": "3",
+ "num_jogo": "49",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "377.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "48.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1887.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "240.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "2552.40"
+ },
+ "total_despesas": "2552.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2552.40",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "82.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "13.20"
+  }
+ ],
+ "total_descontos": "95.70",
+ "divisao": [
+  {
+   "clube": "ALIANÇA - GO",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2552.40"
+  },
+  {
+   "clube": "CRESSPOM - DF",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "03/05/2019 11:26:43",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

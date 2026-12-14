@@ -1,0 +1,127 @@
+{
+ "arquivo": "832768_acao-x-rionegro_167101653b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "19876",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "AÇÃO - MT X ATLETICO RIO NEGRO CLUBE - RR",
+ "mandante": "AÇÃO - MT",
+ "visitante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "data": "2026-05-02",
+ "horario": "16:00",
+ "rodada": "7",
+ "num_jogo": "53",
+ "estadio": "DITO SOUZA",
+ "cidade": "VARZEA GRANDE",
+ "estadio_uf": "MT",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA GERAL - CORTESIA - INTEIRA",
+   "disponivel": 11,
+   "devolvidos": 0,
+   "vendidos": 11,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 11,
+  "devolvidos": 0,
+  "vendidos": 11
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.35"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "218.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "450.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "146.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1090.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS (PJ) - NOTAS FISCAIS",
+   "valor": "1110.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2254.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "11.35",
+  "B3": "5998.80"
+ },
+ "total_despesas": "6010.15",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6010.15",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "367.84"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "80.30"
+  }
+ ],
+ "total_descontos": "448.14",
+ "divisao": [
+  {
+   "clube": "AÇÃO - MT",
+   "cnpj": "08.614.084/0001-65",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6010.15"
+  },
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/05/2026 15:47:46",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

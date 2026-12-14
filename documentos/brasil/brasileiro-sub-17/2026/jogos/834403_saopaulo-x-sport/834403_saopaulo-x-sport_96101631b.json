@@ -1,0 +1,148 @@
+{
+ "arquivo": "834403_saopaulo-x-sport_96101631b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "31/2026",
+ "competicao": "Brasileiro Feminino Sub17 - Amador",
+ "jogo": "São Paulo x Sport Recife (PE)",
+ "mandante": "São Paulo",
+ "visitante": "Sport Recife (PE)",
+ "data": "2026-06-13",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": "de Parnaíba",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "OESTE - VENDA PROIBIDA",
+   "disponivel": 54,
+   "devolvidos": 0,
+   "vendidos": 54,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 54,
+  "devolvidos": 0,
+  "vendidos": 54
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "5000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "1.73"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "34.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1276.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3945.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "550.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6346.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "816.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "773.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "814.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "5848.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5001.73",
+  "B2": "34.00",
+  "B3": "20369.50"
+ },
+ "total_despesas": "25405.23",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-25405.23",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "18.70"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-25405.23",
+   "desconto": "0.00",
+   "liquido": "-25405.23"
+  },
+  {
+   "clube": "Sport Recife (PE)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/06/2026 15:27",
+ "extras": {
+  "codigo_bf": "032193"
+ },
+ "avisos": [
+  "cabeçalho: nome do estádio não encontrado"
+ ],
+ "conferencia": []
+}

@@ -1,0 +1,97 @@
+{
+ "arquivo": "833493_planalto-x-cresspom_205101667b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "19684",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PLANALTO ESPORTE CLUBE - GO X CRESSPOM - DF",
+ "mandante": "PLANALTO ESPORTE CLUBE - GO",
+ "visitante": "CRESSPOM - DF",
+ "data": "2026-04-26",
+ "horario": "16:00",
+ "rodada": "5",
+ "num_jogo": "67",
+ "estadio": "ANIBAL BATISTA DE TOLEDO",
+ "cidade": "APARECIDA DE GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 32,
+   "devolvidos": 0,
+   "vendidos": 32,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 32,
+  "devolvidos": 0,
+  "vendidos": 32
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.02"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "124.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MOVÉL [FGF]",
+   "valor": "620.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.02",
+  "B3": "744.00"
+ },
+ "total_despesas": "745.02",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-745.02",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "34.10"
+  }
+ ],
+ "total_descontos": "34.10",
+ "divisao": [
+  {
+   "clube": "PLANALTO ESPORTE CLUBE - GO",
+   "cnpj": "05.501.161/0001-82",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-745.02"
+  },
+  {
+   "clube": "CRESSPOM - DF",
+   "cnpj": "00.097.386/0001-00",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/04/2026 17:16:50",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

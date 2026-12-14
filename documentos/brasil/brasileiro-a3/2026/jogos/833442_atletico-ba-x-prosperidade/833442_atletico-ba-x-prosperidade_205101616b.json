@@ -1,0 +1,139 @@
+{
+ "arquivo": "833442_atletico-ba-x-prosperidade_205101616b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "19214",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ATLÉTICO DE ALAGOINHAS - BA X PROSPERIDADE F. C. - ES",
+ "mandante": "ATLÉTICO DE ALAGOINHAS - BA",
+ "visitante": "PROSPERIDADE F. C. - ES",
+ "data": "2026-03-21",
+ "horario": "20:00",
+ "rodada": "1",
+ "num_jogo": "16",
+ "estadio": "PITUAÇU",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "OESTE ARQUIBANCADA - INGRESSO PROMOCIONAL - INTEIRA",
+   "disponivel": 42,
+   "devolvidos": 0,
+   "vendidos": 42,
+   "preco": "1.00",
+   "arrecadacao": "42.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 42,
+  "devolvidos": 0,
+  "vendidos": 42
+ },
+ "receita_bruta": "42.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.34"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "1.05"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "2.10"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "2.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "681.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "410.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3406.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "678.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "192.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2050.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.34",
+  "B2": "5.25",
+  "B3": "7418.04"
+ },
+ "total_despesas": "7424.63",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7382.63",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "225.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "74.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "102.50"
+  }
+ ],
+ "total_descontos": "402.00",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO DE ALAGOINHAS - BA",
+   "cnpj": "13.247.747/0001-90",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7382.63"
+  },
+  {
+   "clube": "PROSPERIDADE F. C. - ES",
+   "cnpj": "46.840.669/0001-92",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/03/2026 10:49:19",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

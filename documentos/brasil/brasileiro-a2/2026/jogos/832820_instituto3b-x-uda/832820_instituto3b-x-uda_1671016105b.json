@@ -1,0 +1,118 @@
+{
+ "arquivo": "832820_instituto3b-x-uda_1671016105b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AM",
+ "federacao": "FEDERACAO AMAZONENSE DE FUTEBOL",
+ "numero": "21117",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "INSTITUTO 3B - AM X UDA - AL",
+ "mandante": "INSTITUTO 3B - AM",
+ "visitante": "UDA - AL",
+ "data": "2026-08-01",
+ "horario": "17:00",
+ "rodada": "14",
+ "num_jogo": "105",
+ "estadio": "CARLOS ZAMITH",
+ "cidade": "MANAUS",
+ "estadio_uf": "AM",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 54,
+   "devolvidos": 0,
+   "vendidos": 54,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 54,
+  "devolvidos": 0,
+  "vendidos": 54
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.73"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "600.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.73",
+  "B2": "0.00",
+  "B3": "2100.00"
+ },
+ "total_despesas": "2101.73",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2101.73",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "INSTITUTO 3B - AM",
+   "cnpj": "28.542.248/0001-01",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2101.73"
+  },
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/11/2026 16:55:17",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,123 @@
+{
+ "arquivo": "827935_instituto3b-x-remo_167101621b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AM",
+ "federacao": "FEDERACAO AMAZONENSE DE FUTEBOL",
+ "numero": "15538",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "INSTITUTO 3B - AM X REMO - PA",
+ "mandante": "INSTITUTO 3B - AM",
+ "visitante": "REMO - PA",
+ "data": "2024-04-27",
+ "horario": "16:30",
+ "rodada": "3",
+ "num_jogo": "21",
+ "estadio": "ARENA DA AMAZÔNIA",
+ "cidade": "MANAUS",
+ "estadio_uf": "AM",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 195,
+   "devolvidos": 0,
+   "vendidos": 195,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 195,
+  "devolvidos": 0,
+  "vendidos": 195
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.24"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "559.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2795.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "600.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.24",
+  "B2": "0.00",
+  "B3": "6204.00"
+ },
+ "total_despesas": "6210.24",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6210.24",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "INSTITUTO 3B - AM",
+   "cnpj": "28.542.248/0001-01",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6210.24"
+  },
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2024 13:24:05",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

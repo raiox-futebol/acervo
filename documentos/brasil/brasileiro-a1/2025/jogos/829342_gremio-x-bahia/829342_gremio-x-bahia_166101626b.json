@@ -1,0 +1,119 @@
+{
+ "arquivo": "829342_gremio-x-bahia_166101626b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "17298",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "GRÊMIO - RS X BAHIA - BA",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "BAHIA - BA",
+ "data": "2025-04-12",
+ "horario": "16:00",
+ "rodada": "4",
+ "num_jogo": "26",
+ "estadio": "AIRTON FERREIRA DA SILVA",
+ "cidade": "ELDORADO DO SUL",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 102,
+   "devolvidos": 0,
+   "vendidos": 102,
+   "preco": "5.00",
+   "arrecadacao": "510.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 102,
+  "devolvidos": 0,
+  "vendidos": 102
+ },
+ "receita_bruta": "510.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.26"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "25.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "25.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "886.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "174.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4430.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2804.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.26",
+  "B2": "51.00",
+  "B3": "8295.10"
+ },
+ "total_despesas": "8349.36",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7839.36",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "514.19"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "30.45"
+  }
+ ],
+ "total_descontos": "544.64",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7839.36"
+  },
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/04/2025 11:37:12",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

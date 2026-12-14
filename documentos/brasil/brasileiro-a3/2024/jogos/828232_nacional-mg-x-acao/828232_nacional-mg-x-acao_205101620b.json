@@ -1,0 +1,108 @@
+{
+ "arquivo": "828232_nacional-mg-x-acao_205101620b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "15568",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "NACIONAL AC VRB - MG X AÇÃO - MT",
+ "mandante": "NACIONAL AC VRB - MG",
+ "visitante": "AÇÃO - MT",
+ "data": "2024-04-27",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "20",
+ "estadio": "ESTÁDIO JOSEPH LAMBERT",
+ "cidade": "VISCONDE DO RIO BRANCO",
+ "estadio_uf": "MG",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "829.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "949.62"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "4145.62"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "4748.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1516.90"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "12189.38"
+ },
+ "total_despesas": "12189.38",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12189.38",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "456.02"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "522.30"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "117.18"
+  }
+ ],
+ "total_descontos": "1095.50",
+ "divisao": [
+  {
+   "clube": "NACIONAL AC VRB - MG",
+   "cnpj": "18.138.560/0001-72",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12189.38"
+  },
+  {
+   "clube": "AÇÃO - MT",
+   "cnpj": "08.614.084/0001-65",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/04/2024 13:56:40",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

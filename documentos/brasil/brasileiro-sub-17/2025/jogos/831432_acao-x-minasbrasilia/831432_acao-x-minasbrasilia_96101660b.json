@@ -1,0 +1,147 @@
+{
+ "arquivo": "831432_acao-x-minasbrasilia_96101660b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "18295",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "AÇÃO - MT X MINAS BRASILIA - DF",
+ "mandante": "AÇÃO - MT",
+ "visitante": "MINAS BRASILIA - DF",
+ "data": "2025-07-13",
+ "horario": "16:00",
+ "rodada": "5",
+ "num_jogo": "60",
+ "estadio": "DITO SOUZA",
+ "cidade": "VARZEA GRANDE",
+ "estadio_uf": "MT",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA GERAL - INGRESSO - INTEIRA",
+   "disponivel": 59,
+   "devolvidos": 0,
+   "vendidos": 59,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 59,
+  "devolvidos": 0,
+  "vendidos": 59
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.89"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "290.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "76.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "270.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "380.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "2500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1350.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "12.89",
+  "B3": "9266.00"
+ },
+ "total_despesas": "9278.89",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9278.89",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "308.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "41.80"
+  }
+ ],
+ "total_descontos": "349.80",
+ "divisao": [
+  {
+   "clube": "AÇÃO - MT",
+   "cnpj": "08.614.084/0001-65",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9278.89"
+  },
+  {
+   "clube": "MINAS BRASILIA - DF",
+   "cnpj": "00.039.248/0001-66",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/07/2025 17:01:48",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

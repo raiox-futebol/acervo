@@ -1,0 +1,140 @@
+{
+ "arquivo": "830943_uniao-x-atletico-pi_205101612b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RN",
+ "federacao": "FEDERACAO NORTE-RIOGRANDENSE DE FUTEBOL",
+ "numero": "17442",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "UNIÃO - RN X C.A.P. - PI",
+ "mandante": "UNIÃO - RN",
+ "visitante": "C.A.P. - PI",
+ "data": "2025-04-25",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "12",
+ "estadio": "ARENA DAS DUNAS",
+ "cidade": "NATAL",
+ "estadio_uf": "RN",
+ "receitas": [
+  {
+   "localizacao": "ANEL - 1º ANEL NOROESTE - INTEIRA - INTEIRA",
+   "disponivel": 84,
+   "devolvidos": 0,
+   "vendidos": 84,
+   "preco": "10.00",
+   "arrecadacao": "840.00"
+  },
+  {
+   "localizacao": "ANEL - 1º ANEL NOROESTE - MEIA - MEIA",
+   "disponivel": 61,
+   "devolvidos": 0,
+   "vendidos": 61,
+   "preco": "5.00",
+   "arrecadacao": "305.00"
+  },
+  {
+   "localizacao": "ANEL - INGRESSO CORTESIA NOROESTE - MEIA",
+   "disponivel": 160,
+   "devolvidos": 0,
+   "vendidos": 160,
+   "preco": "5.00",
+   "arrecadacao": "800.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 305,
+  "devolvidos": 0,
+  "vendidos": 305
+ },
+ "receita_bruta": "1945.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "9.76"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "97.25"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "97.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, FISCAIS E DELEGADO",
+   "valor": "650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, FISCAIS E DELEGADO",
+   "valor": "1900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "1820.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS ESTÁDIO",
+   "valor": "3016.26"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INGRESSO CORTESIA",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1350.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "9.76",
+  "B2": "194.50",
+  "B3": "9536.26"
+ },
+ "total_despesas": "9740.52",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7795.52",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "357.50"
+  }
+ ],
+ "total_descontos": "357.50",
+ "divisao": [
+  {
+   "clube": "UNIÃO - RN",
+   "cnpj": "08.693.665/0001-30",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7795.52"
+  },
+  {
+   "clube": "C.A.P. - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/05/2025 16:00:20",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

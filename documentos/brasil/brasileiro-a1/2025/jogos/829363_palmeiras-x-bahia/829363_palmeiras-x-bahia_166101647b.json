@@ -1,0 +1,221 @@
+{
+ "arquivo": "829363_palmeiras-x-bahia_166101647b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "47/2025",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x Bahia SAF (BA)",
+ "mandante": "Palmeiras",
+ "visitante": "Bahia SAF (BA)",
+ "data": "2025-04-20",
+ "horario": "20:30",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Barueri",
+ "cidade": "Barueri",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "C1 - INFERIOR AMARELO - Inteira",
+   "disponivel": 33,
+   "devolvidos": 0,
+   "vendidos": 33,
+   "preco": "30.00",
+   "arrecadacao": "990.00"
+  },
+  {
+   "localizacao": "C1 - INFERIOR AMARELO - Meia",
+   "disponivel": 8,
+   "devolvidos": 0,
+   "vendidos": 8,
+   "preco": "15.00",
+   "arrecadacao": "120.00"
+  },
+  {
+   "localizacao": "C1 - INFERIOR AMARELO - Carnê de Relacionamento",
+   "disponivel": 297,
+   "devolvidos": 0,
+   "vendidos": 297,
+   "preco": "20.00",
+   "arrecadacao": "5940.00"
+  },
+  {
+   "localizacao": "C1 - INFERIOR AMARELO - VENDA PROIBIDA",
+   "disponivel": 39,
+   "devolvidos": 0,
+   "vendidos": 39,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "C1 - INFERIOR AMARELO - Avanti - 50% Desconto",
+   "disponivel": 34,
+   "devolvidos": 0,
+   "vendidos": 34,
+   "preco": "15.00",
+   "arrecadacao": "510.00"
+  },
+  {
+   "localizacao": "D- SUPERIOR - Visitante - Inteira",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "30.00",
+   "arrecadacao": "60.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 413,
+  "devolvidos": 0,
+  "vendidos": 413
+ },
+ "receita_bruta": "7620.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "13.22"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "623.34"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "631.43"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "381.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "2499.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3013.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "2723.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4636.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "756.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "783.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1203.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "4950.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "3483.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Catracas",
+   "valor": "990.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "2300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "3157.14"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "4095.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "13.22",
+  "B2": "1635.77",
+  "B3": "34592.04"
+ },
+ "total_despesas": "36241.03",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-28621.03",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "342.84"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-28621.03",
+   "desconto": "0.00",
+   "liquido": "-28621.03"
+  },
+  {
+   "clube": "Bahia SAF (BA)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/04/2025 14:39",
+ "extras": {
+  "codigo_bf": "020538"
+ },
+ "avisos": [],
+ "conferencia": []
+}

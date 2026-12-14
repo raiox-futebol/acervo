@@ -1,0 +1,124 @@
+{
+ "arquivo": "814799_audax-x-pontepreta_166101671b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "71/2020",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Audax x Ponte Preta",
+ "mandante": "Audax",
+ "visitante": "Ponte Preta",
+ "data": "2020-09-13",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Pref. José Liberatti",
+ "cidade": "Osasco",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "710.56"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "1598.06"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "2200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "3552.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, ARRECADADOR E SUPERVISOR",
+   "valor": "631.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EMISSÃO DE INGRESSOS",
+   "valor": "396.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "FUNCIONÁRIOS",
+   "valor": "1360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ORIENTADORES",
+   "valor": "240.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE-PESSOAL À SERVICO",
+   "valor": "900.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "710.56",
+  "B3": "10877.86"
+ },
+ "total_despesas": "11588.42",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11588.42",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "277.49"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Audax",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-11588.42",
+   "desconto": null,
+   "liquido": "-11588.42"
+  },
+  {
+   "clube": "Ponte Preta",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "14/09/2020 14:46",
+ "extras": {
+  "codigo_bf": "000679",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

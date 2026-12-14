@@ -1,0 +1,79 @@
+{
+ "arquivo": "830806_fortaleza-x-vitoria-ba_167101630b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "17677",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "FORTALEZA EC SAF - CE X VITÓRIA - BA",
+ "mandante": "FORTALEZA EC SAF - CE",
+ "visitante": "VITÓRIA - BA",
+ "data": "2025-05-17",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "30",
+ "estadio": "CT RIBAMAR BEZERRA",
+ "cidade": "MARACANAU",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "8% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "4910.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "4910.00"
+ },
+ "total_despesas": "4910.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4910.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "FORTALEZA EC SAF - CE",
+   "cnpj": "53.406.952/0001-76",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4910.00"
+  },
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": "15.217.003/0001-59",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/05/2025 16:11:48",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,169 @@
+{
+ "arquivo": "831568_rbbragantino-x-cruzeiro-mg_1661016121b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "121/2025",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Red Bull Bragantino x Cruzeiro SAF (MG)",
+ "mandante": "Red Bull Bragantino",
+ "visitante": "Cruzeiro SAF (MG)",
+ "data": "2025-08-10",
+ "horario": "10:30",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Oswaldo Teixeira Duarte",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - VENDA PROIBIDA",
+   "disponivel": 156,
+   "devolvidos": 0,
+   "vendidos": 156,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "NUMERADA COBERTA - VENDA PROIBIDA",
+   "disponivel": 80,
+   "devolvidos": 0,
+   "vendidos": 80,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 236,
+  "devolvidos": 0,
+  "vendidos": 236
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "28000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "7.55"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "2836.45"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "1400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "687.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "4800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "3530.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "15062.28"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "742.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "813.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "729.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OFICIAIS CBF (SUPERVISOR E COORDENADOR)",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "7000.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "28007.55",
+  "B2": "4236.45",
+  "B3": "34865.10"
+ },
+ "total_despesas": "67109.10",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-67109.10",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "388.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Red Bull Bragantino",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-67109.10",
+   "desconto": "0.00",
+   "liquido": "-67109.10"
+  },
+  {
+   "clube": "Cruzeiro SAF (MG)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/08/2025 11:53",
+ "extras": {
+  "codigo_bf": "025318"
+ },
+ "avisos": [],
+ "conferencia": []
+}

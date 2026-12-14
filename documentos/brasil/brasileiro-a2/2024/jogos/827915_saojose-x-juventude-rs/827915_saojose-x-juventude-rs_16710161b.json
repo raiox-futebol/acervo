@@ -1,0 +1,141 @@
+{
+ "arquivo": "827915_saojose-x-juventude-rs_16710161b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "1/2024",
+ "competicao": "BRASILEIRO FEMININO A-2 - Amador",
+ "jogo": "São José EC SAF x Juventude (RS)",
+ "mandante": "São José EC SAF",
+ "visitante": "Juventude (RS)",
+ "data": "2024-04-14",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Martins Pereira",
+ "cidade": "José dos Campos",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "SETOR 1 - VENDA PROIBIDA",
+   "disponivel": 200,
+   "devolvidos": 0,
+   "vendidos": 200,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 200,
+  "devolvidos": 0,
+  "vendidos": 200
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "6.40"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "972.35"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "525.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "6500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4861.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "816.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "862.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "1500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.40",
+  "B2": "972.35",
+  "B3": "16864.76"
+ },
+ "total_despesas": "17843.51",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-17843.51",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "463.07"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São José EC SAF",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-17843.51",
+   "desconto": "0.00",
+   "liquido": "-17843.51"
+  },
+  {
+   "clube": "Juventude (RS)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/04/2024 16:20",
+ "extras": {
+  "codigo_bf": "013534"
+ },
+ "avisos": [],
+ "conferencia": []
+}

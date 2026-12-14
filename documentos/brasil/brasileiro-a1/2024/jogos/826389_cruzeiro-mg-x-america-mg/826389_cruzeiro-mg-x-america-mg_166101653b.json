@@ -1,0 +1,158 @@
+{
+ "arquivo": "826389_cruzeiro-mg-x-america-mg_166101653b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "15569",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO SAF - MG X AMERICA SAF - MG",
+ "mandante": "CRUZEIRO SAF - MG",
+ "visitante": "AMERICA SAF - MG",
+ "data": "2024-04-27",
+ "horario": "16:00",
+ "rodada": "7",
+ "num_jogo": "53",
+ "estadio": "CASTOR CIFUENTES",
+ "cidade": "NOVA LIMA",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 158,
+   "devolvidos": 0,
+   "vendidos": 158,
+   "preco": "10.00",
+   "arrecadacao": "1580.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 318,
+   "devolvidos": 0,
+   "vendidos": 318,
+   "preco": "5.00",
+   "arrecadacao": "1590.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - TORCIDA ORGANIZADA CRUZEIRO - INTEIRA",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "10.00",
+   "arrecadacao": "70.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 398,
+   "devolvidos": 0,
+   "vendidos": 398,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 881,
+  "devolvidos": 0,
+  "vendidos": 881
+ },
+ "receita_bruta": "3240.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "5845.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "28.19"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "162.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1036.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "417.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "5180.98"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "3200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2088.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1163.72"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5873.19",
+  "B2": "162.00",
+  "B3": "13087.46"
+ },
+ "total_despesas": "19122.65",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-15882.65",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "569.91"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "229.76"
+  }
+ ],
+ "total_descontos": "799.67",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO SAF - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-15882.65"
+  },
+  {
+   "clube": "AMERICA SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/04/2024 14:18:11",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

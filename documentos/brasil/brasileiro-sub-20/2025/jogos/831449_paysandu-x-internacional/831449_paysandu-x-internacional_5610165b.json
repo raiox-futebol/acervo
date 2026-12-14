@@ -1,0 +1,93 @@
+{
+ "arquivo": "831449_paysandu-x-internacional_5610165b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "17989",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "PAYSANDU - PA X INTERNACIONAL - RS",
+ "mandante": "PAYSANDU - PA",
+ "visitante": "INTERNACIONAL - RS",
+ "data": "2025-06-12",
+ "horario": "15:30",
+ "rodada": "1",
+ "num_jogo": "5",
+ "estadio": "FRANCISCO VASQUES",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "5000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "138.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA FEDERAÇÃO [MANDANTE] ART.80, § UNÍCO, II (RGC)",
+   "valor": "690.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "1600.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5000.00",
+  "B3": "2428.00"
+ },
+ "total_despesas": "7428.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7428.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "75.90"
+  }
+ ],
+ "total_descontos": "75.90",
+ "divisao": [
+  {
+   "clube": "PAYSANDU - PA",
+   "cnpj": "04.982.484/0001-72",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7428.00"
+  },
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": "92.894.500/0001-32",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "13/06/2025 11:40:32",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

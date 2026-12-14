@@ -1,0 +1,123 @@
+{
+ "arquivo": "831279_tunaluso-x-atletico-pi_205101654b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "17707",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "TUNA LUSO - PA X C.A.P. - PI",
+ "mandante": "TUNA LUSO - PA",
+ "visitante": "C.A.P. - PI",
+ "data": "2025-05-17",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "54",
+ "estadio": "FRANCISCO VASQUES",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "546.32"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "184.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "1050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES E ASSESSORES",
+   "valor": "1420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA FEDERAÇÃO [MANDANTE] ART.80, § UNÍCO, II (RGC)",
+   "valor": "920.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS DA ARBITRAGEM",
+   "valor": "860.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "578.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "6408.32"
+ },
+ "total_despesas": "6408.32",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6408.32",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "300.48"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "101.20"
+  }
+ ],
+ "total_descontos": "401.68",
+ "divisao": [
+  {
+   "clube": "TUNA LUSO - PA",
+   "cnpj": "04.972.956/0001-06",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6408.32"
+  },
+  {
+   "clube": "C.A.P. - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/05/2025 15:43:47",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

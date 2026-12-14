@@ -1,0 +1,108 @@
+{
+ "arquivo": "828227_acaua-x-nautico_205101615b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "15456",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ACAUÃ FUTEBOL CLUBE - AL X NÁUTICO - PE",
+ "mandante": "ACAUÃ FUTEBOL CLUBE - AL",
+ "visitante": "NÁUTICO - PE",
+ "data": "2024-04-13",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "15",
+ "estadio": "GERSON AMARAL",
+ "cidade": "CORURIPE",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "5800.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "490.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "3100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA ADMINISTRATIVA",
+   "valor": "525.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1073.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5800.00",
+  "B3": "8538.40"
+ },
+ "total_despesas": "14338.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14338.40",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "139.70"
+  }
+ ],
+ "total_descontos": "139.70",
+ "divisao": [
+  {
+   "clube": "ACAUÃ FUTEBOL CLUBE - AL",
+   "cnpj": "41.068.565/0001-98",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-14338.40"
+  },
+  {
+   "clube": "NÁUTICO - PE",
+   "cnpj": "08.145.021/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/04/2024 17:57:37",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

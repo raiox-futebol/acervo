@@ -1,0 +1,113 @@
+{
+ "arquivo": "831497_itacoatiara-x-internacional_56101653b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AM",
+ "federacao": "FEDERACAO AMAZONENSE DE FUTEBOL",
+ "numero": "18414",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "ITACOATIARA FUTEBOL CLUBE - AM X INTERNACIONAL - RS",
+ "mandante": "ITACOATIARA FUTEBOL CLUBE - AM",
+ "visitante": "INTERNACIONAL - RS",
+ "data": "2025-07-16",
+ "horario": "16:00",
+ "rodada": "5",
+ "num_jogo": "53",
+ "estadio": "FLORO",
+ "cidade": "ITACOATIARA",
+ "estadio_uf": "AM",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 54,
+   "devolvidos": 0,
+   "vendidos": 54,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 54,
+  "devolvidos": 0,
+  "vendidos": 54
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.73"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1260.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "6300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "1290.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.73",
+  "B2": "0.00",
+  "B3": "8850.00"
+ },
+ "total_despesas": "8851.73",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8851.73",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ITACOATIARA FUTEBOL CLUBE - AM",
+   "cnpj": "33.309.936/0001-58",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8851.73"
+  },
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": "92.894.500/0001-32",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/07/2025 15:28:50",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

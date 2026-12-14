@@ -1,0 +1,87 @@
+{
+ "arquivo": "832481_criciuma-x-vascodagama_56101642b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "19267",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "CRICIÚMA - SC X VASCO DA GAMA SAF - RJ",
+ "mandante": "CRICIÚMA - SC",
+ "visitante": "VASCO DA GAMA SAF - RJ",
+ "data": "2026-03-26",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "42",
+ "estadio": "ESTÁDIO DA MONTANHA",
+ "cidade": "NOVA VENEZA",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 98,
+   "devolvidos": 0,
+   "vendidos": 98,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 98,
+  "devolvidos": 0,
+  "vendidos": 98
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.14"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1350.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.14",
+  "B3": "1350.00"
+ },
+ "total_despesas": "1353.14",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1353.14",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "93.50"
+  }
+ ],
+ "total_descontos": "93.50",
+ "divisao": [
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1353.14"
+  },
+  {
+   "clube": "VASCO DA GAMA SAF - RJ",
+   "cnpj": "47.589.413/0001-17",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/03/2026 16:03:04",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

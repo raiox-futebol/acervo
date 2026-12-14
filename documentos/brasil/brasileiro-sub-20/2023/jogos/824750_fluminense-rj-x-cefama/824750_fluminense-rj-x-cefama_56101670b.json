@@ -1,0 +1,133 @@
+{
+ "arquivo": "824750_fluminense-rj-x-cefama_56101670b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "11",
+ "competicao": null,
+ "jogo": "FLUMINENSE FC X CEFAMA - MA",
+ "mandante": "FLUMINENSE FC",
+ "visitante": "CEFAMA - MA",
+ "data": "2023-05-10",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "LARANJEIRAS",
+ "cidade": "RIO DE JANEIRO",
+ "estadio_uf": "RJ",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "2542.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "508.40"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DESPESA OPERACIONAL",
+   "valor": "40.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DELEGADO",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DELEGADO",
+   "valor": "70.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "fem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0.032)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "3710.40"
+ },
+ "total_despesas": "3710.40",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3710.40",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "113.30"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S7 OPERACIONAL",
+   "valor": "22.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ DELEGADO",
+   "valor": "38.50"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "173.80",
+ "divisao": [
+  {
+   "clube": "FLUMINENSE FC",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-3710.40",
+   "desconto": null,
+   "liquido": "-3710.40"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-3710.40",
+  "ocr_ajustes": "DESPESAS fem: 9.00 -> 0.00"
+ },
+ "avisos": [],
+ "conferencia": []
+}

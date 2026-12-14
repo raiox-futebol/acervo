@@ -1,0 +1,102 @@
+{
+ "arquivo": "826140_avai-kindermann-x-rbbragantino_56101612b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "15242",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "KINDERMANN - SC X RED BULL BRAGANTINO - SP",
+ "mandante": "KINDERMANN - SC",
+ "visitante": "RED BULL BRAGANTINO - SP",
+ "data": "2024-02-16",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "12",
+ "estadio": "JOÃO MARCATTO",
+ "cidade": "JARAGUA DO SUL",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 45,
+   "devolvidos": 0,
+   "vendidos": 45,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 45,
+  "devolvidos": 0,
+  "vendidos": 45
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.44"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "496.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1859.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2816.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.44",
+  "B3": "7651.60"
+ },
+ "total_despesas": "7653.04",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7653.04",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "272.80"
+  }
+ ],
+ "total_descontos": "272.80",
+ "divisao": [
+  {
+   "clube": "KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7653.04"
+  },
+  {
+   "clube": "RED BULL BRAGANTINO - SP",
+   "cnpj": "51.315.976/0001-94",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/02/2024 15:48:34",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

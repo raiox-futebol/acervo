@@ -1,0 +1,103 @@
+{
+ "arquivo": "819518_ceara-x-botafogo-pb_167101661b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "11441",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "CEARÁ - CE X BOTAFOGO - PB",
+ "mandante": "CEARÁ - CE",
+ "visitante": "BOTAFOGO - PB",
+ "data": "2021-06-05",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "61",
+ "estadio": "CIDADE VOZÃO",
+ "cidade": "ITAITINGA",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "20.95"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "236.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "1170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1646.15"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "20.95",
+  "B3": "5832.15"
+ },
+ "total_despesas": "5853.10",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5853.10",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "42.90"
+  }
+ ],
+ "total_descontos": "42.90",
+ "divisao": [
+  {
+   "clube": "CEARÁ - CE",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5853.10"
+  },
+  {
+   "clube": "BOTAFOGO - PB",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/06/2021 17:24:50",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,133 @@
+{
+ "arquivo": "833512_realidadejovem-x-heips_205101686b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "86/2026",
+ "competicao": "Brasileiro Feminino A-3 - Amador",
+ "jogo": "Realidade Jovem x Centro Esportivo Social e Cultural Heips",
+ "mandante": "Realidade Jovem",
+ "visitante": "Centro Esportivo Social e Cultural Heips",
+ "data": "2026-05-02",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Benedito Teixeira",
+ "cidade": "José do Rio Preto",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA - VENDA PROIBIDA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 50,
+  "devolvidos": 0,
+  "vendidos": 50
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "1.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "8114.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "1232.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "640.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Policiamento",
+   "valor": "1200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Prestadores de Serviços - Diária, Alimentação e Transporte",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.60",
+  "B2": "0.00",
+  "B3": "16217.80"
+ },
+ "total_despesas": "16219.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16219.40",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Realidade Jovem",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-16219.40",
+   "desconto": "0.00",
+   "liquido": "-16219.40"
+  }
+ ],
+ "emissao": "04/05/2026 12:15",
+ "extras": {
+  "codigo_bf": "029984"
+ },
+ "avisos": [],
+ "conferencia": []
+}

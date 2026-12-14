@@ -1,0 +1,128 @@
+{
+ "arquivo": "816796_palmeiras-x-ferroviaria_1661016124b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "124/2020",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x Ferroviária",
+ "mandante": "Palmeiras",
+ "visitante": "Ferroviária",
+ "data": "2020-10-28",
+ "horario": "19:30",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Allianz Parque",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "26429.92"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "961.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL- CLUBE",
+   "valor": "276.19"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "2252.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "883.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "4805.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CET",
+   "valor": "1614.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, ARRECADADOR E SUPERVISOR",
+   "valor": "631.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "396.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "FUNCIONÁRIOS",
+   "valor": "2486.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GERADORES",
+   "valor": "9000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "1380.95"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO",
+   "valor": "1000.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "26429.92",
+  "B2": "1237.19",
+  "B3": "24449.26"
+ },
+ "total_despesas": "52116.37",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-52116.37",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-52116.37",
+   "desconto": "14432.36",
+   "liquido": "-66548.73"
+  },
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/10/2020 14:40",
+ "extras": {
+  "codigo_bf": "000938",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

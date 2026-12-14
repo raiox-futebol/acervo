@@ -1,0 +1,159 @@
+{
+ "arquivo": "822457_ferroviaria-x-flamengo-rj_166101623b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "23/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Ferroviária x Flamengo (RJ)",
+ "mandante": "Ferroviária",
+ "visitante": "Flamengo (RJ)",
+ "data": "2022-03-21",
+ "horario": "19:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Fonte Luminosa",
+ "cidade": "Araraquara",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Arquibancada 03 - Venda Proibida",
+   "disponivel": 44,
+   "devolvidos": 0,
+   "vendidos": 44,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Arquibancada 04 - Venda Proibida",
+   "disponivel": 637,
+   "devolvidos": 0,
+   "vendidos": 637,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 681,
+  "devolvidos": 0,
+  "vendidos": 681
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO PÚBLICO PAGANTE - CBF",
+   "valor": "27.24"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "1004.96"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "5024.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO/BOMBEIRO",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLADORES DE ACESSO",
+   "valor": "678.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO",
+   "valor": "639.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "FUNCIONÁRIOS",
+   "valor": "2430.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GANDULAS E MAQUEIROS",
+   "valor": "570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "880.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO",
+   "valor": "120.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "27.24",
+  "B2": "1004.96",
+  "B3": "10961.80"
+ },
+ "total_despesas": "11994.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11994.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS - QUADRO MOVEL FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "180.84"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-11994.00",
+   "desconto": null,
+   "liquido": "-11994.00"
+  },
+  {
+   "clube": "Flamengo (RJ)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/03/2022 15:41",
+ "extras": {
+  "codigo_bf": "000422"
+ },
+ "avisos": [],
+ "conferencia": []
+}

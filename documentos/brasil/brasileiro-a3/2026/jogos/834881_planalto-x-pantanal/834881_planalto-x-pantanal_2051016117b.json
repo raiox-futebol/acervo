@@ -1,0 +1,81 @@
+{
+ "arquivo": "834881_planalto-x-pantanal_2051016117b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "20870",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PLANALTO ESPORTE CLUBE - GO X PANTANAL SAF - MS",
+ "mandante": "PLANALTO ESPORTE CLUBE - GO",
+ "visitante": "PANTANAL SAF - MS",
+ "data": "2026-08-09",
+ "horario": "16:00",
+ "rodada": "2",
+ "num_jogo": "117",
+ "estadio": "ANIBAL BATISTA DE TOLEDO",
+ "cidade": "APARECIDA DE GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 242,
+   "devolvidos": 0,
+   "vendidos": 242,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 242,
+  "devolvidos": 0,
+  "vendidos": 242
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "7.74"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FISCAL",
+   "valor": "620.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "7.74",
+  "B3": "620.00"
+ },
+ "total_despesas": "627.74",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-627.74",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "PLANALTO ESPORTE CLUBE - GO",
+   "cnpj": "05.501.161/0001-82",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-627.74"
+  },
+  {
+   "clube": "PANTANAL SAF - MS",
+   "cnpj": "57.823.430/0001-20",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/08/2026 14:18:20",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

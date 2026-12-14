@@ -1,0 +1,97 @@
+{
+ "arquivo": "826227_sport-x-itacoatiara_56101699b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "16113",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "SPORT - PE X JC FUTEBOL CLUBE - AM",
+ "mandante": "SPORT - PE",
+ "visitante": "JC FUTEBOL CLUBE - AM",
+ "data": "2024-06-26",
+ "horario": "15:00",
+ "rodada": "10",
+ "num_jogo": "99",
+ "estadio": "ARRUDA",
+ "cidade": "RECIFE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "SOCIAIS ARQUIBANCADA - CREDENCIAMENTO - INTEIRA",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2,
+  "devolvidos": 0,
+  "vendidos": 2
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.06"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "566.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2830.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1275.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.06",
+  "B3": "4671.00"
+ },
+ "total_despesas": "4671.06",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4671.06",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "86.00"
+  }
+ ],
+ "total_descontos": "86.00",
+ "divisao": [
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4671.06"
+  },
+  {
+   "clube": "JC FUTEBOL CLUBE - AM",
+   "cnpj": "33.309.936/0001-58",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/06/2024 19:49:38",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

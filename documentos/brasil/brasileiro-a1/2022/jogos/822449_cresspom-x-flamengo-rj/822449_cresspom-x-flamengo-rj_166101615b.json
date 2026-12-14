@@ -1,0 +1,152 @@
+{
+ "arquivo": "822449_cresspom-x-flamengo-rj_166101615b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "12719",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRESSPOM - DF X FLAMENGO - RJ",
+ "mandante": "CRESSPOM - DF",
+ "visitante": "FLAMENGO - RJ",
+ "data": "2022-03-13",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "15",
+ "estadio": "MARIA ABADIA",
+ "cidade": "CEILÂNDIA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "10.00",
+   "arrecadacao": "1000.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - PROMOCIONAL - INTEIRA",
+   "disponivel": 91,
+   "devolvidos": 0,
+   "vendidos": 91,
+   "preco": "1.00",
+   "arrecadacao": "91.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 191,
+  "devolvidos": 0,
+  "vendidos": 191
+ },
+ "receita_bruta": "1091.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "7.64"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "54.55"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "54.55"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "429.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2145.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOCAÇÃO DE GERADORES",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "566.24"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "7.64",
+  "B2": "109.10",
+  "B3": "4340.24"
+ },
+ "total_despesas": "4456.98",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3365.98",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "52.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "110.00"
+  }
+ ],
+ "total_descontos": "162.25",
+ "divisao": [
+  {
+   "clube": "CRESSPOM - DF",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3365.98"
+  },
+  {
+   "clube": "FLAMENGO - RJ",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/03/2022 17:49:27",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

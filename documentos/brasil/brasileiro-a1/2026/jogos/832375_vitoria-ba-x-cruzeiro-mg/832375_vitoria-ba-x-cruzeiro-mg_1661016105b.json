@@ -1,0 +1,149 @@
+{
+ "arquivo": "832375_vitoria-ba-x-cruzeiro-mg_1661016105b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "20212",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "VITÓRIA - BA X CRUZEIRO - MG",
+ "mandante": "VITÓRIA - BA",
+ "visitante": "CRUZEIRO - MG",
+ "data": "2026-05-24",
+ "horario": "15:00",
+ "rodada": "12",
+ "num_jogo": "105",
+ "estadio": "MANOEL BARRADAS",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "SETOR CADEIRA - PROMOCIONAL - INTEIRA",
+   "disponivel": 103,
+   "devolvidos": 0,
+   "vendidos": 103,
+   "preco": "1.00",
+   "arrecadacao": "103.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 103,
+  "devolvidos": 0,
+  "vendidos": 103
+ },
+ "receita_bruta": "103.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.30"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "2.58"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "5.15"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "5.15"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1031.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "410.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "5158.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM LOGISTICAS DE ABITRAGEM",
+   "valor": "2552.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM MATERIAL DA PARTIDA",
+   "valor": "678.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "385.68"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2050.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.30",
+  "B2": "12.88",
+  "B3": "12266.08"
+ },
+ "total_despesas": "12282.26",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12179.26",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "29.70"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "225.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "93.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "102.50"
+  }
+ ],
+ "total_descontos": "450.70",
+ "divisao": [
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": "15.217.003/0001-59",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12179.26"
+  },
+  {
+   "clube": "CRUZEIRO - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/05/2026 14:50:01",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,238 @@
+{
+ "arquivo": "823661_palmeiras-x-ceara_166101646b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "46/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x Ceará (CE)",
+ "mandante": "Palmeiras",
+ "visitante": "Ceará (CE)",
+ "data": "2023-04-01",
+ "horario": "16:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Allianz Parque",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CENTRAL LESTE - Inteira",
+   "disponivel": 700,
+   "devolvidos": 0,
+   "vendidos": 700,
+   "preco": "20.00",
+   "arrecadacao": "14000.00"
+  },
+  {
+   "localizacao": "CENTRAL LESTE - Meia",
+   "disponivel": 694,
+   "devolvidos": 0,
+   "vendidos": 694,
+   "preco": "10.00",
+   "arrecadacao": "6940.00"
+  },
+  {
+   "localizacao": "CENTRAL OESTE - Carnê de Relacionamento",
+   "disponivel": 120,
+   "devolvidos": 0,
+   "vendidos": 120,
+   "preco": "20.00",
+   "arrecadacao": "2400.00"
+  },
+  {
+   "localizacao": "SUPERIOR SUL - Visitante - Inteira",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "20.00",
+   "arrecadacao": "80.00"
+  },
+  {
+   "localizacao": "SUPERIOR SUL - Visitante - Meia",
+   "disponivel": 5,
+   "devolvidos": 0,
+   "vendidos": 5,
+   "preco": "10.00",
+   "arrecadacao": "50.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1523,
+  "devolvidos": 0,
+  "vendidos": 1523
+ },
+ "receita_bruta": "23470.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "40000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "48.74"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1032.08"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "822.38"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "1173.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1620.65"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2740.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "238.78"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5160.42"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "735.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Emissão de Ingressos",
+   "valor": "455.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "734.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "9900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "18018.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "2604.33"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "8672.24"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "4111.91"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "2599.54"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "40048.74",
+  "B2": "3027.96",
+  "B3": "59680.27"
+ },
+ "total_despesas": "102756.97",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-79286.97",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "567.65"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-79286.97",
+   "desconto": "0.00",
+   "liquido": "-79286.97"
+  },
+  {
+   "clube": "Ceará (CE)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "03/04/2023 15:28",
+ "extras": {
+  "codigo_bf": "006073"
+ },
+ "avisos": [],
+ "conferencia": []
+}

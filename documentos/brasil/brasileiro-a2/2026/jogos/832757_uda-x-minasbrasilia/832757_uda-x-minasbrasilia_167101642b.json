@@ -1,0 +1,92 @@
+{
+ "arquivo": "832757_uda-x-minasbrasilia_167101642b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "19767",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "UDA - AL X MINAS BRASÍLIA - DF",
+ "mandante": "UDA - AL",
+ "visitante": "MINAS BRASÍLIA - DF",
+ "data": "2026-04-25",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "42",
+ "estadio": "GERSON AMARAL",
+ "cidade": "CORURIPE",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "568.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "3800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "3738.45"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1350.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "12297.25"
+ },
+ "total_despesas": "12297.25",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12297.25",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12297.25"
+  },
+  {
+   "clube": "MINAS BRASÍLIA - DF",
+   "cnpj": "00.039.248/0001-66",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/04/2026 14:49:32",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

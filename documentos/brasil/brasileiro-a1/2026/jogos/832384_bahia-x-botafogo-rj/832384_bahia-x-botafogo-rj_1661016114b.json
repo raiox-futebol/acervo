@@ -1,0 +1,154 @@
+{
+ "arquivo": "832384_bahia-x-botafogo-rj_1661016114b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "20809",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "BAHIA - BA X BOTAFOGO - RJ",
+ "mandante": "BAHIA - BA",
+ "visitante": "BOTAFOGO - RJ",
+ "data": "2026-07-27",
+ "horario": "19:00",
+ "rodada": "13",
+ "num_jogo": "114",
+ "estadio": "ARENA CAJUEIRO",
+ "cidade": "FEIRA DE SANTANA",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - AQUIBANCADA PROMOCIONAL - MEIA",
+   "disponivel": 71,
+   "devolvidos": 0,
+   "vendidos": 71,
+   "preco": "1.00",
+   "arrecadacao": "71.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 71,
+  "devolvidos": 0,
+  "vendidos": 71
+ },
+ "receita_bruta": "71.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.27"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "3.55"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "3.55"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ABCD",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ARFOC",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "460.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM LOGISTICAS DE ABITRAGEM",
+   "valor": "4379.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM MÃO DE OBRA DO EXAME ANTIDOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "1808.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "482.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1800.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.27",
+  "B2": "7.10",
+  "B3": "11589.90"
+ },
+ "total_despesas": "11599.27",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11528.27",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "198.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "115.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "90.00"
+  }
+ ],
+ "total_descontos": "403.00",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11528.27"
+  },
+  {
+   "clube": "BOTAFOGO - RJ",
+   "cnpj": "44.705.141/0001-85",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/07/2026 14:02:30",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

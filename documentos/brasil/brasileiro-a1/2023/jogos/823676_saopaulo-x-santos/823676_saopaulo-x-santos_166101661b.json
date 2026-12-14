@@ -1,0 +1,130 @@
+{
+ "arquivo": "823676_saopaulo-x-santos_166101661b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "61/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "São Paulo x Santos",
+ "mandante": "São Paulo",
+ "visitante": "Santos",
+ "data": "2023-04-23",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": "Cotia",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1039.63"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "281.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "4600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "124.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5198.14"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "726.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "683.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "792.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "1406.88"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "1320.99",
+  "B3": "13530.38"
+ },
+ "total_despesas": "14851.37",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14851.37",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "571.79"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "154.72"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-14851.37",
+   "desconto": "0.00",
+   "liquido": "-14851.37"
+  },
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/04/2023 11:45",
+ "extras": {
+  "codigo_bf": "006567"
+ },
+ "avisos": [
+  "cabeçalho: nome do estádio não encontrado"
+ ],
+ "conferencia": []
+}

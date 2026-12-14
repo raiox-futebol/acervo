@@ -1,0 +1,166 @@
+{
+ "arquivo": "832287_cruzeiro-mg-x-santos_166101617b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "19058",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO - MG X SANTOS FC - SP",
+ "mandante": "CRUZEIRO - MG",
+ "visitante": "SANTOS FC - SP",
+ "data": "2026-02-23",
+ "horario": "19:00",
+ "rodada": "2",
+ "num_jogo": "17",
+ "estadio": "ARENA DO JACARÉ",
+ "cidade": "SETE LAGOAS",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - MEIA",
+   "disponivel": 417,
+   "devolvidos": 0,
+   "vendidos": 417,
+   "preco": "10.00",
+   "arrecadacao": "4170.00"
+  },
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - INTEIRA",
+   "disponivel": 258,
+   "devolvidos": 0,
+   "vendidos": 258,
+   "preco": "20.00",
+   "arrecadacao": "5160.00"
+  },
+  {
+   "localizacao": "PORTAO 2 CADEIRA - ARQUIBANCADA VISITANTE - INTEIRA",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "20.00",
+   "arrecadacao": "40.00"
+  },
+  {
+   "localizacao": "PORTAO 2 CADEIRA - ARQUIBANCADA VISITANTE - MEIA",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "10.00",
+   "arrecadacao": "10.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 293,
+   "devolvidos": 0,
+   "vendidos": 293,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 971,
+  "devolvidos": 0,
+  "vendidos": 971
+ },
+ "receita_bruta": "9380.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "31.07"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "469.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "469.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "789.13"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "578.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3945.66"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2890.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2423.34"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "31.07",
+  "B2": "938.00",
+  "B3": "10626.61"
+ },
+ "total_despesas": "11595.68",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2215.68",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "434.02"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "317.96"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "200.33"
+  }
+ ],
+ "total_descontos": "952.31",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2215.68"
+  },
+  {
+   "clube": "SANTOS FC - SP",
+   "cnpj": "58.196.684/0001-29",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/02/2026 17:21:24",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

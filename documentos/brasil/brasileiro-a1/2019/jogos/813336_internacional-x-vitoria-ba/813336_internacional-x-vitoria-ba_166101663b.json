@@ -1,0 +1,88 @@
+{
+ "arquivo": "813336_internacional-x-vitoria-ba_166101663b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "8147",
+ "competicao": "BRASILEIRO FEMININO A-1 FEMININO",
+ "jogo": "INTERNACIONAL - RS X VITÓRIA - BA",
+ "mandante": "INTERNACIONAL - RS",
+ "visitante": "VITÓRIA - BA",
+ "data": "2019-05-12",
+ "horario": "14:00",
+ "rodada": "8",
+ "num_jogo": "63",
+ "estadio": "UNIVERSITÁRIO DA PUCRS",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "477.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2386.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1343.50"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4206.70"
+ },
+ "total_despesas": "4206.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4206.70",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "242.59"
+  }
+ ],
+ "total_descontos": "242.59",
+ "divisao": [
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4206.70"
+  },
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "13/05/2019 16:59:53",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

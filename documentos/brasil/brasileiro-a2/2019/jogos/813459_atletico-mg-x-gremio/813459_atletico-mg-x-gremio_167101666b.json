@@ -1,0 +1,142 @@
+{
+ "arquivo": "813459_atletico-mg-x-gremio_167101666b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "7006",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "ATLÉTICO - MG X GRÊMIO - RS",
+ "mandante": "ATLÉTICO - MG",
+ "visitante": "GRÊMIO - RS",
+ "data": "2019-04-25",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "66",
+ "estadio": "ESTÁDIO DAS ALTEROSAS",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 300,
+   "devolvidos": 0,
+   "vendidos": 300,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 300,
+  "devolvidos": 0,
+  "vendidos": 300
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "16.76"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "15.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "411.41"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "228.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2057.05"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INGRESSOS [R$0,18 POR INGRESSO]",
+   "valor": "54.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "1140.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "31.76",
+  "B3": "4890.46"
+ },
+ "total_despesas": "4922.22",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4922.22",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "226.27"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "106.15"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "27.53"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "51.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "66.37"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "10.01"
+  }
+ ],
+ "total_descontos": "487.83",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO - MG",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4922.22"
+  },
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/05/2019 13:30:48",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

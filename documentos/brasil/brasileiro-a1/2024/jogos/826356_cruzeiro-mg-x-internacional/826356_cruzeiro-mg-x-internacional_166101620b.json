@@ -1,0 +1,155 @@
+{
+ "arquivo": "826356_cruzeiro-mg-x-internacional_166101620b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "15387",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO SAF - MG X INTERNACIONAL - RS",
+ "mandante": "CRUZEIRO SAF - MG",
+ "visitante": "INTERNACIONAL - RS",
+ "data": "2024-03-23",
+ "horario": "16:30",
+ "rodada": "3",
+ "num_jogo": "20",
+ "estadio": "CASTOR CIFUENTES",
+ "cidade": "NOVA LIMA",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 124,
+   "devolvidos": 0,
+   "vendidos": 124,
+   "preco": "10.00",
+   "arrecadacao": "1240.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 135,
+   "devolvidos": 0,
+   "vendidos": 135,
+   "preco": "5.00",
+   "arrecadacao": "675.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 185,
+   "devolvidos": 0,
+   "vendidos": 185,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 444,
+  "devolvidos": 0,
+  "vendidos": 444
+ },
+ "receita_bruta": "1915.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "14.21"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "95.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1133.62"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "472.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "5668.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS ESTÁDIO",
+   "valor": "5420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "3200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2362.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1694.70"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "14.21",
+  "B2": "95.75",
+  "B3": "19951.54"
+ },
+ "total_despesas": "20061.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-18146.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "332.35"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "197.19"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "334.95"
+  }
+ ],
+ "total_descontos": "864.49",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO SAF - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-18146.50"
+  },
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": "92.894.500/0001-32",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/03/2024 18:29:13",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,69 @@
+{
+ "arquivo": "814772_flamengo-rj-x-corinthians_166101644b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "03",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO SÉRIE A1 - 2020",
+ "jogo": "CR FLAMENGO X SC CORINTHIANS",
+ "mandante": "CR FLAMENGO",
+ "visitante": "SC CORINTHIANS",
+ "data": "2020-08-31",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "GIULITE COUTINHO",
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TES COVID ARBITRAGEM",
+   "valor": null
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "5087.84"
+ },
+ "total_despesas": "5087.84",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5087.84",
+ "descontos": [],
+ "total_descontos": "257.40",
+ "divisao": [
+  {
+   "clube": "pinos)",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-5087.84",
+   "desconto": null,
+   "liquido": "-5087.84"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-5087.84"
+ },
+ "avisos": [
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=1835-2055): conferir",
+  "OCR: itens de RETENÇÕES lidos de bloco sem grade (faixa y=2127-2344): conferir",
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 0.00 != total 5087.84",
+  "despesas: soma 0.00 != total 5087.84",
+  "descontos: soma 0 != total 257.40"
+ ]
+}

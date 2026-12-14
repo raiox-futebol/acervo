@@ -1,0 +1,168 @@
+{
+ "arquivo": "826432_america-mg-x-realbrasilia_166101696b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "15961",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "AMERICA SAF - MG X REAL BRASÍLIA - DF",
+ "mandante": "AMERICA SAF - MG",
+ "visitante": "REAL BRASÍLIA - DF",
+ "data": "2024-06-08",
+ "horario": "15:00",
+ "rodada": "12",
+ "num_jogo": "96",
+ "estadio": "ARENA GREGORÃO",
+ "cidade": "CONTAGEM",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MANDANTE - INTEIRA",
+   "disponivel": 29,
+   "devolvidos": 0,
+   "vendidos": 29,
+   "preco": "10.00",
+   "arrecadacao": "290.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MANDANTE - MEIA",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "5.00",
+   "arrecadacao": "30.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - VISITANTE - MEIA",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "5.00",
+   "arrecadacao": "10.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 99,
+   "devolvidos": 0,
+   "vendidos": 99,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 136,
+  "devolvidos": 0,
+  "vendidos": 136
+ },
+ "receita_bruta": "330.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "6000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.35"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "16.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "909.55"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "456.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "4547.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1755.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "878.24"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6004.35",
+  "B2": "16.50",
+  "B3": "11247.15"
+ },
+ "total_despesas": "17268.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16938.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "500.26"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "188.10"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "42.29"
+  }
+ ],
+ "total_descontos": "730.65",
+ "divisao": [
+  {
+   "clube": "AMERICA SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-16938.00"
+  },
+  {
+   "clube": "REAL BRASÍLIA - DF",
+   "cnpj": "00.069.949/0001-48",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/06/2024 18:29:05",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

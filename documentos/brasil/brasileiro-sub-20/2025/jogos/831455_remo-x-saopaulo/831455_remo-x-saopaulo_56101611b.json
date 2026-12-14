@@ -1,0 +1,83 @@
+{
+ "arquivo": "831455_remo-x-saopaulo_56101611b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "18015",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "REMO - PA X SÃO PAULO - SP",
+ "mandante": "REMO - PA",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2025-06-10",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "11",
+ "estadio": "MANGUEIRÃO",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "138.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA FEDERAÇÃO [MANDANTE] ART.80, § UNÍCO, II (RGC)",
+   "valor": "690.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "828.00"
+ },
+ "total_despesas": "828.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-828.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "75.90"
+  }
+ ],
+ "total_descontos": "75.90",
+ "divisao": [
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-828.00"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": "60.517.984/0001-04",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/06/2025 13:14:01",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

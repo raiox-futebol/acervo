@@ -1,0 +1,109 @@
+{
+ "arquivo": "815027_juventus-x-america-mg_167101647b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "47/2020",
+ "competicao": "BRASILEIRO FEMININO A-2 - Amador",
+ "jogo": "Juventus x América (MG)",
+ "mandante": "Juventus",
+ "visitante": "América (MG)",
+ "data": "2020-11-01",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Conde Rodolfo Crespi",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "1355.04"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "2200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "575.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "2846.35"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "2073.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE-PESSOAL À SERVICO",
+   "valor": "60.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "9110.15"
+ },
+ "total_despesas": "9110.15",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9110.15",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Juventus",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-9110.15",
+   "desconto": null,
+   "liquido": "-9110.15"
+  },
+  {
+   "clube": "América (MG)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/11/2020 11:37",
+ "extras": {
+  "codigo_bf": "000980",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

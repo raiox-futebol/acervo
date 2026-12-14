@@ -1,0 +1,139 @@
+{
+ "arquivo": "830946_docemel-x-atletico-ba_205101615b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "17426",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "DOCE MEL - BA X ATLÉTICO DE ALAGOINHAS - BA",
+ "mandante": "DOCE MEL - BA",
+ "visitante": "ATLÉTICO DE ALAGOINHAS - BA",
+ "data": "2025-04-27",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "15",
+ "estadio": "WALDOMIRO BORGES",
+ "cidade": "JEQUIE",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ASSENTO - ARQUIBANCADA - INTEIRA",
+   "disponivel": 123,
+   "devolvidos": 0,
+   "vendidos": 123,
+   "preco": "1.00",
+   "arrecadacao": "123.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 123,
+  "devolvidos": 0,
+  "vendidos": 123
+ },
+ "receita_bruta": "123.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.94"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - ISS SOBRE RENDA BRUTA",
+   "valor": "4.92"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "6.15"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "6.15"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1385.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "230.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "6929.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "1702.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "830.79"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1150.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.94",
+  "B2": "17.22",
+  "B3": "12228.33"
+ },
+ "total_despesas": "12249.49",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12126.49",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "126.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "4% ISS ARBITRAGEM",
+   "valor": "56.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "4% ISS Q. MOVEL",
+   "valor": "46.00"
+  }
+ ],
+ "total_descontos": "229.30",
+ "divisao": [
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12126.49"
+  },
+  {
+   "clube": "ATLÉTICO DE ALAGOINHAS - BA",
+   "cnpj": "13.247.747/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/04/2025 10:54:59",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

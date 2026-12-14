@@ -1,0 +1,116 @@
+{
+ "arquivo": "820259_saopaulo-x-corinthians_165101690b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "90/2021",
+ "competicao": "BRASILEIRO FEMININO SUB 18 - Amador",
+ "jogo": "São Paulo x Corinthians",
+ "mandante": "São Paulo",
+ "visitante": "Corinthians",
+ "data": "2021-10-10",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Marcelo Portugal Gouvêa (Laudo Natel)",
+ "cidade": "Cotia",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "652.28"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "1220.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "1900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "3261.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - DIARIA/TRANSPORTE",
+   "valor": "183.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, ARRECADADOR E SUPERVISOR",
+   "valor": "631.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "661.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "FUNCIONÁRIOS",
+   "valor": "825.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "652.28",
+  "B3": "9083.22"
+ },
+ "total_despesas": "9735.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9735.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "83.35"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-9818.85",
+   "desconto": null,
+   "liquido": "-9818.85"
+  },
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/10/2021 12:32",
+ "extras": {
+  "codigo_bf": "001947",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": [
+  "divisão: soma líquido+desconto -9818.85 != renda líquida -9735.50"
+ ]
+}

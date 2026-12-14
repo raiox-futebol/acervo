@@ -1,0 +1,124 @@
+{
+ "arquivo": "817380_saojose-x-corinthians_166101656b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "56/2021",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "São José EC x Corinthians",
+ "mandante": "São José EC",
+ "visitante": "Corinthians",
+ "data": "2021-05-13",
+ "horario": "20:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Martins Pereira",
+ "cidade": "São José dos Campos",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "913.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "881.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "4600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "4565.02"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - DIARIA/TRANSPORTE",
+   "valor": "657.53"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, ARRECADADOR E SUPERVISOR",
+   "valor": "730.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "495.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "1372.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2156.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "913.00",
+  "B3": "15457.25"
+ },
+ "total_despesas": "16370.25",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16370.25",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "322.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São José EC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-16370.25",
+   "desconto": null,
+   "liquido": "-16370.25"
+  },
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "14/05/2021 18:42",
+ "extras": {
+  "codigo_bf": "000346",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

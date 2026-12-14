@@ -1,0 +1,87 @@
+{
+ "arquivo": "830971_criciuma-x-coritiba_205101640b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "17621",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CRICIÚMA - SC X CORITIBA S.A.F. - PR",
+ "mandante": "CRICIÚMA - SC",
+ "visitante": "CORITIBA S.A.F. - PR",
+ "data": "2025-05-11",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "40",
+ "estadio": "CT DO CRICIÚMA 1",
+ "cidade": "CRICIUMA",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 16,
+   "devolvidos": 0,
+   "vendidos": 16,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 16,
+  "devolvidos": 0,
+  "vendidos": 16
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.51"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "800.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.51",
+  "B3": "800.00"
+ },
+ "total_despesas": "800.51",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-800.51",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "134.20"
+  }
+ ],
+ "total_descontos": "134.20",
+ "divisao": [
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-800.51"
+  },
+  {
+   "clube": "CORITIBA S.A.F. - PR",
+   "cnpj": "45.240.156/0001-88",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "12/05/2025 17:27:32",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

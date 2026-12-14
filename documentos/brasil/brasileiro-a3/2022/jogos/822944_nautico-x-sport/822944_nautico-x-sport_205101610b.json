@@ -1,0 +1,108 @@
+{
+ "arquivo": "822944_nautico-x-sport_205101610b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "13222",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "NÁUTICO - PE X SPORT - PE",
+ "mandante": "NÁUTICO - PE",
+ "visitante": "SPORT - PE",
+ "data": "2022-06-19",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "10",
+ "estadio": "AFLITOS",
+ "cidade": "RECIFE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "SETOR HEXA ARQUIBANCADA - CREDENCIAMENTO - INTEIRA",
+   "disponivel": 10,
+   "devolvidos": 0,
+   "vendidos": 10,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 10,
+  "devolvidos": 0,
+  "vendidos": 10
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.40"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS SOBRE RENDA BRUTA",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "TAXA FPF",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "216.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1080.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "740.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.40",
+  "B2": "0.00",
+  "B3": "2036.00"
+ },
+ "total_despesas": "2036.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2036.40",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "NÁUTICO - PE",
+   "cnpj": "08.145.021/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2036.40"
+  },
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/06/2022 16:34:06",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

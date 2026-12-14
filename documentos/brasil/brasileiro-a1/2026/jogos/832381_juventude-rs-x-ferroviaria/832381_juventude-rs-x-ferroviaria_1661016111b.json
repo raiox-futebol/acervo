@@ -1,0 +1,122 @@
+{
+ "arquivo": "832381_juventude-rs-x-ferroviaria_1661016111b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "20786",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "JUVENTUDE - RS X FERROVIÁRIA - SP",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "FERROVIÁRIA - SP",
+ "data": "2026-07-26",
+ "horario": "15:00",
+ "rodada": "13",
+ "num_jogo": "111",
+ "estadio": "HOMERO SOLDATELLI",
+ "cidade": "FLORES DA CUNHA",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 0,
+   "vendidos": 200,
+   "preco": "10.00",
+   "arrecadacao": "2000.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA VISITANTE - INTEIRA",
+   "disponivel": 10,
+   "devolvidos": 0,
+   "vendidos": 10,
+   "preco": "10.00",
+   "arrecadacao": "100.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 210,
+  "devolvidos": 0,
+  "vendidos": 210
+ },
+ "receita_bruta": "2100.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.72"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "105.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "105.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "571.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2855.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "10987.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3912.94"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.72",
+  "B2": "210.00",
+  "B3": "18325.94"
+ },
+ "total_despesas": "18542.66",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16442.66",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "314.05"
+  }
+ ],
+ "total_descontos": "314.05",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-16442.66"
+  },
+  {
+   "clube": "FERROVIÁRIA - SP",
+   "cnpj": "06.020.811/0001-30",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/07/2026 14:32:03",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

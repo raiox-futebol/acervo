@@ -1,0 +1,118 @@
+{
+ "arquivo": "822448_esmac-x-internacional_166101614b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "12717",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "ESMAC ANANINDEUA - PA X INTERNACIONAL - RS",
+ "mandante": "ESMAC ANANINDEUA - PA",
+ "visitante": "INTERNACIONAL - RS",
+ "data": "2022-03-13",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "14",
+ "estadio": "BAENÃO",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "538.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES, ASSESSORES E INSPETORES",
+   "valor": "2690.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA FEDERAÇÃO [MANDANTE] ART.80, § UNÍCO, II (RGC)",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "3680.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE CLUBE MANDANTE",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "350.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "11758.00"
+ },
+ "total_despesas": "11758.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11758.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "240.90"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "110.00"
+  }
+ ],
+ "total_descontos": "350.90",
+ "divisao": [
+  {
+   "clube": "ESMAC ANANINDEUA - PA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11758.00"
+  },
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/03/2022 14:25:30",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

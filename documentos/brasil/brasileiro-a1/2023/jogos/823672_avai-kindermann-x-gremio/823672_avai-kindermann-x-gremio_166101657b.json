@@ -1,0 +1,145 @@
+{
+ "arquivo": "823672_avai-kindermann-x-gremio_166101657b.pdf",
+ "layout": "bordero_eletronico",
+ "uf": "SC",
+ "federacao": "FEDERAÇÃO CATARINENSE DE FUTEBOL",
+ "numero": "22.292",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A1",
+ "jogo": "KINDERMANN/AVAÍ x GRÊMIO",
+ "mandante": "KINDERMANN/AVAÍ",
+ "visitante": "GRÊMIO",
+ "data": "2023-04-23",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "20.00",
+   "arrecadacao": "2000.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - MEIA",
+   "disponivel": 105,
+   "devolvidos": 0,
+   "vendidos": 105,
+   "preco": "10.00",
+   "arrecadacao": "1050.00"
+  },
+  {
+   "localizacao": "MENORES",
+   "disponivel": 32,
+   "devolvidos": 0,
+   "vendidos": 32,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "NAO PAGANTES",
+   "disponivel": 64,
+   "devolvidos": 0,
+   "vendidos": 64,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 301,
+  "devolvidos": 0,
+  "vendidos": 301
+ },
+ "receita_bruta": "3050.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO DO PUBLICO PAGANTE NAC/INT",
+   "valor": "12.04"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS 5% SOBRE RECEITA BRUTA",
+   "valor": "152.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "SC CLUBES 1% DA RECEITA BRUTA",
+   "valor": "30.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% PARA A FEDERACAO LOCAL",
+   "valor": "152.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% QUADRO ARBITRAGEM E FEDERAÇÃO",
+   "valor": "466.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E DIARIA DA ARBITRAGEM E FISCAIS",
+   "valor": "3724.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2330.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERACAO DA ARBITRAGEM, AUXILIARES, ASSESSORIA - JURIDICA",
+   "valor": "2275.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "12.04",
+  "B2": "335.50",
+  "B3": "8795.20"
+ },
+ "total_despesas": "9142.74",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6092.74",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração do Quadro Móvel Federação",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração do Quadro Móvel Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração da Arbitragem e Auxiliares da Arbitragem",
+   "valor": "256.30"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração da mão de obra do Exame Anti-Doping",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "jogo_prefixo": "4",
+  "cnpj_mandante": "01.661.916/0001-55",
+  "observacao": "ESTE BORDERO POSSUI PROFISSIONAIS ISENTOS"
+ },
+ "avisos": [],
+ "conferencia": []
+}

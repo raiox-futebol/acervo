@@ -1,0 +1,121 @@
+{
+ "arquivo": "813401_botafogo-pb-x-caninde_16710168b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PB",
+ "federacao": "FEDERACAO PARAIBANA DE FUTEBOL",
+ "numero": "6911",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "BOTAFOGO - PB X CANINDÉ - SE",
+ "mandante": "BOTAFOGO - PB",
+ "visitante": "CANINDÉ - SE",
+ "data": "2019-03-31",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "8",
+ "estadio": "ALMEIDÃO",
+ "cidade": "JOAO PESSOA",
+ "estadio_uf": "PB",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 208,
+   "devolvidos": 0,
+   "vendidos": 208,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 208,
+  "devolvidos": 0,
+  "vendidos": 208
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "10.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "225.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO EQUIPE DE APOIO.",
+   "valor": "130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "484.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS DESPESAS NÃO COMPROVADAS DO APOIO",
+   "valor": "75.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1125.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "2440.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE APOIO DA FEDERAÇÃO",
+   "valor": "650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE [FEDERAÇÃO]",
+   "valor": "375.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2424.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "10.40",
+  "B3": "7928.80"
+ },
+ "total_despesas": "7939.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7939.20",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "BOTAFOGO - PB",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7939.20"
+  },
+  {
+   "clube": "CANINDÉ - SE",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "31/03/2019 18:45:26",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

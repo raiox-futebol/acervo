@@ -1,0 +1,149 @@
+{
+ "arquivo": "832401_vitoria-ba-x-internacional_1661016131b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "20862",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "VITÓRIA - BA X INTERNACIONAL - RS",
+ "mandante": "VITÓRIA - BA",
+ "visitante": "INTERNACIONAL - RS",
+ "data": "2026-08-09",
+ "horario": "15:00",
+ "rodada": "15",
+ "num_jogo": "131",
+ "estadio": "MANOEL BARRADAS",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - PROMOCIONAL - INTEIRA",
+   "disponivel": 131,
+   "devolvidos": 0,
+   "vendidos": 131,
+   "preco": "1.00",
+   "arrecadacao": "131.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 131,
+  "devolvidos": 0,
+  "vendidos": 131
+ },
+ "receita_bruta": "131.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.19"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "3.28"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "6.55"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "6.55"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "610.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "410.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM LOGISTICAS DE ABITRAGEM",
+   "valor": "3973.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM MATERIAL DA PARTIDA",
+   "valor": "678.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "192.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2050.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.19",
+  "B2": "16.38",
+  "B3": "10964.44"
+ },
+ "total_despesas": "10985.01",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10854.01",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "29.70"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "225.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "152.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "102.50"
+  }
+ ],
+ "total_descontos": "510.20",
+ "divisao": [
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": "15.217.003/0001-59",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-10854.01"
+  },
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": "92.894.500/0001-32",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/08/2026 11:21:47",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

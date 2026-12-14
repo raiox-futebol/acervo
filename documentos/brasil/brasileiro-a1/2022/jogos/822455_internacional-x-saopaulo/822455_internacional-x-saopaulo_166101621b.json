@@ -1,0 +1,160 @@
+{
+ "arquivo": "822455_internacional-x-saopaulo_166101621b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "12738",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "INTERNACIONAL - RS X SÃO PAULO - SP",
+ "mandante": "INTERNACIONAL - RS",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2022-03-21",
+ "horario": "20:00",
+ "rodada": "3",
+ "num_jogo": "21",
+ "estadio": "BEIRA-RIO",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "INFERIOR CADEIRA - - INTEIRA",
+   "disponivel": 175,
+   "devolvidos": 0,
+   "vendidos": 175,
+   "preco": "10.00",
+   "arrecadacao": "1750.00"
+  },
+  {
+   "localizacao": "INFERIOR CADEIRA - ESTUDANTE - MEIA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "5.00",
+   "arrecadacao": "250.00"
+  },
+  {
+   "localizacao": "INFERIOR CADEIRA - SÓCIO - INTEIRA",
+   "disponivel": 265,
+   "devolvidos": 0,
+   "vendidos": 265,
+   "preco": "10.00",
+   "arrecadacao": "2650.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 490,
+  "devolvidos": 0,
+  "vendidos": 490
+ },
+ "receita_bruta": "4650.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "19.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "232.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "232.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "551.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "85.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "4667.43"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2755.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "3000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "30099.78"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1514.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "19.60",
+  "B2": "465.00",
+  "B3": "43033.93"
+ },
+ "total_despesas": "43518.53",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-38868.53",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "241.54"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "2567.09"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "213.72"
+  }
+ ],
+ "total_descontos": "3022.35",
+ "divisao": [
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-38868.53"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/03/2022 17:04:06",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

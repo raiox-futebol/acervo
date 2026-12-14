@@ -1,0 +1,166 @@
+{
+ "arquivo": "829346_sport-x-flamengo-rj_166101630b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "17275",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "SPORT - PE X FLAMENGO - RJ",
+ "mandante": "SPORT - PE",
+ "visitante": "FLAMENGO - RJ",
+ "data": "2025-04-11",
+ "horario": "18:30",
+ "rodada": "4",
+ "num_jogo": "30",
+ "estadio": "ILHA DO RETIRO",
+ "cidade": "RECIFE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "SOCIAIS SOCIAIS - CREDENCIAMENTO - INTEIRA",
+   "disponivel": 65,
+   "devolvidos": 0,
+   "vendidos": 65,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SOCIAIS SOCIAIS - PROMOCIONAL - MEIA",
+   "disponivel": 150,
+   "devolvidos": 0,
+   "vendidos": 150,
+   "preco": "10.00",
+   "arrecadacao": "1500.00"
+  },
+  {
+   "localizacao": "SOCIAIS SOCIAIS - SÓCIO - INTEIRA",
+   "disponivel": 195,
+   "devolvidos": 0,
+   "vendidos": 195,
+   "preco": "10.00",
+   "arrecadacao": "1950.00"
+  },
+  {
+   "localizacao": "VISITANTE ARQUIBANCADA - VISITANTE - INTEIRA",
+   "disponivel": 21,
+   "devolvidos": 0,
+   "vendidos": 21,
+   "preco": "10.00",
+   "arrecadacao": "210.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 23,
+   "devolvidos": 0,
+   "vendidos": 23,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 454,
+  "devolvidos": 0,
+  "vendidos": 454
+ },
+ "receita_bruta": "3660.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "14.53"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "183.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "183.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "566.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "587.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2830.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "9020.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOCAÇÃO DE EQUIPAMENTOS",
+   "valor": "7000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2736.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "5820.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2420.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "14.53",
+  "B2": "366.00",
+  "B3": "30980.34"
+ },
+ "total_despesas": "31360.87",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-27700.87",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "144.10"
+  }
+ ],
+ "total_descontos": "144.10",
+ "divisao": [
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-27700.87"
+  },
+  {
+   "clube": "FLAMENGO - RJ",
+   "cnpj": "33.649.575/0001-99",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/04/2025 16:19:27",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

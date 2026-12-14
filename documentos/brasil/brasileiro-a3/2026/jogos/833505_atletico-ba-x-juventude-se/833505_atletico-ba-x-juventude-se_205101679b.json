@@ -1,0 +1,139 @@
+{
+ "arquivo": "833505_atletico-ba-x-juventude-se_205101679b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "19683",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ATLÉTICO DE ALAGOINHAS - BA X JUVENTUDE - SE",
+ "mandante": "ATLÉTICO DE ALAGOINHAS - BA",
+ "visitante": "JUVENTUDE - SE",
+ "data": "2026-04-25",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "79",
+ "estadio": "ANTÔNIO CARNEIRO",
+ "cidade": "ALAGOINHAS",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - INGRESSO PROMOCIONAL - MEIA",
+   "disponivel": 41,
+   "devolvidos": 0,
+   "vendidos": 41,
+   "preco": "1.00",
+   "arrecadacao": "41.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 41,
+  "devolvidos": 0,
+  "vendidos": 41
+ },
+ "receita_bruta": "41.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.31"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "2.05"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "2.05"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "2.05"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1463.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "410.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "7315.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "1698.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "578.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2050.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.31",
+  "B2": "6.15",
+  "B3": "13515.24"
+ },
+ "total_despesas": "13522.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13481.70",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "225.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "74.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "102.50"
+  }
+ ],
+ "total_descontos": "402.00",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO DE ALAGOINHAS - BA",
+   "cnpj": "13.247.747/0001-90",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13481.70"
+  },
+  {
+   "clube": "JUVENTUDE - SE",
+   "cnpj": "04.663.729/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/04/2026 10:27:22",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

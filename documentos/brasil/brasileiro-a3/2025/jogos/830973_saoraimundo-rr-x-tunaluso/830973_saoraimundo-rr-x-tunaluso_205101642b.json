@@ -1,0 +1,137 @@
+{
+ "arquivo": "830973_saoraimundo-rr-x-tunaluso_205101642b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RR",
+ "federacao": "FEDERACAO RORAIMENSE DE FUTEBOL",
+ "numero": "17668",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "SÃO RAIMUNDO - RR X TUNA LUSO - PA",
+ "mandante": "SÃO RAIMUNDO - RR",
+ "visitante": "TUNA LUSO - PA",
+ "data": "2025-05-12",
+ "horario": "16:00",
+ "rodada": "3",
+ "num_jogo": "42",
+ "estadio": "CANARINHO",
+ "cidade": "BOA VISTA",
+ "estadio_uf": "RR",
+ "receitas": [
+  {
+   "localizacao": "CADEIRAS ARQUIBANCADA - INTEIRA - INTEIRA",
+   "disponivel": 1000,
+   "devolvidos": 998,
+   "vendidos": 2,
+   "preco": "20.00",
+   "arrecadacao": "40.00"
+  },
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - MEIA - MEIA",
+   "disponivel": 500,
+   "devolvidos": 460,
+   "vendidos": 40,
+   "preco": "10.00",
+   "arrecadacao": "400.00"
+  },
+  {
+   "localizacao": "TRIBUNA DE HONRA TRIBUNA - CORTESIA - PACOTE",
+   "disponivel": 100,
+   "devolvidos": 45,
+   "vendidos": 55,
+   "preco": "0.00",
+   "arrecadacao": "0.01"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1600,
+  "devolvidos": 1503,
+  "vendidos": 97
+ },
+ "receita_bruta": "440.01",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "584.02"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BILHETEIROS / PORTEIROS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "2920.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.10",
+  "B3": "7924.02"
+ },
+ "total_despesas": "7927.12",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7487.11",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "SÃO RAIMUNDO - RR",
+   "cnpj": "00.510.809/0001-63",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7487.11"
+  },
+  {
+   "clube": "TUNA LUSO - PA",
+   "cnpj": "04.972.956/0001-06",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/05/2025 12:44:15",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

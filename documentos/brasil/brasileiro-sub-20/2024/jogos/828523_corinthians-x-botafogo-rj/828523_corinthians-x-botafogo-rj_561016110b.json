@@ -1,0 +1,234 @@
+{
+ "arquivo": "828523_corinthians-x-botafogo-rj_561016110b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "110/2024",
+ "competicao": "BRASILEIRO FEMININO SUB 20 - Amador",
+ "jogo": "Corinthians x SAF Botafogo (RJ)",
+ "mandante": "Corinthians",
+ "visitante": "SAF Botafogo (RJ)",
+ "data": "2024-10-30",
+ "horario": "19:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Alfredo Schürig",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "SETOR LESTE - Visitante - Inteira",
+   "disponivel": 3,
+   "devolvidos": 0,
+   "vendidos": 3,
+   "preco": "20.00",
+   "arrecadacao": "60.00"
+  },
+  {
+   "localizacao": "SETOR LESTE - VENDA PROIBIDA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Inteira",
+   "disponivel": 119,
+   "devolvidos": 0,
+   "vendidos": 119,
+   "preco": "20.00",
+   "arrecadacao": "2380.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Carnê de Relacionamento",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "15.00",
+   "arrecadacao": "60.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - VENDA PROIBIDA",
+   "disponivel": 390,
+   "devolvidos": 0,
+   "vendidos": 390,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Fiel Torcedor",
+   "disponivel": 1132,
+   "devolvidos": 0,
+   "vendidos": 1132,
+   "preco": "16.00",
+   "arrecadacao": "18112.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Fiel Torcedor",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "14.00",
+   "arrecadacao": "14.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1679,
+  "devolvidos": 0,
+  "vendidos": 1679
+ },
+ "receita_bruta": "20626.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "53.73"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2% ISS",
+   "valor": "412.52"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "669.82"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "1031.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "2175.64"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2860.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6180.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "850.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Emissão de Ingressos",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "694.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "2398.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "720.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1720.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "430.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "53.73",
+  "B2": "2113.64",
+  "B3": "19678.44"
+ },
+ "total_despesas": "21845.81",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1219.81",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "206.15"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-1219.81",
+   "desconto": "276.52",
+   "liquido": "-1496.33"
+  },
+  {
+   "clube": "SAF Botafogo (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "31/10/2024 16:13",
+ "extras": {
+  "codigo_bf": "019176"
+ },
+ "avisos": [],
+ "conferencia": []
+}

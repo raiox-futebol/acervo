@@ -1,0 +1,224 @@
+{
+ "arquivo": "832391_ferroviaria-x-bahia_1661016121b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "121/2026",
+ "competicao": "Brasileiro Feminino A-1 - Amador",
+ "jogo": "Ferroviária x Bahia SAF (BA)",
+ "mandante": "Ferroviária",
+ "visitante": "Bahia SAF (BA)",
+ "data": "2026-08-02",
+ "horario": "18:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Fonte Luminosa",
+ "cidade": "Araraquara",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA 02 - Inteira",
+   "disponivel": 23,
+   "devolvidos": 0,
+   "vendidos": 23,
+   "preco": "30.00",
+   "arrecadacao": "690.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 02 - Meia",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "15.00",
+   "arrecadacao": "750.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 02 - Sócio",
+   "disponivel": 38,
+   "devolvidos": 0,
+   "vendidos": 38,
+   "preco": "5.00",
+   "arrecadacao": "190.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 02 - Sócio - Carteirinha",
+   "disponivel": 154,
+   "devolvidos": 0,
+   "vendidos": 154,
+   "preco": "5.00",
+   "arrecadacao": "770.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 02 - Lei nº18.159- Gratuidade menor de 2 anos",
+   "disponivel": 12,
+   "devolvidos": 0,
+   "vendidos": 12,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - Inteira",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "30.00",
+   "arrecadacao": "30.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - Meia",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "15.00",
+   "arrecadacao": "105.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 285,
+  "devolvidos": 0,
+  "vendidos": 285
+ },
+ "receita_bruta": "2535.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "9.12"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "4352.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4660.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "825.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "2190.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gradeamento",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "720.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "3230.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "950.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "9.12",
+  "B2": "220.00",
+  "B3": "23488.90"
+ },
+ "total_despesas": "23718.02",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-21183.02",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "121.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-21183.02",
+   "desconto": "0.00",
+   "liquido": "-21183.02"
+  },
+  {
+   "clube": "Bahia SAF (BA)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "03/08/2026 11:29",
+ "extras": {
+  "codigo_bf": "034196"
+ },
+ "avisos": [],
+ "conferencia": []
+}

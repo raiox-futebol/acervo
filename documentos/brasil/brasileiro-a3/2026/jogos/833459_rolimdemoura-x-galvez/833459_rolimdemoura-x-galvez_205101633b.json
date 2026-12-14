@@ -1,0 +1,103 @@
+{
+ "arquivo": "833459_rolimdemoura-x-galvez_205101633b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RO",
+ "federacao": "FEDERACAO DE FUTEBOL DO ESTADO DE RONDONIA",
+ "numero": "19560",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ROLIM DE MOURA - RO X GALVEZ - AC",
+ "mandante": "ROLIM DE MOURA - RO",
+ "visitante": "GALVEZ - AC",
+ "data": "2026-04-05",
+ "horario": "17:00",
+ "rodada": "3",
+ "num_jogo": "33",
+ "estadio": "CASSOLÃO",
+ "cidade": "ROLIM DE MOURA",
+ "estadio_uf": "RO",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1561.48"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "474.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "7807.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "2370.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "12212.88"
+ },
+ "total_despesas": "12212.88",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12212.88",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "450.12"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "115.50"
+  }
+ ],
+ "total_descontos": "565.62",
+ "divisao": [
+  {
+   "clube": "ROLIM DE MOURA - RO",
+   "cnpj": "06.116.374/0001-53",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12212.88"
+  },
+  {
+   "clube": "GALVEZ - AC",
+   "cnpj": "16.807.105/0001-97",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/04/2026 11:56:16",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

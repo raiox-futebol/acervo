@@ -1,0 +1,113 @@
+{
+ "arquivo": "828219_coritiba-x-operario-ms_20510167b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PR",
+ "federacao": "FEDERACAO PARANAENSE DE FUTEBOL",
+ "numero": "15460",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CORITIBA S.A.F. - PR X OPERÁRIO - MS",
+ "mandante": "CORITIBA S.A.F. - PR",
+ "visitante": "OPERÁRIO - MS",
+ "data": "2024-04-13",
+ "horario": "15:30",
+ "rodada": "1",
+ "num_jogo": "7",
+ "estadio": "CT BAYARD OSNA",
+ "cidade": "COLOMBO",
+ "estadio_uf": "PR",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "268.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1340.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D",
+   "valor": "415.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D [ARBITRAGEM]",
+   "valor": "3934.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "850.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "6977.80"
+ },
+ "total_despesas": "6977.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6977.80",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "147.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "93.50"
+  }
+ ],
+ "total_descontos": "240.90",
+ "divisao": [
+  {
+   "clube": "CORITIBA S.A.F. - PR",
+   "cnpj": "45.240.156/0001-88",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6977.80"
+  },
+  {
+   "clube": "OPERÁRIO - MS",
+   "cnpj": "03.124.229/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/04/2024 15:26:44",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

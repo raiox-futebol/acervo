@@ -1,0 +1,108 @@
+{
+ "arquivo": "819524_juventudeconquista-x-atletico-mg_167101667b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "11439",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "JUVENTUDE CONQUISTA - BA X ATLÉTICO MINEIRO - MG",
+ "mandante": "JUVENTUDE CONQUISTA - BA",
+ "visitante": "ATLÉTICO MINEIRO - MG",
+ "data": "2021-06-06",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "67",
+ "estadio": "LOMANTO JÚNIOR",
+ "cidade": "VITORIA DA CONQUISTA",
+ "estadio_uf": "BA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "998.02"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "90.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4990.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS QUADRO MÓVEL",
+   "valor": "522.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "215.10"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "6815.24"
+ },
+ "total_despesas": "6815.24",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6815.24",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "49.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "2% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "23.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "22.50"
+  }
+ ],
+ "total_descontos": "95.60",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE CONQUISTA - BA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6815.24"
+  },
+  {
+   "clube": "ATLÉTICO MINEIRO - MG",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/06/2021 18:19:51",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

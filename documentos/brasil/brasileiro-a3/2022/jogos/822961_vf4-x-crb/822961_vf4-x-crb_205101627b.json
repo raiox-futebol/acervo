@@ -1,0 +1,127 @@
+{
+ "arquivo": "822961_vf4-x-crb_205101627b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PB",
+ "federacao": "FEDERACAO PARAIBANA DE FUTEBOL",
+ "numero": "13236",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "VF4 - PB X CRB - AL",
+ "mandante": "VF4 - PB",
+ "visitante": "CRB - AL",
+ "data": "2022-06-18",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "27",
+ "estadio": "ALMEIDÃO",
+ "cidade": "JOAO PESSOA",
+ "estadio_uf": "PB",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 53,
+   "devolvidos": 0,
+   "vendidos": 53,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 53,
+  "devolvidos": 0,
+  "vendidos": 53
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS DESPESAS NÃO COMPROVADAS DO APOIO",
+   "valor": "140.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "206.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "340.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1030.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA E TRANSPORTE DE APOIO",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE APOIO DA FEDERAÇÃO",
+   "valor": "1100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1701.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.12",
+  "B3": "5437.20"
+ },
+ "total_despesas": "5439.32",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5439.32",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "99.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "121.00"
+  }
+ ],
+ "total_descontos": "220.00",
+ "divisao": [
+  {
+   "clube": "VF4 - PB",
+   "cnpj": "29.753.151/0001-00",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5439.32"
+  },
+  {
+   "clube": "CRB - AL",
+   "cnpj": "12.159.281/0001-09",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/06/2022 17:54:59",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

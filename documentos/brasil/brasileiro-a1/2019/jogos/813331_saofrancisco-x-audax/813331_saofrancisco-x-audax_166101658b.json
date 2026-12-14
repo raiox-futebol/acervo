@@ -1,0 +1,139 @@
+{
+ "arquivo": "813331_saofrancisco-x-audax_166101658b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "8093",
+ "competicao": "BRASILEIRO FEMININO A-1 FEMININO",
+ "jogo": "SÃO FRANCISCO - BA X AUDAX - SP",
+ "mandante": "SÃO FRANCISCO - BA",
+ "visitante": "AUDAX - SP",
+ "data": "2019-05-08",
+ "horario": "15:00",
+ "rodada": "8",
+ "num_jogo": "58",
+ "estadio": "JUNQUEIRA AYRES",
+ "cidade": "SAO FRANCISCO DO CONDE",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - PROMOCIONAL - INTEIRA",
+   "disponivel": 42,
+   "devolvidos": 0,
+   "vendidos": 42,
+   "preco": "1.00",
+   "arrecadacao": "42.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 42,
+  "devolvidos": 0,
+  "vendidos": 42
+ },
+ "receita_bruta": "42.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.10"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "2.10"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "2.10"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "2.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "696.13"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL SEM CONSIDERAR DESPESAS",
+   "valor": "116.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3480.64"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "30.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "206.19"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL + DESPESAS",
+   "valor": "987.70"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.10",
+  "B2": "6.30",
+  "B3": "5516.66"
+ },
+ "total_despesas": "5525.06",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5483.06",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "63.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "98.30"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "29.00"
+  }
+ ],
+ "total_descontos": "191.10",
+ "divisao": [
+  {
+   "clube": "SÃO FRANCISCO - BA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5483.06"
+  },
+  {
+   "clube": "AUDAX - SP",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/05/2019 14:05:36",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

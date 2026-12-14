@@ -1,0 +1,208 @@
+{
+ "arquivo": "832345_ferroviaria-x-mixto-mt_166101675b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "75/2026",
+ "competicao": "Brasileiro Feminino A-1 - Amador",
+ "jogo": "Ferroviária x Mixto (MT)",
+ "mandante": "Ferroviária",
+ "visitante": "Mixto (MT)",
+ "data": "2026-05-01",
+ "horario": "17:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Fonte Luminosa",
+ "cidade": "Araraquara",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - Meia",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "15.00",
+   "arrecadacao": "300.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Inteira",
+   "disponivel": 17,
+   "devolvidos": 0,
+   "vendidos": 17,
+   "preco": "30.00",
+   "arrecadacao": "510.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Meia",
+   "disponivel": 35,
+   "devolvidos": 0,
+   "vendidos": 35,
+   "preco": "15.00",
+   "arrecadacao": "525.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Sócio",
+   "disponivel": 228,
+   "devolvidos": 0,
+   "vendidos": 228,
+   "preco": "5.00",
+   "arrecadacao": "1140.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Sócio - Carteirinha",
+   "disponivel": 16,
+   "devolvidos": 0,
+   "vendidos": 16,
+   "preco": "5.00",
+   "arrecadacao": "80.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 316,
+  "devolvidos": 0,
+  "vendidos": 316
+ },
+ "receita_bruta": "2555.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "10.11"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "675.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "2185.42"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4966.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "769.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "2460.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gradeamento",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "720.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "3230.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "950.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "10.11",
+  "B2": "675.20",
+  "B3": "21840.42"
+ },
+ "total_despesas": "22525.73",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-19970.73",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-19970.73",
+   "desconto": "0.00",
+   "liquido": "-19970.73"
+  },
+  {
+   "clube": "Mixto (MT)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/05/2026 11:17",
+ "extras": {
+  "codigo_bf": "029934"
+ },
+ "avisos": [],
+ "conferencia": []
+}

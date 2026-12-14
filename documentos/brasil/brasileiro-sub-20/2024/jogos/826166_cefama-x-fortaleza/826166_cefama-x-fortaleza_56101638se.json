@@ -1,0 +1,788 @@
+{
+ "arquivo": "826166_cefama-x-fortaleza_56101638se.pdf",
+ "campeonato": "Brasileiro Feminino - Sub-20/2024",
+ "rodada": "4",
+ "num_jogo": 38,
+ "data": "2024-03-20",
+ "horario": "15:30",
+ "estadio": "Nhozinho Santos",
+ "cidade": "Sao Luis",
+ "mandante": {
+  "clube": {
+   "nome": "Cefama",
+   "uf": "MA"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "JASMIM",
+    "nome": "Jasmim Viegas da Silva",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "778060",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "STEFANNY",
+    "nome": "Stefanny Geovana Rod ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "750770",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "ROSE",
+    "nome": "Rose Maria Ferreira Nunes",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749560",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "IZADORA",
+    "nome": "Izadora Stefany Sant ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749298",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Jadiane",
+    "nome": "Jadiane Lisboa Alves",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "762321",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "YASMIM",
+    "nome": "Yasmim de Jesus Pereira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749441",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "MARIA EUNICE",
+    "nome": "Maria Eunice do Patr ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "837419",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "DARLIANE",
+    "nome": "Darliane Ribeiro Serra",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "687776",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "TAMIRES",
+    "nome": "Tamires Rodrigues Pavao",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "816508",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "EMILLY",
+    "nome": "Emilly Celine Dester ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749295",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "AMANDA",
+    "nome": "Amanda Victoria Cruz ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "609117",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "RAYLANE",
+    "nome": "Raylane da Silva Martins",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "816084",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "FRANCIELE",
+    "nome": "Franciele dos Reis d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "745195",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Nathaly",
+    "nome": "Nathaly Cecilia Pinh ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "766018",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "EDNA MONICK",
+    "nome": "Edna Monick Froz Serra",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "840164",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Maria Vitoria",
+    "nome": "Maria Vitoria Olivei ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "740889",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "KESLEM",
+    "nome": "Keslem Kawanny Ribei ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "818726",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Naylana",
+    "nome": "Naylana Silmara de F ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "795882",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "ANA",
+    "nome": "Ana Beatriz Sarges Lucena",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "791057",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "LETICIA",
+    "nome": "Leticia Crislane Pai ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "836957",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "TALITA",
+    "nome": "Talita Nascimento Martins",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "838592",
+    "nome_truncado": false
+   },
+   {
+    "numero": 22,
+    "apelido": "FRANCI",
+    "nome": "Francielma Rocha Gom ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "796165",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "MONIQUE",
+    "nome": "Monique Hellen Leite ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "822615",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Ary Ferreira De Sousa"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Francienne Pereira De Sousa"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Adelson De Souza Lopes"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Alessandra Oliveira Da Silva"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Fortaleza",
+   "uf": "CE"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Giovanna",
+    "nome": "Giovanna Brandão do ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "707054",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Vitoria Mi ...",
+    "nome": "Vitoria Eugênia do C ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "739425",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "REBECA",
+    "nome": "Ana Rebeca da Silva ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "754309",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Eduarda",
+    "nome": "Maria Eduarda Olivei ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "834015",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "kauane",
+    "nome": "Kauane Flavia da Sil ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "677494",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Sara",
+    "nome": "Sara Alves Queiroz",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "785170",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "GEICY",
+    "nome": "Geicy Kelly Conceica ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "720624",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Janyele",
+    "nome": "Janyele Almeida da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "719261",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Taina Ribeiro",
+    "nome": "Taina Ribeiro dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "762405",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "ERIKA",
+    "nome": "Erika Evelyn Romao O ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "785773",
+    "nome_truncado": true
+   },
+   {
+    "numero": 25,
+    "apelido": "Alice",
+    "nome": "Alice Lima Ramiro da ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "795494",
+    "nome_truncado": true
+   },
+   {
+    "numero": 1,
+    "apelido": "KAILANE",
+    "nome": "Kailane Bonifacio de ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "689033",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "GEOVANA",
+    "nome": "Geovana Ferreira Moreno",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "739699",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "EDUARDA",
+    "nome": "Maria Eduarda de Sou ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "680902",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "BRUNA MOANA",
+    "nome": "Bruna Jeany Pereira Firmo",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "720875",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Camille",
+    "nome": "Camille Lorena de So ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "791483",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "MIRELA",
+    "nome": "Vitória Mirela Macha ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "721635",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Gabizinha",
+    "nome": "Gabriela Alves Campelo",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "754863",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Igor Carlos Da Silva Freire"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Leticia Castro Freire"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Antonio Rennes Lima Dias"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Francisco Ronaldo Rodrigues Sales"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Stephanie Alves Nojosa"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Gisele Ferreira da Silva",
+   "categoria": "FEM",
+   "uf": "MA"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Jeydson Mandu Barros",
+   "categoria": "BAS",
+   "uf": "MA"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Jhon Gleyson Viegas Sousa",
+   "categoria": "BAS",
+   "uf": "MA"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Jose Marcos Rocha",
+   "categoria": "ASPIRANTE",
+   "uf": "MA"
+  },
+  {
+   "funcao": "Delegado Local",
+   "nome": "Carlos Cesar Souza",
+   "categoria": "CBF",
+   "uf": "MA"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Jorge Luis Viana da Silva",
+   "categoria": "CBF",
+   "uf": "MA"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "15:20",
+   "2T": "16:14"
+  },
+  "entrada_visitante": {
+   "1T": "15:20",
+   "2T": "16:14"
+  },
+  "inicio": {
+   "1T": "15:42",
+   "2T": "16:45"
+  },
+  "termino": {
+   "1T": "16:30",
+   "2T": "17:35"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "12 min",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "3 min",
+   "2T": "5 min"
+  },
+  "placar_1t": [
+   0,
+   2
+  ],
+  "placar_final": [
+   0,
+   3
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "33:00",
+    "periodo": "1T",
+    "minuto": 33,
+    "acrescimo": null
+   },
+   "numero": 25,
+   "tipo": "NR",
+   "jogadora": "Alice Lima Ramiro da Silva",
+   "equipe": "Fortaleza/CE"
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "1T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "numero": 11,
+   "tipo": "NR",
+   "jogadora": "Taina Ribeiro dos Santos",
+   "equipe": "Fortaleza/CE"
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "numero": 10,
+   "tipo": "FT",
+   "jogadora": "Janyele Almeida da Silva",
+   "equipe": "Fortaleza/CE"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "29:00",
+    "periodo": "2T",
+    "minuto": 29,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 4,
+   "pessoa": "Maria Eduarda Oliveira de Sousa",
+   "equipe": "Fortaleza/CE",
+   "motivo": "A1.4. Segurar um adversário por motivo tático para afastá-lo da bola - Por segurar seu adversário por motivo tático para afasta-ló da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "2T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 22,
+   "pessoa": "Francielma Rocha Gomes Campos",
+   "equipe": "Cefama/MA",
+   "motivo": "A6. Entrar ou retornar ao campo de jogo sem a permissão do árbitro - Por entra no campo de jogo sem autorização do árbitro.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "31:00",
+    "periodo": "1T",
+    "minuto": 31,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 10,
+   "entrou": "Franciele dos Reis de Sousa",
+   "saiu_numero": 11,
+   "saiu": "Emilly Celine Desterro Melo"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 16,
+   "entrou": "Maria Vitoria Oliveira Cardoso",
+   "saiu_numero": 6,
+   "saiu": "Yasmim de Jesus Pereira"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 19,
+   "entrou": "Ana Beatriz Sarges Lucena",
+   "saiu_numero": 7,
+   "saiu": "Maria Eunice do Patrocinio S..."
+  },
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "2T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 18,
+   "entrou": "Naylana Silmara de Freitas R...",
+   "saiu_numero": 8,
+   "saiu": "Darliane Ribeiro Serra"
+  },
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "2T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 13,
+   "entrou": "Nathaly Cecilia Pinheiro Pes...",
+   "saiu_numero": 2,
+   "saiu": "Stefanny Geovana Rodrigues G..."
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "2T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "equipe": "Fortaleza/CE",
+   "entrou_numero": 7,
+   "entrou": "Geovana Ferreira Moreno",
+   "saiu_numero": 11,
+   "saiu": "Taina Ribeiro dos Santos"
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "2T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "equipe": "Fortaleza/CE",
+   "entrou_numero": 8,
+   "entrou": "Maria Eduarda de Souza Falcão",
+   "saiu_numero": 17,
+   "saiu": "Erika Evelyn Romao Oliveira"
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "2T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "equipe": "Fortaleza/CE",
+   "entrou_numero": 18,
+   "entrou": "Gabriela Alves Campelo",
+   "saiu_numero": 9,
+   "saiu": "Geicy Kelly Conceicao Alves"
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "2T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "equipe": "Fortaleza/CE",
+   "entrou_numero": 14,
+   "entrou": "Bruna Jeany Pereira Firmo",
+   "saiu_numero": 2,
+   "saiu": "Vitoria Eugênia do Carmo Oli..."
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "2T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 22,
+   "entrou": "Francielma Rocha Gomes Campos",
+   "saiu_numero": 3,
+   "saiu": "Rose Maria Ferreira Nunes"
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "2T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "equipe": "Fortaleza/CE",
+   "entrou_numero": 15,
+   "entrou": "Camille Lorena de Souza Alves",
+   "saiu_numero": 10,
+   "saiu": "Janyele Almeida da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "2T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "equipe": "Fortaleza/CE",
+   "entrou_numero": 16,
+   "entrou": "Vitória Mirela Machado Rodri...",
+   "saiu_numero": 25,
+   "saiu": "Alice Lima Ramiro da Silva"
+  }
+ ],
+ "ocorrencias": "Informo que a partida atrasou o seu início em 12 minutos,por motivo da falta de ambulancia no estádio. sendo\nassim iníciada a partida as 15:42h.",
+ "motivo_atraso_acrescimos": "Acréscimos devido as substituições, atendimento médico e entrada da maca para retirada de atletas supostamente lesionadas de ambas as equipes.\ninformo que a partida atrasou o seu início em 12 minutos,por motivo da falta de ambulancia no estádio. sendo\nassim iníciada a partida as 15:42h.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nada a relatar.",
+ "publicacao": "20/03/2024 19:23",
+ "emissao": "20/03/2024 19:23",
+ "avisos": []
+}

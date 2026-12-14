@@ -1,0 +1,139 @@
+{
+ "arquivo": "822703_internacional-x-saopaulo_96101621b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "12850",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "INTERNACIONAL - RS X SÃO PAULO - SP",
+ "mandante": "INTERNACIONAL - RS",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2022-04-23",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "21",
+ "estadio": "MORADA DOS QUERO-QUEROS",
+ "cidade": "ALVORADA",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - INFERIOR - INTEIRA",
+   "disponivel": 266,
+   "devolvidos": 0,
+   "vendidos": 266,
+   "preco": "10.00",
+   "arrecadacao": "2660.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 266,
+  "devolvidos": 0,
+  "vendidos": 266
+ },
+ "receita_bruta": "2660.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "10.64"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "133.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "133.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "556.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "86.56"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "1120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2780.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "9200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1396.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "10.64",
+  "B2": "266.00",
+  "B3": "16939.36"
+ },
+ "total_despesas": "17216.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14556.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "322.83"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "616.00"
+  }
+ ],
+ "total_descontos": "938.83",
+ "divisao": [
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-14556.00"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/04/2022 18:17:00",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,180 @@
+{
+ "arquivo": "829334_america-mg-x-bahia_166101618b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "17228",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "AMERICA SAF - MG X BAHIA - BA",
+ "mandante": "AMERICA SAF - MG",
+ "visitante": "BAHIA - BA",
+ "data": "2025-03-31",
+ "horario": "20:00",
+ "rodada": "3",
+ "num_jogo": "18",
+ "estadio": "INDEPENDÊNCIA",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "PITANGUI ASSENTO ESPECIAL - ESPECIAL PITANAGUI / PORTAO 03 - INTEIRA",
+   "disponivel": 25,
+   "devolvidos": 0,
+   "vendidos": 25,
+   "preco": "10.00",
+   "arrecadacao": "250.00"
+  },
+  {
+   "localizacao": "PITANGUI ASSENTO ESPECIAL - ESPECIAL PITANAGUI / PORTAO 03 - MEIA",
+   "disponivel": 22,
+   "devolvidos": 0,
+   "vendidos": 22,
+   "preco": "5.00",
+   "arrecadacao": "110.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 337,
+   "devolvidos": 0,
+   "vendidos": 337,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 384,
+  "devolvidos": 0,
+  "vendidos": 384
+ },
+ "receita_bruta": "360.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "12.29"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "3% - ISS [RENDA BRUTA] CLUBE",
+   "valor": "10.80"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "18.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "993.89"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "422.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "936.79"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "4969.46"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2110.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "7626.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "12.29",
+  "B2": "28.80",
+  "B3": "19308.74"
+ },
+ "total_despesas": "19349.83",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-18989.83",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "241.91"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "162.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "60.29"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "95.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "49.34"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "94.50"
+  }
+ ],
+ "total_descontos": "704.34",
+ "divisao": [
+  {
+   "clube": "AMERICA SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-18989.83"
+  },
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/04/2025 14:13:34",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

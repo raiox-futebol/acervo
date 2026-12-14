@@ -1,0 +1,139 @@
+{
+ "arquivo": "832784_docemel-x-perolasnegras_167101669b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "20108",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "DOCE MEL - BA X PÉROLAS NEGRAS - RJ",
+ "mandante": "DOCE MEL - BA",
+ "visitante": "PÉROLAS NEGRAS - RJ",
+ "data": "2026-05-16",
+ "horario": "15:00",
+ "rodada": "9",
+ "num_jogo": "69",
+ "estadio": "WALDOMIRO BORGES",
+ "cidade": "JEQUIE",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ASSENTO - INGRESSO PROMOCIONAL - MEIA",
+   "disponivel": 154,
+   "devolvidos": 0,
+   "vendidos": 154,
+   "preco": "1.00",
+   "arrecadacao": "154.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 154,
+  "devolvidos": 0,
+  "vendidos": 154
+ },
+ "receita_bruta": "154.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.93"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - ISS SOBRE RENDA BRUTA",
+   "valor": "6.16"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "7.70"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "7.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1574.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "370.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "7874.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "2897.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "385.68"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1850.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.93",
+  "B2": "21.56",
+  "B3": "14951.98"
+ },
+ "total_despesas": "14978.47",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14824.47",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "203.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "65.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "74.00"
+  }
+ ],
+ "total_descontos": "342.70",
+ "divisao": [
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-14824.47"
+  },
+  {
+   "clube": "PÉROLAS NEGRAS - RJ",
+   "cnpj": "00.343.941/0001-28",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/05/2026 14:38:56",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

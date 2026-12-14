@@ -1,0 +1,184 @@
+{
+ "arquivo": "831562_santos-x-acao_167101661b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "61/2025",
+ "competicao": "BRASILEIRO FEMININO A-2 - Amador",
+ "jogo": "Santos x Ação",
+ "mandante": "Santos",
+ "visitante": "Ação",
+ "data": "2025-07-05",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Urbano Caldeira",
+ "cidade": "Santos",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA COSMO DAMIÃO - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 528,
+   "devolvidos": 0,
+   "vendidos": 528,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA PRINCESA ISABEL/VISITANTE - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 47,
+   "devolvidos": 0,
+   "vendidos": 47,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA CATIVA ESPECIAL - PRINCESA ISABEL - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 2043,
+   "devolvidos": 0,
+   "vendidos": 2043,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA TÉRREA DOM PEDRO - PMR - P26 - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE DIRETORIA VISITANTE - P23 - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 3,
+   "devolvidos": 0,
+   "vendidos": 3,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE INFERIOR DEFENSORES - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 93,
+   "devolvidos": 0,
+   "vendidos": 93,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE PRESIDÊNCIA SANTOS FC - P16 - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 8,
+   "devolvidos": 0,
+   "vendidos": 8,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2726,
+  "devolvidos": 0,
+  "vendidos": 2726
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "87.23"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "2508.63"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3960.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6099.05"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "851.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1321.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "3930.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "6040.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "87.23",
+  "B2": "0.00",
+  "B3": "24710.28"
+ },
+ "total_despesas": "24797.51",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-24797.51",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-24797.51",
+   "desconto": "0.00",
+   "liquido": "-24797.51"
+  },
+  {
+   "clube": "Ação",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/07/2025 16:31",
+ "extras": {
+  "codigo_bf": "023880"
+ },
+ "avisos": [],
+ "conferencia": []
+}

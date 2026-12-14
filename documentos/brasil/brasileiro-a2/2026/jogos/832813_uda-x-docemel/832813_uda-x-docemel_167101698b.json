@@ -1,0 +1,87 @@
+{
+ "arquivo": "832813_uda-x-docemel_167101698b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "20818",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "UDA - AL X DOCE MEL - BA",
+ "mandante": "UDA - AL",
+ "visitante": "DOCE MEL - BA",
+ "data": "2026-07-25",
+ "horario": "15:00",
+ "rodada": "13",
+ "num_jogo": "98",
+ "estadio": "FERREIRÃO",
+ "cidade": "SÃO MIGUEL DE CAMPOS",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "556.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2780.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "874.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4410.60"
+ },
+ "total_despesas": "4410.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4410.60",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4410.60"
+  },
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/07/2026 18:09:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

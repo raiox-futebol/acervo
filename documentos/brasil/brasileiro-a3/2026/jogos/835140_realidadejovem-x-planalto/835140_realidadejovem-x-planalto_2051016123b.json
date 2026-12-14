@@ -1,0 +1,106 @@
+{
+ "arquivo": "835140_realidadejovem-x-planalto_2051016123b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "123/2026",
+ "competicao": "Brasileiro Feminino A-3 - Amador",
+ "jogo": "Realidade Jovem x Planalto Futebol Clube",
+ "mandante": "Realidade Jovem",
+ "visitante": "Planalto Futebol Clube",
+ "data": "2026-08-23",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Benedito Teixeira",
+ "cidade": "José do Rio Preto",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA - VENDA PROIBIDA",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 100,
+  "devolvidos": 0,
+  "vendidos": 100
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "3.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "10571.54"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.20",
+  "B2": "0.00",
+  "B3": "10571.54"
+ },
+ "total_despesas": "10574.74",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10574.74",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Realidade Jovem",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-10574.74",
+   "desconto": "0.00",
+   "liquido": "-10574.74"
+  },
+  {
+   "clube": "Planalto Futebol Clube",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/08/2026 11:30",
+ "extras": {
+  "codigo_bf": "035039"
+ },
+ "avisos": [],
+ "conferencia": []
+}

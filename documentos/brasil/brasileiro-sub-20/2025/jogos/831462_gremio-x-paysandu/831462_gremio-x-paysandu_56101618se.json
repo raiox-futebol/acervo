@@ -1,0 +1,835 @@
+{
+ "arquivo": "831462_gremio-x-paysandu_56101618se.pdf",
+ "campeonato": "Brasileiro Feminino - Sub-20/2025",
+ "rodada": "2",
+ "num_jogo": 18,
+ "data": "2025-06-19",
+ "horario": "15:00",
+ "estadio": "CT Hélio Dourado Campo 2",
+ "cidade": "Eldorado do Sul",
+ "mandante": {
+  "clube": {
+   "nome": "Grêmio",
+   "uf": "RS"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Kayla",
+    "nome": "Kayla Leal Rodrigues",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "771052",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Luiza Madu ...",
+    "nome": "Luiza Madureira Alves",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "812466",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Maria Antonia",
+    "nome": "Maria Antonia Campos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "718562",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Gio Ferrari",
+    "nome": "Giovana Caroline Ferrari",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746142",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Vidal",
+    "nome": "Ana Carolina Pereira ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "779548",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Milena",
+    "nome": "Milena Santos da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "807432",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Jamille",
+    "nome": "Jamille Guimarães Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "844645",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "MC",
+    "nome": "Maria Clara de Moura ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "776072",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Adri",
+    "nome": "Adriana Karina Marti ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "840717",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Luana Napoli",
+    "nome": "Luana Rodrigues Napo ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "782920",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Luana Falc ...",
+    "nome": "Luana Astigarraga Fa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "715947",
+    "nome_truncado": true
+   },
+   {
+    "numero": 1,
+    "apelido": "Nathy",
+    "nome": "Nathaly Santos Machado",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "718986",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Carol",
+    "nome": "Caroline Carvalho Qu ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "691107",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Maria",
+    "nome": "Maria Eduarda dos Sa ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746531",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Rayssa",
+    "nome": "Rayssa Vitoria Vieir ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "787862",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Kalliny",
+    "nome": "Kalliny Bruno Montei ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "788362",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Mari Pereira",
+    "nome": "Mariana Bertarello P ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "793832",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Lays",
+    "nome": "Ana Lays Felix Teofi ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "764063",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Fattah",
+    "nome": "Manuella Passos Fattah",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "757011",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Ortolá",
+    "nome": "Júlia Bernardo Ortola",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "712703",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Rubens De Oliveira Franco"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Marcelo Mostardeiro Costa Sacknies"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Rodrigo Hoffmeister Silva"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Daniel Roxo Lopes"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Joao Vitor Heitling Ribeiro"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Sonia Vidal De Mello"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Paysandu",
+   "uf": "PA"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "KELI",
+    "nome": "Keliane Palheta dos Sants",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "829753",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "ANA CLAUDIA",
+    "nome": "Ana Claudia Cardoso ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "810536",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "ESQUERDINHA",
+    "nome": "Ana Karoline Ferreir ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "919255",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "LEILA",
+    "nome": "Leila Pereira da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "920262",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "ANA KAROLYNE",
+    "nome": "Ana Karolyne Melo da ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "855462",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Jamilly",
+    "nome": "Jamilly Victoria Lim ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747912",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "MAYNNE",
+    "nome": "Maynne Santos Marinho",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "843629",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "GYSELE MAR",
+    "nome": "... Gysele Dias de Sousa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "786674",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Jeniffer G ...",
+    "nome": "Jeniffer Eduarda Car ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "707904",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "AYLA",
+    "nome": "Ayla Vandriely Ferre ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "919268",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "ROSANA BORGES",
+    "nome": "Rosana Sousa Borges",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "858021",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "JESSICA",
+    "nome": "Maria Jessica Sousa Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "851802",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "JOYCI",
+    "nome": "Joyciane Moreira Ribeiro",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "855373",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Aliny",
+    "nome": "Aliny Cristiani das ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "808700",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Maria",
+    "nome": "Maria de Fatima Corr ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "786754",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Kaylany",
+    "nome": "Kaylany Vitoria Quar ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "885630",
+    "nome_truncado": true
+   },
+   {
+    "numero": 40,
+    "apelido": "MELYSSIA",
+    "nome": "Melyssia de Oliveira ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "851837",
+    "nome_truncado": true
+   },
+   {
+    "numero": 77,
+    "apelido": "LUCI",
+    "nome": "Lucielly da Silva Ol ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "808643",
+    "nome_truncado": true
+   },
+   {
+    "numero": 88,
+    "apelido": "BIA",
+    "nome": "Ana Beatriz da Merce ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "919614",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Aline Cristine Rocha Da Costa"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Rodolfo Carlos Pinheiro Da Silva"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Fabricio Bernardo Colares"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Sarah Reis"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Francisco Soares Dias",
+   "categoria": "CD",
+   "uf": "RS"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Otavio Legramanti",
+   "categoria": "BAS",
+   "uf": "RS"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Artur Avelino Birk Preissler",
+   "categoria": "BAS",
+   "uf": "RS"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Erico Andrade de Carvalho",
+   "categoria": "BAS",
+   "uf": "RS"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:01"
+  },
+  "termino": {
+   "1T": "15:46",
+   "2T": "16:51"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "1 min",
+   "2T": "5 min"
+  },
+  "placar_1t": [
+   4,
+   0
+  ],
+  "placar_final": [
+   8,
+   0
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "03:00",
+    "periodo": "1T",
+    "minuto": 3,
+    "acrescimo": null
+   },
+   "numero": 17,
+   "tipo": "NR",
+   "jogadora": "Luana Astigarraga Falconeri",
+   "equipe": "Grêmio/RS"
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "1T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "numero": 7,
+   "tipo": "NR",
+   "jogadora": "Milena Santos da Silva",
+   "equipe": "Grêmio/RS"
+  },
+  {
+   "momento": {
+    "tempo": "18:00",
+    "periodo": "1T",
+    "minuto": 18,
+    "acrescimo": null
+   },
+   "numero": 7,
+   "tipo": "NR",
+   "jogadora": "Milena Santos da Silva",
+   "equipe": "Grêmio/RS"
+  },
+  {
+   "momento": {
+    "tempo": "26:00",
+    "periodo": "1T",
+    "minuto": 26,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Maria Clara de Moura Castro Pacheco",
+   "equipe": "Grêmio/RS"
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "2T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "numero": 16,
+   "tipo": "NR",
+   "jogadora": "Mariana Bertarello Pereira",
+   "equipe": "Grêmio/RS"
+  },
+  {
+   "momento": {
+    "tempo": "25:00",
+    "periodo": "2T",
+    "minuto": 25,
+    "acrescimo": null
+   },
+   "numero": 18,
+   "tipo": "NR",
+   "jogadora": "Ana Lays Felix Teofilo dos Santos",
+   "equipe": "Grêmio/RS"
+  },
+  {
+   "momento": {
+    "tempo": "26:00",
+    "periodo": "2T",
+    "minuto": 26,
+    "acrescimo": null
+   },
+   "numero": 7,
+   "tipo": "NR",
+   "jogadora": "Milena Santos da Silva",
+   "equipe": "Grêmio/RS"
+  },
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "2T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "numero": 10,
+   "tipo": "NR",
+   "jogadora": "Maria Eduarda dos Santos Lima",
+   "equipe": "Grêmio/RS"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "1T",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 4,
+   "pessoa": "Maria Antonia Campos de Moraes",
+   "equipe": "Grêmio/RS",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por dar uma entrada contra um adversário de maneira temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "11:00",
+    "periodo": "2T",
+    "minuto": 11,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 11,
+   "pessoa": "Maynne Santos Marinho",
+   "equipe": "Paysandu/PA",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por dar uma entrada contra um adversário de maneira temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "39:00",
+    "periodo": "2T",
+    "minuto": 39,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 13,
+   "pessoa": "Luana Rodrigues Napoli da Silva",
+   "equipe": "Grêmio/RS",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Por desaprovar com palavras as decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "14:00",
+    "periodo": "1T",
+    "minuto": 14,
+    "acrescimo": null
+   },
+   "equipe": "Paysandu/PA",
+   "entrou_numero": 77,
+   "entrou": "Lucielly da Silva Oliveira",
+   "saiu_numero": 6,
+   "saiu": "Leila Pereira da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Paysandu/PA",
+   "entrou_numero": 17,
+   "entrou": "Maria de Fatima Correa da Si...",
+   "saiu_numero": 20,
+   "saiu": "Jeniffer Eduarda Cardoso Gomes"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Paysandu/PA",
+   "entrou_numero": 3,
+   "entrou": "Maria Jessica Sousa Silva",
+   "saiu_numero": 9,
+   "saiu": "Jamilly Victoria Lima Ferreira"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Grêmio/RS",
+   "entrou_numero": 10,
+   "entrou": "Maria Eduarda dos Santos Lima",
+   "saiu_numero": 11,
+   "saiu": "Adriana Karina Martinez Aldana"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Grêmio/RS",
+   "entrou_numero": 15,
+   "entrou": "Kalliny Bruno Monteiro da Si...",
+   "saiu_numero": 8,
+   "saiu": "Jamille Guimarães Santos"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Paysandu/PA",
+   "entrou_numero": 16,
+   "entrou": "Aliny Cristiani das Merces M...",
+   "saiu_numero": 22,
+   "saiu": "Rosana Sousa Borges"
+  },
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "2T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "equipe": "Paysandu/PA",
+   "entrou_numero": 18,
+   "entrou": "Kaylany Vitoria Quaresma das...",
+   "saiu_numero": 16,
+   "saiu": "Aliny Cristiani das Merces M..."
+  },
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "2T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "equipe": "Grêmio/RS",
+   "entrou_numero": 16,
+   "entrou": "Mariana Bertarello Pereira",
+   "saiu_numero": 5,
+   "saiu": "Giovana Caroline Ferrari"
+  },
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "2T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "equipe": "Grêmio/RS",
+   "entrou_numero": 18,
+   "entrou": "Ana Lays Felix Teofilo dos S...",
+   "saiu_numero": 9,
+   "saiu": "Maria Clara de Moura Castro ..."
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "equipe": "Paysandu/PA",
+   "entrou_numero": 14,
+   "entrou": "Joyciane Moreira Ribeiro",
+   "saiu_numero": 21,
+   "saiu": "Ayla Vandriely Ferreira de O..."
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "equipe": "Grêmio/RS",
+   "entrou_numero": 19,
+   "entrou": "Manuella Passos Fattah",
+   "saiu_numero": 7,
+   "saiu": "Milena Santos da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "equipe": "Grêmio/RS",
+   "entrou_numero": 2,
+   "entrou": "Caroline Carvalho Quaresma",
+   "saiu_numero": 4,
+   "saiu": "Maria Antonia Campos de Moraes"
+  }
+ ],
+ "ocorrencias": "Informo que não foi possivel cadastrar o médico do paysandu no sistema, o profissional que atuou na função de médico do paysandu-pa foi o\nsr. bernardo rocha garcia que apresentou o documento com as seguintes informações, cpf:021105730-40 e crm: 48970",
+ "motivo_atraso_acrescimos": "Acréscimo de 1 minuto no primeiro tempo devido atendimento a atletas.\nacréscimo de 5 minutos no segundo tempo devido a substituições e atendimento a atletas.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nada houve de anormal.",
+ "publicacao": "19/06/2025 18:00",
+ "emissao": "19/06/2025 18:00",
+ "avisos": []
+}

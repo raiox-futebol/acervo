@@ -1,0 +1,186 @@
+{
+ "arquivo": "829422_america-mg-x-corinthians_166101691b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "17757",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "AMERICA SAF - MG X CORINTHIANS - SP",
+ "mandante": "AMERICA SAF - MG",
+ "visitante": "CORINTHIANS - SP",
+ "data": "2025-05-21",
+ "horario": "16:30",
+ "rodada": "12",
+ "num_jogo": "91",
+ "estadio": "ARENA DO JACARÉ",
+ "cidade": "SETE LAGOAS",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANETE - CORTESIA - INTEIRA",
+   "disponivel": 75,
+   "devolvidos": 0,
+   "vendidos": 75,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - INTEIRA",
+   "disponivel": 8,
+   "devolvidos": 0,
+   "vendidos": 8,
+   "preco": "10.00",
+   "arrecadacao": "80.00"
+  },
+  {
+   "localizacao": "PORTAO 4 CADEIRA - ARQUIBANCADA VISITANTE - INTEIRA",
+   "disponivel": 18,
+   "devolvidos": 0,
+   "vendidos": 18,
+   "preco": "10.00",
+   "arrecadacao": "180.00"
+  },
+  {
+   "localizacao": "PORTAO 4 CADEIRA - ARQUIBANCADA VISITANTE - MEIA",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "5.00",
+   "arrecadacao": "20.00"
+  },
+  {
+   "localizacao": "PORTAO 4 CADEIRA - ARQUIBANCADA VISITANTE - CORTESIA - INTEIRA",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 107,
+  "devolvidos": 0,
+  "vendidos": 107
+ },
+ "receita_bruta": "280.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.42"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "14.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "14.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "818.58"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "567.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "4092.89"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2835.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "5163.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2007.61"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.42",
+  "B2": "28.00",
+  "B3": "18134.90"
+ },
+ "total_despesas": "18166.32",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-17886.32",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "450.22"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "155.96"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "266.29"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "534.29"
+  }
+ ],
+ "total_descontos": "1406.76",
+ "divisao": [
+  {
+   "clube": "AMERICA SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-17886.32"
+  },
+  {
+   "clube": "CORINTHIANS - SP",
+   "cnpj": "61.902.722/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/05/2025 17:36:14",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

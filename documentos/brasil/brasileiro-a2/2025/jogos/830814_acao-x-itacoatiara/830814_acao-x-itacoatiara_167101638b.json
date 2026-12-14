@@ -1,0 +1,165 @@
+{
+ "arquivo": "830814_acao-x-itacoatiara_167101638b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "17796",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "AÇÃO - MT X ITACOATIARA FUTEBOL CLUBE - AM",
+ "mandante": "AÇÃO - MT",
+ "visitante": "ITACOATIARA FUTEBOL CLUBE - AM",
+ "data": "2025-05-24",
+ "horario": "16:00",
+ "rodada": "5",
+ "num_jogo": "38",
+ "estadio": "DITO SOUZA",
+ "cidade": "VARZEA GRANDE",
+ "estadio_uf": "MT",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA GERAL - CORTESIA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 149,
+   "vendidos": 51,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA GERAL - INGRESSO - INTEIRA",
+   "disponivel": 56,
+   "devolvidos": 54,
+   "vendidos": 2,
+   "preco": "20.00",
+   "arrecadacao": "40.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA GERAL - INGRESSO - MEIA",
+   "disponivel": 56,
+   "devolvidos": 56,
+   "vendidos": 0,
+   "preco": "15.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 312,
+  "devolvidos": 259,
+  "vendidos": 53
+ },
+ "receita_bruta": "40.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.70"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "2.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "2.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "314.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "455.41"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "90.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "HOSPEDAGEM, ALIMENTAÇÃO E TRANSPORTE COM COMPROVANTES",
+   "valor": "391.93"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "5000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2277.07"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "12.70",
+  "B2": "4.00",
+  "B3": "12528.41"
+ },
+ "total_despesas": "12545.11",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12505.11",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "423.18"
+  }
+ ],
+ "total_descontos": "423.18",
+ "divisao": [
+  {
+   "clube": "AÇÃO - MT",
+   "cnpj": "08.614.084/0001-65",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12505.11"
+  },
+  {
+   "clube": "ITACOATIARA FUTEBOL CLUBE - AM",
+   "cnpj": "33.309.936/0001-58",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/05/2025 14:53:42",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

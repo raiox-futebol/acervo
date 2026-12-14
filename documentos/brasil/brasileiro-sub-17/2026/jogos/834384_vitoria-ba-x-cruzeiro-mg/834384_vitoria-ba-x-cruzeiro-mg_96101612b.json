@@ -1,0 +1,118 @@
+{
+ "arquivo": "834384_vitoria-ba-x-cruzeiro-mg_96101612b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "20302",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "VITÓRIA - BA X CRUZEIRO - MG",
+ "mandante": "VITÓRIA - BA",
+ "visitante": "CRUZEIRO - MG",
+ "data": "2026-05-30",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "12",
+ "estadio": "CT MANOEL BARRADAS",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "302.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1510.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM LOGISTICAS DE ABITRAGEM",
+   "valor": "3310.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "638.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "192.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1800.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "8113.44"
+ },
+ "total_despesas": "8113.44",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8113.44",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "198.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "75.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "90.00"
+  }
+ ],
+ "total_descontos": "363.50",
+ "divisao": [
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": "15.217.003/0001-59",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8113.44"
+  },
+  {
+   "clube": "CRUZEIRO - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/06/2026 14:44:00",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

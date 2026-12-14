@@ -1,0 +1,118 @@
+{
+ "arquivo": "817942_bahia-x-saopaulo_1661016117b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "11583",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "BAHIA - BA X SÃO PAULO - SP",
+ "mandante": "BAHIA - BA",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2021-06-24",
+ "horario": "15:00",
+ "rodada": "15",
+ "num_jogo": "117",
+ "estadio": "JÓIA DA PRINCESA",
+ "cidade": "FEIRA DE SANTANA",
+ "estadio_uf": "BA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "773.58"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "168.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3867.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "1400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "375.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "382.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1974.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "8941.28"
+ },
+ "total_despesas": "8941.28",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8941.28",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "92.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "107.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "42.00"
+  }
+ ],
+ "total_descontos": "241.65",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8941.28"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/06/2021 15:08:17",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

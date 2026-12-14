@@ -1,0 +1,97 @@
+{
+ "arquivo": "834635_planalto-x-rolimdemoura_2051016106b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "20355",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PLANALTO ESPORTE CLUBE - GO X ROLIM DE MOURA - RO",
+ "mandante": "PLANALTO ESPORTE CLUBE - GO",
+ "visitante": "ROLIM DE MOURA - RO",
+ "data": "2026-06-01",
+ "horario": "19:30",
+ "rodada": "2",
+ "num_jogo": "106",
+ "estadio": "ANIBAL BATISTA DE TOLEDO",
+ "cidade": "APARECIDA DE GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 216,
+   "devolvidos": 0,
+   "vendidos": 216,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 216,
+  "devolvidos": 0,
+  "vendidos": 216
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.91"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "124.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MOVÉL [FGF]",
+   "valor": "620.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.91",
+  "B3": "744.00"
+ },
+ "total_despesas": "750.91",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-750.91",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "34.10"
+  }
+ ],
+ "total_descontos": "34.10",
+ "divisao": [
+  {
+   "clube": "PLANALTO ESPORTE CLUBE - GO",
+   "cnpj": "05.501.161/0001-82",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-750.91"
+  },
+  {
+   "clube": "ROLIM DE MOURA - RO",
+   "cnpj": "06.116.374/0001-53",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/06/2026 20:47:59",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

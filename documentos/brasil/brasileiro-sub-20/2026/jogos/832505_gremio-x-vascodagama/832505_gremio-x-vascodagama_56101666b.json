@@ -1,0 +1,119 @@
+{
+ "arquivo": "832505_gremio-x-vascodagama_56101666b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "19420",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "GRÊMIO - RS X VASCO DA GAMA SAF - RJ",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "VASCO DA GAMA SAF - RJ",
+ "data": "2026-04-05",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "66",
+ "estadio": "FRANCISCO NOVELLETTO",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "10.00",
+   "arrecadacao": "500.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 50,
+  "devolvidos": 0,
+  "vendidos": 50
+ },
+ "receita_bruta": "500.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "25.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "25.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "91.98"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "625.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2224.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.60",
+  "B2": "50.00",
+  "B3": "6540.98"
+ },
+ "total_despesas": "6592.58",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6092.58",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "272.25"
+  }
+ ],
+ "total_descontos": "272.25",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6092.58"
+  },
+  {
+   "clube": "VASCO DA GAMA SAF - RJ",
+   "cnpj": "47.589.413/0001-17",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/04/2026 17:44:13",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

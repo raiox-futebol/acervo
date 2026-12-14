@@ -1,0 +1,93 @@
+{
+ "arquivo": "814732_internacional-x-saojose_16610164b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "9817",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "INTERNACIONAL - RS X SÃO JOSÉ - SP",
+ "mandante": "INTERNACIONAL - RS",
+ "visitante": "SÃO JOSÉ - SP",
+ "data": "2020-02-09",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "4",
+ "estadio": "ESTÁDIO DO VALE",
+ "cidade": "NOVO HAMBURGO",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "530.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "11.06"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2653.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1752.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4947.46"
+ },
+ "total_despesas": "4947.46",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4947.46",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "297.91"
+  }
+ ],
+ "total_descontos": "297.91",
+ "divisao": [
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4947.46"
+  },
+  {
+   "clube": "SÃO JOSÉ - SP",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/02/2020 15:18:03",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

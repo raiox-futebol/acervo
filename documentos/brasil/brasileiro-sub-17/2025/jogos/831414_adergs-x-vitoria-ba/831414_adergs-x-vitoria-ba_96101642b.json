@@ -1,0 +1,109 @@
+{
+ "arquivo": "831414_adergs-x-vitoria-ba_96101642b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "18230",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "ADERGS - RS X VITÓRIA - BA",
+ "mandante": "ADERGS - RS",
+ "visitante": "VITÓRIA - BA",
+ "data": "2025-07-05",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "42",
+ "estadio": "CAMPO ATLÉTICO TAPEJARENSE",
+ "cidade": "TAPEJARA",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 10,
+   "devolvidos": 0,
+   "vendidos": 10,
+   "preco": "5.00",
+   "arrecadacao": "50.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 10,
+  "devolvidos": 0,
+  "vendidos": 10
+ },
+ "receita_bruta": "50.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.32"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "2.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "2.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "528.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2640.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "886.55"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.32",
+  "B2": "5.00",
+  "B3": "4054.55"
+ },
+ "total_despesas": "4059.87",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4009.87",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "272.80"
+  }
+ ],
+ "total_descontos": "272.80",
+ "divisao": [
+  {
+   "clube": "ADERGS - RS",
+   "cnpj": "16.844.760/0001-15",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4009.87"
+  },
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": "15.217.003/0001-59",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/07/2025 14:39:28",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

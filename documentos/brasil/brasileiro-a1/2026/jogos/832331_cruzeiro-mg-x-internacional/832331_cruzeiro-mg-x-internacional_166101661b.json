@@ -1,0 +1,153 @@
+{
+ "arquivo": "832331_cruzeiro-mg-x-internacional_166101661b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "19773",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO - MG X INTERNACIONAL - RS",
+ "mandante": "CRUZEIRO - MG",
+ "visitante": "INTERNACIONAL - RS",
+ "data": "2026-04-21",
+ "horario": "19:00",
+ "rodada": "7",
+ "num_jogo": "61",
+ "estadio": "ARENA DO JACARÉ",
+ "cidade": "SETE LAGOAS",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - MEIA",
+   "disponivel": 388,
+   "devolvidos": 0,
+   "vendidos": 388,
+   "preco": "10.00",
+   "arrecadacao": "3880.00"
+  },
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - INTEIRA",
+   "disponivel": 179,
+   "devolvidos": 0,
+   "vendidos": 179,
+   "preco": "20.00",
+   "arrecadacao": "3580.00"
+  },
+  {
+   "localizacao": "PORTAO 2 CADEIRA - ARQUIBANCADA VISITANTE - INTEIRA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 501,
+   "devolvidos": 0,
+   "vendidos": 501,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1098,
+  "devolvidos": 0,
+  "vendidos": 1098
+ },
+ "receita_bruta": "7460.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "35.14"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "373.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "373.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "926.11"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "581.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "4630.54"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2909.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1412.26"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "35.14",
+  "B2": "746.00",
+  "B3": "10460.43"
+ },
+ "total_despesas": "11241.57",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3781.57",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "509.37"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "240.03"
+  }
+ ],
+ "total_descontos": "749.40",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3781.57"
+  },
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": "92.894.500/0001-32",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/04/2026 16:47:34",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

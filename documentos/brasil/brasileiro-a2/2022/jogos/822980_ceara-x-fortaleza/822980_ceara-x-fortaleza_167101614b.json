@@ -1,0 +1,108 @@
+{
+ "arquivo": "822980_ceara-x-fortaleza_167101614b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "13251",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "CEARÁ - CE X FORTALEZA - CE",
+ "mandante": "CEARÁ - CE",
+ "visitante": "FORTALEZA - CE",
+ "data": "2022-06-19",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "14",
+ "estadio": "CIDADE VOZÃO",
+ "cidade": "ITAITINGA",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "20.95"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "236.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "2176.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SÓCIO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "745.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "20.95",
+  "B3": "6137.00"
+ },
+ "total_despesas": "6157.95",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6157.95",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "70.40"
+  }
+ ],
+ "total_descontos": "70.40",
+ "divisao": [
+  {
+   "clube": "CEARÁ - CE",
+   "cnpj": "07.369.226/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6157.95"
+  },
+  {
+   "clube": "FORTALEZA - CE",
+   "cnpj": "07.319.551/0001-61",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/06/2022 18:34:28",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

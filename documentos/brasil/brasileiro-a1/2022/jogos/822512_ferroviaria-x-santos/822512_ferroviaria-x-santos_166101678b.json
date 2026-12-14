@@ -1,0 +1,164 @@
+{
+ "arquivo": "822512_ferroviaria-x-santos_166101678b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "78/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Ferroviária x Santos",
+ "mandante": "Ferroviária",
+ "visitante": "Santos",
+ "data": "2022-05-29",
+ "horario": "18:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Fonte Luminosa",
+ "cidade": "Araraquara",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Arquibancada 03 - Venda Proibida",
+   "disponivel": 5,
+   "devolvidos": 0,
+   "vendidos": 5,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Arquibancada 04 - Venda Proibida",
+   "disponivel": 475,
+   "devolvidos": 0,
+   "vendidos": 475,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 480,
+  "devolvidos": 0,
+  "vendidos": 480
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO PÚBLICO PAGANTE - CBF",
+   "valor": "19.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "1040.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "5203.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - DIARIA/TRANSPORTE",
+   "valor": "397.41"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO/BOMBEIRO",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO",
+   "valor": "639.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "678.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "FUNCIONÁRIOS",
+   "valor": "2630.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GANDULAS E MAQUEIROS",
+   "valor": "570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "880.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO",
+   "valor": "150.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "19.20",
+  "B2": "1040.72",
+  "B3": "11768.01"
+ },
+ "total_despesas": "12827.93",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12827.93",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS - QUADRO MOVEL FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "163.24"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-12827.93",
+   "desconto": null,
+   "liquido": "-12827.93"
+  },
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/05/2022 11:40",
+ "extras": {
+  "codigo_bf": "001986"
+ },
+ "avisos": [],
+ "conferencia": []
+}

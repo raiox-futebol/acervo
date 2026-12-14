@@ -1,0 +1,128 @@
+{
+ "arquivo": "825610_mixto-mt-x-alianca_20510162b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "14157",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "MIXTO - MT X ALIANÇA - GO",
+ "mandante": "MIXTO - MT",
+ "visitante": "ALIANÇA - GO",
+ "data": "2023-04-22",
+ "horario": "17:00",
+ "rodada": "1",
+ "num_jogo": "2",
+ "estadio": "DUTRINHA",
+ "cidade": "CUIABA",
+ "estadio_uf": "MT",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "320.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO ARRECADADOR",
+   "valor": "70.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "448.54"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARRECADADOR",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "HOSPEDAGEM, ALIMENTAÇÃO E TRANSPORTE COM COMPROVANTES",
+   "valor": "579.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "6550.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "731.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2070.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2242.70"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "11.00",
+  "B3": "14961.70"
+ },
+ "total_despesas": "14972.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14972.70",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "461.20"
+  }
+ ],
+ "total_descontos": "461.20",
+ "divisao": [
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-14972.70"
+  },
+  {
+   "clube": "ALIANÇA - GO",
+   "cnpj": "00.167.460/0001-09",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/04/2023 18:59:22",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

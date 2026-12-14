@@ -1,0 +1,94 @@
+{
+ "arquivo": "833439_r4-x-uniao_205101613b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "19166",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "R4 - CE X UNIÃO - RN",
+ "mandante": "R4 - CE",
+ "visitante": "UNIÃO - RN",
+ "data": "2026-03-21",
+ "horario": "19:00",
+ "rodada": "1",
+ "num_jogo": "13",
+ "estadio": "INALDÃO",
+ "cidade": "BARBALHA",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "8% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "8580.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "2489.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "11669.00"
+ },
+ "total_despesas": "11669.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11669.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "R4 - CE",
+   "cnpj": "49.465.464/0001-62",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11669.00"
+  },
+  {
+   "clube": "UNIÃO - RN",
+   "cnpj": "08.693.665/0001-30",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/03/2026 16:20:30",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

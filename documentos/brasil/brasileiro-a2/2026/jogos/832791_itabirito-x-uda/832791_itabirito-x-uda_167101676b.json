@@ -1,0 +1,142 @@
+{
+ "arquivo": "832791_itabirito-x-uda_167101676b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "20181",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ITABIRITO SAF - MG X UDA - AL",
+ "mandante": "ITABIRITO SAF - MG",
+ "visitante": "UDA - AL",
+ "data": "2026-05-20",
+ "horario": "15:00",
+ "rodada": "10",
+ "num_jogo": "76",
+ "estadio": "CAMPO USINA ESPERANÇA",
+ "cidade": "ITABIRITO",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 158,
+   "devolvidos": 157,
+   "vendidos": 1,
+   "preco": "40.00",
+   "arrecadacao": "40.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 236,
+   "devolvidos": 230,
+   "vendidos": 6,
+   "preco": "20.00",
+   "arrecadacao": "120.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 206,
+   "devolvidos": 6,
+   "vendidos": 200,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 600,
+  "devolvidos": 393,
+  "vendidos": 207
+ },
+ "receita_bruta": "160.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.62"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - FEDERAÇÃO LOCAL",
+   "valor": "6.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "1% - LIGA LOCAL",
+   "valor": "1.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "570.05"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "557.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2850.27"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2785.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1028.53"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.62",
+  "B2": "6.40",
+  "B3": "7793.07"
+ },
+ "total_despesas": "7806.10",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7646.10",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "313.53"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "306.40"
+  }
+ ],
+ "total_descontos": "619.93",
+ "divisao": [
+  {
+   "clube": "ITABIRITO SAF - MG",
+   "cnpj": "46.474.560/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7646.10"
+  },
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/05/2026 14:00:18",
+ "extras": {},
+ "avisos": [],
+ "conferencia": [
+  "despesas: soma 7806.09 != total 7806.10"
+ ]
+}

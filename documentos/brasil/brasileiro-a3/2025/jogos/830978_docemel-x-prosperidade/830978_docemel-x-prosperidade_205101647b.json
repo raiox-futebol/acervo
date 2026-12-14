@@ -1,0 +1,144 @@
+{
+ "arquivo": "830978_docemel-x-prosperidade_205101647b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "17595",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "DOCE MEL - BA X PROSPERIDADE F. C. - ES",
+ "mandante": "DOCE MEL - BA",
+ "visitante": "PROSPERIDADE F. C. - ES",
+ "data": "2025-05-10",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "47",
+ "estadio": "WALDOMIRO BORGES",
+ "cidade": "JEQUIE",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ASSENTO - ARQUIBANCADA - MEIA",
+   "disponivel": 137,
+   "devolvidos": 0,
+   "vendidos": 137,
+   "preco": "1.00",
+   "arrecadacao": "137.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 137,
+  "devolvidos": 0,
+  "vendidos": 137
+ },
+ "receita_bruta": "137.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.38"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - ISS SOBRE RENDA BRUTA",
+   "valor": "5.48"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "6.85"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "6.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1525.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "7629.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "1690.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "646.17"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1400.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.38",
+  "B2": "19.18",
+  "B3": "13171.21"
+ },
+ "total_despesas": "13194.77",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13057.77",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "187.26"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "154.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "4% ISS ARBITRAGEM",
+   "valor": "56.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "4% ISS Q. MOVEL",
+   "valor": "56.00"
+  }
+ ],
+ "total_descontos": "454.06",
+ "divisao": [
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13057.77"
+  },
+  {
+   "clube": "PROSPERIDADE F. C. - ES",
+   "cnpj": "46.840.669/0001-92",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "12/05/2025 13:46:21",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

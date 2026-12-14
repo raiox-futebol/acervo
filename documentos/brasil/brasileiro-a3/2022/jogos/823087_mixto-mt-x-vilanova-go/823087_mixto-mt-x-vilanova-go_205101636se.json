@@ -1,0 +1,801 @@
+{
+ "arquivo": "823087_mixto-mt-x-vilanova-go_205101636se.pdf",
+ "campeonato": "Brasileiro Feminino - A3/2022",
+ "rodada": "1",
+ "num_jogo": 36,
+ "data": "2022-07-02",
+ "horario": "17:00",
+ "estadio": "Eurico Gaspar Dutra",
+ "cidade": "Cuiaba",
+ "mandante": {
+  "clube": {
+   "nome": "Mixto",
+   "uf": "MT"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Carol Rodr ...",
+    "nome": "Caroline Cristine Ro ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "587561",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Miriam",
+    "nome": "Miriam da Silva Nunes",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "422683",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Alessandra",
+    "nome": "Alessandra Marques d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "711875",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Chicao",
+    "nome": "Jocilane Sousa Martins",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "335142",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Wedja",
+    "nome": "Wedja Rhane dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "378432",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Mayara",
+    "nome": "Mayara Nascimento Sousa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "614229",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Jeniffer",
+    "nome": "Jeniffer Oliveira Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "693500",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Karol Alves",
+    "nome": "Karolina Alves de Souza",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "459806",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Gaby",
+    "nome": "Gabrielly Giani da S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "711985",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Isabela",
+    "nome": "Isabela Ribeiro de O ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "542625",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Bia",
+    "nome": "Ana Beatriz Santana ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "519123",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Claudinha",
+    "nome": "Claudia Raphaela Silva",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "628310",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Marcia",
+    "nome": "Marcia Eduarda Neris ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "701092",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Ana Jessica",
+    "nome": "Ana Jessica Araujo R ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "526104",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Francimara",
+    "nome": "Francimara da Silva ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "520892",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Duda",
+    "nome": "Maria Eduarda Ribeir ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "721579",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Mayllene",
+    "nome": "Mayllene Correa de O ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "712783",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Amandinha",
+    "nome": "Gisley Amanda da Sil ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "770121",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Ana",
+    "nome": "Ana Gabrielly Machad ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "738172",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "Amanda Oli ...",
+    "nome": "Amanda Bianca de Oliveira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "768997",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Cesar Augusto Garcia Duarte"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Andryw Fellipe Nunes De Paula"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Vanderlei Paulo Da Hora"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Edson Dias Pinto Junior"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Antonio Rosa Roques"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Vila Nova",
+   "uf": "GO"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Nuriah",
+    "nome": "Nuriah Alves de Oliveira",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "190575",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Thais",
+    "nome": "Thais Lane Angélica ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "735502",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Erica Santos",
+    "nome": "Erica Santos Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "456566",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Naytielle ...",
+    "nome": "Naytielle Costa Correia",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "517683",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "WADANE",
+    "nome": "Wadane Thais Bueno M ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "735515",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Lamis",
+    "nome": "Lamis Oliveira Bueno",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "735453",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Jhulian",
+    "nome": "Jhulian Alves de Faria",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "589231",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Nayane",
+    "nome": "Nayane Cristina Fons ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "401232",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "ANDREZINHA",
+    "nome": "Andreza Pereira Frei ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "563791",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Samara",
+    "nome": "Samara Chaves dos Sa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "400494",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Izabella",
+    "nome": "Izabella Rodrigues d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "738242",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Ana",
+    "nome": "Ana Carolina da Cunh ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "703580",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Maria",
+    "nome": "Maria Luiza Muniz de ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "734348",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Izabel",
+    "nome": "Izabel Iasmim Correa ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "734895",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Claudyane",
+    "nome": "Claudyane Portela Cruz",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "190603",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Witoria",
+    "nome": "Witoria Borges Soares",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "616589",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Anna",
+    "nome": "Anna Luiza Vitória F ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "651047",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "KAMYLLE",
+    "nome": "Kamylle Vitoria Clem ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "691075",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "JULIANA",
+    "nome": "Juliana Pereira Cardoso",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "735726",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Robson Freitas Vieira"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Leyrielton Moura De Moraes"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Rafael Muller Santos"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Thiago Alan Moreira De Carvalho"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "William Mendes Costa"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "João Donato Cunha Amancio"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Luiz Paulo de Moura Pinheiro",
+   "categoria": "AB",
+   "uf": "MT"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Fernanda Kruger",
+   "categoria": "AB",
+   "uf": "MT"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Gislan Antonio Garcia da Silva",
+   "categoria": "CD",
+   "uf": "MT"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Jean Marcel Latorraca Ferreira",
+   "categoria": "CD",
+   "uf": "MT"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Rilmar Ribeiro Primo",
+   "categoria": "CBF",
+   "uf": "MT"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "16:50",
+   "2T": "18:00"
+  },
+  "entrada_visitante": {
+   "1T": "16:50",
+   "2T": "17:59"
+  },
+  "inicio": {
+   "1T": "17:00",
+   "2T": "18:03"
+  },
+  "termino": {
+   "1T": "17:48",
+   "2T": "18:59"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "03 min",
+   "2T": "05 min"
+  },
+  "placar_1t": [
+   0,
+   0
+  ],
+  "placar_final": [
+   0,
+   1
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "05:00",
+    "periodo": "1T",
+    "minuto": 5,
+    "acrescimo": null
+   },
+   "numero": 10,
+   "tipo": "NR",
+   "jogadora": "Samara Chaves dos Santos Guimaraes",
+   "equipe": "Vila Nova/GO"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "2T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 13,
+   "pessoa": "Marcia Eduarda Neris Ferreira",
+   "equipe": "Mixto/MT",
+   "motivo": "A1.11. Golpear um adversário de maneira temerária na disputa da bola - Golpeou seu adversario de maneira temeraria na disputa pela bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "1T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 2,
+   "pessoa": "Miriam da Silva Nunes",
+   "equipe": "Mixto/MT",
+   "motivo": "A1.24. Outro motivo (somente neste caso, abriria um campo livre para o árbitro digitar o que quiser) - Por trocar empurroes contra sua adversaria.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": null,
+   "pessoa": "Cesar Augusto Garcia Duarte",
+   "equipe": "Mixto/MT",
+   "motivo": "A2.1. Reclamar / protestar (verbalmente ou por gestos) ostensiva e ofensivamente contra decisão da arbitragem. - Reclamar contra as decioes da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": "TC"
+  },
+  {
+   "momento": {
+    "tempo": "+04:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 4
+   },
+   "cor": "amarelo",
+   "numero": 3,
+   "pessoa": "Alessandra Marques de Souza",
+   "equipe": "Mixto/MT",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Deu uma entrada de maneira temeraria na disputa pela bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "07:00",
+    "periodo": "2T",
+    "minuto": 7,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 3,
+   "pessoa": "Erica Santos Lima",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A1.11. Golpear um adversário de maneira temerária na disputa da bola - Goupeou sua adversaria de maneira temeraria na disputa pela bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "07:00",
+    "periodo": "2T",
+    "minuto": 7,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 8,
+   "pessoa": "Nayane Cristina Fonseca Lazaro",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A2.1. Reclamar / protestar (verbalmente ou por gestos) ostensiva e ofensivamente contra decisão da arbitragem. - Reclamar contra as decisoes da arbitragem",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "18:00",
+    "periodo": "2T",
+    "minuto": 18,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Wadane Thais Bueno Miranda",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Deu uma entrada de maneira temeraria na disputa pela bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "1T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 10,
+   "pessoa": "Samara Chaves dos Santos Guimaraes",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A1.24. Outro motivo (somente neste caso, abriria um campo livre para o árbitro digitar o que quiser) - Trocar empurroes contra sua adversaria.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "2T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 1,
+   "pessoa": "Nuriah Alves de Oliveira",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A3. Retardar o reinício do jogo - Retardar a cobrança do tiro de meta",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "36:00",
+    "periodo": "1T",
+    "minuto": 36,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 6,
+   "pessoa": "Lamis Oliveira Bueno",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Deu uma entrada de maneira temeraria na disputa pela bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "2T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "equipe": "Mixto/MT",
+   "entrou_numero": 17,
+   "entrou": "Mayllene Correa de Oliveira",
+   "saiu_numero": 5,
+   "saiu": "Wedja Rhane dos Santos"
+  },
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "2T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "equipe": "Mixto/MT",
+   "entrou_numero": 13,
+   "entrou": "Marcia Eduarda Neris Ferreira",
+   "saiu_numero": 6,
+   "saiu": "Mayara Nascimento Sousa"
+  },
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "2T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "equipe": "Mixto/MT",
+   "entrou_numero": 14,
+   "entrou": "Ana Jessica Araujo Rodrigues",
+   "saiu_numero": 9,
+   "saiu": "Gabrielly Giani da Silva Costa"
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 14,
+   "entrou": "Izabel Iasmim Correa da Silva",
+   "saiu_numero": 11,
+   "saiu": "Izabella Rodrigues do Amaral"
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 19,
+   "entrou": "Juliana Pereira Cardoso",
+   "saiu_numero": 9,
+   "saiu": "Andreza Pereira Freire Silva"
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 17,
+   "entrou": "Anna Luiza Vitória Ferreira ...",
+   "saiu_numero": 7,
+   "saiu": "Jhulian Alves de Faria"
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "equipe": "Mixto/MT",
+   "entrou_numero": 15,
+   "entrou": "Francimara da Silva Dantas",
+   "saiu_numero": 3,
+   "saiu": "Alessandra Marques de Souza"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal",
+ "motivo_atraso_acrescimos": "Acresci 03 no peimwieo tempo e 05 no segundo tempo devido a substituicoes, atendimento a jogadoras em campo, parada medica.",
+ "observacoes_eventuais": "Aos 39 minutos do segundo tempo foi paralizada a partida devido queda de energia em tres torres de iluminaçao, com isso, a partida ficou\nparalizada por 6 minutos, foi reestabelecido a iluminação e a partida seguiu normalmente ate o final.\nfoi prestado um minuto de silencio em homenagem as vitimas da covid 19",
+ "relatorio_assistente": "Nada a relatar",
+ "publicacao": "02/07/2022 19:55",
+ "emissao": "02/07/2022 19:55",
+ "avisos": []
+}

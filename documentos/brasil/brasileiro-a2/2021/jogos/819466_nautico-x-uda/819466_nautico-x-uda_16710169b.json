@@ -1,0 +1,123 @@
+{
+ "arquivo": "819466_nautico-x-uda_16710169b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "11331",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "NÁUTICO - PE X UDA - AL",
+ "mandante": "NÁUTICO - PE",
+ "visitante": "UDA - AL",
+ "data": "2021-05-16",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "9",
+ "estadio": "CT DO RETRÔ",
+ "cidade": "CAMARAGIBE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 65,
+   "devolvidos": 0,
+   "vendidos": 65,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 65,
+  "devolvidos": 0,
+  "vendidos": 65
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "TAXA FPF",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "244.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "156.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "4050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "783.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1502.60",
+  "B2": "0.00",
+  "B3": "8513.60"
+ },
+ "total_despesas": "10016.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10016.20",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "NÁUTICO - PE",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-10016.20"
+  },
+  {
+   "clube": "UDA - AL",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/05/2021 16:34:15",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

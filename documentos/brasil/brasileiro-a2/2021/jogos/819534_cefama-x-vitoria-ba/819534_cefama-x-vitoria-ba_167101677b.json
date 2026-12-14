@@ -1,0 +1,123 @@
+{
+ "arquivo": "819534_cefama-x-vitoria-ba_167101677b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MA",
+ "federacao": "FEDERACAO MARANHENSE DE FUTEBOL",
+ "numero": "11563",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "CEFAMA - MA X VITÓRIA - BA",
+ "mandante": "CEFAMA - MA",
+ "visitante": "VITÓRIA - BA",
+ "data": "2021-06-18",
+ "horario": "16:30",
+ "rodada": "5",
+ "num_jogo": "77",
+ "estadio": "CASTELÃO",
+ "cidade": "SAO LUIS",
+ "estadio_uf": "MA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "16.76"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "206.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "140.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ANALISTA DE CAMPO [CBF]",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1030.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTROS DELEGADOS",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SUPERVISOR DE IMPRENSA",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "780.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "16.76",
+  "B3": "3556.00"
+ },
+ "total_despesas": "3572.76",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3572.76",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "129.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "77.00"
+  }
+ ],
+ "total_descontos": "206.80",
+ "divisao": [
+  {
+   "clube": "CEFAMA - MA",
+   "cnpj": "15.063.252/0001-37",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3572.76"
+  },
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": "15.217.003/0001-59",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/06/2023 20:28:09",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

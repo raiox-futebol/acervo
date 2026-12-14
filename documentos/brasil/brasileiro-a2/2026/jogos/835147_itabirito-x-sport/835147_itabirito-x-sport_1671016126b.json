@@ -1,0 +1,162 @@
+{
+ "arquivo": "835147_itabirito-x-sport_1671016126b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "20981",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ITABIRITO SAF - MG X SPORT RECIFE - PE",
+ "mandante": "ITABIRITO SAF - MG",
+ "visitante": "SPORT RECIFE - PE",
+ "data": "2026-08-23",
+ "horario": "16:00",
+ "rodada": "2",
+ "num_jogo": "126",
+ "estadio": "ARENA DO JACARÉ",
+ "cidade": "SETE LAGOAS",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - INTEIRA",
+   "disponivel": 5640,
+   "devolvidos": 5611,
+   "vendidos": 29,
+   "preco": "20.00",
+   "arrecadacao": "580.00"
+  },
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - MEIA",
+   "disponivel": 3760,
+   "devolvidos": 3737,
+   "vendidos": 23,
+   "preco": "10.00",
+   "arrecadacao": "230.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 600,
+   "devolvidos": 159,
+   "vendidos": 441,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 10000,
+  "devolvidos": 9507,
+  "vendidos": 493
+ },
+ "receita_bruta": "810.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "15.78"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - FEDERAÇÃO LOCAL",
+   "valor": "32.40"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "40.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "1% - LIGA LOCAL",
+   "valor": "8.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "455.67"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "581.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "749.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2278.34"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2909.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "594.26"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "15.78",
+  "B2": "72.90",
+  "B3": "7577.29"
+ },
+ "total_despesas": "7665.96",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6855.96",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "193.87"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "320.04"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "397.97"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "274.88"
+  }
+ ],
+ "total_descontos": "1186.76",
+ "divisao": [
+  {
+   "clube": "ITABIRITO SAF - MG",
+   "cnpj": "46.474.560/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6855.96"
+  },
+  {
+   "clube": "SPORT RECIFE - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/08/2026 18:38:53",
+ "extras": {},
+ "avisos": [],
+ "conferencia": [
+  "despesas: soma 7665.97 != total 7665.96"
+ ]
+}

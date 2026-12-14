@@ -1,0 +1,111 @@
+{
+ "arquivo": "826175_itacoatiara-x-sport_56101647b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AM",
+ "federacao": "FEDERACAO AMAZONENSE DE FUTEBOL",
+ "numero": "15411",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "JC FUTEBOL CLUBE - AM X SPORT - PE",
+ "mandante": "JC FUTEBOL CLUBE - AM",
+ "visitante": "SPORT - PE",
+ "data": "2024-03-29",
+ "horario": "16:00",
+ "rodada": "5",
+ "num_jogo": "47",
+ "estadio": "ISMAEL BENIGNO",
+ "cidade": "MANAUS",
+ "estadio_uf": "AM",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 51,
+   "devolvidos": 0,
+   "vendidos": 51,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 51,
+  "devolvidos": 0,
+  "vendidos": 51
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.63"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "801.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "4005.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "450.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.63",
+  "B3": "7256.00"
+ },
+ "total_despesas": "7257.63",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7257.63",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "JC FUTEBOL CLUBE - AM",
+   "cnpj": "33.309.936/0001-58",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7257.63"
+  },
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/04/2024 17:41:33",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

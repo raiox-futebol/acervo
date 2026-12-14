@@ -1,0 +1,118 @@
+{
+ "arquivo": "827965_athletico-pr-x-taubate_167101651b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PR",
+ "federacao": "FEDERACAO PARANAENSE DE FUTEBOL",
+ "numero": "16110",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ATHLETICO PARANAENSE - PR X ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+ "mandante": "ATHLETICO PARANAENSE - PR",
+ "visitante": "ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+ "data": "2024-06-23",
+ "horario": "15:00",
+ "rodada": "7",
+ "num_jogo": "51",
+ "estadio": "CAT DO CAJÚ",
+ "cidade": "CURITIBA",
+ "estadio_uf": "PR",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM,AUXILIARES , 4°ARB .ANALISTA DE CAMPO, OUTROS",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D",
+   "valor": "355.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D [CBF]",
+   "valor": "5479.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "850.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "8630.00"
+ },
+ "total_despesas": "8630.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8630.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "162.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "93.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "20.03"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "26.70"
+  }
+ ],
+ "total_descontos": "303.03",
+ "divisao": [
+  {
+   "clube": "ATHLETICO PARANAENSE - PR",
+   "cnpj": "76.710.649/0001-68",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8630.00"
+  },
+  {
+   "clube": "ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+   "cnpj": "23.487.581/0001-33",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/06/2024 14:05:08",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

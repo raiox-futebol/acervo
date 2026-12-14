@@ -1,0 +1,121 @@
+{
+ "arquivo": "823276_flamengo-rj-x-internacional_1661016123b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "08",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A1 2022",
+ "jogo": "CR FLAMENGO X SC INTERNACIONAL",
+ "mandante": "CR FLAMENGO",
+ "visitante": "SC INTERNACIONAL",
+ "data": "2022-08-15",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "LUSO BRASILEIRO",
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "812.72"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "FEET EEE EE",
+   "valor": null
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DELEGADO",
+   "valor": "70.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "EIA = ASS AOC PEDRO ER PESA Ele",
+   "valor": null
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,05)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "5536.32"
+ },
+ "total_despesas": "5536.32",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5536.32",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "74.25"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ OPERACIONAL",
+   "valor": "22.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ DELEGADO",
+   "valor": "38.50"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "0.00",
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos"
+ },
+ "avisos": [
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=984-1095): conferir",
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=1599-1709): conferir",
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=1821-1931): conferir",
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 1082.72 != total 5536.32",
+  "despesas: soma 1082.72 != total 5536.32",
+  "descontos: soma 134.75 != total 0.00"
+ ]
+}

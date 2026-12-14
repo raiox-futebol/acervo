@@ -1,0 +1,127 @@
+{
+ "arquivo": "832282_juventude-rs-x-atletico-mg_166101612b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "19051",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "JUVENTUDE - RS X ATLÉTICO MINEIRO - MG",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "ATLÉTICO MINEIRO - MG",
+ "data": "2026-02-22",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "12",
+ "estadio": "HOMERO SOLDATELLI",
+ "cidade": "FLORES DA CUNHA",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 19,
+   "devolvidos": 0,
+   "vendidos": 19,
+   "preco": "10.00",
+   "arrecadacao": "190.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA VISITANTE - INTEIRA",
+   "disponivel": 13,
+   "devolvidos": 0,
+   "vendidos": 13,
+   "preco": "10.00",
+   "arrecadacao": "130.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 32,
+  "devolvidos": 0,
+  "vendidos": 32
+ },
+ "receita_bruta": "320.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.02"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "16.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "16.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "81.94"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "7950.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "5180.30"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.02",
+  "B2": "32.00",
+  "B3": "18252.24"
+ },
+ "total_despesas": "18285.26",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-17965.26",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "507.06"
+  }
+ ],
+ "total_descontos": "507.06",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-17965.26"
+  },
+  {
+   "clube": "ATLÉTICO MINEIRO - MG",
+   "cnpj": "52.177.416/0001-83",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/02/2026 14:36:51",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

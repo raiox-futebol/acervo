@@ -1,0 +1,137 @@
+{
+ "arquivo": "832376_atletico-mg-x-ferroviaria_1661016106b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "20233",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "ATLÉTICO MINEIRO - MG X FERROVIÁRIA - SP",
+ "mandante": "ATLÉTICO MINEIRO - MG",
+ "visitante": "FERROVIÁRIA - SP",
+ "data": "2026-05-24",
+ "horario": "18:00",
+ "rodada": "12",
+ "num_jogo": "106",
+ "estadio": "ARENA DO JACARÉ",
+ "cidade": "SETE LAGOAS",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 138,
+   "devolvidos": 0,
+   "vendidos": 138,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 138,
+  "devolvidos": 0,
+  "vendidos": 138
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "9000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.42"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "938.07"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "528.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - SOBRE ARBITRAGEM PRELIMINAR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM PRELIMINAR",
+   "valor": "4690.34"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA ADMINISTRATIVA",
+   "valor": "1320.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2640.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "5859.62"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1644.26"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "9004.42",
+  "B3": "19670.29"
+ },
+ "total_despesas": "28674.71",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-28674.71",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "515.94"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "290.40"
+  }
+ ],
+ "total_descontos": "806.34",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO MINEIRO - MG",
+   "cnpj": "52.177.416/0001-83",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-28674.71"
+  },
+  {
+   "clube": "FERROVIÁRIA - SP",
+   "cnpj": "06.020.811/0001-30",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/05/2026 16:03:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,97 @@
+{
+ "arquivo": "815035_ceara-x-esmac_167101655b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "10660",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "CEARÁ - CE X ESMAC - PA",
+ "mandante": "CEARÁ - CE",
+ "visitante": "ESMAC - PA",
+ "data": "2020-11-07",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "55",
+ "estadio": "CIDADE VOZÃO",
+ "cidade": "ITAITINGA",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "39.11"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "1667.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "984.10"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "39.11",
+  "B3": "5571.90"
+ },
+ "total_despesas": "5611.01",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5611.01",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "CEARÁ - CE",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5611.01"
+  },
+  {
+   "clube": "ESMAC - PA",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "12/11/2020 08:42:04",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

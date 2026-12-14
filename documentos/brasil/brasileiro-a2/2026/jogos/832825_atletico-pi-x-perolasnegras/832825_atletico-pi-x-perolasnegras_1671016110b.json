@@ -1,0 +1,103 @@
+{
+ "arquivo": "832825_atletico-pi-x-perolasnegras_1671016110b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "20839",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "CAP - PI X PÉROLAS NEGRAS - RJ",
+ "mandante": "CAP - PI",
+ "visitante": "PÉROLAS NEGRAS - RJ",
+ "data": "2026-08-02",
+ "horario": "16:00",
+ "rodada": "14",
+ "num_jogo": "110",
+ "estadio": "LINDOLFO MONTEIRO",
+ "cidade": "TERESINA",
+ "estadio_uf": "PI",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 100,
+   "vendidos": 100,
+   "preco": "10.00",
+   "arrecadacao": "1000.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 200,
+  "devolvidos": 100,
+  "vendidos": 100
+ },
+ "receita_bruta": "1000.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.20"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "560.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PORTEIROS",
+   "valor": "200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8.20",
+  "B2": "50.00",
+  "B3": "910.00"
+ },
+ "total_despesas": "968.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "31.80",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "CAP - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "31.80"
+  },
+  {
+   "clube": "PÉROLAS NEGRAS - RJ",
+   "cnpj": "00.343.941/0001-28",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/10/2026 08:52:44",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

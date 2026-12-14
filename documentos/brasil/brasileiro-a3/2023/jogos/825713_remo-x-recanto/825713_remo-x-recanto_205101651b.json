@@ -1,0 +1,128 @@
+{
+ "arquivo": "825713_remo-x-recanto_205101651b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "14386",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "REMO - PA X GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+ "mandante": "REMO - PA",
+ "visitante": "GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+ "data": "2023-05-20",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "51",
+ "estadio": "BAENÃO",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "466.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "2800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES, ASSESSORES E INSPETORES",
+   "valor": "1280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA FEDERAÇÃO [MANDANTE] ART.80, § UNÍCO, II (RGC)",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS DA ARBITRAGEM",
+   "valor": "650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "2500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2040.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "400.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "10856.00"
+ },
+ "total_despesas": "10856.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10856.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "256.30"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "66.00"
+  }
+ ],
+ "total_descontos": "322.30",
+ "divisao": [
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-10856.00"
+  },
+  {
+   "clube": "GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+   "cnpj": "07.851.620/0001-83",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/05/2023 09:58:28",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

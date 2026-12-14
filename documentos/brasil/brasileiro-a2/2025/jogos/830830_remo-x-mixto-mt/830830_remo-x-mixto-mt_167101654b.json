@@ -1,0 +1,113 @@
+{
+ "arquivo": "830830_remo-x-mixto-mt_167101654b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "18098",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "REMO - PA X MIXTO - MT",
+ "mandante": "REMO - PA",
+ "visitante": "MIXTO - MT",
+ "data": "2025-06-14",
+ "horario": "18:00",
+ "rodada": "7",
+ "num_jogo": "54",
+ "estadio": "MANGUEIRÃO",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "2100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "4900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "RÁDIO E LANCHE",
+   "valor": "1342.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA E BOMBEIRO CIVIL",
+   "valor": "2790.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "12632.50"
+ },
+ "total_despesas": "12632.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12632.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "55.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF QUADRO MÓVEL DE TERCEIROS",
+   "valor": "26.54"
+  }
+ ],
+ "total_descontos": "81.54",
+ "divisao": [
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12632.50"
+  },
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/06/2025 09:16:48",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

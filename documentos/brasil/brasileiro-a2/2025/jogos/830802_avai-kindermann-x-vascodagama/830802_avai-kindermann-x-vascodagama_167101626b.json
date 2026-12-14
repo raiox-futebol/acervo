@@ -1,0 +1,118 @@
+{
+ "arquivo": "830802_avai-kindermann-x-vascodagama_167101626b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "17706",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "AVAÍ-KINDERMANN - SC X VASCO DA GAMA S.A.F. - RJ",
+ "mandante": "AVAÍ-KINDERMANN - SC",
+ "visitante": "VASCO DA GAMA S.A.F. - RJ",
+ "data": "2025-05-17",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "26",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 53,
+   "devolvidos": 0,
+   "vendidos": 53,
+   "preco": "20.00",
+   "arrecadacao": "1060.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 209,
+   "devolvidos": 0,
+   "vendidos": 209,
+   "preco": "10.00",
+   "arrecadacao": "2090.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MENORES - INTEIRA",
+   "disponivel": 37,
+   "devolvidos": 0,
+   "vendidos": 37,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 32,
+   "devolvidos": 0,
+   "vendidos": 32,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 331,
+  "devolvidos": 0,
+  "vendidos": 331
+ },
+ "receita_bruta": "3150.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "10.59"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "157.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1920.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "10.59",
+  "B2": "157.50",
+  "B3": "1920.00"
+ },
+ "total_despesas": "2088.09",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "1061.91",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "150.70"
+  }
+ ],
+ "total_descontos": "150.70",
+ "divisao": [
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "1061.91"
+  },
+  {
+   "clube": "VASCO DA GAMA S.A.F. - RJ",
+   "cnpj": "47.589.413/0001-17",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/05/2025 15:35:54",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

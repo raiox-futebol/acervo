@@ -1,0 +1,122 @@
+{
+ "arquivo": "833487_mixto-pb-x-uniao_205101661b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PB",
+ "federacao": "FEDERACAO PARAIBANA DE FUTEBOL",
+ "numero": "19615",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "MIXTO - PB X UNIÃO - RN",
+ "mandante": "MIXTO - PB",
+ "visitante": "UNIÃO - RN",
+ "data": "2026-04-19",
+ "horario": "16:00",
+ "rodada": "4",
+ "num_jogo": "61",
+ "estadio": "ALMEIDÃO",
+ "cidade": "JOAO PESSOA",
+ "estadio_uf": "PB",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 38,
+   "devolvidos": 0,
+   "vendidos": 38,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 38,
+  "devolvidos": 0,
+  "vendidos": 38
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.22"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "430.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA E TRANSPORTE DE APOIO",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE APOIO DA FEDERAÇÃO",
+   "valor": "1400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2154.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.22",
+  "B3": "7040.80"
+ },
+ "total_despesas": "7042.02",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7042.02",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "162.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "132.00"
+  }
+ ],
+ "total_descontos": "294.80",
+ "divisao": [
+  {
+   "clube": "MIXTO - PB",
+   "cnpj": "21.423.953/0001-32",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7042.02"
+  },
+  {
+   "clube": "UNIÃO - RN",
+   "cnpj": "08.693.665/0001-30",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/04/2026 13:47:27",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

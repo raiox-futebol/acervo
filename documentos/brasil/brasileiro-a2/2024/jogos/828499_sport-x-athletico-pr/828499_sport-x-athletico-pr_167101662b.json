@@ -1,0 +1,102 @@
+{
+ "arquivo": "828499_sport-x-athletico-pr_167101662b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "16245",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "SPORT - PE X ATHLETICO PARANAENSE - PR",
+ "mandante": "SPORT - PE",
+ "visitante": "ATHLETICO PARANAENSE - PR",
+ "data": "2024-07-06",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "62",
+ "estadio": "ARRUDA",
+ "cidade": "RECIFE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 50,
+  "devolvidos": 0,
+  "vendidos": 50
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "51.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1275.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.60",
+  "B3": "3102.00"
+ },
+ "total_despesas": "3103.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3103.60",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "64.50"
+  }
+ ],
+ "total_descontos": "64.50",
+ "divisao": [
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3103.60"
+  },
+  {
+   "clube": "ATHLETICO PARANAENSE - PR",
+   "cnpj": "76.710.649/0001-68",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/07/2024 17:39:22",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

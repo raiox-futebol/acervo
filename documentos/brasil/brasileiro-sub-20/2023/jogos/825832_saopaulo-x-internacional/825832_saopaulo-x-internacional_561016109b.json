@@ -1,0 +1,161 @@
+{
+ "arquivo": "825832_saopaulo-x-internacional_561016109b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "109/2023",
+ "competicao": "BRASILEIRO FEMININO SUB 20 - Amador",
+ "jogo": "São Paulo x Internacional (RS)",
+ "mandante": "São Paulo",
+ "visitante": "Internacional (RS)",
+ "data": "2023-06-28",
+ "horario": "20:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Bruno José Daniel",
+ "cidade": "Santo André",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA LESTE - VENDA PROIBIDA",
+   "disponivel": 596,
+   "devolvidos": 0,
+   "vendidos": 596,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 596,
+  "devolvidos": 0,
+  "vendidos": 596
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "4500.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "19.07"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "811.32"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "819.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "4600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "368.82"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4056.58"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "705.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1707.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "1984.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "3900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "5272.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "3800.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4519.07",
+  "B2": "811.32",
+  "B3": "27214.00"
+ },
+ "total_despesas": "32544.39",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-32544.39",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "236.26"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-32544.39",
+   "desconto": "0.00",
+   "liquido": "-32544.39"
+  },
+  {
+   "clube": "Internacional (RS)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/06/2023 11:43",
+ "extras": {
+  "codigo_bf": "009500"
+ },
+ "avisos": [],
+ "conferencia": []
+}

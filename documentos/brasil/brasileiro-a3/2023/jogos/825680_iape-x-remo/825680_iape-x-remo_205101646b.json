@@ -1,0 +1,167 @@
+{
+ "arquivo": "825680_iape-x-remo_205101646b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MA",
+ "federacao": "FEDERACAO MARANHENSE DE FUTEBOL",
+ "numero": "14344",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "IAPE - MA X REMO - PA",
+ "mandante": "IAPE - MA",
+ "visitante": "REMO - PA",
+ "data": "2023-05-14",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "46",
+ "estadio": "NHOZINHO SANTOS",
+ "cidade": "SAO LUIS",
+ "estadio_uf": "MA",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA COBERTA CADEIRA COBERTA - CADEIRA COBERTA - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 82,
+   "vendidos": 18,
+   "preco": "10.00",
+   "arrecadacao": "180.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 43,
+   "vendidos": 7,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 150,
+  "devolvidos": 125,
+  "vendidos": 25
+ },
+ "receita_bruta": "180.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "16.76"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "9.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "9.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "102.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ANALISTA DE CAMPO [CBF]",
+   "valor": "390.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "105.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "1420.89"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTROS DELEGADOS",
+   "valor": "260.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "510.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SUPERVISOR DE IMPRENSA",
+   "valor": "188.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3008.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "17.76",
+  "B2": "18.00",
+  "B3": "9903.89"
+ },
+ "total_despesas": "9939.65",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9759.65",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O 4º ÁRBITRO",
+   "valor": "19.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "56.10"
+  }
+ ],
+ "total_descontos": "75.90",
+ "divisao": [
+  {
+   "clube": "IAPE - MA",
+   "cnpj": "07.232.132/0001-98",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9759.65"
+  },
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/09/2023 13:59:43",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

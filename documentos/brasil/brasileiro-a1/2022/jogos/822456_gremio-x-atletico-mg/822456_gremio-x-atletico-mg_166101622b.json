@@ -1,0 +1,114 @@
+{
+ "arquivo": "822456_gremio-x-atletico-mg_166101622b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "12731",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "GRÊMIO - RS X ATLÉTICO MINEIRO - MG",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "ATLÉTICO MINEIRO - MG",
+ "data": "2022-03-19",
+ "horario": "11:00",
+ "rodada": "3",
+ "num_jogo": "22",
+ "estadio": "VIEIRÃO",
+ "cidade": "GRAVATAI",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - INFERIOR - INTEIRA",
+   "disponivel": 43,
+   "devolvidos": 0,
+   "vendidos": 43,
+   "preco": "10.00",
+   "arrecadacao": "430.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 43,
+  "devolvidos": 0,
+  "vendidos": 43
+ },
+ "receita_bruta": "430.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.72"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "21.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "21.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "607.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "15.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3035.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1608.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.72",
+  "B2": "43.00",
+  "B3": "5265.50"
+ },
+ "total_despesas": "5310.22",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4880.22",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "254.91"
+  }
+ ],
+ "total_descontos": "254.91",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4880.22"
+  },
+  {
+   "clube": "ATLÉTICO MINEIRO - MG",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/03/2022 17:18:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

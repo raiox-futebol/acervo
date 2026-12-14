@@ -1,0 +1,112 @@
+{
+ "arquivo": "835138_planalto-x-realidadejovem_2051016121b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "20933",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PLANALTO ESPORTE CLUBE - GO X REALIDADE JOVEM - SP",
+ "mandante": "PLANALTO ESPORTE CLUBE - GO",
+ "visitante": "REALIDADE JOVEM - SP",
+ "data": "2026-08-17",
+ "horario": "21:00",
+ "rodada": "1",
+ "num_jogo": "121",
+ "estadio": "ANIBAL BATISTA DE TOLEDO",
+ "cidade": "APARECIDA DE GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 192,
+   "devolvidos": 0,
+   "vendidos": 192,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 192,
+  "devolvidos": 0,
+  "vendidos": 192
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.14"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20 % INSS - DIÁRIAS E TRANSPORTE ARBITRAGENS, ASSISTENTE E ANALISTA DE CAMPO SEM COMPROVANTE",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "62.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIARIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR E QUALITY MANAGER COM COMPROVANTE",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MOVÉL [FGF]",
+   "valor": "310.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FISCAL",
+   "valor": "310.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.14",
+  "B3": "682.00"
+ },
+ "total_despesas": "688.14",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-688.14",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "34.10"
+  }
+ ],
+ "total_descontos": "34.10",
+ "divisao": [
+  {
+   "clube": "PLANALTO ESPORTE CLUBE - GO",
+   "cnpj": "05.501.161/0001-82",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-688.14"
+  },
+  {
+   "clube": "REALIDADE JOVEM - SP",
+   "cnpj": "21.655.809/0001-21",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/08/2026 22:12:29",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

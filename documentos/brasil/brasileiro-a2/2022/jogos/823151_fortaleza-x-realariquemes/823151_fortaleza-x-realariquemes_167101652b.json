@@ -1,0 +1,108 @@
+{
+ "arquivo": "823151_fortaleza-x-realariquemes_167101652b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "13591",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "FORTALEZA - CE X REAL ARIQUEMES - RO",
+ "mandante": "FORTALEZA - CE",
+ "visitante": "REAL ARIQUEMES - RO",
+ "data": "2022-08-06",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "52",
+ "estadio": "CT RIBAMAR BEZERRA",
+ "cidade": "MARACANAU",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "20.95"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "236.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "941.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SÓCIO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1254.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "20.95",
+  "B3": "5611.40"
+ },
+ "total_despesas": "5632.35",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5632.35",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "70.40"
+  }
+ ],
+ "total_descontos": "70.40",
+ "divisao": [
+  {
+   "clube": "FORTALEZA - CE",
+   "cnpj": "07.319.551/0001-61",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5632.35"
+  },
+  {
+   "clube": "REAL ARIQUEMES - RO",
+   "cnpj": "14.289.647/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/08/2022 14:55:16",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,173 @@
+{
+ "arquivo": "832279_mixto-mt-x-flamengo-rj_16610169b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "19032",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "MIXTO - MT X FLAMENGO - RJ",
+ "mandante": "MIXTO - MT",
+ "visitante": "FLAMENGO - RJ",
+ "data": "2026-02-12",
+ "horario": "21:00",
+ "rodada": "1",
+ "num_jogo": "9",
+ "estadio": "DUTRINHA",
+ "cidade": "CUIABA",
+ "estadio_uf": "MT",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - CORTESIAS - INTEIRA",
+   "disponivel": 120,
+   "devolvidos": 0,
+   "vendidos": 120,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - INTEIRA - INTEIRA",
+   "disponivel": 4904,
+   "devolvidos": 4721,
+   "vendidos": 183,
+   "preco": "40.00",
+   "arrecadacao": "7320.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - MEIA-ENTRADA - MEIA",
+   "disponivel": 1584,
+   "devolvidos": 1244,
+   "vendidos": 340,
+   "preco": "20.00",
+   "arrecadacao": "6800.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 400,
+   "devolvidos": 111,
+   "vendidos": 289,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 7008,
+  "devolvidos": 6076,
+  "vendidos": 932
+ },
+ "receita_bruta": "14120.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "22.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "29.82"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "706.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "706.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "874.54"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "286.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "2750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "4372.68"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "2100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "HOSPEDAGEM, ALIMENTAÇÃO E TRANSPORTE COM COMPROVANTES",
+   "valor": "451.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "4770.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "4000.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "51.82",
+  "B2": "1412.00",
+  "B3": "20805.14"
+ },
+ "total_despesas": "22268.96",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8148.96",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "480.99"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "104.50"
+  }
+ ],
+ "total_descontos": "585.49",
+ "divisao": [
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8148.96"
+  },
+  {
+   "clube": "FLAMENGO - RJ",
+   "cnpj": "33.649.575/0001-99",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "13/02/2026 17:53:37",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,271 @@
+{
+ "arquivo": "828676_corinthians-x-palmeiras_1661016131b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "131/2024",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Corinthians x Palmeiras",
+ "mandante": "Corinthians",
+ "visitante": "Palmeiras",
+ "data": "2024-09-08",
+ "horario": "16:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Oswaldo Teixeira Duarte",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - Inteira",
+   "disponivel": 1287,
+   "devolvidos": 0,
+   "vendidos": 1287,
+   "preco": "20.00",
+   "arrecadacao": "25740.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - VENDA PROIBIDA",
+   "disponivel": 710,
+   "devolvidos": 0,
+   "vendidos": 710,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - Fiel Torcedor",
+   "disponivel": 9096,
+   "devolvidos": 0,
+   "vendidos": 9096,
+   "preco": "16.00",
+   "arrecadacao": "145536.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA* - Inteira",
+   "disponivel": 2153,
+   "devolvidos": 0,
+   "vendidos": 2153,
+   "preco": "20.00",
+   "arrecadacao": "43060.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA* - Meia",
+   "disponivel": 624,
+   "devolvidos": 0,
+   "vendidos": 624,
+   "preco": "10.00",
+   "arrecadacao": "6240.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA* - Fiel Torcedor",
+   "disponivel": 16,
+   "devolvidos": 0,
+   "vendidos": 16,
+   "preco": "14.00",
+   "arrecadacao": "224.00"
+  },
+  {
+   "localizacao": "NUMERADA COBERTA - Inteira",
+   "disponivel": 544,
+   "devolvidos": 0,
+   "vendidos": 544,
+   "preco": "30.00",
+   "arrecadacao": "16320.00"
+  },
+  {
+   "localizacao": "NUMERADA COBERTA - Meia",
+   "disponivel": 23,
+   "devolvidos": 0,
+   "vendidos": 23,
+   "preco": "15.00",
+   "arrecadacao": "345.00"
+  },
+  {
+   "localizacao": "NUMERADA COBERTA - VENDA PROIBIDA",
+   "disponivel": 672,
+   "devolvidos": 0,
+   "vendidos": 672,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "NUMERADA COBERTA - Fiel Torcedor",
+   "disponivel": 696,
+   "devolvidos": 0,
+   "vendidos": 696,
+   "preco": "24.00",
+   "arrecadacao": "16704.00"
+  },
+  {
+   "localizacao": "TRIBUNA - VENDA PROIBIDA",
+   "disponivel": 46,
+   "devolvidos": 0,
+   "vendidos": 46,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 15867,
+  "devolvidos": 0,
+  "vendidos": 15867
+ },
+ "receita_bruta": "254169.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "507.74"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2% ISS",
+   "valor": "5083.38"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "4257.04"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "12708.45"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "4794.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "4290.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "4172.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "25065.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Controladores de Acesso",
+   "valor": "4520.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "735.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Emissão de Ingressos",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "3801.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "9600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OFICIAIS CBF (SUPERVISOR E COORDENADOR)",
+   "valor": "850.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "1600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL CANINDÉ",
+   "valor": "10000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Supervisores Imprensa e Acesso ao Campo",
+   "valor": "578.50"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "507.74",
+  "B2": "22048.87",
+  "B3": "72606.65"
+ },
+ "total_despesas": "95163.26",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "159005.74",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "1130.83"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "159005.74",
+   "desconto": "231.12",
+   "liquido": "158774.62"
+  },
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/09/2024 14:23",
+ "extras": {
+  "codigo_bf": "018343"
+ },
+ "avisos": [],
+ "conferencia": []
+}

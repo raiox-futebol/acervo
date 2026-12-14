@@ -1,0 +1,142 @@
+{
+ "arquivo": "825636_cefama-x-iape_205101628b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MA",
+ "federacao": "FEDERACAO MARANHENSE DE FUTEBOL",
+ "numero": "15122",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CEFAMA - MA X IAPE - MA",
+ "mandante": "CEFAMA - MA",
+ "visitante": "IAPE - MA",
+ "data": "2023-04-30",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "28",
+ "estadio": "NHOZINHO SANTOS",
+ "cidade": "SAO LUIS",
+ "estadio_uf": "MA",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 11,
+   "devolvidos": 0,
+   "vendidos": 11,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 11,
+  "devolvidos": 0,
+  "vendidos": 11
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "16.76"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.35"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "222.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ANALISTA DE CAMPO [CBF]",
+   "valor": "940.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1110.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "430.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "1457.04"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTROS DELEGADOS",
+   "valor": "410.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2266.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "17.11",
+  "B3": "8195.04"
+ },
+ "total_despesas": "8212.15",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8212.15",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "11.00"
+  }
+ ],
+ "total_descontos": "11.00",
+ "divisao": [
+  {
+   "clube": "CEFAMA - MA",
+   "cnpj": "15.063.252/0001-37",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8212.15"
+  },
+  {
+   "clube": "IAPE - MA",
+   "cnpj": "07.232.132/0001-98",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/10/2023 12:02:11",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

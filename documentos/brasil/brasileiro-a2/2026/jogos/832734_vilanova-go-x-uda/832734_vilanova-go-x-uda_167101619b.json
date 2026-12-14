@@ -1,0 +1,86 @@
+{
+ "arquivo": "832734_vilanova-go-x-uda_167101619b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "19286",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "VILA NOVA - GO X UDA - AL",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "UDA - AL",
+ "data": "2026-03-29",
+ "horario": "15:30",
+ "rodada": "3",
+ "num_jogo": "19",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - 1 KG DE ALIMENTO - INTEIRA",
+   "disponivel": 78,
+   "devolvidos": 0,
+   "vendidos": 78,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 78,
+  "devolvidos": 0,
+  "vendidos": 78
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE O QUADRO MÓVEL [FGF]",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MOVÉL [FGF]",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.50",
+  "B3": "600.00"
+ },
+ "total_despesas": "602.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-602.50",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-602.50"
+  },
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/03/2026 09:38:18",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

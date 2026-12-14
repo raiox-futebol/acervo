@@ -1,0 +1,87 @@
+{
+ "arquivo": "830974_ceara-x-uniao_205101643b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "17650",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CEARÁ - CE X UNIÃO - RN",
+ "mandante": "CEARÁ - CE",
+ "visitante": "UNIÃO - RN",
+ "data": "2025-05-10",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "43",
+ "estadio": "CIDADE VOZÃO",
+ "cidade": "ITAITINGA",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "284.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "1570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1350.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4624.00"
+ },
+ "total_despesas": "4624.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4624.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "CEARÁ - CE",
+   "cnpj": "07.369.226/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4624.00"
+  },
+  {
+   "clube": "UNIÃO - RN",
+   "cnpj": "08.693.665/0001-30",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "14/05/2025 15:29:13",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

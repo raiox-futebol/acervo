@@ -1,0 +1,126 @@
+{
+ "arquivo": "832773_rionegro-x-taubate_167101658b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RR",
+ "federacao": "FEDERACAO RORAIMENSE DE FUTEBOL",
+ "numero": "20178",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ATLETICO RIO NEGRO CLUBE - RR X ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+ "mandante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "visitante": "ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+ "data": "2026-05-09",
+ "horario": "18:00",
+ "rodada": "8",
+ "num_jogo": "58",
+ "estadio": "CANARINHO",
+ "cidade": "BOA VISTA",
+ "estadio_uf": "RR",
+ "receitas": [
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - PROMOCIONAL 1 KL DE ALIMENTO - MEIA",
+   "disponivel": 1200,
+   "devolvidos": 900,
+   "vendidos": 300,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1200,
+  "devolvidos": 900,
+  "vendidos": 300
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "9.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "3666.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOCAÇÃO DE GRADES",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MATERIAL DE EXPEDIENTE",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTROS DELEGADOS",
+   "valor": "360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "560.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "360.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "9.60",
+  "B3": "7896.00"
+ },
+ "total_despesas": "7905.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7905.60",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7905.60"
+  },
+  {
+   "clube": "ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+   "cnpj": "23.487.581/0001-33",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/05/2026 13:10:44",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

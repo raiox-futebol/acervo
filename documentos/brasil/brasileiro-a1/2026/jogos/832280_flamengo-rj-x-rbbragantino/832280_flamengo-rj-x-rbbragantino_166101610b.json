@@ -1,0 +1,87 @@
+{
+ "arquivo": "832280_flamengo-rj-x-rbbragantino_166101610b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": null,
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A1 - 2026",
+ "jogo": "—  CRFLAMENGO | x RED BULL BRAGANTINO",
+ "mandante": "CRFLAMENGO",
+ "visitante": "RED BULL BRAGANTINO",
+ "data": "2026-02-20",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "LUSO BRASILEIRO ul",
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCDA - VENDA PROIBIDA",
+   "disponivel": 999,
+   "devolvidos": 673,
+   "vendidos": 326,
+   "preco": null,
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "devolvidos": 673,
+  "vendidos": 326
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "651.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "ÍDESPESA OPERACIONAL E DELEGADO",
+   "valor": "1210.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO VENDA E PRÉ VENDA DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "7248.63"
+ },
+ "total_despesas": "7248.63",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7243.63",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "193.60"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "193.60",
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "arrecadação das receitas = 0",
+  "resultado_final": "-7248.63"
+ },
+ "avisos": [
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=965-1093): conferir",
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 1861.00 != total 7248.63",
+  "despesas: soma 1861.00 != total 7248.63",
+  "renda líquida: 0.00 - 7248.63 - 0 != -7243.63"
+ ]
+}

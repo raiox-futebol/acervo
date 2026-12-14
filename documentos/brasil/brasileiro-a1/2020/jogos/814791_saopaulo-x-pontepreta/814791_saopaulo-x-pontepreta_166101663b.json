@@ -1,0 +1,119 @@
+{
+ "arquivo": "814791_saopaulo-x-pontepreta_166101663b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "63/2020",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "São Paulo x Ponte Preta",
+ "mandante": "São Paulo",
+ "visitante": "Ponte Preta",
+ "data": "2020-09-09",
+ "horario": "17:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Marcelo Portugal Gouvêa (Laudo Natel)",
+ "cidade": "Cotia",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "816.28"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL- CLUBE",
+   "valor": "367.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "1690.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "4081.39"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - DIARIA/TRANSPORTE",
+   "valor": "183.21"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, ARRECADADOR E SUPERVISOR",
+   "valor": "709.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "454.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "1839.05"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "1184.08",
+  "B3": "8957.57"
+ },
+ "total_despesas": "10141.65",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10141.65",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "153.64"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "202.29"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-10141.65",
+   "desconto": null,
+   "liquido": "-10141.65"
+  },
+  {
+   "clube": "Ponte Preta",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/09/2020 20:17",
+ "extras": {
+  "codigo_bf": "000667",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

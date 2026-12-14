@@ -1,0 +1,133 @@
+{
+ "arquivo": "819471_atletico-mg-x-alianca_167101614b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "11320",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ATLÉTICO MINEIRO - MG X ALIANÇA - GO",
+ "mandante": "ATLÉTICO MINEIRO - MG",
+ "visitante": "ALIANÇA - GO",
+ "data": "2021-05-15",
+ "horario": "14:00",
+ "rodada": "1",
+ "num_jogo": "14",
+ "estadio": "SESC ALTEROSAS",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "16.76"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "352.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - SOBRE ARBITRAGEM PRELIMINAR",
+   "valor": "391.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM PRELIMINAR",
+   "valor": "1957.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1760.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1185.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "457.28"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "16.76",
+  "B3": "7853.30"
+ },
+ "total_despesas": "7870.06",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7870.06",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "215.32"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "193.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "13.70"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "77.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "41.25"
+  }
+ ],
+ "total_descontos": "540.87",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO MINEIRO - MG",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7870.06"
+  },
+  {
+   "clube": "ALIANÇA - GO",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/05/2021 16:21:08",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

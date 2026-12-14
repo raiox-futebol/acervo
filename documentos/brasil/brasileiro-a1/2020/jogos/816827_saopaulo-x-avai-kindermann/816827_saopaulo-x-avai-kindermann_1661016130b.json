@@ -1,0 +1,114 @@
+{
+ "arquivo": "816827_saopaulo-x-avai-kindermann_1661016130b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "130/2020",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "São Paulo x Ae Kindermann (SC)",
+ "mandante": "São Paulo",
+ "visitante": "Ae Kindermann (SC)",
+ "data": "2020-11-08",
+ "horario": "18:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Barueri",
+ "cidade": "Barueri",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL- CLUBE",
+   "valor": "91.95"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "3380.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, ARRECADADOR E SUPERVISOR",
+   "valor": "633.38"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "476.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PRESTADORES DE SERVICOS",
+   "valor": "7000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PRESTADORES DE SERVICOS - DIARIA/ALIMENT/TRANSPORT",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "459.76"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "91.95",
+  "B3": "12369.14"
+ },
+ "total_despesas": "12461.09",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12461.09",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "50.57"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-12461.09",
+   "desconto": null,
+   "liquido": "-12461.09"
+  },
+  {
+   "clube": "Ae Kindermann (SC)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/11/2020 11:34",
+ "extras": {
+  "codigo_bf": "001080",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

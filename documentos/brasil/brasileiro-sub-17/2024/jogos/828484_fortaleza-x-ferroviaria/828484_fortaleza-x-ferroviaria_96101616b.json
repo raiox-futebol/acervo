@@ -1,0 +1,99 @@
+{
+ "arquivo": "828484_fortaleza-x-ferroviaria_96101616b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "16546",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "FORTALEZA - CE X FERROVIÁRIA - SP",
+ "mandante": "FORTALEZA - CE",
+ "visitante": "FERROVIÁRIA - SP",
+ "data": "2024-07-31",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "16",
+ "estadio": "CT RIBAMAR BEZERRA",
+ "cidade": "MARACANAU",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "8% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "292.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1460.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "1820.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3289.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "6861.20"
+ },
+ "total_despesas": "6861.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6861.20",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "FORTALEZA - CE",
+   "cnpj": "07.319.551/0001-61",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6861.20"
+  },
+  {
+   "clube": "FERROVIÁRIA - SP",
+   "cnpj": "06.020.811/0001-30",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/08/2024 14:50:03",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,123 @@
+{
+ "arquivo": "825672_remo-x-iape_205101638b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "14267",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "REMO - PA X IAPE - MA",
+ "mandante": "REMO - PA",
+ "visitante": "IAPE - MA",
+ "data": "2023-05-06",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "38",
+ "estadio": "BAENÃO",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL DE TERCEIROS",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "490.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "2800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES, ASSESSORES E INSPETORES",
+   "valor": "1340.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BILHETEIROS / PORTEIROS",
+   "valor": "2500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA DO QUADRO MÓVEL TERCEIROS",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS DA ARBITRAGEM",
+   "valor": "690.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "1740.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "422.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "10702.40"
+ },
+ "total_despesas": "10702.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10702.40",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "269.72"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE REMUNERAÇÃO DO QUADRO MÓVEL DE TERCEIROS",
+   "valor": "66.00"
+  }
+ ],
+ "total_descontos": "335.72",
+ "divisao": [
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-10702.40"
+  },
+  {
+   "clube": "IAPE - MA",
+   "cnpj": "07.232.132/0001-98",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/05/2023 14:06:30",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

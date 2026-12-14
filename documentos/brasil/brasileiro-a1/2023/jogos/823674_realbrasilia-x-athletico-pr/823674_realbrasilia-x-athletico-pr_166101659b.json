@@ -1,0 +1,145 @@
+{
+ "arquivo": "823674_realbrasilia-x-athletico-pr_166101659b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "14107",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "REAL BRASÍLIA - DF X ATHLETICO PARANAENSE - PR",
+ "mandante": "REAL BRASÍLIA - DF",
+ "visitante": "ATHLETICO PARANAENSE - PR",
+ "data": "2023-04-23",
+ "horario": "15:00",
+ "rodada": "8",
+ "num_jogo": "59",
+ "estadio": "DEFELÊ",
+ "cidade": "BRASILIA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "INTEIRA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 27,
+   "devolvidos": 0,
+   "vendidos": 27,
+   "preco": "10.00",
+   "arrecadacao": "270.00"
+  },
+  {
+   "localizacao": "MEIA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 17,
+   "devolvidos": 0,
+   "vendidos": 17,
+   "preco": "5.00",
+   "arrecadacao": "85.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 94,
+  "devolvidos": 0,
+  "vendidos": 94
+ },
+ "receita_bruta": "355.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.76"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "17.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "17.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "514.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1050.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.76",
+  "B2": "35.50",
+  "B3": "5334.00"
+ },
+ "total_despesas": "5373.26",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5018.26",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "151.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "55.00"
+  }
+ ],
+ "total_descontos": "206.80",
+ "divisao": [
+  {
+   "clube": "REAL BRASÍLIA - DF",
+   "cnpj": "00.069.949/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5018.26"
+  },
+  {
+   "clube": "ATHLETICO PARANAENSE - PR",
+   "cnpj": "76.710.649/0001-68",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/04/2023 18:35:55",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

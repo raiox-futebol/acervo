@@ -1,0 +1,114 @@
+{
+ "arquivo": "826183_gremio-x-rbbragantino_56101655b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "15984",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "GRÊMIO - RS X RED BULL BRAGANTINO - SP",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "RED BULL BRAGANTINO - SP",
+ "data": "2024-06-12",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "55",
+ "estadio": "SESC PROTÁSIO ALVES",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 36,
+   "devolvidos": 0,
+   "vendidos": 36,
+   "preco": "5.00",
+   "arrecadacao": "180.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 36,
+  "devolvidos": 0,
+  "vendidos": 36
+ },
+ "receita_bruta": "180.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.15"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "9.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "9.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "888.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4440.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2329.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.15",
+  "B2": "18.00",
+  "B3": "7657.00"
+ },
+ "total_despesas": "7676.15",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7496.15",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "488.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "128.72"
+  }
+ ],
+ "total_descontos": "617.12",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7496.15"
+  },
+  {
+   "clube": "RED BULL BRAGANTINO - SP",
+   "cnpj": "51.315.976/0001-94",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "14/06/2024 14:43:37",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

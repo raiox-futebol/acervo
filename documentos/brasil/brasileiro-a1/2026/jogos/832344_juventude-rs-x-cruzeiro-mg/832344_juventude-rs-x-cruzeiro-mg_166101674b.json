@@ -1,0 +1,127 @@
+{
+ "arquivo": "832344_juventude-rs-x-cruzeiro-mg_166101674b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "19878",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "JUVENTUDE - RS X CRUZEIRO - MG",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "CRUZEIRO - MG",
+ "data": "2026-05-01",
+ "horario": "15:00",
+ "rodada": "9",
+ "num_jogo": "74",
+ "estadio": "ALFREDO JACONI",
+ "cidade": "CAXIAS DO SUL",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "DESCOBERTA ARQUIBANCADA - - INTEIRA",
+   "disponivel": 210,
+   "devolvidos": 0,
+   "vendidos": 210,
+   "preco": "10.00",
+   "arrecadacao": "2100.00"
+  },
+  {
+   "localizacao": "DESCOBERTA ARQUIBANCADA - VISITANTE - INTEIRA",
+   "disponivel": 32,
+   "devolvidos": 0,
+   "vendidos": 32,
+   "preco": "10.00",
+   "arrecadacao": "320.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 242,
+  "devolvidos": 0,
+  "vendidos": 242
+ },
+ "receita_bruta": "2420.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "7.74"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "121.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "121.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "858.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "229.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4290.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "4800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "5399.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "7.74",
+  "B2": "242.00",
+  "B3": "15577.32"
+ },
+ "total_despesas": "15827.06",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13407.06",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "598.13"
+  }
+ ],
+ "total_descontos": "598.13",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13407.06"
+  },
+  {
+   "clube": "CRUZEIRO - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/05/2026 13:24:53",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,123 @@
+{
+ "arquivo": "824709_botafogo-pb-x-botafogo-rj_56101629b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PB",
+ "federacao": "FEDERACAO PARAIBANA DE FUTEBOL",
+ "numero": "14086",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "BOTAFOGO - PB X BOTAFOGO - RJ",
+ "mandante": "BOTAFOGO - PB",
+ "visitante": "BOTAFOGO - RJ",
+ "data": "2023-03-29",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "29",
+ "estadio": "ALMEIDÃO",
+ "cidade": "JOAO PESSOA",
+ "estadio_uf": "PB",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "262.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADAS DE APOIO",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "338.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1310.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA E TRANSPORTE DE APOIO",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "2620.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE APOIO DA FEDERAÇÃO",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1690.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "8020.00"
+ },
+ "total_despesas": "8020.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8020.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "144.10"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "99.00"
+  }
+ ],
+ "total_descontos": "243.10",
+ "divisao": [
+  {
+   "clube": "BOTAFOGO - PB",
+   "cnpj": "08.951.311/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8020.00"
+  },
+  {
+   "clube": "BOTAFOGO - RJ",
+   "cnpj": "44.705.141/0001-85",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/03/2023 16:57:58",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,102 @@
+{
+ "arquivo": "833506_guaranideparipueira-x-prosperidade_205101680b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "19771",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "GUARANI DE PARIPUEIRA - AL X PROSPERIDADE F. C. - ES",
+ "mandante": "GUARANI DE PARIPUEIRA - AL",
+ "visitante": "PROSPERIDADE F. C. - ES",
+ "data": "2026-04-26",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "80",
+ "estadio": "MANOEL DE AMORIM",
+ "cidade": "SAO MIGUEL DOS CAMPOS",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "514.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "1600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "3800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "3500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1006.28"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "13190.28"
+ },
+ "total_despesas": "13190.28",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13190.28",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "GUARANI DE PARIPUEIRA - AL",
+   "cnpj": "24.109.404/0001-86",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13190.28"
+  },
+  {
+   "clube": "PROSPERIDADE F. C. - ES",
+   "cnpj": "46.840.669/0001-92",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/04/2026 16:05:43",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

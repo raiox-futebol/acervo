@@ -1,0 +1,87 @@
+{
+ "arquivo": "834414_ajap-x-rionegro_96101642b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "20558",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "SOCIEDADADE ESPORTIVA E RECREATIVA AJAP - SC X ATLETICO RIO NEGRO CLUBE - RR",
+ "mandante": "SOCIEDADADE ESPORTIVA E RECREATIVA AJAP - SC",
+ "visitante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "data": "2026-06-20",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "42",
+ "estadio": "LEOPOLDO OPELT",
+ "cidade": "PINHALZINHO",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 32,
+   "devolvidos": 0,
+   "vendidos": 32,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 32,
+  "devolvidos": 0,
+  "vendidos": 32
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.02"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "630.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.02",
+  "B3": "630.00"
+ },
+ "total_despesas": "631.02",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-631.02",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "35.20"
+  }
+ ],
+ "total_descontos": "35.20",
+ "divisao": [
+  {
+   "clube": "SOCIEDADADE ESPORTIVA E RECREATIVA AJAP - SC",
+   "cnpj": "83.524.082/0001-09",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-631.02"
+  },
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/06/2026 15:56:28",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

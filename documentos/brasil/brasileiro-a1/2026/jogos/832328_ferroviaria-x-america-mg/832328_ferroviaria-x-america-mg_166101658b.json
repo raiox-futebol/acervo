@@ -1,0 +1,208 @@
+{
+ "arquivo": "832328_ferroviaria-x-america-mg_166101658b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "58/2026",
+ "competicao": "Brasileiro Feminino A-1 - Amador",
+ "jogo": "Ferroviária x América FC SAF (MG)",
+ "mandante": "Ferroviária",
+ "visitante": "América FC SAF (MG)",
+ "data": "2026-04-20",
+ "horario": "19:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Fonte Luminosa",
+ "cidade": "Araraquara",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA 02 - Inteira",
+   "disponivel": 38,
+   "devolvidos": 0,
+   "vendidos": 38,
+   "preco": "10.00",
+   "arrecadacao": "380.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 02 - Meia",
+   "disponivel": 39,
+   "devolvidos": 0,
+   "vendidos": 39,
+   "preco": "5.00",
+   "arrecadacao": "195.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 02 - Sócio",
+   "disponivel": 358,
+   "devolvidos": 0,
+   "vendidos": 358,
+   "preco": "5.00",
+   "arrecadacao": "1790.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - Inteira",
+   "disponivel": 3,
+   "devolvidos": 0,
+   "vendidos": 3,
+   "preco": "10.00",
+   "arrecadacao": "30.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - Meia",
+   "disponivel": 23,
+   "devolvidos": 0,
+   "vendidos": 23,
+   "preco": "5.00",
+   "arrecadacao": "115.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 461,
+  "devolvidos": 0,
+  "vendidos": 461
+ },
+ "receita_bruta": "2510.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "14.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "301.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "3728.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4195.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "769.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "2520.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gradeamento",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "3420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "950.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "14.75",
+  "B2": "301.00",
+  "B3": "23282.30"
+ },
+ "total_despesas": "23598.05",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-21088.05",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "165.55"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-21088.05",
+   "desconto": "0.00",
+   "liquido": "-21088.05"
+  },
+  {
+   "clube": "América FC SAF (MG)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/04/2026 17:06",
+ "extras": {
+  "codigo_bf": "029518"
+ },
+ "avisos": [],
+ "conferencia": []
+}

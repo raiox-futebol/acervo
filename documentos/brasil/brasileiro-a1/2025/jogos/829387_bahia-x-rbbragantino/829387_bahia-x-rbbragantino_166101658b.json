@@ -1,0 +1,164 @@
+{
+ "arquivo": "829387_bahia-x-rbbragantino_166101658b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "17490",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "BAHIA - BA X RED BULL BRAGANTINO - SP",
+ "mandante": "BAHIA - BA",
+ "visitante": "RED BULL BRAGANTINO - SP",
+ "data": "2025-05-01",
+ "horario": "15:00",
+ "rodada": "8",
+ "num_jogo": "58",
+ "estadio": "JÓIA DA PRINCESA",
+ "cidade": "FEIRA DE SANTANA",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - PROMOCIONAL - INTEIRA",
+   "disponivel": 134,
+   "devolvidos": 0,
+   "vendidos": 134,
+   "preco": "1.00",
+   "arrecadacao": "134.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 134,
+  "devolvidos": 0,
+  "vendidos": 134
+ },
+ "receita_bruta": "134.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "13.40"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.29"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "6.70"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "6.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1262.78"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DESIGNAÇÃO OFICIAL DA CBF/FBF (COORDENADORES E SUPERVISORES",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "340.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "6313.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ASSESSOR\\SUPERVISOR DE ARBITRAGEM",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM APOIO/ASSESSOR CEAF",
+   "valor": "167.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "1367.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1700.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "17.69",
+  "B2": "13.40",
+  "B3": "11451.20"
+ },
+ "total_despesas": "11482.29",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11348.29",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "77.86"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "187.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "145.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A REMUNERAÇÃO DO(S) DESIGNADOS DA CBF/FBF",
+   "valor": "12.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "85.00"
+  }
+ ],
+ "total_descontos": "507.86",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11348.29"
+  },
+  {
+   "clube": "RED BULL BRAGANTINO - SP",
+   "cnpj": "51.315.976/0001-94",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "05/05/2025 13:25:03",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

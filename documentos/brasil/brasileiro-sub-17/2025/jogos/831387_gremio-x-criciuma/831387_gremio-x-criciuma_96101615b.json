@@ -1,0 +1,93 @@
+{
+ "arquivo": "831387_gremio-x-criciuma_96101615b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "18084",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "GRÊMIO - RS X CRICIÚMA - SC",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "CRICIÚMA - SC",
+ "data": "2025-06-21",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "15",
+ "estadio": "CT HÉLIO DOURADO CAMPO 2",
+ "cidade": "ELDORADO DO SUL",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "646.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3230.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3558.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "7434.40"
+ },
+ "total_despesas": "7434.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7434.40",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "321.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "173.59"
+  }
+ ],
+ "total_descontos": "494.79",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7434.40"
+  },
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/06/2025 16:26:39",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

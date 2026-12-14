@@ -1,0 +1,108 @@
+{
+ "arquivo": "826226_uda-x-cuiaba_56101698b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "16148",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "UDA - AL X CUIABÁ SAF - MT",
+ "mandante": "UDA - AL",
+ "visitante": "CUIABÁ SAF - MT",
+ "data": "2024-06-26",
+ "horario": "15:00",
+ "rodada": "10",
+ "num_jogo": "98",
+ "estadio": "REI PELÉ",
+ "cidade": "MACEIO",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "3500.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "708.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "2200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3540.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA ADMINISTRATIVA",
+   "valor": "590.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "4780.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "631.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3500.00",
+  "B3": "12449.20"
+ },
+ "total_despesas": "15949.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-15949.20",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "171.60"
+  }
+ ],
+ "total_descontos": "171.60",
+ "divisao": [
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-15949.20"
+  },
+  {
+   "clube": "CUIABÁ SAF - MT",
+   "cnpj": "04.847.144/0001-39",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/06/2024 17:53:28",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

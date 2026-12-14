@@ -1,0 +1,114 @@
+{
+ "arquivo": "823088_sport-x-docemel_205101637b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "13348",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "SPORT - PE X DOCE MEL - BA",
+ "mandante": "SPORT - PE",
+ "visitante": "DOCE MEL - BA",
+ "data": "2022-07-03",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "37",
+ "estadio": "ILHA DO RETIRO",
+ "cidade": "RECIFE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "SOCIAIS SOCIAIS - - INTEIRA",
+   "disponivel": 342,
+   "devolvidos": 0,
+   "vendidos": 342,
+   "preco": "5.00",
+   "arrecadacao": "1710.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 342,
+  "devolvidos": 0,
+  "vendidos": 342
+ },
+ "receita_bruta": "1710.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "13.68"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "85.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "85.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "236.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "890.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "13.68",
+  "B2": "171.00",
+  "B3": "2306.00"
+ },
+ "total_despesas": "2490.68",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-780.68",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "103.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "53.82"
+  }
+ ],
+ "total_descontos": "157.22",
+ "divisao": [
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-780.68"
+  },
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/07/2022 17:40:22",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

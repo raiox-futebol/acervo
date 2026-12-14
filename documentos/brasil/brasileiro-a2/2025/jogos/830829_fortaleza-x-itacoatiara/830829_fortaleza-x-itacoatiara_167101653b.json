@@ -1,0 +1,85 @@
+{
+ "arquivo": "830829_fortaleza-x-itacoatiara_167101653b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "18018",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "FORTALEZA EC SAF - CE X ITACOATIARA FUTEBOL CLUBE - AM",
+ "mandante": "FORTALEZA EC SAF - CE",
+ "visitante": "ITACOATIARA FUTEBOL CLUBE - AM",
+ "data": "2025-06-14",
+ "horario": "18:00",
+ "rodada": "7",
+ "num_jogo": "53",
+ "estadio": "PRESIDENTE VARGAS",
+ "cidade": "FORTALEZA",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "8% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "7035.92"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "7035.92"
+ },
+ "total_despesas": "7035.92",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7035.92",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "35.20"
+  }
+ ],
+ "total_descontos": "35.20",
+ "divisao": [
+  {
+   "clube": "FORTALEZA EC SAF - CE",
+   "cnpj": "53.406.952/0001-76",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7035.92"
+  },
+  {
+   "clube": "ITACOATIARA FUTEBOL CLUBE - AM",
+   "cnpj": "33.309.936/0001-58",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/06/2025 13:50:07",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

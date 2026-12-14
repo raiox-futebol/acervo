@@ -1,0 +1,206 @@
+{
+ "arquivo": "832341_atletico-mg-x-botafogo-rj_166101671b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "19777",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "ATLÉTICO MINEIRO - MG X BOTAFOGO - RJ",
+ "mandante": "ATLÉTICO MINEIRO - MG",
+ "visitante": "BOTAFOGO - RJ",
+ "data": "2026-04-27",
+ "horario": "21:00",
+ "rodada": "8",
+ "num_jogo": "71",
+ "estadio": "ARENA MRV",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "BRAHMA CADEIRA - BRAHMA OESTE - INTEIRA",
+   "disponivel": 23,
+   "devolvidos": 0,
+   "vendidos": 23,
+   "preco": "20.00",
+   "arrecadacao": "460.00"
+  },
+  {
+   "localizacao": "BRAHMA CADEIRA - BRAHMA OESTE - MEIA",
+   "disponivel": 42,
+   "devolvidos": 0,
+   "vendidos": 42,
+   "preco": "10.00",
+   "arrecadacao": "420.00"
+  },
+  {
+   "localizacao": "CONVENIOS, AUTORIDADES E SERVIÇOS CADEIRA - CONVENIOS, AUTORIDADES E SERVIÇOS - INTEIRA",
+   "disponivel": 269,
+   "devolvidos": 0,
+   "vendidos": 269,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "INTER CADEIRA - INTER SUL/LESTE - VISITANTE - INTEIRA",
+   "disponivel": 12,
+   "devolvidos": 0,
+   "vendidos": 12,
+   "preco": "20.00",
+   "arrecadacao": "240.00"
+  },
+  {
+   "localizacao": "INTER CADEIRA - INTER SUL/LESTE - VISITANTE - MEIA",
+   "disponivel": 14,
+   "devolvidos": 0,
+   "vendidos": 14,
+   "preco": "10.00",
+   "arrecadacao": "140.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 360,
+  "devolvidos": 0,
+  "vendidos": 360
+ },
+ "receita_bruta": "1260.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "11.52"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "3% - ISS [RENDA BRUTA] CLUBE",
+   "valor": "37.80"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "63.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "488.34"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "492.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "2710.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2441.71"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "1152.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "3680.82"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2460.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "29295.82"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "558.29"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "11.52",
+  "B2": "100.80",
+  "B3": "45329.48"
+ },
+ "total_despesas": "45441.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-44181.80",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "268.59"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "201.30"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "20.03"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "84.75"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "360.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "86.63"
+  }
+ ],
+ "total_descontos": "1021.70",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO MINEIRO - MG",
+   "cnpj": "52.177.416/0001-83",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-44181.80"
+  },
+  {
+   "clube": "BOTAFOGO - RJ",
+   "cnpj": "44.705.141/0001-85",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/04/2026 17:56:04",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

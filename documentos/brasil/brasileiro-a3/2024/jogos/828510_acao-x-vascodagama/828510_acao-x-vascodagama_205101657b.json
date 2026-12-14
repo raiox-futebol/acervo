@@ -1,0 +1,188 @@
+{
+ "arquivo": "828510_acao-x-vascodagama_205101657b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "16268",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "AÇÃO - MT X VASCO DA GAMA S.A.F. - RJ",
+ "mandante": "AÇÃO - MT",
+ "visitante": "VASCO DA GAMA S.A.F. - RJ",
+ "data": "2024-07-06",
+ "horario": "17:00",
+ "rodada": "1",
+ "num_jogo": "57",
+ "estadio": "DUTRINHA",
+ "cidade": "CUIABA",
+ "estadio_uf": "MT",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - CORTESIA - INTEIRA",
+   "disponivel": 104,
+   "devolvidos": 24,
+   "vendidos": 80,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - INGRESSO - INTEIRA",
+   "disponivel": 304,
+   "devolvidos": 273,
+   "vendidos": 31,
+   "preco": "20.00",
+   "arrecadacao": "620.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - INGRESSO - MEIA",
+   "disponivel": 200,
+   "devolvidos": 162,
+   "vendidos": 38,
+   "preco": "10.00",
+   "arrecadacao": "380.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 104,
+   "devolvidos": 98,
+   "vendidos": 6,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 712,
+  "devolvidos": 557,
+  "vendidos": 155
+ },
+ "receita_bruta": "1000.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.96"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "268.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "104.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "542.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1340.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "210.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "520.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "319.97"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "HOSPEDAGEM, ALIMENTAÇÃO E TRANSPORTE COM COMPROVANTES",
+   "valor": "981.32"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "10000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2714.48"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "15.96",
+  "B2": "100.00",
+  "B3": "17850.67"
+ },
+ "total_despesas": "17966.63",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16966.63",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "397.04"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "57.20"
+  }
+ ],
+ "total_descontos": "454.24",
+ "divisao": [
+  {
+   "clube": "AÇÃO - MT",
+   "cnpj": "08.614.084/0001-65",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-16966.63"
+  },
+  {
+   "clube": "VASCO DA GAMA S.A.F. - RJ",
+   "cnpj": "47.589.413/0001-17",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/07/2024 15:02:01",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

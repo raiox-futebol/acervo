@@ -1,0 +1,127 @@
+{
+ "arquivo": "832372_juventude-rs-x-gremio_1661016102b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "20221",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "JUVENTUDE - RS X GRÊMIO - RS",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "GRÊMIO - RS",
+ "data": "2026-05-24",
+ "horario": "15:00",
+ "rodada": "12",
+ "num_jogo": "102",
+ "estadio": "MONTANHA DOS VINHEDOS",
+ "cidade": "BENTO GONCALVES",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA CORTESIA - INTEIRA",
+   "disponivel": 101,
+   "devolvidos": 0,
+   "vendidos": 101,
+   "preco": "10.00",
+   "arrecadacao": "1010.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA VISITANTE INTEIRA - INTEIRA",
+   "disponivel": 149,
+   "devolvidos": 0,
+   "vendidos": 149,
+   "preco": "10.00",
+   "arrecadacao": "1490.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 250,
+  "devolvidos": 0,
+  "vendidos": 250
+ },
+ "receita_bruta": "2500.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "8.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "125.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "125.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "567.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2835.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "11596.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3521.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8.00",
+  "B2": "250.00",
+  "B3": "18520.60"
+ },
+ "total_despesas": "18778.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16278.60",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "311.85"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "187.06"
+  }
+ ],
+ "total_descontos": "498.91",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-16278.60"
+  },
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/05/2026 18:24:19",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

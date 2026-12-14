@@ -1,0 +1,91 @@
+{
+ "arquivo": "830960_ipojuca-x-mixto-pb_205101629b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "17536",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "IPOJUCA - PE X MIXTO - PB",
+ "mandante": "IPOJUCA - PE",
+ "visitante": "MIXTO - PB",
+ "data": "2025-05-04",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "29",
+ "estadio": "ANTÔNIO DOURADO",
+ "cidade": "IPOJUCA",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 37,
+   "devolvidos": 0,
+   "vendidos": 37,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 37,
+  "devolvidos": 0,
+  "vendidos": 37
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.18"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "284.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2242.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.18",
+  "B3": "3946.00"
+ },
+ "total_despesas": "3947.18",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3947.18",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "IPOJUCA - PE",
+   "cnpj": "08.952.505/0001-68",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3947.18"
+  },
+  {
+   "clube": "MIXTO - PB",
+   "cnpj": "21.423.953/0001-32",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/05/2025 14:04:45",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

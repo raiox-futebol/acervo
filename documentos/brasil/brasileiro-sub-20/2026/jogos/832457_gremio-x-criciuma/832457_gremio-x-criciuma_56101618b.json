@@ -1,0 +1,119 @@
+{
+ "arquivo": "832457_gremio-x-criciuma_56101618b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "19181",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "GRÊMIO - RS X CRICIÚMA - SC",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "CRICIÚMA - SC",
+ "data": "2026-03-12",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "18",
+ "estadio": "AIRTON FERREIRA DA SILVA",
+ "cidade": "ELDORADO DO SUL",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 150,
+   "devolvidos": 0,
+   "vendidos": 150,
+   "preco": "10.00",
+   "arrecadacao": "1500.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 150,
+  "devolvidos": 0,
+  "vendidos": 150
+ },
+ "receita_bruta": "1500.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.80"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "75.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "75.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "15.26"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "625.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2723.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.80",
+  "B2": "150.00",
+  "B3": "6963.86"
+ },
+ "total_despesas": "7118.66",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5618.66",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "335.09"
+  }
+ ],
+ "total_descontos": "335.09",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5618.66"
+  },
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/03/2026 15:46:32",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

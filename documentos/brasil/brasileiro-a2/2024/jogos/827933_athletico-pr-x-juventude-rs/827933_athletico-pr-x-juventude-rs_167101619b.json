@@ -1,0 +1,108 @@
+{
+ "arquivo": "827933_athletico-pr-x-juventude-rs_167101619b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PR",
+ "federacao": "FEDERACAO PARANAENSE DE FUTEBOL",
+ "numero": "15547",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ATHLETICO PARANAENSE - PR X JUVENTUDE - RS",
+ "mandante": "ATHLETICO PARANAENSE - PR",
+ "visitante": "JUVENTUDE - RS",
+ "data": "2024-04-28",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "19",
+ "estadio": "CAT DO CAJÚ",
+ "cidade": "CURITIBA",
+ "estadio_uf": "PR",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D",
+   "valor": "385.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D [ARBITRAGEM]",
+   "valor": "3790.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "850.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "6971.50"
+ },
+ "total_despesas": "6971.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6971.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "162.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "93.50"
+  }
+ ],
+ "total_descontos": "256.30",
+ "divisao": [
+  {
+   "clube": "ATHLETICO PARANAENSE - PR",
+   "cnpj": "76.710.649/0001-68",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6971.50"
+  },
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2024 15:17:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

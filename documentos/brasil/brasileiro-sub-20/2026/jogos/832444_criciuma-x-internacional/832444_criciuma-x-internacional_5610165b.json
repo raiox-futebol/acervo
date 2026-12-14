@@ -1,0 +1,97 @@
+{
+ "arquivo": "832444_criciuma-x-internacional_5610165b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "19137",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "CRICIÚMA - SC X INTERNACIONAL - RS",
+ "mandante": "CRICIÚMA - SC",
+ "visitante": "INTERNACIONAL - RS",
+ "data": "2026-03-08",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "5",
+ "estadio": "CT ANTENOR ANGELONI (CRICIÚMA/SC)",
+ "cidade": "CURITIBA",
+ "estadio_uf": "PR",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 15,
+   "devolvidos": 0,
+   "vendidos": 15,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 15,
+  "devolvidos": 0,
+  "vendidos": 15
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.48"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "980.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "1200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "4773.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.48",
+  "B3": "6953.00"
+ },
+ "total_despesas": "6953.48",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6953.48",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "107.80"
+  }
+ ],
+ "total_descontos": "107.80",
+ "divisao": [
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6953.48"
+  },
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": "92.894.500/0001-32",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/03/2026 16:38:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

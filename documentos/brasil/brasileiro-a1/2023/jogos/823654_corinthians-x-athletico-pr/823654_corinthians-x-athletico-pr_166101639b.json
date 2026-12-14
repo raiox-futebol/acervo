@@ -1,0 +1,227 @@
+{
+ "arquivo": "823654_corinthians-x-athletico-pr_166101639b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "39/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Corinthians x Athletico Paranaense (PR)",
+ "mandante": "Corinthians",
+ "visitante": "Athletico Paranaense (PR)",
+ "data": "2023-03-26",
+ "horario": "18:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Francisco Ribeiro Nogueira",
+ "cidade": "Mogi das Cruzes",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA COBERTA - Fiel Torcedor",
+   "disponivel": 519,
+   "devolvidos": 0,
+   "vendidos": 519,
+   "preco": "0.00",
+   "arrecadacao": "2840.00"
+  },
+  {
+   "localizacao": "SETOR A - Inteira",
+   "disponivel": 270,
+   "devolvidos": 0,
+   "vendidos": 270,
+   "preco": "20.00",
+   "arrecadacao": "5400.00"
+  },
+  {
+   "localizacao": "SETOR A - Meia",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "10.00",
+   "arrecadacao": "70.00"
+  },
+  {
+   "localizacao": "SETOR A - Fiel Torcedor",
+   "disponivel": 1947,
+   "devolvidos": 0,
+   "vendidos": 1947,
+   "preco": "0.00",
+   "arrecadacao": "31024.00"
+  },
+  {
+   "localizacao": "SETOR B - Inteira",
+   "disponivel": 44,
+   "devolvidos": 0,
+   "vendidos": 44,
+   "preco": "20.00",
+   "arrecadacao": "880.00"
+  },
+  {
+   "localizacao": "SETOR B - Fiel Torcedor",
+   "disponivel": 1619,
+   "devolvidos": 0,
+   "vendidos": 1619,
+   "preco": "0.00",
+   "arrecadacao": "22064.00"
+  },
+  {
+   "localizacao": "SETOR C - MANDANTE - Fiel Torcedor",
+   "disponivel": 942,
+   "devolvidos": 0,
+   "vendidos": 942,
+   "preco": "0.00",
+   "arrecadacao": "12496.00"
+  },
+  {
+   "localizacao": "SETOR C - VISITANTE - VENDA PROIBIDA",
+   "disponivel": 40,
+   "devolvidos": 0,
+   "vendidos": 40,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 5388,
+  "devolvidos": 0,
+  "vendidos": 5388
+ },
+ "receita_bruta": "74774.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "161.64"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1107.90"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "3738.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3612.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2255.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "345.78"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5539.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "975.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1152.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "2200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "2290.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "350.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "161.64",
+  "B2": "4846.60",
+  "B3": "19390.20"
+ },
+ "total_despesas": "24398.44",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "50375.56",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "359.23"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "50375.56",
+   "desconto": "10365.03",
+   "liquido": "40010.53"
+  },
+  {
+   "clube": "Athletico Paranaense (PR)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/03/2023 18:27",
+ "extras": {
+  "codigo_bf": "006037"
+ },
+ "avisos": [],
+ "conferencia": [
+  "receita \"CADEIRA COBERTA - Fiel Torcedor\": 519 x 0.00 != 2840.00",
+  "receita \"SETOR A - Fiel Torcedor\": 1947 x 0.00 != 31024.00",
+  "receita \"SETOR B - Fiel Torcedor\": 1619 x 0.00 != 22064.00",
+  "receita \"SETOR C - MANDANTE - Fiel Torcedor\": 942 x 0.00 != 12496.00"
+ ]
+}

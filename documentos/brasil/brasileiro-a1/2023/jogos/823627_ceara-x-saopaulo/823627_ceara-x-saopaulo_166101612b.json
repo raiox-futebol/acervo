@@ -1,0 +1,113 @@
+{
+ "arquivo": "823627_ceara-x-saopaulo_166101612b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "13998",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CEARÁ - CE X SÃO PAULO - SP",
+ "mandante": "CEARÁ - CE",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2023-03-04",
+ "horario": "10:00",
+ "rodada": "2",
+ "num_jogo": "12",
+ "estadio": "PRESIDENTE VARGAS",
+ "cidade": "FORTALEZA",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "514.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS ESTÁDIO",
+   "valor": "6675.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "FCF (COORD. DE CAMPO, COORD. IMPRENSA E SUPERVISOR)",
+   "valor": "1230.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PRODUÇÃO DO EVENTO",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL I: CONTROLE DE ACESSO, SEGURANÇA, LIMPEZA, SUPERVISÃO DE JOGO, FISCAL DE CAMPO",
+   "valor": "2250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1050.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "16039.40"
+ },
+ "total_despesas": "16039.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16039.40",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "26.40"
+  }
+ ],
+ "total_descontos": "26.40",
+ "divisao": [
+  {
+   "clube": "CEARÁ - CE",
+   "cnpj": "07.369.226/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-16039.40"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": "60.517.984/0001-04",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/03/2023 15:07:45",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

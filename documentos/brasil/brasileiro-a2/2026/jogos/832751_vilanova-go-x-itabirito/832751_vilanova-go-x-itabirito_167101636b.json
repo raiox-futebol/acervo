@@ -1,0 +1,92 @@
+{
+ "arquivo": "832751_vilanova-go-x-itabirito_167101636b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "19618",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "VILA NOVA - GO X ITABIRITO SAF - MG",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "ITABIRITO SAF - MG",
+ "data": "2026-04-19",
+ "horario": "15:30",
+ "rodada": "5",
+ "num_jogo": "36",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - 1 KG DE ALIMENTO - INTEIRA",
+   "disponivel": 28,
+   "devolvidos": 0,
+   "vendidos": 28,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 28,
+  "devolvidos": 0,
+  "vendidos": 28
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MOVÉL [FGF]",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.90",
+  "B3": "600.00"
+ },
+ "total_despesas": "600.90",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-600.90",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "27.50"
+  }
+ ],
+ "total_descontos": "27.50",
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-600.90"
+  },
+  {
+   "clube": "ITABIRITO SAF - MG",
+   "cnpj": "46.474.560/0001-89",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/04/2026 09:52:45",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

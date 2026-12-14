@@ -1,0 +1,180 @@
+{
+ "arquivo": "822493_palmeiras-x-internacional_166101659b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "59/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x Internacional (RS)",
+ "mandante": "Palmeiras",
+ "visitante": "Internacional (RS)",
+ "data": "2022-04-30",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Oswaldo Teixeira Duarte",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Arquibancada - Inteira",
+   "disponivel": 61,
+   "devolvidos": 0,
+   "vendidos": 61,
+   "preco": "0.00",
+   "arrecadacao": "1220.00"
+  },
+  {
+   "localizacao": "Arquibancada - Meia",
+   "disponivel": 127,
+   "devolvidos": 0,
+   "vendidos": 127,
+   "preco": "0.00",
+   "arrecadacao": "1270.00"
+  },
+  {
+   "localizacao": "Arquibancada Visitante - Inteira",
+   "disponivel": 51,
+   "devolvidos": 0,
+   "vendidos": 51,
+   "preco": "0.00",
+   "arrecadacao": "1020.00"
+  },
+  {
+   "localizacao": "Arquibancada Visitante - Meia",
+   "disponivel": 28,
+   "devolvidos": 0,
+   "vendidos": 28,
+   "preco": "0.00",
+   "arrecadacao": "280.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 267,
+  "devolvidos": 0,
+  "vendidos": 267
+ },
+ "receita_bruta": "3790.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO PÚBLICO PAGANTE - CBF",
+   "valor": "10.68"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "1060.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL- CLUBE",
+   "valor": "172.86"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "1080.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "1245.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "5301.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO",
+   "valor": "639.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EMISSÃO DE INGRESSOS",
+   "valor": "1503.45"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "409.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "FUNCIONÁRIOS",
+   "valor": "2112.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "864.29"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "10.68",
+  "B2": "1233.06",
+  "B3": "13154.24"
+ },
+ "total_despesas": "14397.98",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10607.98",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS - QUADRO MOVEL FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "583.11"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-10607.98",
+   "desconto": "4130.00",
+   "liquido": "-14737.98"
+  },
+  {
+   "clube": "Internacional (RS)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/05/2022 12:45",
+ "extras": {
+  "codigo_bf": "001020"
+ },
+ "avisos": [],
+ "conferencia": [
+  "receita \"Arquibancada - Inteira\": 61 x 0.00 != 1220.00",
+  "receita \"Arquibancada - Meia\": 127 x 0.00 != 1270.00",
+  "receita \"Arquibancada Visitante - Inteira\": 51 x 0.00 != 1020.00",
+  "receita \"Arquibancada Visitante - Meia\": 28 x 0.00 != 280.00"
+ ]
+}

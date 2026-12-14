@@ -1,0 +1,106 @@
+{
+ "arquivo": "827966_minasbrasilia-x-juventude-rs_167101652b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "16115",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "MINAS BRASILIA - DF X JUVENTUDE - RS",
+ "mandante": "MINAS BRASILIA - DF",
+ "visitante": "JUVENTUDE - RS",
+ "data": "2024-06-23",
+ "horario": "15:00",
+ "rodada": "7",
+ "num_jogo": "52",
+ "estadio": "VALMIR BEZERRA",
+ "cidade": "GAMA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "OESTE ARQUIBANCADA - IGRESSO PROMOCIONAL - MEIA",
+   "disponivel": 111,
+   "devolvidos": 0,
+   "vendidos": 111,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 111,
+  "devolvidos": 0,
+  "vendidos": 111
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.55"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1353.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2003.55",
+  "B3": "4329.00"
+ },
+ "total_despesas": "6332.55",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6332.55",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "MINAS BRASILIA - DF",
+   "cnpj": "00.039.248/0001-66",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6332.55"
+  },
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/06/2024 14:46:21",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

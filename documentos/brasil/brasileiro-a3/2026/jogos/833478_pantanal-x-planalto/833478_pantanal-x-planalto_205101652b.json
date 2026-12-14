@@ -1,0 +1,102 @@
+{
+ "arquivo": "833478_pantanal-x-planalto_205101652b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MS",
+ "federacao": "FEDERACAO DE FUTEBOL DO MATO GROSSO DO SUL",
+ "numero": "19619",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PANTANAL SAF - MS X PLANALTO ESPORTE CLUBE - GO",
+ "mandante": "PANTANAL SAF - MS",
+ "visitante": "PLANALTO ESPORTE CLUBE - GO",
+ "data": "2026-04-18",
+ "horario": "17:00",
+ "rodada": "4",
+ "num_jogo": "52",
+ "estadio": "JACQUES DA LUZ",
+ "cidade": "CAMPO GRANDE",
+ "estadio_uf": "MS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MAQUEIROS",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1820.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO / LOCUÇÃO / FOTO / FILMAGEM",
+   "valor": "400.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4830.00"
+ },
+ "total_despesas": "4830.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4830.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "PANTANAL SAF - MS",
+   "cnpj": "57.823.430/0001-20",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4830.00"
+  },
+  {
+   "clube": "PLANALTO ESPORTE CLUBE - GO",
+   "cnpj": "05.501.161/0001-82",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/04/2026 14:00:33",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,94 @@
+{
+ "arquivo": "830825_botafogo-rj-x-saojose_167101649b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "07",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO AZ - 2025",
+ "jogo": "SAF BOTAFOGO X SÃO JOSÉ - SP o",
+ "mandante": "SAF BOTAFOGO",
+ "visitante": "SÃO JOSÉ - SP o",
+ "data": "2025-06-14",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "NILTON SANTOS",
+ "cidade": "RIO epi",
+ "estadio_uf": "RJ",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "3616.10"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "118.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL E DELEGADO",
+   "valor": "990.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,032)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "0.00"
+ },
+ "total_despesas": "0.00",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "35.20",
+ "descontos": [],
+ "total_descontos": "4724.10",
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-4724.10"
+ },
+ "avisos": [
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 4724.10 != total 0.00",
+  "despesas: soma 4724.10 != total 0.00",
+  "descontos: soma 0 != total 4724.10",
+  "renda líquida: 0.00 - 0.00 - 0 != 35.20"
+ ]
+}

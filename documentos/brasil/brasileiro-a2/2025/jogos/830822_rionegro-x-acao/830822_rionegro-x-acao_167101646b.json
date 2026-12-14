@@ -1,0 +1,127 @@
+{
+ "arquivo": "830822_rionegro-x-acao_167101646b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RR",
+ "federacao": "FEDERACAO RORAIMENSE DE FUTEBOL",
+ "numero": "18097",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ATLETICO RIO NEGRO CLUBE - RR X AÇÃO - MT",
+ "mandante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "visitante": "AÇÃO - MT",
+ "data": "2025-06-08",
+ "horario": "18:00",
+ "rodada": "6",
+ "num_jogo": "46",
+ "estadio": "CANARINHO",
+ "cidade": "BOA VISTA",
+ "estadio_uf": "RR",
+ "receitas": [
+  {
+   "localizacao": "CADEIRAS ARQUIBANCADA - ARQUIBANCADA CADEIRAS - INTEIRA",
+   "disponivel": 500,
+   "devolvidos": 486,
+   "vendidos": 14,
+   "preco": "20.00",
+   "arrecadacao": "280.00"
+  },
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - AQUIBANCADA - MEIA",
+   "disponivel": 500,
+   "devolvidos": 445,
+   "vendidos": 55,
+   "preco": "10.00",
+   "arrecadacao": "550.00"
+  },
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - CORTESIA - PACOTE",
+   "disponivel": 200,
+   "devolvidos": 50,
+   "vendidos": 150,
+   "preco": "0.00",
+   "arrecadacao": "0.01"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1200,
+  "devolvidos": 981,
+  "vendidos": 219
+ },
+ "receita_bruta": "830.01",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "7.01"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "560.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS [VISITANTE]",
+   "valor": "2800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "900.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "7.01",
+  "B3": "7920.00"
+ },
+ "total_despesas": "7927.01",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7097.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7097.00"
+  },
+  {
+   "clube": "AÇÃO - MT",
+   "cnpj": "08.614.084/0001-65",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/06/2025 22:44:45",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

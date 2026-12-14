@@ -1,0 +1,832 @@
+{
+ "arquivo": "826344_america-mg-x-internacional_16610168se.pdf",
+ "campeonato": "Brasileiro Feminino - A1/2024",
+ "rodada": "1",
+ "num_jogo": 8,
+ "data": "2024-03-16",
+ "horario": "15:00",
+ "estadio": "Arena Gregorão",
+ "cidade": "Contagem",
+ "mandante": {
+  "clube": {
+   "nome": "America Saf",
+   "uf": "MG"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Taina",
+    "nome": "Taina Suelen Borges ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "431394",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Mai",
+    "nome": "Maiara Vasconcelos Alves",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "582353",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "ANA FLAVIA",
+    "nome": "Ana Flavia de Souza ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "721615",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Pará",
+    "nome": "Ilana Mendonça",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "383472",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Evelyn",
+    "nome": "Evelyn Monteiro Pess ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "603426",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Fany Gauto",
+    "nome": "Fany Mabel Gauto Cab ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749746",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Radija",
+    "nome": "Radija Castro Leao",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "631289",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Lais",
+    "nome": "Lais Giacomel Sartori",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671123",
+    "nome_truncado": false
+   },
+   {
+    "numero": 23,
+    "apelido": "Ana Carolina",
+    "nome": "Ana Carolina Arcanjo ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "422784",
+    "nome_truncado": true
+   },
+   {
+    "numero": 24,
+    "apelido": "Soraya",
+    "nome": "Soraya Franca de Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "515699",
+    "nome_truncado": false
+   },
+   {
+    "numero": 27,
+    "apelido": "Sabrina",
+    "nome": "Sabrina dos Santos A ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "334482",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "TALUANE",
+    "nome": "Taluane Pereira Barbosa",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "653645",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Karol Dias",
+    "nome": "Almerinda Karolina D ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "454486",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "ANA CLARA",
+    "nome": "Ana Clara da Silva Alves",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "702853",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Lilian",
+    "nome": "Lilian Ribeiro de Souza",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "390832",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Thais Helena",
+    "nome": "Thais Helena da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191269",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Hingredy",
+    "nome": "Hingredy Talita da S ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "567540",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Iara",
+    "nome": "Iara Alves de Araujo",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "582328",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Mariana",
+    "nome": "Mariana Andrade Fausto",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "703401",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Valeria",
+    "nome": "Valeria Paula de Lima",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "362465",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "TAYSA",
+    "nome": "Taysa Felix da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "735576",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "ROCIO",
+    "nome": "Rocio Daiana Lozada",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "837803",
+    "nome_truncado": false
+   },
+   {
+    "numero": 30,
+    "apelido": "THAYNA",
+    "nome": "Thayna Camilly de So ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672882",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Jorge Victor De Oliveira Silva"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Frederico Goncalves Constantino"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "LEANDRO FERREIRA XAVIER"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Andre Caina De Lima Prates"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Ubiratan Ferreira Carias De Miranda"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Marcos Aurelio Aguilar"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Internacional",
+   "uf": "RS"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "May",
+    "nome": "Mayara Nabosne Harendt",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "638238",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Roberta",
+    "nome": "Roberta Schroeder",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "335267",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Bruna Benites",
+    "nome": "Bruna Beatriz Benite ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191291",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Belen",
+    "nome": "Belen Aquino Moreira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "793987",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Isabela",
+    "nome": "Isabela Cristina Sil ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "649085",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Tamara",
+    "nome": "Tamara Paranagua do Carmo",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "710539",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Priscila",
+    "nome": "Priscila Flor da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "687556",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Pat",
+    "nome": "Patricia Llanos Paduim",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "305134",
+    "nome_truncado": false
+   },
+   {
+    "numero": 23,
+    "apelido": "ISADORA",
+    "nome": "Isadora Haas Gehlen",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "591927",
+    "nome_truncado": false
+   },
+   {
+    "numero": 39,
+    "apelido": "Leticia",
+    "nome": "Leticia Gabrielle Si ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "644645",
+    "nome_truncado": true
+   },
+   {
+    "numero": 97,
+    "apelido": "Katrine",
+    "nome": "Katrine da Silva Costa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "380407",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "Taina",
+    "nome": "Taina da Silva Gondim",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "671895",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Zoio",
+    "nome": "Tauane Sousa Gomes",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540894",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Thaini",
+    "nome": "Thaini Nunes Dias",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "462216",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Yenny",
+    "nome": "Yenny Andréa Acuña B ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "795611",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Carlinha",
+    "nome": "Carla Tays da Silva ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "708546",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Marzia Cou ...",
+    "nome": "Marzia Coutinho Rapo ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "691163",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Lorranny",
+    "nome": "Lorranny Stefany Mar ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "652243",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Analuyza",
+    "nome": "Analuyza Oliveira Franca",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "616632",
+    "nome_truncado": false
+   },
+   {
+    "numero": 30,
+    "apelido": "Sol",
+    "nome": "Solange Oliveira Carvalho",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "617786",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Breno Basso"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Bruno De Oliveira Vaz Lanza"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Marcos Vinicius De Araujo"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Luiz Rodrigo Alves De Oliveira"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Eduardo Garcia Pintos"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Marianna Nanni Batalha",
+   "categoria": "CD",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Juliana Nascimento da Silva",
+   "categoria": "CD",
+   "uf": "MG"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Caroline Costa Silva",
+   "categoria": "FEM",
+   "uf": "MG"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Ronei Candido Alves",
+   "categoria": "AB",
+   "uf": "MG"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Carlos Henrique Tosta",
+   "categoria": "CBF",
+   "uf": "MG"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:02"
+  },
+  "termino": {
+   "1T": "15:47",
+   "2T": "16:54"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "02 min",
+   "2T": "07 min"
+  },
+  "placar_1t": [
+   0,
+   0
+  ],
+  "placar_final": [
+   1,
+   1
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "numero": 23,
+   "tipo": "NR",
+   "jogadora": "Isadora Haas Gehlen",
+   "equipe": "Internacional/RS"
+  },
+  {
+   "momento": {
+    "tempo": "+5",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 5
+   },
+   "numero": 24,
+   "tipo": "FT",
+   "jogadora": "Soraya Franca de Lima",
+   "equipe": "America Saf/MG"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 39,
+   "pessoa": "Leticia Gabrielle Silva Monteiro",
+   "equipe": "Internacional/RS",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada na adversária de forma temerária na disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+04:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 4
+   },
+   "cor": "amarelo",
+   "numero": 3,
+   "pessoa": "Bruna Beatriz Benites Soares",
+   "equipe": "Internacional/RS",
+   "motivo": "A1.11. Golpear um adversário de maneira temerária na disputa da bola - Golpear adversária de forma temerária na disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "03:00",
+    "periodo": "2T",
+    "minuto": 3,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 23,
+   "pessoa": "Ana Carolina Arcanjo da Silva",
+   "equipe": "America Saf/MG",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada na adversária de forma temerária na disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Ana Flavia de Souza Pereira",
+   "equipe": "America Saf/MG",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada na adversária de forma temerária na disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "2T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 14,
+   "pessoa": "Iara Alves de Araujo",
+   "equipe": "America Saf/MG",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada na adversária de forma temerária na disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "42:00",
+    "periodo": "1T",
+    "minuto": 42,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": null,
+   "pessoa": "Jorge Victor de Oliveira Silva",
+   "equipe": "America Saf/MG",
+   "motivo": "A2.1. Reclamar / protestar (verbalmente ou por gestos) ostensiva e ofensivamente contra decisão da arbitragem. - Reclamar contra as decisões da arbitragem",
+   "tipo_vermelho": null,
+   "comissao": "TC"
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "America Saf/MG",
+   "entrou_numero": 14,
+   "entrou": "Iara Alves de Araujo",
+   "saiu_numero": 10,
+   "saiu": "Fany Mabel Gauto Caballero"
+  },
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "2T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "equipe": "America Saf/MG",
+   "entrou_numero": 15,
+   "entrou": "Mariana Andrade Fausto",
+   "saiu_numero": 27,
+   "saiu": "Sabrina dos Santos Aurelio P..."
+  },
+  {
+   "momento": {
+    "tempo": "29:00",
+    "periodo": "2T",
+    "minuto": 29,
+    "acrescimo": null
+   },
+   "equipe": "Internacional/RS",
+   "entrou_numero": 30,
+   "entrou": "Solange Oliveira Carvalho",
+   "saiu_numero": 2,
+   "saiu": "Roberta Schroeder"
+  },
+  {
+   "momento": {
+    "tempo": "29:00",
+    "periodo": "2T",
+    "minuto": 29,
+    "acrescimo": null
+   },
+   "equipe": "America Saf/MG",
+   "entrou_numero": 7,
+   "entrou": "Lilian Ribeiro de Souza",
+   "saiu_numero": 6,
+   "saiu": "Ilana Mendonça"
+  },
+  {
+   "momento": {
+    "tempo": "29:00",
+    "periodo": "2T",
+    "minuto": 29,
+    "acrescimo": null
+   },
+   "equipe": "Internacional/RS",
+   "entrou_numero": 14,
+   "entrou": "Marzia Coutinho Raposo Ferna...",
+   "saiu_numero": 20,
+   "saiu": "Patricia Llanos Paduim"
+  },
+  {
+   "momento": {
+    "tempo": "29:00",
+    "periodo": "2T",
+    "minuto": 29,
+    "acrescimo": null
+   },
+   "equipe": "America Saf/MG",
+   "entrou_numero": 18,
+   "entrou": "Valeria Paula de Lima",
+   "saiu_numero": 5,
+   "saiu": "Ana Flavia de Souza Pereira"
+  },
+  {
+   "momento": {
+    "tempo": "29:00",
+    "periodo": "2T",
+    "minuto": 29,
+    "acrescimo": null
+   },
+   "equipe": "Internacional/RS",
+   "entrou_numero": 16,
+   "entrou": "Analuyza Oliveira Franca",
+   "saiu_numero": 11,
+   "saiu": "Belen Aquino Moreira"
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "equipe": "Internacional/RS",
+   "entrou_numero": 5,
+   "entrou": "Tauane Sousa Gomes",
+   "saiu_numero": 17,
+   "saiu": "Isabela Cristina Silva Rodri..."
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "equipe": "Internacional/RS",
+   "entrou_numero": 13,
+   "entrou": "Carla Tays da Silva de Jesus",
+   "saiu_numero": 39,
+   "saiu": "Leticia Gabrielle Silva Mont..."
+  },
+  {
+   "momento": {
+    "tempo": "43:00",
+    "periodo": "2T",
+    "minuto": 43,
+    "acrescimo": null
+   },
+   "equipe": "America Saf/MG",
+   "entrou_numero": 19,
+   "entrou": "Taysa Felix da Silva",
+   "saiu_numero": 9,
+   "saiu": "Evelyn Monteiro Pessoa Feitoza"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal.",
+ "motivo_atraso_acrescimos": "Não houve atraso no início e reinício da partida\nacréscimos devido substituições, atendimento a atletas supostamente lesionados, reposição de bola em jogo e parada para hidratação",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": ".",
+ "publicacao": "16/03/2024 18:10",
+ "emissao": "16/03/2024 18:10",
+ "avisos": []
+}

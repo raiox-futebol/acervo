@@ -1,0 +1,164 @@
+{
+ "arquivo": "832339_bahia-x-gremio_166101669b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "19783",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "BAHIA - BA X GRÊMIO - RS",
+ "mandante": "BAHIA - BA",
+ "visitante": "GRÊMIO - RS",
+ "data": "2026-04-28",
+ "horario": "18:00",
+ "rodada": "8",
+ "num_jogo": "69",
+ "estadio": "ARENA CAJUEIRO",
+ "cidade": "FEIRA DE SANTANA",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - AQUIBANCADA PROMOCIONAL - MEIA",
+   "disponivel": 57,
+   "devolvidos": 0,
+   "vendidos": 57,
+   "preco": "1.00",
+   "arrecadacao": "57.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 57,
+  "devolvidos": 0,
+  "vendidos": 57
+ },
+ "receita_bruta": "57.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.82"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "2.85"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "2.85"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "2.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1337.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DESIGNAÇÃO OFICIAL DA CBF/FBF (COORDENADORES E SUPERVISORES",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "410.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "6689.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESIGNAÇÃO OFICIAL DA CBF (COORDENADORES E SUPERVISORES)",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA COM DESIGNAÇÃO OFICIAL DA CBF (COORDENADORES E SUPERVISORES)",
+   "valor": "15.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "2198.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "771.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2050.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.82",
+  "B2": "8.55",
+  "B3": "13831.40"
+ },
+ "total_despesas": "13841.77",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13784.77",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "96.58"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "225.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "152.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A REMUNERAÇÃO DO(S) DESIGNADOS DA CBF/FBF",
+   "valor": "15.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "102.50"
+  }
+ ],
+ "total_descontos": "592.08",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13784.77"
+  },
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2026 14:59:26",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

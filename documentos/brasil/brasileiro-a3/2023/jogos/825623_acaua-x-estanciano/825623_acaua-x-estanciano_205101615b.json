@@ -1,0 +1,102 @@
+{
+ "arquivo": "825623_acaua-x-estanciano_205101615b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "14149",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ACAUÃ FUTEBOL CLUBE - AL X ESTANCIANO - SE",
+ "mandante": "ACAUÃ FUTEBOL CLUBE - AL",
+ "visitante": "ESTANCIANO - SE",
+ "data": "2023-04-23",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "15",
+ "estadio": "REI PELÉ",
+ "cidade": "MACEIO",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "3500.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "386.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1930.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA ADMINISTRATIVA",
+   "valor": "590.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "1280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "670.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3500.00",
+  "B3": "6656.00"
+ },
+ "total_despesas": "10156.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10156.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ACAUÃ FUTEBOL CLUBE - AL",
+   "cnpj": "41.068.565/0001-98",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-10156.00"
+  },
+  {
+   "clube": "ESTANCIANO - SE",
+   "cnpj": "13.003.017/0001-44",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/04/2023 16:29:39",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

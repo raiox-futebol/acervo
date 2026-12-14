@@ -1,0 +1,139 @@
+{
+ "arquivo": "825682_docemel-x-acaua_205101648b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "14312",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "DOCE MEL - BA X ACAUÃ FUTEBOL CLUBE - AL",
+ "mandante": "DOCE MEL - BA",
+ "visitante": "ACAUÃ FUTEBOL CLUBE - AL",
+ "data": "2023-05-13",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "48",
+ "estadio": "WALDOMIRO BORGES",
+ "cidade": "JEQUIE",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ASSENTO - ARQUIBANCADA - MEIA",
+   "disponivel": 313,
+   "devolvidos": 0,
+   "vendidos": 313,
+   "preco": "1.00",
+   "arrecadacao": "313.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 313,
+  "devolvidos": 0,
+  "vendidos": 313
+ },
+ "receita_bruta": "313.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "12.52"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - ISS SOBRE RENDA BRUTA",
+   "valor": "12.52"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "15.65"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "15.65"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1174.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "156.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "5870.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS QUADRO MÓVEL",
+   "valor": "892.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "336.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "780.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "12.52",
+  "B2": "43.82",
+  "B3": "9209.32"
+ },
+ "total_despesas": "9265.66",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8952.66",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "85.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "4% ISS ARBITRAGEM",
+   "valor": "51.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "4% ISS Q. MOVEL",
+   "valor": "31.20"
+  }
+ ],
+ "total_descontos": "168.20",
+ "divisao": [
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8952.66"
+  },
+  {
+   "clube": "ACAUÃ FUTEBOL CLUBE - AL",
+   "cnpj": "41.068.565/0001-98",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/05/2023 13:12:42",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

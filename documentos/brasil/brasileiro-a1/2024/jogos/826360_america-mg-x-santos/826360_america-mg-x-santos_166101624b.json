@@ -1,0 +1,176 @@
+{
+ "arquivo": "826360_america-mg-x-santos_166101624b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "15388",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "AMERICA SAF - MG X SANTOS - SP",
+ "mandante": "AMERICA SAF - MG",
+ "visitante": "SANTOS - SP",
+ "data": "2024-03-24",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "24",
+ "estadio": "ARENA GREGORÃO",
+ "cidade": "CONTAGEM",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MANDANTE - INTEIRA",
+   "disponivel": 34,
+   "devolvidos": 0,
+   "vendidos": 34,
+   "preco": "10.00",
+   "arrecadacao": "340.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MANDANTE - MEIA",
+   "disponivel": 22,
+   "devolvidos": 0,
+   "vendidos": 22,
+   "preco": "5.00",
+   "arrecadacao": "110.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - VISITANTE - INTEIRA",
+   "disponivel": 3,
+   "devolvidos": 0,
+   "vendidos": 3,
+   "preco": "10.00",
+   "arrecadacao": "30.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - VISITANTE - MEIA",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "5.00",
+   "arrecadacao": "10.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 121,
+   "devolvidos": 0,
+   "vendidos": 121,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 182,
+  "devolvidos": 0,
+  "vendidos": 182
+ },
+ "receita_bruta": "490.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "6000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.82"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "24.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "769.63"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "418.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3848.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2091.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "3511.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1101.84"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6005.82",
+  "B2": "24.50",
+  "B3": "11740.03"
+ },
+ "total_despesas": "17770.35",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-17280.35",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "423.29"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "230.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS SOBRE O QUADRO MÓVEL",
+   "valor": "56.92"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA COOPAFERJ",
+   "valor": "335.06"
+  }
+ ],
+ "total_descontos": "1045.27",
+ "divisao": [
+  {
+   "clube": "AMERICA SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-17280.35"
+  },
+  {
+   "clube": "SANTOS - SP",
+   "cnpj": "58.196.684/0001-29",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/03/2024 18:37:03",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

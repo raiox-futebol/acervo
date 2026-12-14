@@ -1,0 +1,760 @@
+{
+ "arquivo": "823156_vilanova-go-x-taubate_205101657se.pdf",
+ "campeonato": "Brasileiro Feminino - A3/2022",
+ "rodada": "1",
+ "num_jogo": 57,
+ "data": "2022-08-07",
+ "horario": "15:00",
+ "estadio": "Onésio Brasileiro Alvarenga",
+ "cidade": "Goiania",
+ "mandante": {
+  "clube": {
+   "nome": "Vila Nova",
+   "uf": "GO"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Nuriah",
+    "nome": "Nuriah Alves de Oliveira",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "190575",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "BARBARA",
+    "nome": "Barbara Costa da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "641213",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "WADANE",
+    "nome": "Wadane Thais Bueno M ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "735515",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Naytielle ...",
+    "nome": "Naytielle Costa Correia",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "517683",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Nayane",
+    "nome": "Nayane Cristina Fons ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "401232",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Erica Santos",
+    "nome": "Erica Santos Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "456566",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Lamis",
+    "nome": "Lamis Oliveira Bueno",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "735453",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Claudyane",
+    "nome": "Claudyane Portela Cruz",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "190603",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "ANDREZINHA",
+    "nome": "Andreza Pereira Frei ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "563791",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Samara",
+    "nome": "Samara Chaves dos Sa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "400494",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Thais",
+    "nome": "Thais Lane Angélica ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "735502",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Ana",
+    "nome": "Ana Carolina da Cunh ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "703580",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Thais",
+    "nome": "Thais Correia Lobo Alves",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "339739",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Cristiellen",
+    "nome": "Cristiellen Vitoria ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "518986",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Izabel",
+    "nome": "Izabel Iasmim Correa ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "734895",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Anna",
+    "nome": "Anna Luiza Vitória F ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "651047",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "KAMYLLE",
+    "nome": "Kamylle Vitoria Clem ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "691075",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "VITORIA",
+    "nome": "Vitoria Queiroz Santiago",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "777047",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Jhulian",
+    "nome": "Jhulian Alves de Faria",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "589231",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "MAIZA",
+    "nome": "Maiza Santos Piovesan",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "644646",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Robson Freitas Vieira"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Leyrielton Moura De Moraes"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Carlos Eduardo Alves Borges"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Gustavo Henrique Alves Dos Santos"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "William Mendes Costa"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Gustavo Henrique Alves Dos Santos"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Associação Desportiva Taubaté",
+   "uf": "SP"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Baiana",
+    "nome": "Iolanda Ramos Santos",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "357684",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Sorriso",
+    "nome": "Hericka Reis Mendes ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "528106",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Mai",
+    "nome": "Mariana Caroline San ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "550076",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Joysinha",
+    "nome": "Joyce Moreira de Souza",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "678544",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Cacá",
+    "nome": "Carleilane Costa da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "429246",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Aline",
+    "nome": "Aline Rosa da Costa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "438988",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Lene",
+    "nome": "Edilene de França Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "310941",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Mariana",
+    "nome": "Mariana Cristina Del ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "429798",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Altamires",
+    "nome": "Altamires de Mattos Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "397496",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Barbara",
+    "nome": "Barbara Santos de Ol ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304963",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Carol Franco",
+    "nome": "Caroline de Abreu Franco",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "580883",
+    "nome_truncado": false
+   },
+   {
+    "numero": 22,
+    "apelido": "Bruna",
+    "nome": "Bruna de Almeida",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "357421",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "ANA",
+    "nome": "Ana Beatriz Oliveira ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "718753",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Lu",
+    "nome": "Luana Vitoria Louren ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "582338",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Tabata",
+    "nome": "Tabata Vieira Machado",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "326130",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Helena",
+    "nome": "Helena Maria Silva Costa",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "567511",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Kathlen",
+    "nome": "Kathlen Nani Alves M ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "558162",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "XIS",
+    "nome": "Lidiane Auxiliadora ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "760843",
+    "nome_truncado": true
+   },
+   {
+    "numero": 27,
+    "apelido": "Mística",
+    "nome": "Isabelle Carolina E ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540915",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Arismar Alves Da Costa Junior"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Vilmar Regis Duarte"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Rafael Vinicius Antunes"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Anesio Samuel Fernandes Neto"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Francisco Carlos Tavares Rezende"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Natalia Rodrigues Da Silva"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Michelle Peixoto Safatle",
+   "categoria": "FEM",
+   "uf": "GO"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Jordana Pereira Batista",
+   "categoria": "BAS",
+   "uf": "GO"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Paulo Cesar Ferreira de Almeida",
+   "categoria": "AB",
+   "uf": "GO"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Jean Carlos da Silva Narciso",
+   "categoria": "CD",
+   "uf": "GO"
+  },
+  {
+   "funcao": "Delegado Local",
+   "nome": "Antonio Vidal da Silva",
+   "categoria": "FD",
+   "uf": "GO"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Adailton Fernando Menezes",
+   "categoria": "CD",
+   "uf": "GO"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:01"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:01"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:03"
+  },
+  "termino": {
+   "1T": "15:48",
+   "2T": "16:53"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "3 min",
+   "2T": "5 min"
+  },
+  "placar_1t": [
+   0,
+   1
+  ],
+  "placar_final": [
+   0,
+   1
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "1T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "numero": 8,
+   "tipo": "NR",
+   "jogadora": "Carleilane Costa da Silva",
+   "equipe": "Associação Desportiva Taubaté/SP"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "02:00",
+    "periodo": "2T",
+    "minuto": 2,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 14,
+   "pessoa": "Cristiellen Vitoria Ribeiro da Silva",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada de maneira temerária em seu adversário na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "2T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 3,
+   "pessoa": "Wadane Thais Bueno Miranda",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada de maneira temerária em seu adversário na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "43:00",
+    "periodo": "2T",
+    "minuto": 43,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": null,
+   "pessoa": "Robson Freitas Vieira",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A2.1. Reclamar / protestar (verbalmente ou por gestos) ostensiva e ofensivamente contra decisão da arbitragem. - Por reclamar das marcações da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": "TC"
+  },
+  {
+   "momento": {
+    "tempo": "27:00",
+    "periodo": "1T",
+    "minuto": 27,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 3,
+   "pessoa": "Hericka Reis Mendes Pereira",
+   "equipe": "Associação Desportiva Taubaté/SP",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada de maneira temerária em seu adversário na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 14,
+   "entrou": "Cristiellen Vitoria Ribeiro ...",
+   "saiu_numero": 8,
+   "saiu": "Claudyane Portela Cruz"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 20,
+   "entrou": "Maiza Santos Piovesan",
+   "saiu_numero": 10,
+   "saiu": "Samara Chaves dos Santos Gui..."
+  },
+  {
+   "momento": {
+    "tempo": "36:00",
+    "periodo": "1T",
+    "minuto": 36,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 19,
+   "entrou": "Jhulian Alves de Faria",
+   "saiu_numero": 2,
+   "saiu": "Barbara Costa da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 13,
+   "entrou": "Thais Correia Lobo Alves",
+   "saiu_numero": 4,
+   "saiu": "Naytielle Costa Correia"
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "2T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "equipe": "Associação Desportiva Taub...",
+   "entrou_numero": 18,
+   "entrou": "Lidiane Auxiliadora Trajano ...",
+   "saiu_numero": 8,
+   "saiu": "Carleilane Costa da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "2T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "equipe": "Associação Desportiva Taub...",
+   "entrou_numero": 16,
+   "entrou": "Helena Maria Silva Costa",
+   "saiu_numero": 9,
+   "saiu": "Aline Rosa da Costa"
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "2T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "equipe": "Associação Desportiva Taub...",
+   "entrou_numero": 5,
+   "entrou": "Luana Vitoria Lourenço Cabral",
+   "saiu_numero": 15,
+   "saiu": "Altamires de Mattos Silva"
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 15,
+   "entrou": "Izabel Iasmim Correa da Silva",
+   "saiu_numero": 9,
+   "saiu": "Andreza Pereira Freire Silva"
+  },
+  {
+   "momento": {
+    "tempo": "27:00",
+    "periodo": "2T",
+    "minuto": 27,
+    "acrescimo": null
+   },
+   "equipe": "Associação Desportiva Taub...",
+   "entrou_numero": 17,
+   "entrou": "Kathlen Nani Alves Machado",
+   "saiu_numero": 7,
+   "saiu": "Joyce Moreira de Souza"
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "equipe": "Associação Desportiva Taub...",
+   "entrou_numero": 27,
+   "entrou": "Isabelle Carolina E Silva do...",
+   "saiu_numero": 5,
+   "saiu": "Luana Vitoria Lourenço Cabral"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal",
+ "motivo_atraso_acrescimos": "Acréscimos devido a parada para hidratação, substituições e atendimento medico aos atletas supostamente lesionados.foi concedido 1 minuto de silencio em\nhomenagem póstumas as vitimas da covid 19.",
+ "observacoes_eventuais": "Nada houve de anormal",
+ "relatorio_assistente": "Nada a relatar.",
+ "publicacao": "07/08/2022 18:06",
+ "emissao": "07/08/2022 18:06",
+ "avisos": []
+}

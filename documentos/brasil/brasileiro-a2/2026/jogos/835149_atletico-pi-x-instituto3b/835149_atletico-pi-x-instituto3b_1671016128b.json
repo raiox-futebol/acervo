@@ -1,0 +1,106 @@
+{
+ "arquivo": "835149_atletico-pi-x-instituto3b_1671016128b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "20989",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "CAP - PI X INSTITUTO 3B - AM",
+ "mandante": "CAP - PI",
+ "visitante": "INSTITUTO 3B - AM",
+ "data": "2026-08-23",
+ "horario": "17:00",
+ "rodada": "2",
+ "num_jogo": "128",
+ "estadio": "LINDOLFO MONTEIRO",
+ "cidade": "TERESINA",
+ "estadio_uf": "PI",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA - CADEIRA - MEIA",
+   "disponivel": 400,
+   "devolvidos": 233,
+   "vendidos": 167,
+   "preco": "20.00",
+   "arrecadacao": "3340.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 500,
+  "devolvidos": 233,
+  "vendidos": 267
+ },
+ "receita_bruta": "3340.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "8.54"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "13.35"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "167.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS QUADRO MÓVEL [F]",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "21.89",
+  "B2": "167.00",
+  "B3": "470.00"
+ },
+ "total_despesas": "658.89",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "2681.11",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "CAP - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "2681.11"
+  },
+  {
+   "clube": "INSTITUTO 3B - AM",
+   "cnpj": "28.542.248/0001-01",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/08/2026 14:01:47",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

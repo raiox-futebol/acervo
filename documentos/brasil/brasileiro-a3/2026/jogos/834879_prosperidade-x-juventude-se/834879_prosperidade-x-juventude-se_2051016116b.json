@@ -1,0 +1,157 @@
+{
+ "arquivo": "834879_prosperidade-x-juventude-se_2051016116b.pdf",
+ "layout": "sistema_comum",
+ "uf": "ES",
+ "federacao": "FEDERACAO DE FUTEBOL DO ESTADO DO ESPIRITO SANTO",
+ "numero": "20833",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PROSPERIDADE F. C. - ES X JUVENTUDE - SE",
+ "mandante": "PROSPERIDADE F. C. - ES",
+ "visitante": "JUVENTUDE - SE",
+ "data": "2026-08-01",
+ "horario": "18:00",
+ "rodada": "1",
+ "num_jogo": "116",
+ "estadio": "MUNICIPAL ALMIRO OFRANTI",
+ "cidade": "VARGEM ALTA",
+ "estadio_uf": "ES",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA GERAL - CORTESIA - PACOTE",
+   "disponivel": 500,
+   "devolvidos": 0,
+   "vendidos": 500,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 500,
+  "devolvidos": 0,
+  "vendidos": 500
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "16.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONFECÇÃO DE INGRESSOS CORTESIA - R$0,30 CADA",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONFECÇÃO DE INGRESSOS INTEIRA E MEIA - R$0,60 CADA",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS DA EQUIPE DE ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE A REMUNERAÇÃO DA EQUIPE DE ARBITRAGEM",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE DIÁRIA DA EQUIPE DE ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE O TRANSPORTE DA EQUIPE DE ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE O QUADRO MÓVEL DA FES",
+   "valor": "284.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DA FES",
+   "valor": "1424.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REEMBOLSO DE TRANSPORTE / HOSPEDAGEM / ALIMENTAÇÃO DA EQUIPE DE ARBITRAGEM - COMPROVADOS",
+   "valor": "2976.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERAÇÃO DA EQUIPE DE ARBITRAGEM",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE [FEDERAÇÃO]",
+   "valor": "499.98"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DA EQUIPE DE ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "16.00",
+  "B3": "6961.18"
+ },
+ "total_despesas": "6977.18",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6977.18",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS 11% DE DESCONTO SOBRE A REMUNERAÇÃO + DIÁRIAS DA EQUIPE DE ARBITRAGEM",
+   "valor": "162.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS 11% DE DESCONTO SOBRE A REMUNERAÇÃO DO TRANSPORTE DA EQUIPE DE ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS 11% DE DESCONTO SOBRE A REMUNERAÇÃO DO QUADRO MÓVEL DA FES",
+   "valor": "100.21"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DO QUADRO MÓVEL DA FES E DA EQUIPE DE ARBITRAGEM",
+   "valor": "141.07"
+  }
+ ],
+ "total_descontos": "404.08",
+ "divisao": [
+  {
+   "clube": "PROSPERIDADE F. C. - ES",
+   "cnpj": "46.840.669/0001-92",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6977.18"
+  },
+  {
+   "clube": "JUVENTUDE - SE",
+   "cnpj": "04.663.729/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "03/08/2026 17:04:32",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

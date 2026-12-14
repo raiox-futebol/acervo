@@ -1,0 +1,199 @@
+{
+ "arquivo": "823706_santos-x-atletico-mg_166101691b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "91/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Santos x Atlético Mineiro (MG)",
+ "mandante": "Santos",
+ "visitante": "Atlético Mineiro (MG)",
+ "data": "2023-05-21",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Urbano Caldeira",
+ "cidade": "Santos",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA PRINCESA ISABEL/VISITANTE - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 17,
+   "devolvidos": 0,
+   "vendidos": 17,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA TIRADENTES - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 204,
+   "devolvidos": 0,
+   "vendidos": 204,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA CATIVA ESPECIAL - PRINCESA ISABEL - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 1045,
+   "devolvidos": 0,
+   "vendidos": 1045,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA SOCIAL DOM PEDRO - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 475,
+   "devolvidos": 0,
+   "vendidos": 475,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE DIRETORIA VISITANTE - P23 - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE ESPECIAL P.C.R. - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 9,
+   "devolvidos": 0,
+   "vendidos": 9,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE INFERIOR DEFENSORES - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 27,
+   "devolvidos": 0,
+   "vendidos": 27,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1779,
+  "devolvidos": 0,
+  "vendidos": 1779
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "56.93"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1251.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3240.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "647.01"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6259.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "1015.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "759.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "6325.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "8395.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "5450.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "56.93",
+  "B2": "1251.84",
+  "B3": "35791.78"
+ },
+ "total_despesas": "37100.55",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-37100.55",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-37100.55",
+   "desconto": "0.00",
+   "liquido": "-37100.55"
+  },
+  {
+   "clube": "Atlético Mineiro (MG)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/05/2023 15:27",
+ "extras": {
+  "codigo_bf": "007552"
+ },
+ "avisos": [],
+ "conferencia": []
+}

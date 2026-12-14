@@ -1,0 +1,119 @@
+{
+ "arquivo": "826341_gremio-x-corinthians_16610165b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "15355",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "GRÊMIO - RS X CORINTHIANS - SP",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "CORINTHIANS - SP",
+ "data": "2024-03-18",
+ "horario": "20:00",
+ "rodada": "1",
+ "num_jogo": "5",
+ "estadio": "AIRTON FERREIRA DA SILVA",
+ "cidade": "ELDORADO DO SUL",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 214,
+   "devolvidos": 0,
+   "vendidos": 214,
+   "preco": "5.00",
+   "arrecadacao": "1070.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 214,
+  "devolvidos": 0,
+  "vendidos": 214
+ },
+ "receita_bruta": "1070.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.85"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "53.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "53.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "918.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "255.97"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4590.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "4244.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.85",
+  "B2": "107.00",
+  "B3": "10008.57"
+ },
+ "total_despesas": "10122.42",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9052.42",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "590.13"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "29.70"
+  }
+ ],
+ "total_descontos": "619.83",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9052.42"
+  },
+  {
+   "clube": "CORINTHIANS - SP",
+   "cnpj": "61.902.722/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/03/2024 13:59:24",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,136 @@
+{
+ "arquivo": "824746_flamengo-rj-x-esmac_56101666b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "12",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO SUB 20 - 2023",
+ "jogo": "CR FLAMENGO X AA ESMAC-PA",
+ "mandante": "CR FLAMENGO",
+ "visitante": "AA ESMAC-PA",
+ "data": "2023-05-11",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "GÁVEA",
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "3209.80"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "641.96"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DESPESA OPERACIONAL",
+   "valor": "40.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DELEGADO",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DELEGADO",
+   "valor": "70.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,032)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "4511.76"
+ },
+ "total_despesas": "4511.76",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "4511.76",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "46.20"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ OPERACIONAL",
+   "valor": "22.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ DELEGADO",
+   "valor": "38.50"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "106.70",
+ "divisao": [
+  {
+   "clube": "CR FLAMENGO",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-4511.76",
+   "desconto": null,
+   "liquido": "4511.76"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "4511.76"
+ },
+ "avisos": [
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "renda líquida: 0.00 - 4511.76 - 0 != 4511.76"
+ ]
+}

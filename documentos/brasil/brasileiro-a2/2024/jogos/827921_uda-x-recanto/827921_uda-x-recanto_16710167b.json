@@ -1,0 +1,108 @@
+{
+ "arquivo": "827921_uda-x-recanto_16710167b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "15455",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "UDA - AL X GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+ "mandante": "UDA - AL",
+ "visitante": "GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+ "data": "2024-04-14",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "7",
+ "estadio": "REI PELÉ",
+ "cidade": "MACEIO",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "3500.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "470.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "2200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA ADMINISTRATIVA",
+   "valor": "460.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "7720.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "736.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3500.00",
+  "B3": "13936.20"
+ },
+ "total_despesas": "17436.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-17436.20",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "78.10"
+  }
+ ],
+ "total_descontos": "78.10",
+ "divisao": [
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-17436.20"
+  },
+  {
+   "clube": "GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+   "cnpj": "07.851.620/0001-83",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/04/2024 18:14:09",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,232 @@
+{
+ "arquivo": "831596_atletico-mg-x-santos_167101665b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "18590",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ATLÉTICO MINEIRO SAF - MG X SANTOS FC - SP",
+ "mandante": "ATLÉTICO MINEIRO SAF - MG",
+ "visitante": "SANTOS FC - SP",
+ "data": "2025-08-11",
+ "horario": "21:00",
+ "rodada": "1",
+ "num_jogo": "65",
+ "estadio": "ARENA MRV",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "BRAHMA CADEIRA - BRAHMA OESTE - INTEIRA",
+   "disponivel": 166,
+   "devolvidos": 0,
+   "vendidos": 166,
+   "preco": "20.00",
+   "arrecadacao": "3320.00"
+  },
+  {
+   "localizacao": "BRAHMA CADEIRA - BRAHMA OESTE - MEIA",
+   "disponivel": 171,
+   "devolvidos": 0,
+   "vendidos": 171,
+   "preco": "10.00",
+   "arrecadacao": "1710.00"
+  },
+  {
+   "localizacao": "CONVENIOS, AUTORIDADES E SERVIÇOS CADEIRA - CONVENIOS, AUTORIDADES E SERVIÇOS - INTEIRA",
+   "disponivel": 652,
+   "devolvidos": 0,
+   "vendidos": 652,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "INTER CADEIRA - INTER SUL/LESTE - VISITANTE - INTEIRA",
+   "disponivel": 5,
+   "devolvidos": 0,
+   "vendidos": 5,
+   "preco": "20.00",
+   "arrecadacao": "100.00"
+  },
+  {
+   "localizacao": "INTER CADEIRA - INTER SUL/LESTE - VISITANTE - MEIA",
+   "disponivel": 13,
+   "devolvidos": 0,
+   "vendidos": 13,
+   "preco": "10.00",
+   "arrecadacao": "130.00"
+  },
+  {
+   "localizacao": "INTER CADEIRA - OESTE - INTEIRA",
+   "disponivel": 236,
+   "devolvidos": 0,
+   "vendidos": 236,
+   "preco": "10.00",
+   "arrecadacao": "2360.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 74,
+   "devolvidos": 0,
+   "vendidos": 74,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1317,
+  "devolvidos": 0,
+  "vendidos": 1317
+ },
+ "receita_bruta": "7620.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "42.14"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "3% - ISS [RENDA BRUTA] CLUBE",
+   "valor": "228.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "381.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "394.42"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "492.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1972.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "1680.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EVENTOS",
+   "valor": "4231.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "3424.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOCAÇÃO DE EQUIPAMENTOS",
+   "valor": "2387.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2460.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "29296.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "4552.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SUPERVISOR DE IMPRENSA",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1007.88"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "42.14",
+  "B2": "609.60",
+  "B3": "55448.26"
+ },
+ "total_despesas": "56100.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-48480.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "216.93"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "270.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "66.61"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "76.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "35.72"
+  }
+ ],
+ "total_descontos": "666.36",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO MINEIRO SAF - MG",
+   "cnpj": "52.177.416/0001-83",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-48480.00"
+  },
+  {
+   "clube": "SANTOS FC - SP",
+   "cnpj": "58.196.684/0001-29",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "12/08/2025 15:10:08",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

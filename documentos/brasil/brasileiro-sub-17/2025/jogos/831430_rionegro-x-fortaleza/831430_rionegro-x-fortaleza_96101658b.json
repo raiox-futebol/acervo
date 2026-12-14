@@ -1,0 +1,116 @@
+{
+ "arquivo": "831430_rionegro-x-fortaleza_96101658b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RR",
+ "federacao": "FEDERACAO RORAIMENSE DE FUTEBOL",
+ "numero": "18305",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "ATLETICO RIO NEGRO CLUBE - RR X FORTALEZA EC SAF - CE",
+ "mandante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "visitante": "FORTALEZA EC SAF - CE",
+ "data": "2025-07-13",
+ "horario": "18:00",
+ "rodada": "5",
+ "num_jogo": "58",
+ "estadio": "CANARINHO",
+ "cidade": "BOA VISTA",
+ "estadio_uf": "RR",
+ "receitas": [
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - CORTESIA - PACOTE",
+   "disponivel": 400,
+   "devolvidos": 349,
+   "vendidos": 51,
+   "preco": "0.00",
+   "arrecadacao": "0.01"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 400,
+  "devolvidos": 349,
+  "vendidos": 51
+ },
+ "receita_bruta": "0.01",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.63"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "560.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA ADMINISTRATIVA",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "2800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "490.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.63",
+  "B3": "7170.00"
+ },
+ "total_despesas": "7171.63",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7171.62",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7171.62"
+  },
+  {
+   "clube": "FORTALEZA EC SAF - CE",
+   "cnpj": "53.406.952/0001-76",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "14/07/2025 17:49:50",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

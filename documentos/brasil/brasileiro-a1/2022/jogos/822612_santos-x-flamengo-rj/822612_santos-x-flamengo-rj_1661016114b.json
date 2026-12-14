@@ -1,0 +1,157 @@
+{
+ "arquivo": "822612_santos-x-flamengo-rj_1661016114b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "114/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Santos x Flamengo (RJ)",
+ "mandante": "Santos",
+ "visitante": "Flamengo (RJ)",
+ "data": "2022-08-07",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Barueri",
+ "cidade": "Barueri",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "C1 - Inferior Amarelo - área Restrita - Venda Proibida",
+   "disponivel": 525,
+   "devolvidos": 0,
+   "vendidos": 525,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Camarote - área Restrita - Venda Proibida",
+   "disponivel": 48,
+   "devolvidos": 0,
+   "vendidos": 48,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "D1 - Inferior - área Restrita - Venda Proibida",
+   "disponivel": 70,
+   "devolvidos": 0,
+   "vendidos": 70,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 643,
+  "devolvidos": 0,
+  "vendidos": 643
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "25.72"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "975.44"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3488.51"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4877.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "702.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "495.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel - Federação Local",
+   "valor": "6552.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "4797.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "25.72",
+  "B2": "975.44",
+  "B3": "24612.21"
+ },
+ "total_despesas": "25613.37",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-25613.37",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "40.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-25613.37",
+   "desconto": null,
+   "liquido": "-25613.37"
+  },
+  {
+   "clube": "Flamengo (RJ)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/08/2022 12:02",
+ "extras": {
+  "codigo_bf": "003694"
+ },
+ "avisos": [],
+ "conferencia": []
+}

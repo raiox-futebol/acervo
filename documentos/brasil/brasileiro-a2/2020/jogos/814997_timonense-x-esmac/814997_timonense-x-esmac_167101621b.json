@@ -1,0 +1,133 @@
+{
+ "arquivo": "814997_timonense-x-esmac_167101621b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MA",
+ "federacao": "FEDERACAO MARANHENSE DE FUTEBOL",
+ "numero": "10488",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "SOCIADADE ESPORTIVA JUVENTUDE TIMONENSE - MA X ESMAC - PA",
+ "mandante": "SOCIADADE ESPORTIVA JUVENTUDE TIMONENSE - MA",
+ "visitante": "ESMAC - PA",
+ "data": "2020-10-26",
+ "horario": "15:30",
+ "rodada": "2",
+ "num_jogo": "21",
+ "estadio": "CASTELÃO",
+ "cidade": "SAO LUIS",
+ "estadio_uf": "MA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "16.76"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "194.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "144.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ANALISTA DE CAMPO [CBF]",
+   "valor": "230.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "970.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "6282.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTROS DELEGADOS",
+   "valor": "230.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "720.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SUPERVISOR DE IMPRENSA",
+   "valor": "130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1160.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "16.76",
+  "B3": "11060.00"
+ },
+ "total_despesas": "11076.76",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11076.76",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O 4º ÁRBITRO",
+   "valor": "25.30"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "79.20"
+  }
+ ],
+ "total_descontos": "104.50",
+ "divisao": [
+  {
+   "clube": "SOCIADADE ESPORTIVA JUVENTUDE TIMONENSE - MA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11076.76"
+  },
+  {
+   "clube": "ESMAC - PA",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/11/2020 11:39:13",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,127 @@
+{
+ "arquivo": "829366_gremio-x-internacional_166101650b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "17480",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "GRÊMIO - RS X INTERNACIONAL - RS",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "INTERNACIONAL - RS",
+ "data": "2025-04-28",
+ "horario": "20:00",
+ "rodada": "7",
+ "num_jogo": "50",
+ "estadio": "ESTÁDIO DO VALE",
+ "cidade": "NOVO HAMBURGO",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 146,
+   "devolvidos": 0,
+   "vendidos": 146,
+   "preco": "10.00",
+   "arrecadacao": "1460.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 347,
+   "devolvidos": 0,
+   "vendidos": 347,
+   "preco": "5.00",
+   "arrecadacao": "1735.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 493,
+  "devolvidos": 0,
+  "vendidos": 493
+ },
+ "receita_bruta": "3195.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "15.78"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "159.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "159.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "981.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "233.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4905.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3927.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "15.78",
+  "B2": "319.50",
+  "B3": "10046.92"
+ },
+ "total_despesas": "10382.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7187.20",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "466.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "339.58"
+  }
+ ],
+ "total_descontos": "806.38",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7187.20"
+  },
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": "92.894.500/0001-32",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/04/2025 18:01:14",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

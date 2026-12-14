@@ -1,0 +1,119 @@
+{
+ "arquivo": "831377_adergs-x-saopaulo_9610165b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "18041",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "ADERGS - RS X SÃO PAULO - SP",
+ "mandante": "ADERGS - RS",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2025-06-14",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "5",
+ "estadio": "CAMPO ATLÉTICO TAPEJARENSE",
+ "cidade": "TAPEJARA",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 10,
+   "devolvidos": 0,
+   "vendidos": 10,
+   "preco": "5.00",
+   "arrecadacao": "50.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 10,
+  "devolvidos": 0,
+  "vendidos": 10
+ },
+ "receita_bruta": "50.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.32"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "2.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "2.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "603.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "213.13"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3015.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "7308.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.32",
+  "B2": "5.00",
+  "B3": "11139.13"
+ },
+ "total_despesas": "11144.45",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11094.45",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "431.27"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "53.71"
+  }
+ ],
+ "total_descontos": "484.98",
+ "divisao": [
+  {
+   "clube": "ADERGS - RS",
+   "cnpj": "16.844.760/0001-15",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11094.45"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": "60.517.984/0001-04",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/06/2025 15:21:20",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

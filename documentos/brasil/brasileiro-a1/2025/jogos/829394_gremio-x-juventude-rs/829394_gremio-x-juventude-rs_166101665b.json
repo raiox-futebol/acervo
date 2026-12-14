@@ -1,0 +1,114 @@
+{
+ "arquivo": "829394_gremio-x-juventude-rs_166101665b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "17559",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "GRÊMIO - RS X JUVENTUDE - RS",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "JUVENTUDE - RS",
+ "data": "2025-05-04",
+ "horario": "18:00",
+ "rodada": "9",
+ "num_jogo": "65",
+ "estadio": "ESTÁDIO DO VALE",
+ "cidade": "NOVO HAMBURGO",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 121,
+   "devolvidos": 0,
+   "vendidos": 121,
+   "preco": "5.00",
+   "arrecadacao": "605.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 121,
+  "devolvidos": 0,
+  "vendidos": 121
+ },
+ "receita_bruta": "605.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.87"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "30.25"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "30.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "922.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "13.07"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4610.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3435.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.87",
+  "B2": "60.50",
+  "B3": "8980.07"
+ },
+ "total_despesas": "9044.44",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8439.44",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "514.28"
+  }
+ ],
+ "total_descontos": "514.28",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8439.44"
+  },
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/05/2025 14:20:25",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

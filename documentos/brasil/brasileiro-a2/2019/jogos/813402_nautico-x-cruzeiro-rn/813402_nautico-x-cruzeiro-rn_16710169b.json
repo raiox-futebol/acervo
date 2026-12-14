@@ -1,0 +1,102 @@
+{
+ "arquivo": "813402_nautico-x-cruzeiro-rn_16710169b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "6905",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "NÁUTICO - PE X CRUZEIRO FUTEBOL CLUBE - RN",
+ "mandante": "NÁUTICO - PE",
+ "visitante": "CRUZEIRO FUTEBOL CLUBE - RN",
+ "data": "2019-03-28",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "9",
+ "estadio": "AFLITOS",
+ "cidade": "RECIFE",
+ "estadio_uf": "PE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "0.15"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "217.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "20.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "75.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1085.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "375.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.15",
+  "B3": "1872.00"
+ },
+ "total_despesas": "1872.15",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1872.15",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "NÁUTICO - PE",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1872.15"
+  },
+  {
+   "clube": "CRUZEIRO FUTEBOL CLUBE - RN",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/04/2019 15:00:03",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,127 @@
+{
+ "arquivo": "829336_juventude-rs-x-fluminense-rj_166101620b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "17227",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "JUVENTUDE - RS X FLUMINENSE - RJ",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "FLUMINENSE - RJ",
+ "data": "2025-03-30",
+ "horario": "16:00",
+ "rodada": "3",
+ "num_jogo": "20",
+ "estadio": "MONTANHA DOS VINHEDOS",
+ "cidade": "BENTO GONCALVES",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA INTEIRA - INTEIRA",
+   "disponivel": 68,
+   "devolvidos": 0,
+   "vendidos": 68,
+   "preco": "10.00",
+   "arrecadacao": "680.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA VISITANTE INTEIRA - INTEIRA",
+   "disponivel": 13,
+   "devolvidos": 0,
+   "vendidos": 13,
+   "preco": "10.00",
+   "arrecadacao": "130.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 81,
+  "devolvidos": 0,
+  "vendidos": 81
+ },
+ "receita_bruta": "810.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.59"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "40.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "40.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "706.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3530.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "23349.17"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3702.30"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.59",
+  "B2": "81.00",
+  "B3": "31287.47"
+ },
+ "total_despesas": "31371.06",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-30561.06",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "443.79"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "185.77"
+  }
+ ],
+ "total_descontos": "629.56",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-30561.06"
+  },
+  {
+   "clube": "FLUMINENSE - RJ",
+   "cnpj": "33.647.553/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/04/2025 11:24:26",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

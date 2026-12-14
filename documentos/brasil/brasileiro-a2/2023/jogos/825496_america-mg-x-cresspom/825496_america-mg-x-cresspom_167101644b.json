@@ -1,0 +1,137 @@
+{
+ "arquivo": "825496_america-mg-x-cresspom_167101644b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "14397",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "AMÉRICA FC SAF - MG X CRESSPOM - DF",
+ "mandante": "AMÉRICA FC SAF - MG",
+ "visitante": "CRESSPOM - DF",
+ "data": "2023-05-21",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "44",
+ "estadio": "SESC ALTEROSAS",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 250,
+   "devolvidos": 213,
+   "vendidos": 37,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 250,
+  "devolvidos": 213,
+  "vendidos": 37
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.48"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "411.89"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "252.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2059.45"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1260.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "290.55"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.48",
+  "B3": "4273.89"
+ },
+ "total_despesas": "4275.37",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4275.37",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "226.54"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "138.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "2% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "80.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "47.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "325.90"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "78.44"
+  }
+ ],
+ "total_descontos": "897.13",
+ "divisao": [
+  {
+   "clube": "AMÉRICA FC SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4275.37"
+  },
+  {
+   "clube": "CRESSPOM - DF",
+   "cnpj": "00.097.386/0001-00",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/05/2023 16:29:33",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

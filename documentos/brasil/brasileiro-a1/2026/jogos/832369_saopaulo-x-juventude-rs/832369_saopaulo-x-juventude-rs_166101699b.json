@@ -1,0 +1,143 @@
+{
+ "arquivo": "832369_saopaulo-x-juventude-rs_166101699b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "99/2026",
+ "competicao": "Brasileiro Feminino A-1 - Amador",
+ "jogo": "São Paulo x Juventude (RS)",
+ "mandante": "São Paulo",
+ "visitante": "Juventude (RS)",
+ "data": "2026-05-18",
+ "horario": "20:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": "Cotia",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA LOCAL - VENDA PROIBIDA",
+   "disponivel": 70,
+   "devolvidos": 0,
+   "vendidos": 70,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 70,
+  "devolvidos": 0,
+  "vendidos": 70
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "2.24"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "586.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "5760.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6353.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "802.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "762.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "1099.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "2465.77"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "4300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.24",
+  "B2": "586.92",
+  "B3": "21543.49"
+ },
+ "total_despesas": "22132.65",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-22132.65",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "150.70"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-22132.65",
+   "desconto": "0.00",
+   "liquido": "-22132.65"
+  },
+  {
+   "clube": "Juventude (RS)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/05/2026 16:21",
+ "extras": {
+  "codigo_bf": "031012"
+ },
+ "avisos": [
+  "cabeçalho: nome do estádio não encontrado"
+ ],
+ "conferencia": []
+}

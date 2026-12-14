@@ -1,0 +1,92 @@
+{
+ "arquivo": "833475_galvez-x-rolimdemoura_205101649b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AC",
+ "federacao": "FEDERACAO DE FUTEBOL DO ACRE",
+ "numero": "19578",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "GALVEZ - AC X ROLIM DE MOURA - RO",
+ "mandante": "GALVEZ - AC",
+ "visitante": "ROLIM DE MOURA - RO",
+ "data": "2026-04-18",
+ "horario": "18:00",
+ "rodada": "4",
+ "num_jogo": "49",
+ "estadio": "FLORESTÃO",
+ "cidade": "RIO BRANCO",
+ "estadio_uf": "AC",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "581.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "198.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2905.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "990.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4674.00"
+ },
+ "total_despesas": "4674.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4674.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "GALVEZ - AC",
+   "cnpj": "16.807.105/0001-97",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4674.00"
+  },
+  {
+   "clube": "ROLIM DE MOURA - RO",
+   "cnpj": "06.116.374/0001-53",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/04/2026 15:08:51",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

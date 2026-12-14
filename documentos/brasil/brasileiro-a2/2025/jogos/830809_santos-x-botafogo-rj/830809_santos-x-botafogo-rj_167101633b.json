@@ -1,0 +1,144 @@
+{
+ "arquivo": "830809_santos-x-botafogo-rj_167101633b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "33/2025",
+ "competicao": "BRASILEIRO FEMININO A-2 - Amador",
+ "jogo": "Santos x SAF Botafogo (RJ)",
+ "mandante": "Santos",
+ "visitante": "SAF Botafogo (RJ)",
+ "data": "2025-05-24",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Jayme Pinheiro de Ulhoa Cintra",
+ "cidade": "Jundiaí",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 208,
+   "devolvidos": 0,
+   "vendidos": 208,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA VISITANTE - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 35,
+   "devolvidos": 0,
+   "vendidos": 35,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 243,
+  "devolvidos": 0,
+  "vendidos": 243
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "12600.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "7.78"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "260.49"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "2760.86"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5521.79"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "903.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1277.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "3720.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "12607.78",
+  "B2": "260.49",
+  "B3": "14184.05"
+ },
+ "total_despesas": "27052.32",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-27052.32",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-27052.32",
+   "desconto": "0.00",
+   "liquido": "-27052.32"
+  },
+  {
+   "clube": "SAF Botafogo (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/05/2025 12:08",
+ "extras": {
+  "codigo_bf": "021645"
+ },
+ "avisos": [],
+ "conferencia": []
+}

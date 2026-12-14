@@ -1,0 +1,107 @@
+{
+ "arquivo": "819528_chapecoense-x-brasildefarroupilha_167101671b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "11437",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "CHAPECOENSE - SC X BRASIL DE FARROUPILHA - RS",
+ "mandante": "CHAPECOENSE - SC",
+ "visitante": "BRASIL DE FARROUPILHA - RS",
+ "data": "2021-06-06",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "71",
+ "estadio": "CT ÁGUA AMARELA",
+ "cidade": "CHAPECO",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 27,
+   "devolvidos": 0,
+   "vendidos": 27,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 27,
+  "devolvidos": 0,
+  "vendidos": 27
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "356.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "1750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3340.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.08",
+  "B3": "6446.00"
+ },
+ "total_despesas": "6447.08",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6447.08",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "129.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "66.00"
+  }
+ ],
+ "total_descontos": "195.80",
+ "divisao": [
+  {
+   "clube": "CHAPECOENSE - SC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6447.08"
+  },
+  {
+   "clube": "BRASIL DE FARROUPILHA - RS",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/06/2021 17:17:09",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

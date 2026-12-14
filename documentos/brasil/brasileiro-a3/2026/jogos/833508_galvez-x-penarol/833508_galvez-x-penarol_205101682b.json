@@ -1,0 +1,139 @@
+{
+ "arquivo": "833508_galvez-x-penarol_205101682b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AC",
+ "federacao": "FEDERACAO DE FUTEBOL DO ACRE",
+ "numero": "19828",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "GALVEZ - AC X PENAROL - AM",
+ "mandante": "GALVEZ - AC",
+ "visitante": "PENAROL - AM",
+ "data": "2026-05-02",
+ "horario": "16:00",
+ "rodada": "6",
+ "num_jogo": "82",
+ "estadio": "FLORESTÃO",
+ "cidade": "RIO BRANCO",
+ "estadio_uf": "AC",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 49,
+   "vendidos": 1,
+   "preco": "20.00",
+   "arrecadacao": "20.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 1/2 ENTRADA ARQUIBANCADA ARQUIBANCADA MEIA - ARQUIBANCADA - MEIA",
+   "disponivel": 50,
+   "devolvidos": 48,
+   "vendidos": 2,
+   "preco": "10.00",
+   "arrecadacao": "20.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 150,
+  "devolvidos": 97,
+  "vendidos": 53
+ },
+ "receita_bruta": "40.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.70"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "2.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "2.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "581.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "297.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2905.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "2210.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "1485.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA COM ÁGUA PARA POLICIAMENTOS E BOMBEIROS",
+   "valor": "148.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.70",
+  "B2": "4.00",
+  "B3": "7626.00"
+ },
+ "total_despesas": "7631.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7591.70",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "GALVEZ - AC",
+   "cnpj": "16.807.105/0001-97",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7591.70"
+  },
+  {
+   "clube": "PENAROL - AM",
+   "cnpj": "04.677.449/0001-40",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/05/2026 17:03:06",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

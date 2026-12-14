@@ -1,0 +1,99 @@
+{
+ "arquivo": "834424_londrina-x-vascodagama_96101652b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PR",
+ "federacao": "FEDERACAO PARANAENSE DE FUTEBOL",
+ "numero": "20610",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "LONDRINA SAF - PR X VASCO DA GAMA SAF - RJ",
+ "mandante": "LONDRINA SAF - PR",
+ "visitante": "VASCO DA GAMA SAF - RJ",
+ "data": "2026-06-28",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "52",
+ "estadio": "DO CAFÉ",
+ "cidade": "LONDRINA",
+ "estadio_uf": "PR",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D",
+   "valor": "398.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "850.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERAÇÃO ARBITRAGEM PJ",
+   "valor": "9029.00"
+  },
+  {
+   "grupo": "B4",
+   "descricao": "REEMBOLSO ARBITRAGEM",
+   "valor": "9029.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "10447.00",
+  "B4": "9029.00"
+ },
+ "total_despesas": "10447.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": "-10447.00",
+ "renda_liquida": "-19476.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "93.50"
+  }
+ ],
+ "total_descontos": "93.50",
+ "divisao": [
+  {
+   "clube": "LONDRINA SAF - PR",
+   "cnpj": "54.564.029/0001-25",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "9029.00",
+   "liquido": "-19476.00"
+  },
+  {
+   "clube": "VASCO DA GAMA SAF - RJ",
+   "cnpj": "47.589.413/0001-17",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/06/2026 09:41:07",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

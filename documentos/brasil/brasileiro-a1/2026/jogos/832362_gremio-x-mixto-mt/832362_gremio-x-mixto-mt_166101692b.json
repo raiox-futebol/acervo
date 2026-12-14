@@ -1,0 +1,161 @@
+{
+ "arquivo": "832362_gremio-x-mixto-mt_166101692b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "20088",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "GRÊMIO - RS X MIXTO - MT",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "MIXTO - MT",
+ "data": "2026-05-16",
+ "horario": "16:00",
+ "rodada": "11",
+ "num_jogo": "92",
+ "estadio": "FRANCISCO NOVELLETTO",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 21,
+   "devolvidos": 0,
+   "vendidos": 21,
+   "preco": "20.00",
+   "arrecadacao": "420.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "10.00",
+   "arrecadacao": "200.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA ADV - MEIA",
+   "disponivel": 3,
+   "devolvidos": 0,
+   "vendidos": 3,
+   "preco": "10.00",
+   "arrecadacao": "30.00"
+  },
+  {
+   "localizacao": "SÓCIO - SÓCIOS - INTEIRA",
+   "disponivel": 55,
+   "devolvidos": 0,
+   "vendidos": 55,
+   "preco": "10.00",
+   "arrecadacao": "550.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 39,
+   "devolvidos": 0,
+   "vendidos": 39,
+   "preco": "10.00",
+   "arrecadacao": "390.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 138,
+  "devolvidos": 0,
+  "vendidos": 138
+ },
+ "receita_bruta": "1590.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "6000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.42"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "79.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "79.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "885.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "69.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4425.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "8323.66"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ILUMINAÇÃO",
+   "valor": "47.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3531.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6004.42",
+  "B2": "159.00",
+  "B3": "17281.44"
+ },
+ "total_despesas": "23444.86",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-21854.86",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "470.29"
+  }
+ ],
+ "total_descontos": "470.29",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-21854.86"
+  },
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/05/2026 13:55:59",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

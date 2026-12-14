@@ -1,0 +1,118 @@
+{
+ "arquivo": "824767_esmac-x-cresspom_56101687b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "15082",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "A. A. ESMAC - PA X CRESSPOM - DF",
+ "mandante": "A. A. ESMAC - PA",
+ "visitante": "CRESSPOM - DF",
+ "data": "2023-05-25",
+ "horario": "15:00",
+ "rodada": "9",
+ "num_jogo": "87",
+ "estadio": "NINHO DO JAPIIM",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS DO QUADRO MÓVEL DE TERCEIROS",
+   "valor": "172.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "844.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES, ASSESSORES E INSPETORES",
+   "valor": "1310.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA DO QUADRO MÓVEL TERCEIROS",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS DA ARBITRAGEM",
+   "valor": "910.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS QUADRO MÓVEL [F]",
+   "valor": "160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DO QUADRO MÓVEL DE TERCEIROS",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2140.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "6236.40"
+ },
+ "total_despesas": "6236.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6236.40",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "464.42"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE REMUNERAÇÃO DO QUADRO MÓVEL DE TERCEIROS",
+   "valor": "94.60"
+  }
+ ],
+ "total_descontos": "559.02",
+ "divisao": [
+  {
+   "clube": "A. A. ESMAC - PA",
+   "cnpj": "01.093.752/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6236.40"
+  },
+  {
+   "clube": "CRESSPOM - DF",
+   "cnpj": "00.097.386/0001-00",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/10/2023 18:04:34",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

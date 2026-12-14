@@ -1,0 +1,151 @@
+{
+ "arquivo": "822508_rbbragantino-x-esmac_166101674b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "74/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Red Bull Bragantino x Esmac (PA)",
+ "mandante": "Red Bull Bragantino",
+ "visitante": "Esmac (PA)",
+ "data": "2022-05-28",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "CT Red Bull Brasil",
+ "cidade": "Jarinu",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Arquibancada - área Restrita - Venda Proibida",
+   "disponivel": 42,
+   "devolvidos": 0,
+   "vendidos": 42,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 42,
+  "devolvidos": 0,
+  "vendidos": 42
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO PÚBLICO PAGANTE - CBF",
+   "valor": "1.68"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "918.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "197.55"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "5000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "4593.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO/BOMBEIRO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO",
+   "valor": "726.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "469.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GANDULAS E MAQUEIROS",
+   "valor": "730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PRESTADORES DE SERVICOS",
+   "valor": "2849.95"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO",
+   "valor": "1400.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.68",
+  "B2": "918.72",
+  "B3": "16367.10"
+ },
+ "total_despesas": "17287.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-17287.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS - QUADRO MOVEL FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "89.65"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Red Bull Bragantino",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-17287.50",
+   "desconto": "500.00",
+   "liquido": "-17787.50"
+  },
+  {
+   "clube": "Esmac (PA)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/05/2022 11:38",
+ "extras": {
+  "codigo_bf": "001919"
+ },
+ "avisos": [],
+ "conferencia": []
+}

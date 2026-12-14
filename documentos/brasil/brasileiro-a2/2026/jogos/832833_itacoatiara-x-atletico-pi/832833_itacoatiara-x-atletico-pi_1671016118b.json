@@ -1,0 +1,103 @@
+{
+ "arquivo": "832833_itacoatiara-x-atletico-pi_1671016118b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AM",
+ "federacao": "FEDERACAO AMAZONENSE DE FUTEBOL",
+ "numero": "21005",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ITACOATIARA FUTEBOL CLUBE - AM X CAP - PI",
+ "mandante": "ITACOATIARA FUTEBOL CLUBE - AM",
+ "visitante": "CAP - PI",
+ "data": "2026-08-08",
+ "horario": "15:00",
+ "rodada": "15",
+ "num_jogo": "118",
+ "estadio": "FLORO",
+ "cidade": "ITACOATIARA",
+ "estadio_uf": "AM",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 68,
+   "devolvidos": 0,
+   "vendidos": 68,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 68,
+  "devolvidos": 0,
+  "vendidos": 68
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.18"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "1520.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.18",
+  "B2": "0.00",
+  "B3": "1520.00"
+ },
+ "total_despesas": "1522.18",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1522.18",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ITACOATIARA FUTEBOL CLUBE - AM",
+   "cnpj": "33.309.936/0001-58",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1522.18"
+  },
+  {
+   "clube": "CAP - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/08/2026 14:44:24",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

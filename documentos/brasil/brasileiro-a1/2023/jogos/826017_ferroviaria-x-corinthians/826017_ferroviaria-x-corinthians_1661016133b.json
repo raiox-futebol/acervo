@@ -1,0 +1,235 @@
+{
+ "arquivo": "826017_ferroviaria-x-corinthians_1661016133b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "133/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Ferroviária x Corinthians",
+ "mandante": "Ferroviária",
+ "visitante": "Corinthians",
+ "data": "2023-09-07",
+ "horario": "16:20",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Fonte Luminosa",
+ "cidade": "Araraquara",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA 01 - Inteira",
+   "disponivel": 190,
+   "devolvidos": 0,
+   "vendidos": 190,
+   "preco": "20.00",
+   "arrecadacao": "3800.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 01 - Meia",
+   "disponivel": 247,
+   "devolvidos": 0,
+   "vendidos": 247,
+   "preco": "10.00",
+   "arrecadacao": "2470.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 02 - Inteira",
+   "disponivel": 1142,
+   "devolvidos": 0,
+   "vendidos": 1142,
+   "preco": "20.00",
+   "arrecadacao": "22840.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 02 - Meia",
+   "disponivel": 1008,
+   "devolvidos": 0,
+   "vendidos": 1008,
+   "preco": "10.00",
+   "arrecadacao": "10080.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - Inteira",
+   "disponivel": 1281,
+   "devolvidos": 0,
+   "vendidos": 1281,
+   "preco": "20.00",
+   "arrecadacao": "25620.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - Meia",
+   "disponivel": 1107,
+   "devolvidos": 0,
+   "vendidos": 1107,
+   "preco": "10.00",
+   "arrecadacao": "11070.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Inteira",
+   "disponivel": 1469,
+   "devolvidos": 0,
+   "vendidos": 1469,
+   "preco": "20.00",
+   "arrecadacao": "29380.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Meia",
+   "disponivel": 1429,
+   "devolvidos": 0,
+   "vendidos": 1429,
+   "preco": "10.00",
+   "arrecadacao": "14290.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Sócio",
+   "disponivel": 2026,
+   "devolvidos": 0,
+   "vendidos": 2026,
+   "preco": "5.00",
+   "arrecadacao": "10130.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 9899,
+  "devolvidos": 0,
+  "vendidos": 9899
+ },
+ "receita_bruta": "129680.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "316.77"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "5251.80"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "6484.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "6614.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "26259.01"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Banheiros Químicos",
+   "valor": "720.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Emissão de Ingressos",
+   "valor": "7919.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "3436.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "6290.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "2220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OFICIAIS CBF (SUPERVISOR E COORDENADOR)",
+   "valor": "1400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "4050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "1800.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "316.77",
+  "B2": "11735.80",
+  "B3": "61863.96"
+ },
+ "total_despesas": "73916.53",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "55763.47",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "1595.71"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "55763.47",
+   "desconto": "0.00",
+   "liquido": "55763.47"
+  },
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "0.000",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/09/2023 13:31",
+ "extras": {
+  "codigo_bf": "011199"
+ },
+ "avisos": [],
+ "conferencia": []
+}

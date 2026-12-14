@@ -1,0 +1,142 @@
+{
+ "arquivo": "830810_atletico-mg-x-avai-kindermann_167101634b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "17809",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ATLÉTICO MINEIRO SAF - MG X AVAÍ-KINDERMANN - SC",
+ "mandante": "ATLÉTICO MINEIRO SAF - MG",
+ "visitante": "AVAÍ-KINDERMANN - SC",
+ "data": "2025-05-24",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "34",
+ "estadio": "ARENA GREGORÃO",
+ "cidade": "CONTAGEM",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 84,
+   "devolvidos": 0,
+   "vendidos": 84,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 84,
+  "devolvidos": 0,
+  "vendidos": 84
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "8000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.69"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "485.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "856.93"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2429.26"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "4284.63"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2999.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "679.84"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8002.69",
+  "B3": "13786.43"
+ },
+ "total_despesas": "21789.12",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-21789.12",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "267.22"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "471.28"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "80.58"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "117.74"
+  }
+ ],
+ "total_descontos": "936.82",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO MINEIRO SAF - MG",
+   "cnpj": "52.177.416/0001-83",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-21789.12"
+  },
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/05/2025 17:17:47",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

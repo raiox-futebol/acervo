@@ -1,0 +1,115 @@
+{
+ "arquivo": "832353_fluminense-rj-x-santos_166101683b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": null,
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A1 2026",
+ "jogo": "FLUMINENSE FC X SANTOS FC",
+ "mandante": "FLUMINENSE FC",
+ "visitante": "SANTOS FC",
+ "data": "2026-05-09",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Luso Brasileiro",
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - VENDA PROIBIDA",
+   "disponivel": 92,
+   "devolvidos": null,
+   "vendidos": 92,
+   "preco": null,
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 92,
+  "vendidos": 92
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERI",
+   "valor": "9.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "4569.60"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL E DELEGADO",
+   "valor": null
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO DO PÚBLICO PRESENTE (0,032)",
+   "valor": "2.94"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO VENDA E PRÉ VENDA DE INGRESSOS",
+   "valor": "2.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INGRESSO PROMOCIONAL",
+   "valor": "9.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "7282.14"
+ },
+ "total_despesas": "7282.14",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7282.14",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM :",
+   "valor": "121.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM o",
+   "valor": "9.00"
+  }
+ ],
+ "total_descontos": "121.00",
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "arrecadação das receitas = 0"
+ },
+ "avisos": [
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 4812.54 != total 7282.14",
+  "despesas: soma 4812.54 != total 7282.14",
+  "descontos: soma 130.00 != total 121.00"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "arquivo": "832485_alianca-x-sport_56101646b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "19258",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "ALIANÇA - GO X SPORT RECIFE - PE",
+ "mandante": "ALIANÇA - GO",
+ "visitante": "SPORT RECIFE - PE",
+ "data": "2026-03-26",
+ "horario": "15:30",
+ "rodada": "4",
+ "num_jogo": "46",
+ "estadio": "OLÍMPICO PEDRO LUDOVICO",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 15,
+   "devolvidos": 0,
+   "vendidos": 15,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 15,
+  "devolvidos": 0,
+  "vendidos": 15
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.48"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MOVÉL [FGF]",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.48",
+  "B3": "600.00"
+ },
+ "total_despesas": "600.48",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-600.48",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "27.50"
+  }
+ ],
+ "total_descontos": "27.50",
+ "divisao": [
+  {
+   "clube": "ALIANÇA - GO",
+   "cnpj": "00.167.460/0001-09",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-600.48"
+  },
+  {
+   "clube": "SPORT RECIFE - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/04/2026 22:24:29",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

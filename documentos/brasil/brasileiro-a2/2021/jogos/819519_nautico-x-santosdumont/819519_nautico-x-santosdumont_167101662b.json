@@ -1,0 +1,113 @@
+{
+ "arquivo": "819519_nautico-x-santosdumont_167101662b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "11453",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "NÁUTICO - PE X SANTOS DUMONT - SE",
+ "mandante": "NÁUTICO - PE",
+ "visitante": "SANTOS DUMONT - SE",
+ "data": "2021-06-05",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "62",
+ "estadio": "AFLITOS",
+ "cidade": "RECIFE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 68,
+   "devolvidos": 0,
+   "vendidos": 68,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 68,
+  "devolvidos": 0,
+  "vendidos": 68
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.72"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "TAXA FPF",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "236.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "147.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "4900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "735.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.72",
+  "B2": "0.00",
+  "B3": "8798.00"
+ },
+ "total_despesas": "8800.72",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8800.72",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "NÁUTICO - PE",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8800.72"
+  },
+  {
+   "clube": "SANTOS DUMONT - SE",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/06/2021 11:40:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

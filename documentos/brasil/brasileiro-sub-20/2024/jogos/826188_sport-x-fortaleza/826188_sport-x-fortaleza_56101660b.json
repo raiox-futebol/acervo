@@ -1,0 +1,97 @@
+{
+ "arquivo": "826188_sport-x-fortaleza_56101660b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "15671",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "SPORT - PE X FORTALEZA - CE",
+ "mandante": "SPORT - PE",
+ "visitante": "FORTALEZA - CE",
+ "data": "2024-05-08",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "60",
+ "estadio": "ARTHUR TAVARES DE MELO",
+ "cidade": "BONITO",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 90,
+   "devolvidos": 0,
+   "vendidos": 90,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 90,
+  "devolvidos": 0,
+  "vendidos": 90
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.88"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "546.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2177.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.88",
+  "B3": "5453.00"
+ },
+ "total_despesas": "5455.88",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5455.88",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "136.50"
+  }
+ ],
+ "total_descontos": "136.50",
+ "divisao": [
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5455.88"
+  },
+  {
+   "clube": "FORTALEZA - CE",
+   "cnpj": "07.319.551/0001-61",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/05/2024 15:11:41",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

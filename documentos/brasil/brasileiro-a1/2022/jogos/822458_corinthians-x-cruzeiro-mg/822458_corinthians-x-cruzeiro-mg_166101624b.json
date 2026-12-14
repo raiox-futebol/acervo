@@ -1,0 +1,228 @@
+{
+ "arquivo": "822458_corinthians-x-cruzeiro-mg_166101624b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "24/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Corinthians x Cruzeiro Saf",
+ "mandante": "Corinthians",
+ "visitante": "Cruzeiro Saf",
+ "data": "2022-03-18",
+ "horario": "20:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Oswaldo Teixeira Duarte",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Arquibancada - Inteira",
+   "disponivel": 0,
+   "devolvidos": 0,
+   "vendidos": 0,
+   "preco": "20.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Arquibancada - Meia",
+   "disponivel": 0,
+   "devolvidos": 0,
+   "vendidos": 0,
+   "preco": "10.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Arquibancada - Fiel Torcedor",
+   "disponivel": 1965,
+   "devolvidos": 0,
+   "vendidos": 1965,
+   "preco": "0.00",
+   "arrecadacao": "14280.00"
+  },
+  {
+   "localizacao": "Arquibancada - Meia",
+   "disponivel": 119,
+   "devolvidos": 0,
+   "vendidos": 119,
+   "preco": "10.00",
+   "arrecadacao": "1190.00"
+  },
+  {
+   "localizacao": "Arquibancada - Inteira",
+   "disponivel": 525,
+   "devolvidos": 0,
+   "vendidos": 525,
+   "preco": "20.00",
+   "arrecadacao": "10500.00"
+  },
+  {
+   "localizacao": "Arquibancada Visitante - Inteira",
+   "disponivel": 0,
+   "devolvidos": 0,
+   "vendidos": 0,
+   "preco": "20.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Arquibancada Visitante - Meia",
+   "disponivel": 0,
+   "devolvidos": 0,
+   "vendidos": 0,
+   "preco": "10.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Arquibancada Visitante - Venda Proibida",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Arquibancada Visitante - Inteira",
+   "disponivel": 10,
+   "devolvidos": 0,
+   "vendidos": 10,
+   "preco": "20.00",
+   "arrecadacao": "200.00"
+  },
+  {
+   "localizacao": "Tribuna - Venda Proibida",
+   "disponivel": 0,
+   "devolvidos": 0,
+   "vendidos": 0,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Tribuna - Fiel Torcedor",
+   "disponivel": 5,
+   "devolvidos": 0,
+   "vendidos": 5,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2644,
+  "devolvidos": 0,
+  "vendidos": 2644
+ },
+ "receita_bruta": "26170.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO PÚBLICO PAGANTE - CBF",
+   "valor": "105.76"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "981.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "1148.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "4907.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO",
+   "valor": "639.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "409.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GANDULAS E MAQUEIROS",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "25485.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1520.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO",
+   "valor": "350.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "105.76",
+  "B2": "981.40",
+  "B3": "34878.50"
+ },
+ "total_despesas": "35965.66",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9795.66",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS - QUADRO MOVEL FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "317.46"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-9795.66",
+   "desconto": "16.60",
+   "liquido": "-9812.26"
+  },
+  {
+   "clube": "Cruzeiro Saf",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/03/2022 17:23",
+ "extras": {
+  "codigo_bf": "000392"
+ },
+ "avisos": [],
+ "conferencia": [
+  "receita \"Arquibancada - Fiel Torcedor\": 1965 x 0.00 != 14280.00"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "arquivo": "830831_paysandu-x-rionegro_167101655b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "18035",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "PAYSANDU - PA X ATLETICO RIO NEGRO CLUBE - RR",
+ "mandante": "PAYSANDU - PA",
+ "visitante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "data": "2025-06-14",
+ "horario": "18:00",
+ "rodada": "7",
+ "num_jogo": "55",
+ "estadio": "CURUZU",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA FEDERAÇÃO [MANDANTE] ART.80, § UNÍCO, II (RGC)",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "219.96"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA E BOMBEIRO CIVIL",
+   "valor": "672.70"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "3192.66"
+ },
+ "total_despesas": "3192.66",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3192.66",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "110.00"
+  }
+ ],
+ "total_descontos": "110.00",
+ "divisao": [
+  {
+   "clube": "PAYSANDU - PA",
+   "cnpj": "04.982.484/0001-72",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3192.66"
+  },
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/06/2025 09:45:45",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

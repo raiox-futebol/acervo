@@ -1,0 +1,876 @@
+{
+ "arquivo": "825760_palmeiras-x-saopaulo_1661016126se.pdf",
+ "campeonato": "Brasileiro Feminino - A1/2023",
+ "rodada": "2",
+ "num_jogo": 126,
+ "data": "2023-06-25",
+ "horario": "10:00",
+ "estadio": "Allianz Parque",
+ "cidade": "Sao Paulo",
+ "mandante": {
+  "clube": {
+   "nome": "Palmeiras",
+   "uf": "SP"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Amanda",
+    "nome": "Amanda Carolina de Souza",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "378092",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Bruna",
+    "nome": "Bruna Rafagnin Calderan",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "431035",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Poliana",
+    "nome": "Poliana Barbosa Medeiros",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "334467",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Lorena",
+    "nome": "Flavia Lorena Benitez",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "794900",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Katrine",
+    "nome": "Katrine da Silva Costa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "380407",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "DUDA SANTOS",
+    "nome": "Adailma Aparecida da ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "515729",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Amanda Gut ...",
+    "nome": "Amanda Gutierres dos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "615450",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Camila",
+    "nome": "Camila Martins Pereira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "403194",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Juju",
+    "nome": "Juliete Silva de Oliveira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357577",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Andressinha",
+    "nome": "Andressa Cavalari Machry",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "354148",
+    "nome_truncado": false
+   },
+   {
+    "numero": 23,
+    "apelido": "Flavia",
+    "nome": "Flavia Caroline da M ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "666825",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "Bobadilla",
+    "nome": "Alicia Noemi Bobadil ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "795567",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Sorriso",
+    "nome": "Ingrid de Paula Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "438443",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Yamila",
+    "nome": "Yamila Tamara Rodriguez",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "794850",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Sassa",
+    "nome": "Sabrina Aparecida Ga ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "670800",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Bruna",
+    "nome": "Bruna Ami de Oliveir ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "705364",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Ramona",
+    "nome": "Ramona Ygnacia Martinez",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "795571",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "ROSA MISTICA",
+    "nome": "Rosa Mistica Mino Ma ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "648186",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Vitória",
+    "nome": "Vitoria Kaissa da Si ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "567726",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Samia",
+    "nome": "Samia Pryscila dos S ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "403747",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "LETICIA",
+    "nome": "Leticia Ferreira Mor ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "641351",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "Duda",
+    "nome": "Maria Eduarda Rocha ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747604",
+    "nome_truncado": true
+   },
+   {
+    "numero": 26,
+    "apelido": "Lais",
+    "nome": "Lais Estevam Ribeiro ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "692820",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Ricardo Jose Belli"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Vanessa Fernanda Da Silva"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Marina Gutzlaff De Julio"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Julio Gonzaga Guidi"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Thiago Campos Andrade"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Adeil De Souza Silva"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "São Paulo",
+   "uf": "SP"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Carla",
+    "nome": "Carla Maria da Silva",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "524885",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Ana",
+    "nome": "Ana Alice Luciano da ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "378339",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Milene",
+    "nome": "Aline Milene de Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304866",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Maressa",
+    "nome": "Maressa Luara de Carvalho",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "379262",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Glaucia",
+    "nome": "Glaucia Suelen Silva ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357031",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Nana",
+    "nome": "Najela Cristina Andr ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "425061",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Fernanda",
+    "nome": "Fernanda Palermo Licen",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "431110",
+    "nome_truncado": false
+   },
+   {
+    "numero": 26,
+    "apelido": "Duda",
+    "nome": "Maria Eduarda Rodrig ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "677272",
+    "nome_truncado": true
+   },
+   {
+    "numero": 30,
+    "apelido": "Tamires",
+    "nome": "Tamires Santos de Souza",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357340",
+    "nome_truncado": false
+   },
+   {
+    "numero": 37,
+    "apelido": "Rafa Mineira",
+    "nome": "Rafaela Cristina Sil ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "378242",
+    "nome_truncado": true
+   },
+   {
+    "numero": 99,
+    "apelido": "LETICIA",
+    "nome": "Leticia Alves de Souza",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "634102",
+    "nome_truncado": false
+   },
+   {
+    "numero": 24,
+    "apelido": "Michelle",
+    "nome": "Michelle Christina C ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "430807",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Kika",
+    "nome": "Kimberlyn Damares Br ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "389023",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Ariane",
+    "nome": "Ariane Cabrera Correia",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "568600",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Mica",
+    "nome": "Micaelly Brazil dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "581461",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Carina",
+    "nome": "Carina Gomes Fernandes",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191053",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Dani",
+    "nome": "Danielli Pereira da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "190701",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Vivian",
+    "nome": "Vivian Cardoso dos Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "526972",
+    "nome_truncado": false
+   },
+   {
+    "numero": 25,
+    "apelido": "Mariana",
+    "nome": "Mariana dos Santos A ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "429680",
+    "nome_truncado": true
+   },
+   {
+    "numero": 33,
+    "apelido": "Rafinha",
+    "nome": "Rafaela de Miranda T ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191230",
+    "nome_truncado": true
+   },
+   {
+    "numero": 77,
+    "apelido": "Isa",
+    "nome": "Isabelle Caroline Gu ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "615109",
+    "nome_truncado": true
+   },
+   {
+    "numero": 94,
+    "apelido": "Ariel",
+    "nome": "Ariel Rodrigues Godoi",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "377963",
+    "nome_truncado": false
+   },
+   {
+    "numero": 95,
+    "apelido": "Robinha",
+    "nome": "Rayane Rodrigues da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "459852",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Sullivan De Oliveira Mello"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Rodrigo Roque Coelho"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Debora Borowiak Reiss"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Leandro Henrique Alcacis"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Camila Barros De Almeida E Silva"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Jessica Fernandes De Almeida Lima"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Edina Alves Batista",
+   "categoria": "FIFA",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Neuza Ines Back",
+   "categoria": "FIFA",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Leila Naiara Moreira da Cruz",
+   "categoria": "FIFA",
+   "uf": "DF"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Adeli Mara Monteiro",
+   "categoria": "FEM",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Quinto Arbitro",
+   "nome": "Viviane Pereira Lopes",
+   "categoria": "FEM",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Carlos Donizeti Pianosqui",
+   "categoria": "CBF",
+   "uf": "SP"
+  },
+  {
+   "funcao": "VAR",
+   "nome": "Daniel Nobre Bins",
+   "categoria": "VAR-FIFA",
+   "uf": "RS"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "09:50",
+   "2T": "11:02"
+  },
+  "entrada_visitante": {
+   "1T": "09:50",
+   "2T": "11:02"
+  },
+  "inicio": {
+   "1T": "10:02",
+   "2T": "11:05"
+  },
+  "termino": {
+   "1T": "10:50",
+   "2T": "11:55"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "2 min",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "3 min",
+   "2T": "5 min"
+  },
+  "placar_1t": [
+   1,
+   1
+  ],
+  "placar_final": [
+   1,
+   3
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "11:00",
+    "periodo": "1T",
+    "minuto": 11,
+    "acrescimo": null
+   },
+   "numero": 20,
+   "tipo": "NR",
+   "jogadora": "Andressa Cavalari Machry",
+   "equipe": "Palmeiras/SP"
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "1T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "numero": 37,
+   "tipo": "NR",
+   "jogadora": "Rafaela Cristina Silva Pereira",
+   "equipe": "São Paulo/SP"
+  },
+  {
+   "momento": {
+    "tempo": "04:00",
+    "periodo": "2T",
+    "minuto": 4,
+    "acrescimo": null
+   },
+   "numero": 4,
+   "tipo": "NR",
+   "jogadora": "Ana Alice Luciano da Silva",
+   "equipe": "São Paulo/SP"
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "numero": 10,
+   "tipo": "NR",
+   "jogadora": "Micaelly Brazil dos Santos",
+   "equipe": "São Paulo/SP"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "01:00",
+    "periodo": "2T",
+    "minuto": 1,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 6,
+   "pessoa": "Katrine da Silva Costa",
+   "equipe": "Palmeiras/SP",
+   "motivo": "A1.4. Segurar um adversário por motivo tático para afastá-lo da bola - Por segurar sua adversária pelo braço para afasta-la da bola em disputa.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "07:00",
+    "periodo": "2T",
+    "minuto": 7,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": null,
+   "pessoa": "Sullivan de Oliveira Mello",
+   "equipe": "São Paulo/SP",
+   "motivo": "A3. Retardar o reinício do jogo - Por retardar o reinicio do jogo, rebatendo a bola para dentro do campo após a marcação de uma falta.",
+   "tipo_vermelho": null,
+   "comissao": "AT"
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "1T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 14,
+   "pessoa": "Fernanda Palermo Licen",
+   "equipe": "São Paulo/SP",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar sua adversária de forma temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 12,
+   "pessoa": "Carla Maria da Silva",
+   "equipe": "São Paulo/SP",
+   "motivo": "A3. Retardar o reinício do jogo - Por retardar o reinicio de jogo em uma cobrança de tiro de meta.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "1T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 8,
+   "pessoa": "Maressa Luara de Carvalho",
+   "equipe": "São Paulo/SP",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar sua adversária de forma temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "44:00",
+    "periodo": "2T",
+    "minuto": 44,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 77,
+   "pessoa": "Isabelle Caroline Guimarães da Silva",
+   "equipe": "São Paulo/SP",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por calçar sua adversária na disputa de bola impedindo um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "São Paulo/SP",
+   "entrou_numero": 94,
+   "entrou": "Ariel Rodrigues Godoi",
+   "saiu_numero": 9,
+   "saiu": "Glaucia Suelen Silva Cristiano"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "São Paulo/SP",
+   "entrou_numero": 25,
+   "entrou": "Mariana dos Santos Almeida",
+   "saiu_numero": 26,
+   "saiu": "Maria Eduarda Rodrigues Silva"
+  },
+  {
+   "momento": {
+    "tempo": "11:00",
+    "periodo": "2T",
+    "minuto": 11,
+    "acrescimo": null
+   },
+   "equipe": "Palmeiras/SP",
+   "entrou_numero": 19,
+   "entrou": "Leticia Ferreira Moreno Santos",
+   "saiu_numero": 6,
+   "saiu": "Katrine da Silva Costa"
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "2T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "equipe": "São Paulo/SP",
+   "entrou_numero": 10,
+   "entrou": "Micaelly Brazil dos Santos",
+   "saiu_numero": 37,
+   "saiu": "Rafaela Cristina Silva Pereira"
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "equipe": "Palmeiras/SP",
+   "entrou_numero": 4,
+   "entrou": "Ingrid de Paula Silva",
+   "saiu_numero": 5,
+   "saiu": "Flavia Lorena Benitez"
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "equipe": "Palmeiras/SP",
+   "entrou_numero": 26,
+   "entrou": "Lais Estevam Ribeiro Carvalho",
+   "saiu_numero": 23,
+   "saiu": "Flavia Caroline da Mota Card..."
+  },
+  {
+   "momento": {
+    "tempo": "36:00",
+    "periodo": "2T",
+    "minuto": 36,
+    "acrescimo": null
+   },
+   "equipe": "Palmeiras/SP",
+   "entrou_numero": 11,
+   "entrou": "Yamila Tamara Rodriguez",
+   "saiu_numero": 20,
+   "saiu": "Andressa Cavalari Machry"
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "equipe": "São Paulo/SP",
+   "entrou_numero": 77,
+   "entrou": "Isabelle Caroline Guimarães ...",
+   "saiu_numero": 11,
+   "saiu": "Najela Cristina Andrade de S..."
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal.",
+ "motivo_atraso_acrescimos": "Atraso no inicio da partida, devido ao alinhamento com a transmissão da partida.acréscimos devido as substituições, atendimentos médico as atletas e\nparalisações diversas.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nada a relatar.",
+ "publicacao": "25/06/2023 13:15",
+ "emissao": "25/06/2023 13:15",
+ "avisos": []
+}

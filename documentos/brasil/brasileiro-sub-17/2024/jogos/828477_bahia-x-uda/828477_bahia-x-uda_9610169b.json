@@ -1,0 +1,159 @@
+{
+ "arquivo": "828477_bahia-x-uda_9610169b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "16533",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "BAHIA - BA X UDA - AL",
+ "mandante": "BAHIA - BA",
+ "visitante": "UDA - AL",
+ "data": "2024-07-31",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "9",
+ "estadio": "PITUAÇU",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "NORTE ARQUIBANCADA - ARQUIBANCADA PROMOCIONAL - INTEIRA",
+   "disponivel": 34,
+   "devolvidos": 0,
+   "vendidos": 34,
+   "preco": "1.00",
+   "arrecadacao": "34.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 34,
+  "devolvidos": 0,
+  "vendidos": 34
+ },
+ "receita_bruta": "34.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.09"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "0.85"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "1.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1219.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DESIGNAÇÃO OFICIAL DA CBF/FBF (COORDENADORES E SUPERVISORES",
+   "valor": "40.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "616.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "6098.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ASSESSOR\\SUPERVISOR DE ARBITRAGEM",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM APOIO/ASSESSOR CEAF",
+   "valor": "10.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "842.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "352.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "3080.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.09",
+  "B2": "2.55",
+  "B3": "12459.44"
+ },
+ "total_despesas": "12463.08",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12429.08",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "61.05"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "338.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "73.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A REMUNERAÇÃO DO(S) DESIGNADOS DA CBF/FBF",
+   "valor": "10.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "154.00"
+  }
+ ],
+ "total_descontos": "636.85",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12429.08"
+  },
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/08/2024 13:21:13",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

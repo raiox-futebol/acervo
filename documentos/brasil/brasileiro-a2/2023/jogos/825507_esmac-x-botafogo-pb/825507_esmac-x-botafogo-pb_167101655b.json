@@ -1,0 +1,118 @@
+{
+ "arquivo": "825507_esmac-x-botafogo-pb_167101655b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "14446",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "A. A. ESMAC - PA X BOTAFOGO - PB",
+ "mandante": "A. A. ESMAC - PA",
+ "visitante": "BOTAFOGO - PB",
+ "data": "2023-05-28",
+ "horario": "15:00",
+ "rodada": "7",
+ "num_jogo": "55",
+ "estadio": "NINHO DO JAPIIM",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1169.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "152.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES E ASSESSORES",
+   "valor": "1420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA FEDERAÇÃO [MANDANTE] ART.80, § UNÍCO, II (RGC)",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA DO QUADRO MÓVEL TERCEIROS",
+   "valor": "160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS DA ARBITRAGEM",
+   "valor": "1190.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DO QUADRO MÓVEL DE TERCEIROS",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3236.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "8027.20"
+ },
+ "total_despesas": "8027.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8027.20",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "451.66"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "83.60"
+  }
+ ],
+ "total_descontos": "535.26",
+ "divisao": [
+  {
+   "clube": "A. A. ESMAC - PA",
+   "cnpj": "01.093.752/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8027.20"
+  },
+  {
+   "clube": "BOTAFOGO - PB",
+   "cnpj": "08.951.311/0001-48",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/05/2023 11:02:23",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

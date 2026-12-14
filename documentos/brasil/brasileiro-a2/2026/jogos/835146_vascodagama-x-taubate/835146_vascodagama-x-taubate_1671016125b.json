@@ -1,0 +1,220 @@
+{
+ "arquivo": "835146_vascodagama-x-taubate_1671016125b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": null,
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO AZ - 2026",
+ "jogo": "VASCO DA GAMA SAF X TAUBATÉ - SP",
+ "mandante": "VASCO DA GAMA SAF",
+ "visitante": "TAUBATÉ - SP",
+ "data": "2026-08-22",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "São Januário",
+ "cidade": "Rio de Janeiro",
+ "estadio_uf": "RB",
+ "receitas": [
+  {
+   "localizacao": "Cadeira Social - Inteira",
+   "disponivel": 95,
+   "devolvidos": 0,
+   "vendidos": 95,
+   "preco": "30.00",
+   "arrecadacao": "2850.00"
+  },
+  {
+   "localizacao": "Cadeira Social - Meia",
+   "disponivel": 223,
+   "devolvidos": 0,
+   "vendidos": 223,
+   "preco": "15.00",
+   "arrecadacao": "3345.00"
+  },
+  {
+   "localizacao": "Cadeira Social - Sócio 30%",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "21.00",
+   "arrecadacao": "147.00"
+  },
+  {
+   "localizacao": "Cadeira Social - Sócio 50%",
+   "disponivel": 52,
+   "devolvidos": 0,
+   "vendidos": 52,
+   "preco": "15.00",
+   "arrecadacao": "780.00"
+  },
+  {
+   "localizacao": "Cadeira Social - Sócio 60%",
+   "disponivel": 5,
+   "devolvidos": 0,
+   "vendidos": 5,
+   "preco": "12.00",
+   "arrecadacao": "60.00"
+  },
+  {
+   "localizacao": "Cadeira Social - Sócio 65%",
+   "disponivel": 15,
+   "devolvidos": 0,
+   "vendidos": 15,
+   "preco": "10.50",
+   "arrecadacao": "157.50"
+  },
+  {
+   "localizacao": "Cadeira Social - Sócio 70%",
+   "disponivel": 18,
+   "devolvidos": 0,
+   "vendidos": 18,
+   "preco": "9.00",
+   "arrecadacao": "162.00"
+  },
+  {
+   "localizacao": "Cadeira Social - Sócio 75%",
+   "disponivel": 34,
+   "devolvidos": 0,
+   "vendidos": 34,
+   "preco": "7.50",
+   "arrecadacao": "255.00"
+  },
+  {
+   "localizacao": "Cadeira Social - Sócio 100%",
+   "disponivel": 7,
+   "devolvidos": 3,
+   "vendidos": 4,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Arquibancada Visitante Inteira",
+   "disponivel": 0,
+   "devolvidos": 0,
+   "vendidos": 0,
+   "preco": "30.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Cortesia",
+   "disponivel": 332,
+   "devolvidos": 81,
+   "vendidos": 251,
+   "preco": "0.00",
+   "arrecadacao": null
+  },
+  {
+   "localizacao": "Gratuidade por força de lei",
+   "disponivel": 214,
+   "devolvidos": 114,
+   "vendidos": 100,
+   "preco": "0.00",
+   "arrecadacao": null
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1002,
+  "devolvidos": 198,
+  "vendidos": 804
+ },
+ "receita_bruta": "7756.50",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "387.83"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS Lei nº14.193/2021",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "4281.50"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DIÁRIA E REEMBOLSO PASSAGEM ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL E DELEGADO",
+   "valor": "1760.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO DO PÚBLICO PRESENTE (0,032)",
+   "valor": "25.73"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO VENDA E PRÉ VENDA DE INGRESSOS",
+   "valor": "580.65"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INGRESSO PROMOCIONAL",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "7035.71"
+ },
+ "total_despesas": "7035.71",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "720.79",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "0.00",
+ "divisao": [
+  {
+   "clube": "VASCO DA GAMA SAF",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "720.79",
+   "desconto": null,
+   "liquido": "720.79"
+  }
+ ],
+ "emissao": null,
+ "extras": {},
+ "avisos": [
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "receita \"Cortesia\": sem arrecadação",
+  "receita \"Gratuidade por força de lei\": sem arrecadação"
+ ]
+}

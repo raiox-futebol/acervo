@@ -1,0 +1,93 @@
+{
+ "arquivo": "833436_tiradentes-pa-x-saoraimundo-rr_205101610b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "19219",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "TIRADENTES - PA X SÃO RAIMUNDO - RR",
+ "mandante": "TIRADENTES - PA",
+ "visitante": "SÃO RAIMUNDO - RR",
+ "data": "2026-03-21",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "10",
+ "estadio": "ESTÁDIO MUNICIPAL DE AUGUSTO CORRÊA - ESTRELÃO",
+ "cidade": "AUGUSTO CORREA",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "198.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "2150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "VAR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "VAR",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "2348.00"
+ },
+ "total_despesas": "2348.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2348.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "108.90"
+  }
+ ],
+ "total_descontos": "108.90",
+ "divisao": [
+  {
+   "clube": "TIRADENTES - PA",
+   "cnpj": "05.078.712/0001-47",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2348.00"
+  },
+  {
+   "clube": "SÃO RAIMUNDO - RR",
+   "cnpj": "00.510.809/0001-63",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/03/2026 09:46:03",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

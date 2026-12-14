@@ -1,0 +1,102 @@
+{
+ "arquivo": "831600_vilanova-go-x-atletico-pi_205101677b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "18562",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "VILA NOVA - GO X C.A.P. - PI",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "C.A.P. - PI",
+ "data": "2025-08-09",
+ "horario": "21:00",
+ "rodada": "1",
+ "num_jogo": "77",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 1022,
+   "devolvidos": 0,
+   "vendidos": 1022,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1022,
+  "devolvidos": 0,
+  "vendidos": 1022
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "32.70"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MOVÉL [FGF]",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FISCAL",
+   "valor": "1500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "32.70",
+  "B3": "2460.00"
+ },
+ "total_despesas": "2492.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2492.70",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "44.00"
+  }
+ ],
+ "total_descontos": "44.00",
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2492.70"
+  },
+  {
+   "clube": "C.A.P. - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/08/2025 07:01:29",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

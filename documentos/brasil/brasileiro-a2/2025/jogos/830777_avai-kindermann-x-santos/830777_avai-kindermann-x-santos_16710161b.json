@@ -1,0 +1,111 @@
+{
+ "arquivo": "830777_avai-kindermann-x-santos_16710161b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "17384",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "AVAÍ-KINDERMANN - SC X SANTOS FC - SP",
+ "mandante": "AVAÍ-KINDERMANN - SC",
+ "visitante": "SANTOS FC - SP",
+ "data": "2025-04-19",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "1",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 25,
+   "devolvidos": 0,
+   "vendidos": 25,
+   "preco": "20.00",
+   "arrecadacao": "500.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 242,
+   "devolvidos": 0,
+   "vendidos": 242,
+   "preco": "10.00",
+   "arrecadacao": "2420.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MENORES - INTEIRA",
+   "disponivel": 32,
+   "devolvidos": 0,
+   "vendidos": 32,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 40,
+   "devolvidos": 0,
+   "vendidos": 40,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 339,
+  "devolvidos": 0,
+  "vendidos": 339
+ },
+ "receita_bruta": "2920.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "10.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1920.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "10.85",
+  "B3": "1920.00"
+ },
+ "total_despesas": "1930.85",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "989.15",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "150.70"
+  }
+ ],
+ "total_descontos": "150.70",
+ "divisao": [
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "989.15"
+  },
+  {
+   "clube": "SANTOS FC - SP",
+   "cnpj": "58.196.684/0001-29",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/04/2025 15:51:42",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

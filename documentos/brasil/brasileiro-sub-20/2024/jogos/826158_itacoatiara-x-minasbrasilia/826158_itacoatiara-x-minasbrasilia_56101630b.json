@@ -1,0 +1,111 @@
+{
+ "arquivo": "826158_itacoatiara-x-minasbrasilia_56101630b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AM",
+ "federacao": "FEDERACAO AMAZONENSE DE FUTEBOL",
+ "numero": "15427",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "JC FUTEBOL CLUBE - AM X MINAS BRASILIA - DF",
+ "mandante": "JC FUTEBOL CLUBE - AM",
+ "visitante": "MINAS BRASILIA - DF",
+ "data": "2024-03-15",
+ "horario": "16:00",
+ "rodada": "3",
+ "num_jogo": "30",
+ "estadio": "ISMAEL BENIGNO",
+ "cidade": "MANAUS",
+ "estadio_uf": "AM",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 59,
+   "devolvidos": 0,
+   "vendidos": 59,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 59,
+  "devolvidos": 0,
+  "vendidos": 59
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.89"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "799.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3995.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "450.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.89",
+  "B3": "7244.00"
+ },
+ "total_despesas": "7245.89",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7245.89",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "JC FUTEBOL CLUBE - AM",
+   "cnpj": "33.309.936/0001-58",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7245.89"
+  },
+  {
+   "clube": "MINAS BRASILIA - DF",
+   "cnpj": "00.039.248/0001-66",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/04/2024 14:55:33",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

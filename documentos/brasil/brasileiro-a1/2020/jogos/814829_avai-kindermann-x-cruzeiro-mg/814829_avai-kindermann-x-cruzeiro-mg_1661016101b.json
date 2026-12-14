@@ -1,0 +1,102 @@
+{
+ "arquivo": "814829_avai-kindermann-x-cruzeiro-mg_1661016101b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "10222",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "KINDERMANN - SC X CRUZEIRO - MG",
+ "mandante": "KINDERMANN - SC",
+ "visitante": "CRUZEIRO - MG",
+ "data": "2020-10-04",
+ "horario": "15:00",
+ "rodada": "13",
+ "num_jogo": "101",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 20,
+  "devolvidos": 0,
+  "vendidos": 20
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "458.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2290.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "960.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2290.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.80",
+  "B3": "5998.00"
+ },
+ "total_despesas": "5998.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5998.80",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "251.90"
+  }
+ ],
+ "total_descontos": "251.90",
+ "divisao": [
+  {
+   "clube": "KINDERMANN - SC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5998.80"
+  },
+  {
+   "clube": "CRUZEIRO - MG",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "05/10/2020 15:12:35",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

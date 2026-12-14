@@ -1,0 +1,103 @@
+{
+ "arquivo": "831406_remo-x-rionegro_96101634b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "18130",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "REMO - PA X ATLETICO RIO NEGRO CLUBE - RR",
+ "mandante": "REMO - PA",
+ "visitante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "data": "2025-06-29",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "34",
+ "estadio": "BAENÃO",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "140.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "138.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "690.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA E BOMBEIRO CIVIL",
+   "valor": "2500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4168.00"
+ },
+ "total_despesas": "4168.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4168.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "77.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "75.90"
+  }
+ ],
+ "total_descontos": "152.90",
+ "divisao": [
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4168.00"
+  },
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/06/2025 13:12:09",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

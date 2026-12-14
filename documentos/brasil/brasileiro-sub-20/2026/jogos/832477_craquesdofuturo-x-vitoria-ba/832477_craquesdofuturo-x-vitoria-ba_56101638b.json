@@ -1,0 +1,134 @@
+{
+ "arquivo": "832477_craquesdofuturo-x-vitoria-ba_56101638b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AC",
+ "federacao": "FEDERACAO DE FUTEBOL DO ACRE",
+ "numero": "19259",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "CRAQUES DO FUTURO - AC X VITÓRIA - BA",
+ "mandante": "CRAQUES DO FUTURO - AC",
+ "visitante": "VITÓRIA - BA",
+ "data": "2026-03-25",
+ "horario": "18:00",
+ "rodada": "4",
+ "num_jogo": "38",
+ "estadio": "FLORESTÃO",
+ "cidade": "RIO BRANCO",
+ "estadio_uf": "AC",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - INTEIRA - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 100,
+   "vendidos": 0,
+   "preco": "20.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 1/2 ENTRADA ARQUIBANCADA - MEIA - MEIA",
+   "disponivel": 300,
+   "devolvidos": 244,
+   "vendidos": 56,
+   "preco": "10.00",
+   "arrecadacao": "560.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 450,
+  "devolvidos": 344,
+  "vendidos": 106
+ },
+ "receita_bruta": "560.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.39"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "28.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "28.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "587.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2935.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "2450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "1365.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA COM ÁGUA PARA POLICIAMENTOS E BOMBEIROS",
+   "valor": "198.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.39",
+  "B2": "56.00",
+  "B3": "7535.00"
+ },
+ "total_despesas": "7594.39",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7034.39",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "CRAQUES DO FUTURO - AC",
+   "cnpj": "58.081.446/0001-78",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7034.39"
+  },
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": "15.217.003/0001-59",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/03/2026 19:54:16",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,174 @@
+{
+ "arquivo": "832359_cruzeiro-mg-x-america-mg_166101689b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "20000",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO - MG X AMÉRICA - MG",
+ "mandante": "CRUZEIRO - MG",
+ "visitante": "AMÉRICA - MG",
+ "data": "2026-05-08",
+ "horario": "19:00",
+ "rodada": "10",
+ "num_jogo": "89",
+ "estadio": "ARENA DO JACARÉ",
+ "cidade": "SETE LAGOAS",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - MEIA",
+   "disponivel": 197,
+   "devolvidos": 0,
+   "vendidos": 197,
+   "preco": "10.00",
+   "arrecadacao": "1970.00"
+  },
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - INTEIRA",
+   "disponivel": 113,
+   "devolvidos": 0,
+   "vendidos": 113,
+   "preco": "20.00",
+   "arrecadacao": "2260.00"
+  },
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - MEIA",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "10.00",
+   "arrecadacao": "20.00"
+  },
+  {
+   "localizacao": "PORTAO 2 CADEIRA - ARQUIBANCADA VISITANTE - INTEIRA",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "20.00",
+   "arrecadacao": "140.00"
+  },
+  {
+   "localizacao": "PORTAO 2 CADEIRA - ARQUIBANCADA VISITANTE - MEIA",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "10.00",
+   "arrecadacao": "40.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 351,
+   "devolvidos": 0,
+   "vendidos": 351,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 674,
+  "devolvidos": 0,
+  "vendidos": 674
+ },
+ "receita_bruta": "4430.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "21.57"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "221.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "221.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "502.41"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "581.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "1420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2512.07"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2909.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1214.63"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "21.57",
+  "B2": "443.00",
+  "B3": "9140.63"
+ },
+ "total_despesas": "9605.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5175.20",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "276.33"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "255.53"
+  }
+ ],
+ "total_descontos": "531.86",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5175.20"
+  },
+  {
+   "clube": "AMÉRICA - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/05/2026 16:58:00",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

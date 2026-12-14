@@ -1,0 +1,761 @@
+{
+ "arquivo": "816876_juventus-x-esmac_1671016105se.pdf",
+ "campeonato": "Brasileiro Feminino - A2/2020",
+ "rodada": "2",
+ "num_jogo": 105,
+ "data": "2020-11-28",
+ "horario": "15:00",
+ "estadio": "Rodolfo Crespi",
+ "cidade": "Sao Paulo",
+ "mandante": {
+  "clube": {
+   "nome": "Juventus",
+   "uf": "SP"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Dani Soares",
+    "nome": "Daniela Soares da Silva",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "438460",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Renata",
+    "nome": "Renata Aparecida Gom ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "522396",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Loira",
+    "nome": "Emilly dos Santos Souza",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "586466",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Sasa",
+    "nome": "Sabrina Ramos Camatta",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "648790",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Beatriz",
+    "nome": "Beatriz Cardoso da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "526199",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Andreza",
+    "nome": "Andreza Benedita da Siva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "543696",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Luana",
+    "nome": "Luana Marques dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "412538",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Mafe",
+    "nome": "Maria Fernanda Ponte ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "694718",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Dani",
+    "nome": "Daniela Maria Lopes ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "543916",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Iara",
+    "nome": "Iara Alves de Araujo",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "582328",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Naiane",
+    "nome": "Naiane Alice Apareci ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "693945",
+    "nome_truncado": true
+   },
+   {
+    "numero": 1,
+    "apelido": "Lameu",
+    "nome": "Danielle Vieira Lameu",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "675317",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Saa",
+    "nome": "Sabrina Silva Rocha",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "583649",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Ke",
+    "nome": "Kessillyn Camila Bel ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "581699",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Alessandra",
+    "nome": "Alessandra Brito Mor ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "652701",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Barbara",
+    "nome": "Barbara Nataly Ferreira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "543915",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Louyse",
+    "nome": "Louyse Cristine Maca ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "526063",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Thais Gabr ...",
+    "nome": "Thais Gabrielle Oliv ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "544052",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "ANA",
+    "nome": "Ana Karolyna Apareci ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672898",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Marcella",
+    "nome": "Marcella Egami Koasne",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "583793",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Welington Souza De Miranda"
+   },
+   {
+    "funcao": "Auxiliar Técnico",
+    "nome": "Felipe Alan Figueroa Estevam"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Leonardo Viana Baliza"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Leonardo Giovanete Boccalini"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Esmac",
+   "uf": "PA"
+  },
+  "jogadoras": [
+   {
+    "numero": 22,
+    "apelido": "Iza",
+    "nome": "Izabela Silva de Oliveira",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "362586",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Anne",
+    "nome": "Anne Janyne Gregorio ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "337965",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Paulista",
+    "nome": "Keyla Freire Alves",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "389891",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Lorena",
+    "nome": "Lorena de Castro Pereira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "522180",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Gis",
+    "nome": "Gislane Vieira Queiroz",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "430868",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Raquel",
+    "nome": "Maria Raquel Maia do ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "190666",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Claudiane",
+    "nome": "Claudiane do Socorro ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "430882",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Ray",
+    "nome": "Rayane Santos Araújo",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "430936",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Pingo",
+    "nome": "Andreia Correa Costa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304901",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Silvani",
+    "nome": "Silvani Silva de Oliveira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "430867",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Luciene Ba ...",
+    "nome": "Luciene Nogueira da ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "459812",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "Laise",
+    "nome": "Laise dos Santos Fer ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "589054",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Ale",
+    "nome": "Alessandra Silva de ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "557748",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "ANDREA",
+    "nome": "Andrea dos Santos Botelho",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "610678",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Leticia",
+    "nome": "Leticia Maria da Anu ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "459810",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "THAISA",
+    "nome": "Thaisa Renata A Pereira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "590497",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "MIKAELLE",
+    "nome": "Mikaelle de Souza Borges",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "669514",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Beatriz",
+    "nome": "Beatriz Nascimento d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "522318",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "José Mercy Nunes Rodrigues"
+   },
+   {
+    "funcao": "Auxiliar Técnico",
+    "nome": "Erik Marcos Nunes Calvalcante"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Vitor De Carvalho Zanatta"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Cássia Almeida Gouvea"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Joyce Oliveira Martins"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Adeli Mara Monteiro",
+   "categoria": "FEM",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Patricia Carla de Oliveira",
+   "categoria": "FEM",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Marcela de Almeida Silva",
+   "categoria": "FEM",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Fernanda S. Ignacio de Souza",
+   "categoria": "FEM",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Delegado Local",
+   "nome": "Carlos Eduardo R. Guimarães",
+   "categoria": "FD",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Regildenia de Holanda Moura",
+   "categoria": "MTR",
+   "uf": "SP"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:02"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:02"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:04"
+  },
+  "termino": {
+   "1T": "15:49",
+   "2T": "16:54"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "4 min",
+   "2T": "5 min"
+  },
+  "placar_1t": [
+   2,
+   0
+  ],
+  "placar_final": [
+   2,
+   2
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "27:00",
+    "periodo": "1T",
+    "minuto": 27,
+    "acrescimo": null
+   },
+   "numero": 11,
+   "tipo": "NR",
+   "jogadora": "Naiane Alice Aparecida Brozinga",
+   "equipe": "Juventus/SP"
+  },
+  {
+   "momento": {
+    "tempo": "33:00",
+    "periodo": "1T",
+    "minuto": 33,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "PN",
+   "jogadora": "Daniela Maria Lopes Ortolan",
+   "equipe": "Juventus/SP"
+  },
+  {
+   "momento": {
+    "tempo": "18:00",
+    "periodo": "2T",
+    "minuto": 18,
+    "acrescimo": null
+   },
+   "numero": 2,
+   "tipo": "NR",
+   "jogadora": "Anne Janyne Gregorio Pereira",
+   "equipe": "Esmac/PA"
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "numero": 3,
+   "tipo": "NR",
+   "jogadora": "Keyla Freire Alves",
+   "equipe": "Esmac/PA"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "2T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 4,
+   "pessoa": "Sabrina Ramos Camatta",
+   "equipe": "Juventus/SP",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar sua adversária de forma temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "14:00",
+    "periodo": "2T",
+    "minuto": 14,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": null,
+   "pessoa": "José Mercy Nunes Rodrigues",
+   "equipe": "Esmac/PA",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Por reclamar contra as decisões da arbitragem de forma acintosa.",
+   "tipo_vermelho": null,
+   "comissao": "TC"
+  },
+  {
+   "momento": {
+    "tempo": "+03:00",
+    "periodo": "1T",
+    "minuto": null,
+    "acrescimo": 3
+   },
+   "cor": "amarelo",
+   "numero": 3,
+   "pessoa": "Keyla Freire Alves",
+   "equipe": "Esmac/PA",
+   "motivo": "A1.24. Outro motivo (somente neste caso, abriria um campo livre para o árbitro digitar o que quiser) - Por atingir com a mão nas costas da sua adversária de forma temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "14:00",
+    "periodo": "2T",
+    "minuto": 14,
+    "acrescimo": null
+   },
+   "cor": "vermelho",
+   "numero": null,
+   "pessoa": "Erik Marcos Nunes Calvalcante",
+   "equipe": "Esmac/PA",
+   "motivo": "V2.8. Outro motivo (detalhar no campo expulsões) - Por, após ser advertido verbalmente continuou as reclamações contra as decisões da arbitragem de forma acintosa, com socos no ar e proferindo as seguintes palavras: \"apita direito então, aqui não tem moleque não\" .",
+   "tipo_vermelho": "Cartão Vermelho Direto",
+   "comissao": "AT"
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "+3:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 3
+   },
+   "equipe": "Esmac/PA",
+   "entrou_numero": 16,
+   "entrou": "Mikaelle de Souza Borges",
+   "saiu_numero": 11,
+   "saiu": "Luciene Nogueira da Paixao"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Esmac/PA",
+   "entrou_numero": 15,
+   "entrou": "Thaisa Renata A Pereira",
+   "saiu_numero": 9,
+   "saiu": "Andreia Correa Costa"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Esmac/PA",
+   "entrou_numero": 14,
+   "entrou": "Leticia Maria da Anunciacao ...",
+   "saiu_numero": 8,
+   "saiu": "Rayane Santos Araújo"
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "1T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "equipe": "Juventus/SP",
+   "entrou_numero": 14,
+   "entrou": "Kessillyn Camila Belinato da...",
+   "saiu_numero": 5,
+   "saiu": "Beatriz Cardoso da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "2T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "equipe": "Juventus/SP",
+   "entrou_numero": 17,
+   "entrou": "Louyse Cristine Macario de S...",
+   "saiu_numero": 7,
+   "saiu": "Luana Marques dos Santos"
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "2T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "equipe": "Juventus/SP",
+   "entrou_numero": 13,
+   "entrou": "Sabrina Silva Rocha",
+   "saiu_numero": 10,
+   "saiu": "Iara Alves de Araujo"
+  },
+  {
+   "momento": {
+    "tempo": "31:00",
+    "periodo": "2T",
+    "minuto": 31,
+    "acrescimo": null
+   },
+   "equipe": "Esmac/PA",
+   "entrou_numero": 12,
+   "entrou": "Alessandra Silva de Oliveira",
+   "saiu_numero": 10,
+   "saiu": "Silvani Silva de Oliveira"
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "2T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "equipe": "Juventus/SP",
+   "entrou_numero": 19,
+   "entrou": "Ana Karolyna Aparecida de Je...",
+   "saiu_numero": 9,
+   "saiu": "Daniela Maria Lopes Ortolan"
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "2T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "equipe": "Juventus/SP",
+   "entrou_numero": 15,
+   "entrou": "Alessandra Brito Moreira Cunha",
+   "saiu_numero": 8,
+   "saiu": "Maria Fernanda Pontes Pereira"
+  }
+ ],
+ "ocorrencias": "Informo que foi respeitado 1 (um) minuto de silêncio em homenagem póstuma as vitimas do covid-19 e ao ex jogador, técnico seleção\nargentina sr. diego armando maradona franco.",
+ "motivo_atraso_acrescimos": "Acréscimos devido parada para hidratação no primeiro tempo, perda de tempo, substituições e atendimento medico as jogadoras no segundo tempo.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nada a relatar.",
+ "publicacao": "28/11/2020 18:02",
+ "emissao": "28/11/2020 18:02",
+ "avisos": []
+}

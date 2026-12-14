@@ -1,0 +1,119 @@
+{
+ "arquivo": "822494_gremio-x-cresspom_166101660b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "12891",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "GRÊMIO - RS X CRESSPOM - DF",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "CRESSPOM - DF",
+ "data": "2022-04-30",
+ "horario": "11:00",
+ "rodada": "8",
+ "num_jogo": "60",
+ "estadio": "AIRTON FERREIRA DA SILVA",
+ "cidade": "ELDORADO DO SUL",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 83,
+   "vendidos": 17,
+   "preco": "10.00",
+   "arrecadacao": "170.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 100,
+  "devolvidos": 83,
+  "vendidos": 17
+ },
+ "receita_bruta": "170.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.68"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "8.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "8.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "771.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "73.97"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3855.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1797.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.68",
+  "B2": "17.00",
+  "B3": "6496.97"
+ },
+ "total_despesas": "6514.65",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6344.65",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "396.62"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "84.79"
+  }
+ ],
+ "total_descontos": "481.41",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6344.65"
+  },
+  {
+   "clube": "CRESSPOM - DF",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "03/05/2022 14:38:02",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

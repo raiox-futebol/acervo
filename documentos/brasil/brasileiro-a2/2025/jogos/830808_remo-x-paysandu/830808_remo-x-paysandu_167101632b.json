@@ -1,0 +1,128 @@
+{
+ "arquivo": "830808_remo-x-paysandu_167101632b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "17728",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "REMO - PA X PAYSANDU - PA",
+ "mandante": "REMO - PA",
+ "visitante": "PAYSANDU - PA",
+ "data": "2025-05-18",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "32",
+ "estadio": "BAENÃO",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "830.02"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "1180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES E ASSESSORES",
+   "valor": "1570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA FEDERAÇÃO [MANDANTE] ART.80, § UNÍCO, II (RGC)",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA DA ARBITRAGEM",
+   "valor": "1240.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE",
+   "valor": "412.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2066.10"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "10748.62"
+ },
+ "total_despesas": "10748.62",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10748.62",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "456.51"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "110.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "326.68"
+  }
+ ],
+ "total_descontos": "893.19",
+ "divisao": [
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-10748.62"
+  },
+  {
+   "clube": "PAYSANDU - PA",
+   "cnpj": "04.982.484/0001-72",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/05/2025 09:26:29",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

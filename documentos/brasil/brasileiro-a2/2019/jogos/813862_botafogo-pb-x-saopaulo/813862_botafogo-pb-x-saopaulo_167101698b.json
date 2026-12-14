@@ -1,0 +1,121 @@
+{
+ "arquivo": "813862_botafogo-pb-x-saopaulo_167101698b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PB",
+ "federacao": "FEDERACAO PARAIBANA DE FUTEBOL",
+ "numero": "8187",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "BOTAFOGO - PB X SÃO PAULO - SP",
+ "mandante": "BOTAFOGO - PB",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2019-05-15",
+ "horario": "20:00",
+ "rodada": "1",
+ "num_jogo": "98",
+ "estadio": "ALMEIDÃO",
+ "cidade": "JOAO PESSOA",
+ "estadio_uf": "PB",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 428,
+   "devolvidos": 0,
+   "vendidos": 428,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 428,
+  "devolvidos": 0,
+  "vendidos": 428
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "21.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "217.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO EQUIPE DE APOIO.",
+   "valor": "130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADAS DE APOIO",
+   "valor": "79.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "318.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1085.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "2540.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE APOIO DA FEDERAÇÃO",
+   "valor": "650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "395.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1592.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "21.40",
+  "B3": "7006.40"
+ },
+ "total_despesas": "7027.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7027.80",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "BOTAFOGO - PB",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7027.80"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/05/2019 18:16:41",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

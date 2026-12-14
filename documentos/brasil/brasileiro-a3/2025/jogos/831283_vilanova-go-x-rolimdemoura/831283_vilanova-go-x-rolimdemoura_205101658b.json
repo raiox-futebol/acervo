@@ -1,0 +1,117 @@
+{
+ "arquivo": "831283_vilanova-go-x-rolimdemoura_205101658b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "17768",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "VILA NOVA - GO X ROLIM DE MOURA - RO",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "ROLIM DE MOURA - RO",
+ "data": "2025-05-24",
+ "horario": "15:30",
+ "rodada": "2",
+ "num_jogo": "58",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - SETOR A - MEIA",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "10.00",
+   "arrecadacao": "200.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - SETOR A - INTEIRA",
+   "disponivel": 15,
+   "devolvidos": 0,
+   "vendidos": 15,
+   "preco": "20.00",
+   "arrecadacao": "300.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 35,
+  "devolvidos": 0,
+  "vendidos": 35
+ },
+ "receita_bruta": "500.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.12"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "25.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "25.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FISCAL",
+   "valor": "250.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.12",
+  "B2": "50.00",
+  "B3": "550.00"
+ },
+ "total_despesas": "601.12",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-101.12",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "31.74"
+  }
+ ],
+ "total_descontos": "31.74",
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-101.12"
+  },
+  {
+   "clube": "ROLIM DE MOURA - RO",
+   "cnpj": "06.116.374/0001-53",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/05/2025 16:54:14",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

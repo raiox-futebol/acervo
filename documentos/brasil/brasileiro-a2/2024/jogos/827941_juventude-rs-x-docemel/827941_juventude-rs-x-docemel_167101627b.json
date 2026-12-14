@@ -1,0 +1,93 @@
+{
+ "arquivo": "827941_juventude-rs-x-docemel_167101627b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "15899",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "JUVENTUDE - RS X DOCE MEL - BA",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "DOCE MEL - BA",
+ "data": "2024-06-04",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "27",
+ "estadio": "MONTANHA DOS VINHEDOS",
+ "cidade": "BENTO GONCALVES",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "510.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2550.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "4500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "4405.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "11965.20"
+ },
+ "total_despesas": "11965.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11965.20",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "247.50"
+  }
+ ],
+ "total_descontos": "247.50",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11965.20"
+  },
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "05/06/2024 18:13:28",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

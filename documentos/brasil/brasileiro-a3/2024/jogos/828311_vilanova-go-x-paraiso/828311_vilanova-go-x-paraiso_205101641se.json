@@ -1,0 +1,863 @@
+{
+ "arquivo": "828311_vilanova-go-x-paraiso_205101641se.pdf",
+ "campeonato": "Brasileiro Feminino - A3/2024",
+ "rodada": "2",
+ "num_jogo": 41,
+ "data": "2024-05-11",
+ "horario": "15:30",
+ "estadio": "Onésio Brasileiro Alvarenga",
+ "cidade": "Goiania",
+ "mandante": {
+  "clube": {
+   "nome": "Vila Nova",
+   "uf": "GO"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Mell",
+    "nome": "Mell Beatriz dos San ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "810989",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Ludy",
+    "nome": "Ludymila Barbara de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "629993",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Erica Santos",
+    "nome": "Erica Santos Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "456566",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Tete",
+    "nome": "Estefane Rossetto de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "669249",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Naty",
+    "nome": "Natalia Diogo dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "685142",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "MAIZA",
+    "nome": "Maiza Santos Piovesan",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "644646",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Jhulian",
+    "nome": "Jhulian Alves de Faria",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "589231",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Nayane",
+    "nome": "Nayane Cristina Fons ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "401232",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Naytielle",
+    "nome": "Naytielle Costa Correia",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "517683",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Carioca",
+    "nome": "Amanda Gomes Helena",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "650925",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "LETICIA",
+    "nome": "Leticia Borges Carneiro",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "657356",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Ana",
+    "nome": "Ana Carolina da Cunh ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "703580",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Izabella",
+    "nome": "Izabella Rodrigues d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "738242",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Tatiane",
+    "nome": "Tatiane da Silva Antonio",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "322486",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Phamella",
+    "nome": "Phamella Eduarda Mar ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "774036",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Késia",
+    "nome": "Késia Vitória da Sil ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "843227",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Thais",
+    "nome": "Thais Correia Lobo Alves",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "339739",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "K1",
+    "nome": "Karolyne Bolonini Baiense",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "820804",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Thais",
+    "nome": "Thais Lane Angélica ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "735502",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Samara",
+    "nome": "Samara Chaves dos Sa ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "400494",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Robson Freitas Vieira"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Larissa Valentina Amorim Zanato"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Rodrygo Freitas Vieira"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Leyrielton Moura De Moraes"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "João Donato Cunha Amancio"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Paraíso Esporte Clube",
+   "uf": "TO"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "TETÉ",
+    "nome": "Stefane Jamisla Soar ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "600564",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Andiara",
+    "nome": "Andiara Correia Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "190566",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Vitória",
+    "nome": "Vitória Karolline Lo ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "718683",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Tauana",
+    "nome": "Tauana Costa de Sousa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "390462",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "INGRID",
+    "nome": "Ingrid Silva Marques",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "590433",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "THAINA",
+    "nome": "Thaina Soares dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "703044",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "JAINE",
+    "nome": "Jaine Nascimento Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "716972",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Sebá",
+    "nome": "Sebastiana Paula Sou ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "564678",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Gi",
+    "nome": "Giselle Paiva de Melo",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "830955",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "ALLE",
+    "nome": "Alexsandra Bispo Santana",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "520197",
+    "nome_truncado": false
+   },
+   {
+    "numero": 22,
+    "apelido": "Neymar",
+    "nome": "Amanda Gomes Dias",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "556693",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "AYLLA",
+    "nome": "Aylla Vitoria Meneze ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "845564",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Bruninha",
+    "nome": "Bruna Gabriela da Si ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "670437",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "SHAY",
+    "nome": "Shaiany dos Santos Lopes",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "787204",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "RANNY",
+    "nome": "Ranyellen Pereira de ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "768979",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "esquerdinha",
+    "nome": "Eliane Santos de Melo",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "670424",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Jeicimara",
+    "nome": "Jeicimara Lima de Sousa",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "430668",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "SIMONE",
+    "nome": "Simone Cabral da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "768990",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "JORDANIA",
+    "nome": "Jordania Maria Alves ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "845894",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "BARATA",
+    "nome": "Adriele Barbosa Mafra",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "713658",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "jezita",
+    "nome": "Jezita Lima Costa",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "768957",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Cristiano Jose Da Silva Costa"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Suyanny Bonfim Lopes Da Silva"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Frederico Porto Luciano Coimbra"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Claudimiro Barros Da Silva"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Ana Carolina Venancio Da Silva"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Lee Harrison Wall dos Santos",
+   "categoria": "BAS",
+   "uf": "GO"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Jordana Pereira Batista",
+   "categoria": "CD",
+   "uf": "GO"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Michele Alves Caixeta",
+   "categoria": "FEM",
+   "uf": "GO"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Wanderson Sousa Oliveira",
+   "categoria": "ASPIRANTE",
+   "uf": "GO"
+  },
+  {
+   "funcao": "Delegado Local",
+   "nome": "Antonio Vidal da Silva",
+   "categoria": "FD",
+   "uf": "GO"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Julio Cesar Mota Fernandes",
+   "categoria": "CBF",
+   "uf": "GO"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "15:20",
+   "2T": "16:32"
+  },
+  "entrada_visitante": {
+   "1T": "15:20",
+   "2T": "16:32"
+  },
+  "inicio": {
+   "1T": "15:30",
+   "2T": "16:35"
+  },
+  "termino": {
+   "1T": "16:20",
+   "2T": "17:26"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "5 min",
+   "2T": "6 min"
+  },
+  "placar_1t": [
+   1,
+   0
+  ],
+  "placar_final": [
+   1,
+   2
+  ],
+  "placar_penaltis": [
+   3,
+   2
+  ]
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "42:00",
+    "periodo": "1T",
+    "minuto": 42,
+    "acrescimo": null
+   },
+   "numero": 22,
+   "tipo": "PN",
+   "jogadora": "Amanda Gomes Dias",
+   "equipe": "Paraíso Esporte Clube/TO"
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "numero": 20,
+   "tipo": "NR",
+   "jogadora": "Samara Chaves dos Santos Guimaraes",
+   "equipe": "Vila Nova/GO"
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "numero": 8,
+   "tipo": "NR",
+   "jogadora": "Ingrid Silva Marques",
+   "equipe": "Paraíso Esporte Clube/TO"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "33:00",
+    "periodo": "1T",
+    "minuto": 33,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 22,
+   "pessoa": "Amanda Gomes Dias",
+   "equipe": "Paraíso Esporte Clube/TO",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por impedir um ataque promissor em um lance de disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "1T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Natalia Diogo dos Santos",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada temerária em sua adversária na disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "05:00",
+    "periodo": "2T",
+    "minuto": 5,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 19,
+   "pessoa": "Alexsandra Bispo Santana",
+   "equipe": "Paraíso Esporte Clube/TO",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada temerária em sua adversária na disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "09:00",
+    "periodo": "2T",
+    "minuto": 9,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 13,
+   "pessoa": "Jeicimara Lima de Sousa",
+   "equipe": "Paraíso Esporte Clube/TO",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada temerária em sua adversária na disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "31:00",
+    "periodo": "2T",
+    "minuto": 31,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 6,
+   "pessoa": "Maiza Santos Piovesan",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A6. Entrar ou retornar ao campo de jogo sem a permissão do árbitro - Após ser substituída retornou ao campo de jogo já com o jogo em andamento",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "2T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 8,
+   "pessoa": "Nayane Cristina Fonseca Lazaro",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A1.4. Segurar um adversário por motivo tático para afastá-lo da bola - Por segurar sua adversária de forma acintosa demostrando desrespeito ao jogo",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "36:00",
+    "periodo": "2T",
+    "minuto": 36,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 3,
+   "pessoa": "Erica Santos Lima",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada temerária em sua adversária na disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "18:00",
+    "periodo": "2T",
+    "minuto": 18,
+    "acrescimo": null
+   },
+   "cor": "vermelho",
+   "numero": 5,
+   "pessoa": "Natalia Diogo dos Santos",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Aos 18 minutos do segundo tempo, em decorrência do segundo cartão amarelo expulsei a senhora natalia diogo dos santos camisa n.5 da equipe vila nova f.c por dar uma entrada temerária na atleta sra amanda gomes dias camisa n.22 da equipe paraiso e.c na disputa de bola. a atleta atingida seguiu na partida após atendimento médico e a atleta expulsa saiu de campo normalmente.",
+   "tipo_vermelho": "2º Cartão Amarelo",
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "2T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "cor": "vermelho",
+   "numero": 22,
+   "pessoa": "Amanda Gomes Dias",
+   "equipe": "Paraíso Esporte Clube/TO",
+   "motivo": "V2.8. Outro motivo (detalhar no campo expulsões) - Aos 40 minutos do segundo tempo expulsei direto a senhora amanda gomes dias camisa n.22 da equipe paraiso e.c por impedir uma clara oportunidade de gol na disputa de bola, atingindo de forma temerária a sra samara chaves dos santos guimarães camisa n.20 da equipe vila nova f.c, atleta atingida seguiu no jogo sem atendimento e atleta expulsa saiu de campo normalmente",
+   "tipo_vermelho": "Cartão Vermelho Direto",
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "PJ",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "cor": "vermelho",
+   "numero": null,
+   "pessoa": "Rodrygo Freitas Vieira",
+   "equipe": "Vila Nova/GO",
+   "motivo": "V2.8. Outro motivo (detalhar no campo expulsões) - Expulsei com cartão vermelho direto o sr. rodrigo freitas vieira cpf 002095771-85 treinador de goleiros da equipe vila nova f.c. por durante as cobranças de penalidades entrar em campo de jogo de forma reiterada para passar instruções a sua equipe, não respeitando as advertências verbais do quarto arbitro, após expulso saiu de campo normalmente.",
+   "tipo_vermelho": "Cartão Vermelho Direto",
+   "comissao": "TG"
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "09:00",
+    "periodo": "1T",
+    "minuto": 9,
+    "acrescimo": null
+   },
+   "equipe": "Paraíso Esporte Clube/TO",
+   "entrou_numero": 17,
+   "entrou": "Adriele Barbosa Mafra",
+   "saiu_numero": 5,
+   "saiu": "Vitória Karolline Lopes de A..."
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "1T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 20,
+   "entrou": "Samara Chaves dos Santos Gui...",
+   "saiu_numero": 7,
+   "saiu": "Jhulian Alves de Faria"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Paraíso Esporte Clube/TO",
+   "entrou_numero": 13,
+   "entrou": "Jeicimara Lima de Sousa",
+   "saiu_numero": 18,
+   "saiu": "Giselle Paiva de Melo"
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "2T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 14,
+   "entrou": "Tatiane da Silva Antonio",
+   "saiu_numero": 11,
+   "saiu": "Leticia Borges Carneiro"
+  },
+  {
+   "momento": {
+    "tempo": "29:00",
+    "periodo": "2T",
+    "minuto": 29,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 19,
+   "entrou": "Thais Lane Angélica dos Sant...",
+   "saiu_numero": 6,
+   "saiu": "Maiza Santos Piovesan"
+  },
+  {
+   "momento": {
+    "tempo": "29:00",
+    "periodo": "2T",
+    "minuto": 29,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 16,
+   "entrou": "Késia Vitória da Silva Gomes",
+   "saiu_numero": 10,
+   "saiu": "Amanda Gomes Helena"
+  },
+  {
+   "momento": {
+    "tempo": "29:00",
+    "periodo": "2T",
+    "minuto": 29,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 18,
+   "entrou": "Karolyne Bolonini Baiense",
+   "saiu_numero": 9,
+   "saiu": "Naytielle Costa Correia"
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "2T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "equipe": "Paraíso Esporte Clube/TO",
+   "entrou_numero": 2,
+   "entrou": "Bruna Gabriela da Silva Leite",
+   "saiu_numero": 14,
+   "saiu": "Sebastiana Paula Sousa Costa"
+  }
+ ],
+ "ocorrencias": "Informa-se que aos 27 minutos do segundo tempo, necessitou a entrada de maca no campo de jogo para retirada da atleta de nº 09 sra.\nnaytielle costa correia da equipe vila nova fc que teve um corte no supercílio, no qual provocou sangramento. no lance no qual gerou tal fato,\nela teve um choque de cabeça com a atleta adversária. após breve atendimento ainda no gramado de jogo, a atleta foi substituída e\nencaminhada ao atendimento médico especializado.",
+ "motivo_atraso_acrescimos": "Acréscimos devido a parada para hidtratação, atendimento a atletas supostamente lesionados entrada da maca e substituições",
+ "observacoes_eventuais": "Nada houve de anormal",
+ "relatorio_assistente": "Nada houve",
+ "publicacao": "11/05/2024 19:42",
+ "emissao": "11/05/2024 19:42",
+ "avisos": []
+}

@@ -1,0 +1,108 @@
+{
+ "arquivo": "831382_remo-x-fortaleza_96101610b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "18047",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "REMO - PA X FORTALEZA EC SAF - CE",
+ "mandante": "REMO - PA",
+ "visitante": "FORTALEZA EC SAF - CE",
+ "data": "2025-06-15",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "10",
+ "estadio": "BAENÃO",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "138.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "2100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE",
+   "valor": "1465.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "690.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA E BOMBEIRO CIVIL",
+   "valor": "2250.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "7343.00"
+ },
+ "total_despesas": "7343.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7343.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "75.90"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF QUADRO MÓVEL DE TERCEIROS",
+   "valor": "49.71"
+  }
+ ],
+ "total_descontos": "125.61",
+ "divisao": [
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7343.00"
+  },
+  {
+   "clube": "FORTALEZA EC SAF - CE",
+   "cnpj": "53.406.952/0001-76",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/06/2025 15:31:42",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

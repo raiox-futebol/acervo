@@ -1,0 +1,117 @@
+{
+ "arquivo": "834421_mixto-pb-x-corinthians_96101649b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PB",
+ "federacao": "FEDERACAO PARAIBANA DE FUTEBOL",
+ "numero": "20608",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "MIXTO - PB X CORINTHIANS - SP",
+ "mandante": "MIXTO - PB",
+ "visitante": "CORINTHIANS - SP",
+ "data": "2026-06-28",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "49",
+ "estadio": "ALMEIDÃO",
+ "cidade": "JOAO PESSOA",
+ "estadio_uf": "PB",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 86,
+   "devolvidos": 0,
+   "vendidos": 86,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 86,
+  "devolvidos": 0,
+  "vendidos": 86
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "302.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "240.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1510.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA E TRANSPORTE DE APOIO",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE APOIO DA FEDERAÇÃO",
+   "valor": "1200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3151.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.75",
+  "B3": "7103.00"
+ },
+ "total_despesas": "7105.75",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7105.75",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "166.10"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "132.00"
+  }
+ ],
+ "total_descontos": "298.10",
+ "divisao": [
+  {
+   "clube": "MIXTO - PB",
+   "cnpj": "21.423.953/0001-32",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7105.75"
+  },
+  {
+   "clube": "CORINTHIANS - SP",
+   "cnpj": "61.902.722/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/06/2026 13:47:55",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

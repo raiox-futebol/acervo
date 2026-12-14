@@ -1,0 +1,820 @@
+{
+ "arquivo": "826147_cefama-x-itacoatiara_56101619se.pdf",
+ "campeonato": "Brasileiro Feminino - Sub-20/2024",
+ "rodada": "2",
+ "num_jogo": 19,
+ "data": "2024-02-14",
+ "horario": "15:30",
+ "estadio": "Nhozinho Santos",
+ "cidade": "Sao Luis",
+ "mandante": {
+  "clube": {
+   "nome": "Cefama",
+   "uf": "MA"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "JASMIM",
+    "nome": "Jasmim Viegas da Silva",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "778060",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "LETICIA",
+    "nome": "Leticia Crislane Pai ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "836957",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "ROSE",
+    "nome": "Rose Maria Ferreira Nunes",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749560",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Jadiane",
+    "nome": "Jadiane Lisboa Alves",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "762321",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "YASMIM",
+    "nome": "Yasmim de Jesus Pereira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749441",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "DARLIANE",
+    "nome": "Darliane Ribeiro Serra",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "687776",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "FRANCIELE",
+    "nome": "Franciele dos Reis d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "745195",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "EMILLY",
+    "nome": "Emilly Celine Dester ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749295",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "STEFANNY",
+    "nome": "Stefanny Geovana Rod ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "750770",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "DARLENE",
+    "nome": "Darlete Ribeiro da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "798234",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Naylana",
+    "nome": "Naylana Silmara de F ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "795882",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "IZADORA",
+    "nome": "Izadora Stefany Sant ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "749298",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "KESLEM",
+    "nome": "Keslem Kawanny Ribei ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "818726",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "TAMIRES",
+    "nome": "Tamires Rodrigues Pavao",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "816508",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "MONIQUE",
+    "nome": "Monique Hellen Leite ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "822615",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Nathaly",
+    "nome": "Nathaly Cecilia Pinh ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "766018",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "MANUELA",
+    "nome": "Manuela Moreno de Almeida",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "831166",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Maria Vitoria",
+    "nome": "Maria Vitoria Olivei ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "740889",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "ANA",
+    "nome": "Ana Beatriz Sarges Lucena",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "791057",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "DAVILA",
+    "nome": "Davila Isabel Correa ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "796178",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Ary Ferreira De Sousa"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Francienne Pereira De Sousa"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Adelson De Souza Lopes"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Alessandra Oliveira Da Silva"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Jc Futebol Clube",
+   "uf": "AM"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Fernanda",
+    "nome": "Fernanda de Andrade Firmo",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "715798",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "VICTORIA",
+    "nome": "Victoria Emanuelly S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "837851",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "ANA",
+    "nome": "Ana Carolina Rodrigu ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "837847",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "LUANA",
+    "nome": "Luana Moraes dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "837939",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "MILLENA",
+    "nome": "Millena Maciel Martins",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "837784",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "JENNYFER",
+    "nome": "Jennyfer Tisciane de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "837783",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Kamilly",
+    "nome": "Estefany Kamilly da ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747353",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "LEILIANA",
+    "nome": "Leiliana Franciele F ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747317",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Naireles",
+    "nome": "Nairelis Daribel Rod ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "758243",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "LIVIA",
+    "nome": "Livia Mossambite Izaias",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747250",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "MILLY",
+    "nome": "Melliane Brito de Va ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "835461",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "ELOA",
+    "nome": "Eloane de Lima Ferreira",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "837852",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "CIENE",
+    "nome": "Cleicyane Alfaia Barroso",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "835326",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Evelly",
+    "nome": "Evelly Ramires Nonato",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "837785",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "ADRYA",
+    "nome": "Adrya Silva de Oliveira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "835323",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Brenda",
+    "nome": "Brenda Raynere Silva ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "710162",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "KEYTHIANNE",
+    "nome": "Keythianne Teixeira Aires",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "837968",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Diego Brandt"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Robson Almeida De Siqueira Filho"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Ana Beatriz Maciel Cantuario"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Kassia Kiss Silva De Melo"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Raimundo Jose Chagas Araujo",
+   "categoria": "CD",
+   "uf": "MA"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Edna Cristina Santos Ferreira",
+   "categoria": "CD",
+   "uf": "MA"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Lucas Brito da Silva",
+   "categoria": "BAS",
+   "uf": "MA"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Ranilton Oliveira de Sousa",
+   "categoria": "CD",
+   "uf": "MA"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Cicero Romão Batista Silva",
+   "categoria": "CBF",
+   "uf": "MA"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "15:20",
+   "2T": "16:32"
+  },
+  "entrada_visitante": {
+   "1T": "15:20",
+   "2T": "16:32"
+  },
+  "inicio": {
+   "1T": "15:30",
+   "2T": "16:35"
+  },
+  "termino": {
+   "1T": "16:20",
+   "2T": "17:26"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "5 min",
+   "2T": "6 min"
+  },
+  "placar_1t": [
+   0,
+   1
+  ],
+  "placar_final": [
+   1,
+   1
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "1T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "numero": 5,
+   "tipo": "NR",
+   "jogadora": "Luana Moraes dos Santos",
+   "equipe": "Jc Futebol Clube/AM"
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "2T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "numero": 20,
+   "tipo": "NR",
+   "jogadora": "Ana Beatriz Sarges Lucena",
+   "equipe": "Cefama/MA"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "07:00",
+    "periodo": "2T",
+    "minuto": 7,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 13,
+   "pessoa": "Stefanny Geovana Rodrigues Gonçalves",
+   "equipe": "Cefama/MA",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por cometer uma falta temerária em sua adversária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "1T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 1,
+   "pessoa": "Jasmim Viegas da Silva",
+   "equipe": "Cefama/MA",
+   "motivo": "A1.24. Outro motivo (somente neste caso, abriria um campo livre para o árbitro digitar o que quiser) - Por cometer uma falta temerária em seu adversário dentro da área penal, dogso com disputa.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "33:00",
+    "periodo": "2T",
+    "minuto": 33,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Jadiane Lisboa Alves",
+   "equipe": "Cefama/MA",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Por desaprovar com palavras das decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "2T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 8,
+   "pessoa": "Darliane Ribeiro Serra",
+   "equipe": "Cefama/MA",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por cometer uma falta temerária em sua adversária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "11:00",
+    "periodo": "2T",
+    "minuto": 11,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 7,
+   "pessoa": "Jennyfer Tisciane de Matos Guabiraba",
+   "equipe": "Jc Futebol Clube/AM",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por dar um calço temerário em sua adversária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "12:00",
+    "periodo": "1T",
+    "minuto": 12,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 15,
+   "pessoa": "Melliane Brito de Vasconcelos",
+   "equipe": "Jc Futebol Clube/AM",
+   "motivo": "A3. Retardar o reinício do jogo - Por retardar o reinicio do jogo.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 8,
+   "pessoa": "Estefany Kamilly da Silva Duarte",
+   "equipe": "Jc Futebol Clube/AM",
+   "motivo": "A1.5. Tocar a bola com a mão para impedir adversário tenha posse da mesma o desenvolva um ataque (exceto goleiro) - Por tocar a bola com a mão para impedir que chegue em sua adversária.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "31:00",
+    "periodo": "2T",
+    "minuto": 31,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 19,
+   "pessoa": "Brenda Raynere Silva dos Santos",
+   "equipe": "Jc Futebol Clube/AM",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por cometer uma falta temerária em sua adversária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "33:00",
+    "periodo": "2T",
+    "minuto": 33,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 17,
+   "pessoa": "Adrya Silva de Oliveira",
+   "equipe": "Jc Futebol Clube/AM",
+   "motivo": "A1.11. Golpear um adversário de maneira temerária na disputa da bola - Por atingir com a mão o rosto de sua adversária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+01:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "cor": "amarelo",
+   "numero": 20,
+   "pessoa": "Keythianne Teixeira Aires",
+   "equipe": "Jc Futebol Clube/AM",
+   "motivo": "A1.4. Segurar um adversário por motivo tático para afastá-lo da bola - Por segurar sua adversária por motivo tático na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "39:00",
+    "periodo": "1T",
+    "minuto": 39,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 14,
+   "entrou": "Nathaly Cecilia Pinheiro Pes...",
+   "saiu_numero": 2,
+   "saiu": "Leticia Crislane Paiva Jorge"
+  },
+  {
+   "momento": {
+    "tempo": "39:00",
+    "periodo": "1T",
+    "minuto": 39,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 9,
+   "entrou": "Tamires Rodrigues Pavao",
+   "saiu_numero": 19,
+   "saiu": "Naylana Silmara de Freitas R..."
+  },
+  {
+   "momento": {
+    "tempo": "18:00",
+    "periodo": "2T",
+    "minuto": 18,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 7,
+   "entrou": "Keslem Kawanny Ribeiro da Si...",
+   "saiu_numero": 17,
+   "saiu": "Darlete Ribeiro da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "18:00",
+    "periodo": "2T",
+    "minuto": 18,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 20,
+   "entrou": "Ana Beatriz Sarges Lucena",
+   "saiu_numero": 11,
+   "saiu": "Emilly Celine Desterro Melo"
+  },
+  {
+   "momento": {
+    "tempo": "18:00",
+    "periodo": "2T",
+    "minuto": 18,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 16,
+   "entrou": "Maria Vitoria Oliveira Cardoso",
+   "saiu_numero": 6,
+   "saiu": "Yasmim de Jesus Pereira"
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "equipe": "Jc Futebol Clube/AM",
+   "entrou_numero": 17,
+   "entrou": "Adrya Silva de Oliveira",
+   "saiu_numero": 11,
+   "saiu": "Livia Mossambite Izaias"
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "equipe": "Jc Futebol Clube/AM",
+   "entrou_numero": 19,
+   "entrou": "Brenda Raynere Silva dos San...",
+   "saiu_numero": 7,
+   "saiu": "Jennyfer Tisciane de Matos G..."
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "equipe": "Jc Futebol Clube/AM",
+   "entrou_numero": 13,
+   "entrou": "Cleicyane Alfaia Barroso",
+   "saiu_numero": 2,
+   "saiu": "Victoria Emanuelly Santos Ca..."
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "equipe": "Jc Futebol Clube/AM",
+   "entrou_numero": 14,
+   "entrou": "Evelly Ramires Nonato",
+   "saiu_numero": 5,
+   "saiu": "Luana Moraes dos Santos"
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "equipe": "Jc Futebol Clube/AM",
+   "entrou_numero": 20,
+   "entrou": "Keythianne Teixeira Aires",
+   "saiu_numero": 9,
+   "saiu": "Leiliana Franciele Furtado P..."
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal",
+ "motivo_atraso_acrescimos": "Tempo acrescido por substituições, atendimento e retirada pela maca de atletas supostamente lesionados de ambas as equipes.",
+ "observacoes_eventuais": "Nada houve de anormal",
+ "relatorio_assistente": "Nada houve a relatar.",
+ "publicacao": "14/02/2024 19:07",
+ "emissao": "14/02/2024 19:07",
+ "avisos": []
+}

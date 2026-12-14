@@ -1,0 +1,803 @@
+{
+ "arquivo": "827929_vf4-x-uda_167101615se.pdf",
+ "campeonato": "Brasileiro Feminino - A2/2024",
+ "rodada": "2",
+ "num_jogo": 15,
+ "data": "2024-04-21",
+ "horario": "15:00",
+ "estadio": "José Américo de Almeida Filho",
+ "cidade": "Joao Pessoa",
+ "mandante": {
+  "clube": {
+   "nome": "Vf4",
+   "uf": "PB"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "victoria",
+    "nome": "Victoria dos Santos ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "694612",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Rayza",
+    "nome": "Rayza Filgueira de Araujo",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540705",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Zayra",
+    "nome": "Zayra Talitha dos Sa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540700",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "DEBORAH",
+    "nome": "Deborah Suyane Vieir ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "608052",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Cidiele",
+    "nome": "Cidiele Ferreira Duarte",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "691051",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Raissa",
+    "nome": "Raissa Alexandre de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "633483",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "LAIS",
+    "nome": "Lais Stephanny Marti ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "721954",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "SORRISO",
+    "nome": "Emily Alexandra Alve ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "678971",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Moretti",
+    "nome": "Daiane Moretti",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "190802",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Mataraca",
+    "nome": "Rafaela de Araujo Batista",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "608558",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Ellen",
+    "nome": "Ellen Lopez de Oliveira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671847",
+    "nome_truncado": false
+   },
+   {
+    "numero": 25,
+    "apelido": "GABRIELLE",
+    "nome": "Gabrielle Joana Beni ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "758159",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Rawena",
+    "nome": "Rawena Batista Xavie ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540570",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "LUIZA",
+    "nome": "Maria Luiza Pontes d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "757375",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Emilly Kai ...",
+    "nome": "Emilly Kaillany Barb ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "703529",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "VITORIA",
+    "nome": "Vitoria Maria de Oli ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "772301",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Maria Clara",
+    "nome": "Maria Clara de Moura ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "776072",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Gleicy",
+    "nome": "Gleicy Kelly de Figu ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "632193",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Vanessa",
+    "nome": "Ekisula Vanessa da S ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "684515",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "MARIANA",
+    "nome": "Mariana Vitoria Feli ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "632081",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Jose Renntonny Da Silva"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Guilherme Paiva De Oliveira"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Alexandre Silva Melo"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Carlos Alberto Pedrosa Da Silva"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Paulo Ferreira Da Silva Junior"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Francisco Irapuan Dos Santos"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Uda",
+   "uf": "AL"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Wanessa",
+    "nome": "Wanessa Nicolly Vian ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "586577",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Francyellen",
+    "nome": "Francyellen Calisto ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "556685",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "ALEXIA",
+    "nome": "Alexia Silva Vieira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "787160",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "GISELLE",
+    "nome": "Giselle Ferreira da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "639170",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Aline",
+    "nome": "Aline dos Santos Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "388806",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "PATRICIA",
+    "nome": "Patricia Evangelista ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "791860",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Laureen",
+    "nome": "Laureen Gabrielly de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "652741",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "LENYNHA",
+    "nome": "Marilene de Sousa Pereira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "687884",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "THAIS",
+    "nome": "Thais Tomaz da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "759468",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Edna",
+    "nome": "Edna Maria Silva dos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "335184",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "JOSIANE",
+    "nome": "Josiane Moura dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "521812",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "MARECHAL",
+    "nome": "Elinai Silva de Lima",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "678549",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "MARIANA",
+    "nome": "Mariana Lima da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "605807",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Manu",
+    "nome": "Manuela Silva Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746661",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "MICHERLANNE",
+    "nome": "Micherlanne da Silva ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "786488",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Maxciane",
+    "nome": "Maxciane Silva Costa",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "395315",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Lays",
+    "nome": "Ana Lays Felix Teofi ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "764063",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Lais",
+    "nome": "Lais Santos da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "388839",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Adeilson Cassimiro Da Silva"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "George Amilton Lira"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Paulo Augusto Sampaio Rosa Filho"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Luan Lopes Da Silva Lima"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Bruno Leandro Dos Santos Barbosa"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Lidia Myllena Henrique Vasconcelos Saraiva"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Jose de Arimateia Freires da Silva",
+   "categoria": "BAS",
+   "uf": "PB"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Flavia Renally Costa Faustino da Silva",
+   "categoria": "CD",
+   "uf": "PB"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Paulo Ricardo Alves Farias",
+   "categoria": "CD",
+   "uf": "PB"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Willian Cacio de Oliveira",
+   "categoria": "BAS",
+   "uf": "PB"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Adriana Basilio Soares Baracho",
+   "categoria": "CBF",
+   "uf": "PB"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:05"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:01"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:06"
+  },
+  "termino": {
+   "1T": "15:48",
+   "2T": "16:58"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "5 min",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "3 min"
+  },
+  "acrescimo": {
+   "1T": "3 min",
+   "2T": "7 min"
+  },
+  "placar_1t": [
+   0,
+   0
+  ],
+  "placar_final": [
+   2,
+   0
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Emily Alexandra Alves de Oliveira",
+   "equipe": "Vf4/PB"
+  },
+  {
+   "momento": {
+    "tempo": "+4",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 4
+   },
+   "numero": 16,
+   "tipo": "NR",
+   "jogadora": "Emilly Kaillany Barbosa Dias",
+   "equipe": "Vf4/PB"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "08:00",
+    "periodo": "1T",
+    "minuto": 8,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 3,
+   "pessoa": "Alexia Silva Vieira",
+   "equipe": "Uda/AL",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por impedir um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "1T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 10,
+   "pessoa": "Edna Maria Silva dos Santos",
+   "equipe": "Uda/AL",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por impedir um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "1T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 11,
+   "pessoa": "Rafaela de Araujo Batista",
+   "equipe": "Vf4/PB",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar de forma temerária a sua adversária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "1T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 4,
+   "pessoa": "Giselle Ferreira da Silva",
+   "equipe": "Uda/AL",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar sua adversária de forma temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "31:00",
+    "periodo": "2T",
+    "minuto": 31,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 8,
+   "pessoa": "Marilene de Sousa Pereira",
+   "equipe": "Uda/AL",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por impedir um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 10,
+   "pessoa": "Daiane Moretti",
+   "equipe": "Vf4/PB",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Reclamar de forma acintosa das decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "42:00",
+    "periodo": "2T",
+    "minuto": 42,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 13,
+   "pessoa": "Maria Luiza Pontes dos Santos Lessa",
+   "equipe": "Vf4/PB",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar sua adversária de forma temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+2:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 2
+   },
+   "cor": "vermelho",
+   "numero": 11,
+   "pessoa": "Rafaela de Araujo Batista",
+   "equipe": "Vf4/PB",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por dar uma entrada de forma temerária na sua adversária.",
+   "tipo_vermelho": "2º Cartão Amarelo",
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Vf4/PB",
+   "entrou_numero": 19,
+   "entrou": "Gleicy Kelly de Figueredo Lima",
+   "saiu_numero": 5,
+   "saiu": "Cidiele Ferreira Duarte"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Uda/AL",
+   "entrou_numero": 17,
+   "entrou": "Maxciane Silva Costa",
+   "saiu_numero": 9,
+   "saiu": "Thais Tomaz da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "2T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "equipe": "Vf4/PB",
+   "entrou_numero": 16,
+   "entrou": "Emilly Kaillany Barbosa Dias",
+   "saiu_numero": 10,
+   "saiu": "Daiane Moretti"
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "equipe": "Uda/AL",
+   "entrou_numero": 18,
+   "entrou": "Ana Lays Felix Teofilo dos S...",
+   "saiu_numero": 11,
+   "saiu": "Josiane Moura dos Santos"
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "equipe": "Uda/AL",
+   "entrou_numero": 19,
+   "entrou": "Lais Santos da Silva",
+   "saiu_numero": 7,
+   "saiu": "Laureen Gabrielly de Farias"
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "equipe": "Vf4/PB",
+   "entrou_numero": 22,
+   "entrou": "Mariana Vitoria Felix dos An...",
+   "saiu_numero": 19,
+   "saiu": "Gleicy Kelly de Figueredo Lima"
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "equipe": "Vf4/PB",
+   "entrou_numero": 13,
+   "entrou": "Maria Luiza Pontes dos Santo...",
+   "saiu_numero": 8,
+   "saiu": "Lais Stephanny Martins Filgu..."
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "2T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "equipe": "Vf4/PB",
+   "entrou_numero": 17,
+   "entrou": "Vitoria Maria de Oliveira Pi...",
+   "saiu_numero": 6,
+   "saiu": "Raissa Alexandre de Freitas"
+  },
+  {
+   "momento": {
+    "tempo": "+3:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 3
+   },
+   "equipe": "Uda/AL",
+   "entrou_numero": 15,
+   "entrou": "Manuela Silva Santos",
+   "saiu_numero": 3,
+   "saiu": "Alexia Silva Vieira"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal",
+ "motivo_atraso_acrescimos": "Informo que a equipe do vf4, mandante do jogo, atrasou em 05 minutos seu retorno para o segundo tempo, com isso atrasando em 03 minutos o reinicio da\npartida. acréscimos devido a substituições, retirada de atletas supostamente lesionados e parada para resfriamento.",
+ "observacoes_eventuais": "Nada houve de anormal",
+ "relatorio_assistente": "Nada a relatar.",
+ "publicacao": "21/04/2024 18:21",
+ "emissao": "21/04/2024 18:21",
+ "avisos": []
+}

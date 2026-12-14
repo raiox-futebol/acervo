@@ -1,0 +1,145 @@
+{
+ "arquivo": "823692_realbrasilia-x-ceara_166101677b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "14283",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "REAL BRASÍLIA - DF X CEARÁ - CE",
+ "mandante": "REAL BRASÍLIA - DF",
+ "visitante": "CEARÁ - CE",
+ "data": "2023-05-07",
+ "horario": "15:00",
+ "rodada": "10",
+ "num_jogo": "77",
+ "estadio": "DEFELÊ",
+ "cidade": "BRASILIA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "INTEIRA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 5,
+   "devolvidos": 0,
+   "vendidos": 5,
+   "preco": "10.00",
+   "arrecadacao": "50.00"
+  },
+  {
+   "localizacao": "MEIA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 17,
+   "devolvidos": 0,
+   "vendidos": 17,
+   "preco": "5.00",
+   "arrecadacao": "85.00"
+  },
+  {
+   "localizacao": "MEIA ARQUIBANCADA - INGRESSO PROMOCIONAL - MEIA",
+   "disponivel": 85,
+   "devolvidos": 0,
+   "vendidos": 85,
+   "preco": "1.00",
+   "arrecadacao": "85.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 107,
+  "devolvidos": 0,
+  "vendidos": 107
+ },
+ "receita_bruta": "220.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.28"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "514.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1124.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.28",
+  "B2": "22.00",
+  "B3": "5408.00"
+ },
+ "total_despesas": "5434.28",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5214.28",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "256.30"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "110.00"
+  }
+ ],
+ "total_descontos": "366.30",
+ "divisao": [
+  {
+   "clube": "REAL BRASÍLIA - DF",
+   "cnpj": "00.069.949/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5214.28"
+  },
+  {
+   "clube": "CEARÁ - CE",
+   "cnpj": "07.369.226/0001-03",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/05/2023 18:15:22",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

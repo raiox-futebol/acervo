@@ -1,0 +1,117 @@
+{
+ "arquivo": "830953_itabirito-x-pindaferroviaria_205101622b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "17553",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ITABIRITO SAF - MG X PINDA FERROVIÁRIA SPORT CLUBE - SP",
+ "mandante": "ITABIRITO SAF - MG",
+ "visitante": "PINDA FERROVIÁRIA SPORT CLUBE - SP",
+ "data": "2025-05-03",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "22",
+ "estadio": "CAMPO USINA ESPERANÇA",
+ "cidade": "ITABIRITO",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 100,
+  "devolvidos": 0,
+  "vendidos": 100
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "504.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "559.24"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2521.27"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "56.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2796.19"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "739.33"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.20",
+  "B3": "7176.28"
+ },
+ "total_despesas": "7179.48",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7179.48",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "277.34"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "307.59"
+  }
+ ],
+ "total_descontos": "584.93",
+ "divisao": [
+  {
+   "clube": "ITABIRITO SAF - MG",
+   "cnpj": "46.474.560/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7179.48"
+  },
+  {
+   "clube": "PINDA FERROVIÁRIA SPORT CLUBE - SP",
+   "cnpj": "40.114.168/0001-42",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/05/2025 13:29:26",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

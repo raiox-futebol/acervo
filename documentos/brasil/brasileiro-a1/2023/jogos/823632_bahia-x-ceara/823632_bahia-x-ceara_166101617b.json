@@ -1,0 +1,144 @@
+{
+ "arquivo": "823632_bahia-x-ceara_166101617b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "14027",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "BAHIA - BA X CEARÁ - CE",
+ "mandante": "BAHIA - BA",
+ "visitante": "CEARÁ - CE",
+ "data": "2023-03-11",
+ "horario": "18:30",
+ "rodada": "3",
+ "num_jogo": "17",
+ "estadio": "PITUAÇU",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "OESTE ARQUIBANCADA - - MEIA",
+   "disponivel": 250,
+   "devolvidos": 0,
+   "vendidos": 250,
+   "preco": "1.00",
+   "arrecadacao": "250.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 250,
+  "devolvidos": 0,
+  "vendidos": 250
+ },
+ "receita_bruta": "250.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "10.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "6.25"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "12.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "12.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1262.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "364.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "6313.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "541.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "755.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "812.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1820.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "10.00",
+  "B2": "31.25",
+  "B3": "11869.28"
+ },
+ "total_despesas": "11910.53",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11660.53",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "200.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "128.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "91.00"
+  }
+ ],
+ "total_descontos": "419.70",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "15.193.923/0001-84",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11660.53"
+  },
+  {
+   "clube": "CEARÁ - CE",
+   "cnpj": "07.369.226/0001-03",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "13/03/2023 13:25:07",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

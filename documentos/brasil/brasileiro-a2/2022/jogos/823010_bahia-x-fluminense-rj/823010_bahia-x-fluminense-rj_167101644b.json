@@ -1,0 +1,139 @@
+{
+ "arquivo": "823010_bahia-x-fluminense-rj_167101644b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "13491",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "BAHIA - BA X FLUMINENSE - RJ",
+ "mandante": "BAHIA - BA",
+ "visitante": "FLUMINENSE - RJ",
+ "data": "2022-07-23",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "44",
+ "estadio": "CT EVARISTO DE MACEDO",
+ "cidade": "CAMACARI",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "AVULSO ARQUIBANCADA - ARQUIBANCA - MEIA",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "1.00",
+   "arrecadacao": "100.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 100,
+  "devolvidos": 0,
+  "vendidos": 100
+ },
+ "receita_bruta": "100.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "5.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "5.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "5.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "671.78"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3358.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "640.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "238.23"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "750.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.00",
+  "B2": "15.00",
+  "B3": "5808.93"
+ },
+ "total_despesas": "5827.93",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5727.93",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "82.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "59.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "37.50"
+  }
+ ],
+ "total_descontos": "179.00",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "15.193.923/0001-84",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5727.93"
+  },
+  {
+   "clube": "FLUMINENSE - RJ",
+   "cnpj": "33.647.553/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/07/2022 13:13:51",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

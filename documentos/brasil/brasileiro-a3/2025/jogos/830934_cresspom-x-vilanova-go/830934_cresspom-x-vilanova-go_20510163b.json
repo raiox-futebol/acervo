@@ -1,0 +1,126 @@
+{
+ "arquivo": "830934_cresspom-x-vilanova-go_20510163b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": null,
+ "numero": "17485",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CRESSPOM - DF X VILA NOVA - GO",
+ "mandante": "CRESSPOM - DF",
+ "visitante": "VILA NOVA - GO",
+ "data": "2025-04-26",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "3",
+ "estadio": "DEFELÊ",
+ "cidade": "BRASILIA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - INGRESSO PROMOCIONAL - MEIA",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "5.00",
+   "arrecadacao": "35.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MEIA - MEIA",
+   "disponivel": 28,
+   "devolvidos": 0,
+   "vendidos": 28,
+   "preco": "5.00",
+   "arrecadacao": "140.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 35,
+  "devolvidos": 0,
+  "vendidos": 35
+ },
+ "receita_bruta": "175.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.12"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "8.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "8.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "284.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1579.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1001.12",
+  "B2": "17.50",
+  "B3": "4363.20"
+ },
+ "total_despesas": "5381.82",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5206.82",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "CRESSPOM - DF",
+   "cnpj": "00.097.386/0001-00",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5206.82"
+  },
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/04/2025 20:26:48",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

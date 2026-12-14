@@ -1,0 +1,186 @@
+{
+ "arquivo": "829368_cruzeiro-mg-x-rbbragantino_166101652b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "17450",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO SAF - MG X RED BULL BRAGANTINO - SP",
+ "mandante": "CRUZEIRO SAF - MG",
+ "visitante": "RED BULL BRAGANTINO - SP",
+ "data": "2025-04-26",
+ "horario": "15:00",
+ "rodada": "7",
+ "num_jogo": "52",
+ "estadio": "ARENA GREGORÃO",
+ "cidade": "CONTAGEM",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA MANDANTE - INTEIRA",
+   "disponivel": 41,
+   "devolvidos": 0,
+   "vendidos": 41,
+   "preco": "30.00",
+   "arrecadacao": "1230.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA MANDANTE - MEIA",
+   "disponivel": 315,
+   "devolvidos": 0,
+   "vendidos": 315,
+   "preco": "15.00",
+   "arrecadacao": "4725.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - VISITANTE - INTEIRA",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "30.00",
+   "arrecadacao": "30.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - VISITANTE - MEIA",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "15.00",
+   "arrecadacao": "15.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 362,
+   "devolvidos": 0,
+   "vendidos": 362,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 720,
+  "devolvidos": 0,
+  "vendidos": 720
+ },
+ "receita_bruta": "6000.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "8000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "23.04"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "989.32"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "376.98"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "4946.61"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EVENTOS",
+   "valor": "660.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1884.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2880.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "1680.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1085.09"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8023.04",
+  "B2": "300.00",
+  "B3": "17102.90"
+ },
+ "total_despesas": "25425.94",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-19425.94",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "544.13"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "207.33"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.33"
+  }
+ ],
+ "total_descontos": "751.79",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO SAF - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-19425.94"
+  },
+  {
+   "clube": "RED BULL BRAGANTINO - SP",
+   "cnpj": "51.315.976/0001-94",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/04/2025 18:34:55",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

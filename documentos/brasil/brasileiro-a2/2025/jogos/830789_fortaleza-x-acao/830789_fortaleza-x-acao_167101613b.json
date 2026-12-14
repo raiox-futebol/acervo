@@ -1,0 +1,85 @@
+{
+ "arquivo": "830789_fortaleza-x-acao_167101613b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "17410",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "FORTALEZA EC SAF - CE X AÇÃO - MT",
+ "mandante": "FORTALEZA EC SAF - CE",
+ "visitante": "AÇÃO - MT",
+ "data": "2025-04-26",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "13",
+ "estadio": "CT RIBAMAR BEZERRA",
+ "cidade": "MARACANAU",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "8% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "4367.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "4367.00"
+ },
+ "total_despesas": "4367.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4367.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "22.00"
+  }
+ ],
+ "total_descontos": "22.00",
+ "divisao": [
+  {
+   "clube": "FORTALEZA EC SAF - CE",
+   "cnpj": "53.406.952/0001-76",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4367.00"
+  },
+  {
+   "clube": "AÇÃO - MT",
+   "cnpj": "08.614.084/0001-65",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/04/2025 18:08:00",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

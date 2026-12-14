@@ -1,0 +1,139 @@
+{
+ "arquivo": "828236_brasildefarroupilha-x-fluminense-sc_205101624b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "15550",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "BRASIL DE FARROUPILHA - RS X FLUMINENSE FC DE JOINVILLE - SC",
+ "mandante": "BRASIL DE FARROUPILHA - RS",
+ "visitante": "FLUMINENSE FC DE JOINVILLE - SC",
+ "data": "2024-04-27",
+ "horario": "15:30",
+ "rodada": "2",
+ "num_jogo": "24",
+ "estadio": "CASTANHEIRAS",
+ "cidade": "FARROUPILHA",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 300,
+   "devolvidos": 271,
+   "vendidos": 29,
+   "preco": "5.00",
+   "arrecadacao": "145.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 300,
+  "devolvidos": 271,
+  "vendidos": 29
+ },
+ "receita_bruta": "145.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.93"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "7.25"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "7.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "610.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "42.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "3956.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "950.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO / LOCUÇÃO / FOTO / FILMAGEM",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "4780.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.93",
+  "B2": "14.50",
+  "B3": "13808.00"
+ },
+ "total_despesas": "13823.43",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13678.43",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "314.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "252.21"
+  }
+ ],
+ "total_descontos": "566.81",
+ "divisao": [
+  {
+   "clube": "BRASIL DE FARROUPILHA - RS",
+   "cnpj": "87.500.278/0001-06",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13678.43"
+  },
+  {
+   "clube": "FLUMINENSE FC DE JOINVILLE - SC",
+   "cnpj": "83.239.681/0001-72",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2024 17:39:31",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

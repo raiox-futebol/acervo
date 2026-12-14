@@ -1,0 +1,159 @@
+{
+ "arquivo": "832735_docemel-x-itacoatiara_167101620b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "19301",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "DOCE MEL - BA X ITACOATIARA FUTEBOL CLUBE - AM",
+ "mandante": "DOCE MEL - BA",
+ "visitante": "ITACOATIARA FUTEBOL CLUBE - AM",
+ "data": "2026-03-29",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "20",
+ "estadio": "WALDOMIRO BORGES",
+ "cidade": "JEQUIE",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ASSENTO - INGRESSO PROMOCIONAL - MEIA",
+   "disponivel": 118,
+   "devolvidos": 0,
+   "vendidos": 118,
+   "preco": "1.00",
+   "arrecadacao": "118.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 118,
+  "devolvidos": 0,
+  "vendidos": 118
+ },
+ "receita_bruta": "118.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.78"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - ISS SOBRE RENDA BRUTA",
+   "valor": "4.72"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "5.90"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "5.90"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ABCD",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ARFOC",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1367.15"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "320.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "6835.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM LOGISTICAS DE ABITRAGEM",
+   "valor": "1253.24"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "2280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "385.68"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1600.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.78",
+  "B2": "16.52",
+  "B3": "14041.83"
+ },
+ "total_despesas": "14062.13",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13944.13",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "113.19"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "176.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "4% ISS ARBITRAGEM",
+   "valor": "81.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "64.00"
+  }
+ ],
+ "total_descontos": "434.69",
+ "divisao": [
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13944.13"
+  },
+  {
+   "clube": "ITACOATIARA FUTEBOL CLUBE - AM",
+   "cnpj": "33.309.936/0001-58",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "31/03/2026 09:14:57",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

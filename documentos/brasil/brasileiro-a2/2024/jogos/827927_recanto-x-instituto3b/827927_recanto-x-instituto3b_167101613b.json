@@ -1,0 +1,113 @@
+{
+ "arquivo": "827927_recanto-x-instituto3b_167101613b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AM",
+ "federacao": "FEDERACAO AMAZONENSE DE FUTEBOL",
+ "numero": "15482",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM X INSTITUTO 3B - AM",
+ "mandante": "GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+ "visitante": "INSTITUTO 3B - AM",
+ "data": "2024-04-21",
+ "horario": "16:00",
+ "rodada": "2",
+ "num_jogo": "13",
+ "estadio": "ISMAEL BENIGNO",
+ "cidade": "MANAUS",
+ "estadio_uf": "AM",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 65,
+   "devolvidos": 0,
+   "vendidos": 65,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 65,
+  "devolvidos": 0,
+  "vendidos": 65
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.08"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "551.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2755.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1000.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.08",
+  "B2": "0.00",
+  "B3": "5556.00"
+ },
+ "total_despesas": "5558.08",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5558.08",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+   "cnpj": "07.851.620/0001-83",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5558.08"
+  },
+  {
+   "clube": "INSTITUTO 3B - AM",
+   "cnpj": "28.542.248/0001-01",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/04/2024 18:39:24",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

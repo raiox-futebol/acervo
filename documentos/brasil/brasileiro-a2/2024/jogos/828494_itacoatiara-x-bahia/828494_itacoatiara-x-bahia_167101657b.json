@@ -1,0 +1,129 @@
+{
+ "arquivo": "828494_itacoatiara-x-bahia_167101657b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AM",
+ "federacao": "FEDERACAO AMAZONENSE DE FUTEBOL",
+ "numero": "16290",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "JC FUTEBOL CLUBE - AM X BAHIA - BA",
+ "mandante": "JC FUTEBOL CLUBE - AM",
+ "visitante": "BAHIA - BA",
+ "data": "2024-06-30",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "57",
+ "estadio": "FLORO",
+ "cidade": "ITACOATIARA",
+ "estadio_uf": "AM",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 100,
+   "vendidos": 0,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 98,
+   "devolvidos": 0,
+   "vendidos": 98,
+   "preco": "10.00",
+   "arrecadacao": "980.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 153,
+   "devolvidos": 0,
+   "vendidos": 153,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 351,
+  "devolvidos": 100,
+  "vendidos": 251
+ },
+ "receita_bruta": "980.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "8.03"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "49.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "49.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "49.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1226.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "6130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "750.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8.03",
+  "B2": "147.00",
+  "B3": "8106.00"
+ },
+ "total_despesas": "8261.03",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7281.03",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "JC FUTEBOL CLUBE - AM",
+   "cnpj": "33.309.936/0001-58",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7281.03"
+  },
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/07/2024 14:17:58",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

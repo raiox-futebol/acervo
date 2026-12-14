@@ -1,0 +1,181 @@
+{
+ "arquivo": "832421_america-mg-x-rbbragantino_1661016151b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "20978",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "AMÉRICA - MG X RED BULL BRAGANTINO - SP",
+ "mandante": "AMÉRICA - MG",
+ "visitante": "RED BULL BRAGANTINO - SP",
+ "data": "2026-08-22",
+ "horario": "18:00",
+ "rodada": "17",
+ "num_jogo": "151",
+ "estadio": "INDEPENDÊNCIA",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA VISITANTE - CADEIRA VISITANTE PORTAO 10 - INTEIRA",
+   "disponivel": 14,
+   "devolvidos": 0,
+   "vendidos": 14,
+   "preco": "10.00",
+   "arrecadacao": "140.00"
+  },
+  {
+   "localizacao": "CADEIRA VISITANTE - CADEIRA VISITANTE PORTAO 10 - MEIA",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "5.00",
+   "arrecadacao": "10.00"
+  },
+  {
+   "localizacao": "PITANGUI ASSENTO ESPECIAL - ESPECIAL PITANAGUI / PORTAO 03 - INTEIRA",
+   "disponivel": 18,
+   "devolvidos": 0,
+   "vendidos": 18,
+   "preco": "5.00",
+   "arrecadacao": "90.00"
+  },
+  {
+   "localizacao": "PITANGUI ASSENTO ESPECIAL - ESPECIAL PITANAGUI / PORTAO 03 - MEIA",
+   "disponivel": 32,
+   "devolvidos": 0,
+   "vendidos": 32,
+   "preco": "10.00",
+   "arrecadacao": "320.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 78,
+   "devolvidos": 0,
+   "vendidos": 78,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 144,
+  "devolvidos": 0,
+  "vendidos": 144
+ },
+ "receita_bruta": "560.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.61"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "3% - ISS [RENDA BRUTA] CLUBE",
+   "valor": "16.80"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "28.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "312.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "3530.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1560.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.61",
+  "B2": "44.80",
+  "B3": "8902.00"
+ },
+ "total_despesas": "8951.41",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8391.41",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "275.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "123.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "69.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "46.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "443.44"
+  }
+ ],
+ "total_descontos": "957.44",
+ "divisao": [
+  {
+   "clube": "AMÉRICA - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8391.41"
+  },
+  {
+   "clube": "RED BULL BRAGANTINO - SP",
+   "cnpj": "51.315.976/0001-94",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/08/2026 18:10:09",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,122 @@
+{
+ "arquivo": "830950_vilanova-go-x-operario-ms_205101619b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "17508",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "VILA NOVA - GO X OPERÁRIO - MS",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "OPERÁRIO - MS",
+ "data": "2025-05-03",
+ "horario": "15:30",
+ "rodada": "2",
+ "num_jogo": "19",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA - CADEIRA - INTEIRA",
+   "disponivel": 18,
+   "devolvidos": 0,
+   "vendidos": 18,
+   "preco": "20.00",
+   "arrecadacao": "360.00"
+  },
+  {
+   "localizacao": "CADEIRA - CADEIRA - MEIA",
+   "disponivel": 35,
+   "devolvidos": 0,
+   "vendidos": 35,
+   "preco": "10.00",
+   "arrecadacao": "350.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 53,
+  "devolvidos": 0,
+  "vendidos": 53
+ },
+ "receita_bruta": "710.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.70"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "35.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "35.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MOVÉL [FGF]",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FISCAL",
+   "valor": "250.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.70",
+  "B2": "71.00",
+  "B3": "550.00"
+ },
+ "total_despesas": "622.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "87.30",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "27.50"
+  }
+ ],
+ "total_descontos": "27.50",
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "87.30"
+  },
+  {
+   "clube": "OPERÁRIO - MS",
+   "cnpj": "03.124.229/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "05/05/2025 10:34:39",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

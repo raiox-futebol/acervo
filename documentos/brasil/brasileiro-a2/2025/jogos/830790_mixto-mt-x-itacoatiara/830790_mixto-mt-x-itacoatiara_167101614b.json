@@ -1,0 +1,181 @@
+{
+ "arquivo": "830790_mixto-mt-x-itacoatiara_167101614b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "17437",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "MIXTO - MT X ITACOATIARA FUTEBOL CLUBE - AM",
+ "mandante": "MIXTO - MT",
+ "visitante": "ITACOATIARA FUTEBOL CLUBE - AM",
+ "data": "2025-04-26",
+ "horario": "18:00",
+ "rodada": "2",
+ "num_jogo": "14",
+ "estadio": "DUTRINHA",
+ "cidade": "CUIABA",
+ "estadio_uf": "MT",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - CORTESIAS - INTEIRA",
+   "disponivel": 56,
+   "devolvidos": 11,
+   "vendidos": 45,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - GRATUIDADE - PARA CRIANÇAS DE ATÉ 12 ANOS - INTEIRA",
+   "disponivel": 48,
+   "devolvidos": 39,
+   "vendidos": 9,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - GRATUIDADE PCD E IDOSOS - INTEIRA",
+   "disponivel": 48,
+   "devolvidos": 26,
+   "vendidos": 22,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - INTEIRA - INTEIRA",
+   "disponivel": 400,
+   "devolvidos": 371,
+   "vendidos": 29,
+   "preco": "20.00",
+   "arrecadacao": "580.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - MEIA-ENTRADA - MEIA",
+   "disponivel": 160,
+   "devolvidos": 97,
+   "vendidos": 63,
+   "preco": "10.00",
+   "arrecadacao": "630.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 712,
+  "devolvidos": 544,
+  "vendidos": 168
+ },
+ "receita_bruta": "1210.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.38"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "60.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "60.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "314.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "456.39"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "210.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "12834.38"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "HOSPEDAGEM, ALIMENTAÇÃO E TRANSPORTE COM COMPROVANTES",
+   "valor": "364.04"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2281.96"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "16.38",
+  "B2": "121.00",
+  "B3": "20860.77"
+ },
+ "total_despesas": "20998.15",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-19788.15",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "423.72"
+  }
+ ],
+ "total_descontos": "423.72",
+ "divisao": [
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-19788.15"
+  },
+  {
+   "clube": "ITACOATIARA FUTEBOL CLUBE - AM",
+   "cnpj": "33.309.936/0001-58",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/04/2025 19:01:36",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

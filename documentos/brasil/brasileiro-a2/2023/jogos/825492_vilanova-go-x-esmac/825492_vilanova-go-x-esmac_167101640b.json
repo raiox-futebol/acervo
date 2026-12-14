@@ -1,0 +1,145 @@
+{
+ "arquivo": "825492_vilanova-go-x-esmac_167101640b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "14310",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "VILA NOVA - GO X A. A. ESMAC - PA",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "A. A. ESMAC - PA",
+ "data": "2023-05-14",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "40",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - SETOR A - INTEIRA",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "20.00",
+   "arrecadacao": "400.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - SETOR A - MEIA",
+   "disponivel": 24,
+   "devolvidos": 0,
+   "vendidos": 24,
+   "preco": "10.00",
+   "arrecadacao": "240.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 11,
+   "devolvidos": 0,
+   "vendidos": 11,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 55,
+  "devolvidos": 0,
+  "vendidos": 55
+ },
+ "receita_bruta": "640.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "32.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "32.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "215.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE TAXAS E DIÁRIAS ARBITRAGENS, ASSISTENTES E QUARTO ÁRBITRO.",
+   "valor": "284.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "4593.17"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS E TRANSPORTE ARBITRAGENS, ASSISTENTES E QUARTO ÁRBITRO.",
+   "valor": "1078.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL BILHETEIRO, PORTEIRO E OPERADOR DE CATRACA) NOTA FS",
+   "valor": "1400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FS",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ARBITRAGEM, ASSISTENTES E OBSERVADOR",
+   "valor": "1420.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.20",
+  "B2": "64.00",
+  "B3": "9590.77"
+ },
+ "total_despesas": "9656.97",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9016.97",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "55.00"
+  }
+ ],
+ "total_descontos": "55.00",
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9016.97"
+  },
+  {
+   "clube": "A. A. ESMAC - PA",
+   "cnpj": "01.093.752/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/05/2023 10:57:44",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

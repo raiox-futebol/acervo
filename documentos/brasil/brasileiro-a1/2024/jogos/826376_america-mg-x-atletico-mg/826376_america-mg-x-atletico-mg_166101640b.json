@@ -1,0 +1,171 @@
+{
+ "arquivo": "826376_america-mg-x-atletico-mg_166101640b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "15451",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "AMERICA SAF - MG X ATLÉTICO MINEIRO SAF - MG",
+ "mandante": "AMERICA SAF - MG",
+ "visitante": "ATLÉTICO MINEIRO SAF - MG",
+ "data": "2024-04-13",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "40",
+ "estadio": "ARENA GREGORÃO",
+ "cidade": "CONTAGEM",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MANDANTE - INTEIRA",
+   "disponivel": 41,
+   "devolvidos": 0,
+   "vendidos": 41,
+   "preco": "10.00",
+   "arrecadacao": "410.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MANDANTE - MEIA",
+   "disponivel": 16,
+   "devolvidos": 0,
+   "vendidos": 16,
+   "preco": "5.00",
+   "arrecadacao": "80.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - VISITANTE - INTEIRA",
+   "disponivel": 22,
+   "devolvidos": 0,
+   "vendidos": 22,
+   "preco": "10.00",
+   "arrecadacao": "220.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - VISITANTE - MEIA",
+   "disponivel": 13,
+   "devolvidos": 0,
+   "vendidos": 13,
+   "preco": "5.00",
+   "arrecadacao": "65.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 150,
+   "devolvidos": 0,
+   "vendidos": 150,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 242,
+  "devolvidos": 0,
+  "vendidos": 242
+ },
+ "receita_bruta": "775.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "6000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "7.74"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "38.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "804.32"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "399.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - SOBRE ARBITRAGEM PRELIMINAR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM PRELIMINAR",
+   "valor": "4021.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1998.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "3803.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "899.72"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6007.74",
+  "B2": "38.75",
+  "B3": "12767.76"
+ },
+ "total_despesas": "18814.25",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-18039.25",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "442.38"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "219.84"
+  }
+ ],
+ "total_descontos": "662.22",
+ "divisao": [
+  {
+   "clube": "AMERICA SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-18039.25"
+  },
+  {
+   "clube": "ATLÉTICO MINEIRO SAF - MG",
+   "cnpj": "52.177.416/0001-83",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/04/2024 17:03:51",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

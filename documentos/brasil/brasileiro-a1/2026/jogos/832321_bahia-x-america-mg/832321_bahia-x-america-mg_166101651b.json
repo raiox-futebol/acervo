@@ -1,0 +1,142 @@
+{
+ "arquivo": "832321_bahia-x-america-mg_166101651b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "19338",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "BAHIA - BA X AMÉRICA - MG",
+ "mandante": "BAHIA - BA",
+ "visitante": "AMÉRICA - MG",
+ "data": "2026-04-01",
+ "horario": "16:00",
+ "rodada": "6",
+ "num_jogo": "51",
+ "estadio": "PITUAÇU",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "OESTE ARQUIBANCADA - AQUIBANCADA - INTEIRA",
+   "disponivel": 18,
+   "devolvidos": 0,
+   "vendidos": 18,
+   "preco": "20.00",
+   "arrecadacao": "360.00"
+  },
+  {
+   "localizacao": "OESTE ARQUIBANCADA - AQUIBANCADA - MEIA",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "10.00",
+   "arrecadacao": "20.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 20,
+  "devolvidos": 0,
+  "vendidos": 20
+ },
+ "receita_bruta": "380.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.64"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "9.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "19.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1508.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "640.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "7544.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "862.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "385.68"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "3200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.64",
+  "B2": "28.50",
+  "B3": "14140.48"
+ },
+ "total_despesas": "14169.62",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13789.62",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "352.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "148.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "160.00"
+  }
+ ],
+ "total_descontos": "660.00",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13789.62"
+  },
+  {
+   "clube": "AMÉRICA - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/04/2026 11:10:26",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

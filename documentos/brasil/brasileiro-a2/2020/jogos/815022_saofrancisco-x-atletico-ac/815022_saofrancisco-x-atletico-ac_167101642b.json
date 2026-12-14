@@ -1,0 +1,113 @@
+{
+ "arquivo": "815022_saofrancisco-x-atletico-ac_167101642b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "10563",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "SÃO FRANCISCO - BA X ATLÉTICO - AC",
+ "mandante": "SÃO FRANCISCO - BA",
+ "visitante": "ATLÉTICO - AC",
+ "data": "2020-10-31",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "42",
+ "estadio": "JUNQUEIRA AYRES",
+ "cidade": "SAO FRANCISCO DO CONDE",
+ "estadio_uf": "BA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "496.64"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "114.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2483.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ASSESSOR\\SUPERVISOR DE ARBITRAGEM",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "274.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1250.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4918.76"
+ },
+ "total_despesas": "4918.76",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4918.76",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "62.70"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "48.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "28.50"
+  }
+ ],
+ "total_descontos": "139.70",
+ "divisao": [
+  {
+   "clube": "SÃO FRANCISCO - BA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4918.76"
+  },
+  {
+   "clube": "ATLÉTICO - AC",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/11/2020 15:26:51",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

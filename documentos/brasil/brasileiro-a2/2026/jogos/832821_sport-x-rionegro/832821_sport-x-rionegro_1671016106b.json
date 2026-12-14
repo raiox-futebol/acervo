@@ -1,0 +1,119 @@
+{
+ "arquivo": "832821_sport-x-rionegro_1671016106b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "20828",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "SPORT RECIFE - PE X ATLETICO RIO NEGRO CLUBE - RR",
+ "mandante": "SPORT RECIFE - PE",
+ "visitante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "data": "2026-08-01",
+ "horario": "15:00",
+ "rodada": "14",
+ "num_jogo": "106",
+ "estadio": "ILHA DO RETIRO",
+ "cidade": "RECIFE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "SOCIAIS SOCIAIS - CREDENCIAMENTO - INTEIRA",
+   "disponivel": 18,
+   "devolvidos": 0,
+   "vendidos": 18,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 478,
+   "devolvidos": 0,
+   "vendidos": 478,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 496,
+  "devolvidos": 0,
+  "vendidos": 496
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "15.87"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "326.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1630.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "7125.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "3010.53"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1425.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "15.87",
+  "B3": "16076.53"
+ },
+ "total_despesas": "16092.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16092.40",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "SPORT RECIFE - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-16092.40"
+  },
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "03/08/2026 17:29:37",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

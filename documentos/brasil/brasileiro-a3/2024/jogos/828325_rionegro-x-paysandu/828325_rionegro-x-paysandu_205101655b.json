@@ -1,0 +1,144 @@
+{
+ "arquivo": "828325_rionegro-x-paysandu_205101655b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RR",
+ "federacao": "FEDERACAO RORAIMENSE DE FUTEBOL",
+ "numero": "16299",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ATLETICO RIO NEGRO CLUBE - RR X PAYSANDU - PA",
+ "mandante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "visitante": "PAYSANDU - PA",
+ "data": "2024-05-26",
+ "horario": "18:00",
+ "rodada": "2",
+ "num_jogo": "55",
+ "estadio": "CANARINHO",
+ "cidade": "BOA VISTA",
+ "estadio_uf": "RR",
+ "receitas": [
+  {
+   "localizacao": "CADEIRAS ARQUIBANCADA - ARQUIBANCADA CADEIRAS - INTEIRA",
+   "disponivel": 3000,
+   "devolvidos": 2988,
+   "vendidos": 12,
+   "preco": "20.00",
+   "arrecadacao": "240.00"
+  },
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - AQUIBANCADA - MEIA",
+   "disponivel": 1000,
+   "devolvidos": 892,
+   "vendidos": 108,
+   "preco": "10.00",
+   "arrecadacao": "1080.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 4000,
+  "devolvidos": 3880,
+  "vendidos": 120
+ },
+ "receita_bruta": "1320.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "760.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BILHETEIROS / PORTEIROS",
+   "valor": "520.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CREDENCIAMENTO",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "4200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "3738.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "520.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOCAÇÃO DE EQUIPAMENTOS",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOCAÇÃO DE GRADES",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "865.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "470.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.84",
+  "B3": "16523.00"
+ },
+ "total_despesas": "16526.84",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-15206.84",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-15206.84"
+  },
+  {
+   "clube": "PAYSANDU - PA",
+   "cnpj": "04.982.484/0001-72",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/07/2024 15:22:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

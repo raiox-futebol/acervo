@@ -1,0 +1,127 @@
+{
+ "arquivo": "824698_botafogo-rj-x-fortaleza_56101618b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "04",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO SUB 20 - 2023",
+ "jogo": "SAF BOTAFOGO X FORTALEZA EC",
+ "mandante": "SAF BOTAFOGO",
+ "visitante": "FORTALEZA EC",
+ "data": "2023-03-22",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "CEFAT",
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "2701.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "540.20"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DESPESA OPERACIONAL",
+   "valor": "40.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,032)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "3901.20"
+ },
+ "total_despesas": "3901.20",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3901.20",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "77.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S! OPERACIONAL",
+   "valor": "22.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ DELEGADO",
+   "valor": "38.50"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM n",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "137.50",
+ "divisao": [
+  {
+   "clube": "SAF BOTAFOGO",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-3901.20",
+   "desconto": null,
+   "liquido": "-3901.20"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-3901.20"
+ },
+ "avisos": [
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 3481.20 != total 3901.20",
+  "despesas: soma 3481.20 != total 3901.20"
+ ]
+}

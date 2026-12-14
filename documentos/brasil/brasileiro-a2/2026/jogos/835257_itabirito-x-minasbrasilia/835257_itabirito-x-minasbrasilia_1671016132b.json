@@ -1,0 +1,147 @@
+{
+ "arquivo": "835257_itabirito-x-minasbrasilia_1671016132b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "21070",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ITABIRITO SAF - MG X MINAS BRASÍLIA - DF",
+ "mandante": "ITABIRITO SAF - MG",
+ "visitante": "MINAS BRASÍLIA - DF",
+ "data": "2026-09-06",
+ "horario": "11:00",
+ "rodada": "2",
+ "num_jogo": "132",
+ "estadio": "ARENA DO JACARÉ",
+ "cidade": "SETE LAGOAS",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - INTEIRA",
+   "disponivel": 414,
+   "devolvidos": 411,
+   "vendidos": 3,
+   "preco": "20.00",
+   "arrecadacao": "60.00"
+  },
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - MEIA",
+   "disponivel": 276,
+   "devolvidos": 270,
+   "vendidos": 6,
+   "preco": "10.00",
+   "arrecadacao": "60.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 310,
+   "devolvidos": 57,
+   "vendidos": 253,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1000,
+  "devolvidos": 738,
+  "vendidos": 262
+ },
+ "receita_bruta": "120.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "8.38"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - FEDERAÇÃO LOCAL",
+   "valor": "4.80"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "6.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "1% - LIGA LOCAL",
+   "valor": "1.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "633.49"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "574.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3167.47"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2873.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "609.93"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8.38",
+  "B2": "10.80",
+  "B3": "7860.41"
+ },
+ "total_despesas": "7879.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7759.60",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "290.77"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "316.08"
+  }
+ ],
+ "total_descontos": "606.85",
+ "divisao": [
+  {
+   "clube": "ITABIRITO SAF - MG",
+   "cnpj": "46.474.560/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7759.60"
+  },
+  {
+   "clube": "MINAS BRASÍLIA - DF",
+   "cnpj": "00.039.248/0001-66",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/09/2026 12:35:56",
+ "extras": {},
+ "avisos": [],
+ "conferencia": [
+  "despesas: soma 7879.59 != total 7879.60"
+ ]
+}

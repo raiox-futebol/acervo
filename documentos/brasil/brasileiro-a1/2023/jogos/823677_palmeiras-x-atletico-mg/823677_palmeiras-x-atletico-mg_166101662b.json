@@ -1,0 +1,184 @@
+{
+ "arquivo": "823677_palmeiras-x-atletico-mg_166101662b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "62/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x Atlético Mineiro (MG)",
+ "mandante": "Palmeiras",
+ "visitante": "Atlético Mineiro (MG)",
+ "data": "2023-04-23",
+ "horario": "18:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Barueri",
+ "cidade": "Barueri",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "C1 - INFERIOR AMARELO - VENDA PROIBIDA",
+   "disponivel": 147,
+   "devolvidos": 0,
+   "vendidos": 147,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "D1 - INFERIOR - VENDA PROIBIDA",
+   "disponivel": 28,
+   "devolvidos": 0,
+   "vendidos": 28,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 175,
+  "devolvidos": 0,
+  "vendidos": 175
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "5.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "898.73"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "345.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1464.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "284.03"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4493.67"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Bilheteiros",
+   "valor": "1670.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "490.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "824.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "668.65"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "8280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "5000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Pacaembu - Quadro Móvel",
+   "valor": "14336.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "1728.58"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "2241.57"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.60",
+  "B2": "1244.45",
+  "B3": "42186.70"
+ },
+ "total_despesas": "43436.75",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-43436.75",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "494.29"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-43436.75",
+   "desconto": "0.00",
+   "liquido": "-43436.75"
+  },
+  {
+   "clube": "Atlético Mineiro (MG)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/04/2023 11:48",
+ "extras": {
+  "codigo_bf": "006568"
+ },
+ "avisos": [],
+ "conferencia": []
+}

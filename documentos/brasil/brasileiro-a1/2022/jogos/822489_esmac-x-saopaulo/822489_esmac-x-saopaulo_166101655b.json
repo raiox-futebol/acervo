@@ -1,0 +1,128 @@
+{
+ "arquivo": "822489_esmac-x-saopaulo_166101655b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "12853",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "ESMAC ANANINDEUA - PA X SÃO PAULO - SP",
+ "mandante": "ESMAC ANANINDEUA - PA",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2022-04-24",
+ "horario": "15:00",
+ "rodada": "7",
+ "num_jogo": "55",
+ "estadio": "BAENÃO",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "599.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "1300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES E ASSESSORES",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2995.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA DO QUADRO MÓVEL TERCEIROS",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "2282.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE CLUBE MANDANTE",
+   "valor": "1000.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "12216.00"
+ },
+ "total_despesas": "12216.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12216.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "329.45"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "110.00"
+  }
+ ],
+ "total_descontos": "439.45",
+ "divisao": [
+  {
+   "clube": "ESMAC ANANINDEUA - PA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12216.00"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/04/2022 13:34:00",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,165 @@
+{
+ "arquivo": "822942_cuiaba-x-mixto-mt_20510168b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "13155",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CUIABÁ SAF - MT X MIXTO - MT",
+ "mandante": "CUIABÁ SAF - MT",
+ "visitante": "MIXTO - MT",
+ "data": "2022-06-11",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "8",
+ "estadio": "DUTRINHA",
+ "cidade": "CUIABA",
+ "estadio_uf": "MT",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - CORTESIA - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - INGRESSO - INTEIRA",
+   "disponivel": 547,
+   "devolvidos": 413,
+   "vendidos": 134,
+   "preco": "10.00",
+   "arrecadacao": "1340.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - INGRESSO - MEIA",
+   "disponivel": 400,
+   "devolvidos": 360,
+   "vendidos": 40,
+   "preco": "5.00",
+   "arrecadacao": "200.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 997,
+  "devolvidos": 773,
+  "vendidos": 224
+ },
+ "receita_bruta": "1540.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "5.50"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "8.96"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "77.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1330.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "440.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1221.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "14.46",
+  "B2": "77.00",
+  "B3": "8671.80"
+ },
+ "total_despesas": "8763.26",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7223.26",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "99.00"
+  }
+ ],
+ "total_descontos": "99.00",
+ "divisao": [
+  {
+   "clube": "CUIABÁ SAF - MT",
+   "cnpj": "04.847.144/0001-39",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7223.26"
+  },
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "14/06/2022 18:06:19",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

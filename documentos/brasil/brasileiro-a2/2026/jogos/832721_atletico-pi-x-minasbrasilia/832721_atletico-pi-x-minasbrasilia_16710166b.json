@@ -1,0 +1,142 @@
+{
+ "arquivo": "832721_atletico-pi-x-minasbrasilia_16710166b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "19192",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "C.A.P. - PI X MINAS BRASÍLIA - DF",
+ "mandante": "C.A.P. - PI",
+ "visitante": "MINAS BRASÍLIA - DF",
+ "data": "2026-03-15",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "6",
+ "estadio": "LINDOLFO MONTEIRO",
+ "cidade": "TERESINA",
+ "estadio_uf": "PI",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 179,
+   "vendidos": 21,
+   "preco": "10.00",
+   "arrecadacao": "210.00"
+  },
+  {
+   "localizacao": "CADEIRA - CADEIRA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 183,
+   "vendidos": 17,
+   "preco": "20.00",
+   "arrecadacao": "340.00"
+  },
+  {
+   "localizacao": "CADEIRA - CADEIRA - MEIA",
+   "disponivel": 150,
+   "devolvidos": 70,
+   "vendidos": 80,
+   "preco": "10.00",
+   "arrecadacao": "800.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 650,
+  "devolvidos": 432,
+  "vendidos": 218
+ },
+ "receita_bruta": "1350.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.98"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "10.90"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "67.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "TAXA FFP",
+   "valor": "67.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "COORDENADORES / ORGANIZADORES",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "1350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SUPERVISORES IMPRENSA E ACESSO AO CAMPO",
+   "valor": "200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "17.88",
+  "B2": "135.00",
+  "B3": "2630.00"
+ },
+ "total_despesas": "2782.88",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1432.88",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "C.A.P. - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1432.88"
+  },
+  {
+   "clube": "MINAS BRASÍLIA - DF",
+   "cnpj": "00.039.248/0001-66",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/03/2026 13:04:38",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

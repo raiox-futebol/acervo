@@ -1,0 +1,132 @@
+{
+ "arquivo": "829389_juventude-rs-x-palmeiras_166101660b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "17489",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "JUVENTUDE - RS X PALMEIRAS - SP",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "PALMEIRAS - SP",
+ "data": "2025-04-30",
+ "horario": "16:00",
+ "rodada": "8",
+ "num_jogo": "60",
+ "estadio": "MONTANHA DOS VINHEDOS",
+ "cidade": "BENTO GONCALVES",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA INTEIRA - INTEIRA",
+   "disponivel": 25,
+   "devolvidos": 0,
+   "vendidos": 25,
+   "preco": "10.00",
+   "arrecadacao": "250.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA VISITANTE INTEIRA - INTEIRA",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "10.00",
+   "arrecadacao": "40.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 29,
+  "devolvidos": 0,
+  "vendidos": 29
+ },
+ "receita_bruta": "290.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.93"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "14.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "14.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "737.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DESPESAS OPERACIONAIS [VISITANTE]",
+   "valor": "7.94"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3685.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "23400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "6205.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.93",
+  "B2": "29.00",
+  "B3": "34034.94"
+ },
+ "total_despesas": "34064.87",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-33774.87",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "360.21"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "156.38"
+  }
+ ],
+ "total_descontos": "516.59",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-33774.87"
+  },
+  {
+   "clube": "PALMEIRAS - SP",
+   "cnpj": "61.750.345/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "05/05/2025 13:25:10",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

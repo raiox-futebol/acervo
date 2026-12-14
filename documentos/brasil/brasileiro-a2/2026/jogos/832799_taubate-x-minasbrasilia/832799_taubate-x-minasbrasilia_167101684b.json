@@ -1,0 +1,156 @@
+{
+ "arquivo": "832799_taubate-x-minasbrasilia_167101684b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "84/2026",
+ "competicao": "Brasileiro Feminino A-2 - Amador",
+ "jogo": "Taubaté Futebol Feminino x Minas Icesp (DF)",
+ "mandante": "Taubaté Futebol Feminino",
+ "visitante": "Minas Icesp (DF)",
+ "data": "2026-05-23",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Joaquim de Morais Filho",
+ "cidade": "Taubaté",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA GERAL - Promocional - Venda Proibida",
+   "disponivel": 120,
+   "devolvidos": 0,
+   "vendidos": 120,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 120,
+  "devolvidos": 0,
+  "vendidos": 120
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "3.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "6000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "9904.59"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "1088.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "987.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "640.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Transporte - Pessoal à Serviço",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.84",
+  "B2": "0.00",
+  "B3": "22420.39"
+ },
+ "total_despesas": "22424.23",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-22424.23",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Taubaté Futebol Feminino",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-22424.23",
+   "desconto": "0.00",
+   "liquido": "-22424.23"
+  },
+  {
+   "clube": "Minas Icesp (DF)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/05/2026 11:34",
+ "extras": {
+  "codigo_bf": "031090"
+ },
+ "avisos": [],
+ "conferencia": []
+}

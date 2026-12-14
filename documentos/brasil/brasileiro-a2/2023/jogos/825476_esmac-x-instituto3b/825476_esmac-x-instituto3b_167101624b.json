@@ -1,0 +1,108 @@
+{
+ "arquivo": "825476_esmac-x-instituto3b_167101624b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "14206",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "A. A. ESMAC - PA X 3B SPORT - AM",
+ "mandante": "A. A. ESMAC - PA",
+ "visitante": "3B SPORT - AM",
+ "data": "2023-04-29",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "24",
+ "estadio": "FRANCISCO VASQUES",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "772.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES E ASSESSORES",
+   "valor": "1420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA DO QUADRO MÓVEL TERCEIROS",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS DA ARBITRAGEM",
+   "valor": "860.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1660.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "5432.00"
+ },
+ "total_despesas": "5432.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5432.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "187.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "66.00"
+  }
+ ],
+ "total_descontos": "253.00",
+ "divisao": [
+  {
+   "clube": "A. A. ESMAC - PA",
+   "cnpj": "01.093.752/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5432.00"
+  },
+  {
+   "clube": "3B SPORT - AM",
+   "cnpj": "28.542.248/0001-01",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "03/05/2023 10:21:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

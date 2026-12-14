@@ -1,0 +1,119 @@
+{
+ "arquivo": "825625_tiradentes-pi-x-polivalente_205101617b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "15119",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "TIRADENTES - PI X ASSOCIAÇÃO POLIVALENTE - TO",
+ "mandante": "TIRADENTES - PI",
+ "visitante": "ASSOCIAÇÃO POLIVALENTE - TO",
+ "data": "2023-04-29",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "17",
+ "estadio": "LINDOLFO MONTEIRO",
+ "cidade": "TERESINA",
+ "estadio_uf": "PI",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "TAXA FFP",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES , DELEGADOS , FISCAIS",
+   "valor": "1930.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS QUADRO MÓVEL [F]",
+   "valor": "1170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "400.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "5000.00"
+ },
+ "total_despesas": "5000.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5000.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "TIRADENTES - PI",
+   "cnpj": "06.525.554/0001-99",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5000.00"
+  },
+  {
+   "clube": "ASSOCIAÇÃO POLIVALENTE - TO",
+   "cnpj": "07.897.436/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/10/2023 09:17:44",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

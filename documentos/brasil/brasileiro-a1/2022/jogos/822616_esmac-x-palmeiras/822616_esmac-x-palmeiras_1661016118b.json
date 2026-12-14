@@ -1,0 +1,108 @@
+{
+ "arquivo": "822616_esmac-x-palmeiras_1661016118b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "13623",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "A. A. ESMAC - PA X PALMEIRAS - SP",
+ "mandante": "A. A. ESMAC - PA",
+ "visitante": "PALMEIRAS - SP",
+ "data": "2022-08-07",
+ "horario": "11:00",
+ "rodada": "15",
+ "num_jogo": "118",
+ "estadio": "FRANCISCO VASQUES",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "663.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES, ASSESSORES E INSPETORES",
+   "valor": "2190.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA FEDERAÇÃO [MANDANTE] ART.80, § UNÍCO, II (RGC)",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1199.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "5253.04"
+ },
+ "total_despesas": "5253.04",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5253.04",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "293.70"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "55.00"
+  }
+ ],
+ "total_descontos": "348.70",
+ "divisao": [
+  {
+   "clube": "A. A. ESMAC - PA",
+   "cnpj": "01.093.752/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5253.04"
+  },
+  {
+   "clube": "PALMEIRAS - SP",
+   "cnpj": "61.750.345/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "12/08/2022 16:18:30",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,227 @@
+{
+ "arquivo": "826369_ferroviaria-x-fluminense-rj_166101633b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "33/2024",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Ferroviária x Fluminense (RJ)",
+ "mandante": "Ferroviária",
+ "visitante": "Fluminense (RJ)",
+ "data": "2024-04-14",
+ "horario": "16:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Fonte Luminosa",
+ "cidade": "Araraquara",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA 01 - Inteira",
+   "disponivel": 27,
+   "devolvidos": 0,
+   "vendidos": 27,
+   "preco": "10.00",
+   "arrecadacao": "270.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 01 - Meia",
+   "disponivel": 31,
+   "devolvidos": 0,
+   "vendidos": 31,
+   "preco": "5.00",
+   "arrecadacao": "155.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - Inteira",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "10.00",
+   "arrecadacao": "70.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - Meia",
+   "disponivel": 21,
+   "devolvidos": 0,
+   "vendidos": 21,
+   "preco": "5.00",
+   "arrecadacao": "105.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Inteira",
+   "disponivel": 92,
+   "devolvidos": 0,
+   "vendidos": 92,
+   "preco": "20.00",
+   "arrecadacao": "1840.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Meia",
+   "disponivel": 108,
+   "devolvidos": 0,
+   "vendidos": 108,
+   "preco": "10.00",
+   "arrecadacao": "1080.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - Sócio",
+   "disponivel": 209,
+   "devolvidos": 0,
+   "vendidos": 209,
+   "preco": "5.00",
+   "arrecadacao": "1045.00"
+  },
+  {
+   "localizacao": "CAMAROTE INFERIOR - Sócio",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "5.00",
+   "arrecadacao": "10.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 497,
+  "devolvidos": 0,
+  "vendidos": 497
+ },
+ "receita_bruta": "4575.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "15.90"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1339.63"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "228.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "1746.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6698.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Controladores de Acesso",
+   "valor": "1057.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "735.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "2820.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gradeamento",
+   "valor": "525.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "2160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "160.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "15.90",
+  "B2": "1568.38",
+  "B3": "17711.16"
+ },
+ "total_despesas": "19295.44",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14720.44",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "625.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-14720.44",
+   "desconto": "0.00",
+   "liquido": "-14720.44"
+  },
+  {
+   "clube": "Fluminense (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/04/2024 16:02",
+ "extras": {
+  "codigo_bf": "013113"
+ },
+ "avisos": [],
+ "conferencia": []
+}

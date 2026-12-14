@@ -1,0 +1,141 @@
+{
+ "arquivo": "825677_pindaferroviaria-x-perolasnegras_205101643b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "43/2023",
+ "competicao": "BRASILEIRO FEMININO A-3 - Amador",
+ "jogo": "Pinda Ferroviária SC x Pérolas Negras (RJ)",
+ "mandante": "Pinda Ferroviária SC",
+ "visitante": "Pérolas Negras (RJ)",
+ "data": "2023-05-14",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Antonio Pinheiro Junior",
+ "cidade": "",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - Promocional - Venda Proibida",
+   "disponivel": 80,
+   "devolvidos": 0,
+   "vendidos": 80,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 80,
+  "devolvidos": 0,
+  "vendidos": 80
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "2.56"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "672.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1246.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "3888.86"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "1261.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "3360.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "969.35"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "880.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "1600.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.56",
+  "B2": "672.16",
+  "B3": "13207.97"
+ },
+ "total_despesas": "13882.69",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13882.69",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "369.69"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Pinda Ferroviária SC",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-13882.69",
+   "desconto": "0.00",
+   "liquido": "-13882.69"
+  },
+  {
+   "clube": "Pérolas Negras (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/05/2023 10:28",
+ "extras": {
+  "codigo_bf": "007540"
+ },
+ "avisos": [],
+ "conferencia": []
+}

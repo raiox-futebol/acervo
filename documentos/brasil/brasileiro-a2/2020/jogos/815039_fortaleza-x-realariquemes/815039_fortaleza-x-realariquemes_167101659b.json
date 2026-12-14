@@ -1,0 +1,108 @@
+{
+ "arquivo": "815039_fortaleza-x-realariquemes_167101659b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "10627",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "FORTALEZA - CE X REAL DESPORTIVO - RO",
+ "mandante": "FORTALEZA - CE",
+ "visitante": "REAL DESPORTIVO - RO",
+ "data": "2020-11-07",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "59",
+ "estadio": "RAIMUNDÃO",
+ "cidade": "CAUCAIA",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "39.11"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "4383.65"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "660.65"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2039.11",
+  "B3": "7964.30"
+ },
+ "total_despesas": "10003.41",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10003.41",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "67.10"
+  }
+ ],
+ "total_descontos": "67.10",
+ "divisao": [
+  {
+   "clube": "FORTALEZA - CE",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-10003.41"
+  },
+  {
+   "clube": "REAL DESPORTIVO - RO",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/11/2020 15:11:02",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

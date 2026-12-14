@@ -1,0 +1,97 @@
+{
+ "arquivo": "831365_operario-ms-x-vilanova-go_205101665b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MS",
+ "federacao": "FEDERACAO DE FUTEBOL DO MATO GROSSO DO SUL",
+ "numero": "17964",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "OPERÁRIO - MS X VILA NOVA - GO",
+ "mandante": "OPERÁRIO - MS",
+ "visitante": "VILA NOVA - GO",
+ "data": "2025-06-08",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "65",
+ "estadio": "JACQUES DA LUZ",
+ "cidade": "CAMPO GRANDE",
+ "estadio_uf": "MS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GANDULAS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MAQUEIROS",
+   "valor": "180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO / LOCUÇÃO / FOTO / FILMAGEM",
+   "valor": "600.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4580.00"
+ },
+ "total_despesas": "4580.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4580.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "OPERÁRIO - MS",
+   "cnpj": "03.124.229/0001-26",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4580.00"
+  },
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/06/2025 17:55:30",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

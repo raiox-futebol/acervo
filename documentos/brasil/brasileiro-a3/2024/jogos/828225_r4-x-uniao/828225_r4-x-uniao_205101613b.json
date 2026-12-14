@@ -1,0 +1,98 @@
+{
+ "arquivo": "828225_r4-x-uniao_205101613b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "15440",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "R4 - CE X UNIÃO - RN",
+ "mandante": "R4 - CE",
+ "visitante": "UNIÃO - RN",
+ "data": "2024-04-14",
+ "horario": "15:30",
+ "rodada": "1",
+ "num_jogo": "13",
+ "estadio": "INALDÃO",
+ "cidade": "BARBALHA",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "24.50"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1377.01"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "6885.06"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "3105.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "2633.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "24.50",
+  "B3": "14000.07"
+ },
+ "total_despesas": "14024.57",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14024.57",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "97.90"
+  }
+ ],
+ "total_descontos": "97.90",
+ "divisao": [
+  {
+   "clube": "R4 - CE",
+   "cnpj": "49.465.464/0001-62",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-14024.57"
+  },
+  {
+   "clube": "UNIÃO - RN",
+   "cnpj": "08.693.665/0001-30",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/04/2024 10:43:10",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

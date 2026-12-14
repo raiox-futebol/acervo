@@ -1,0 +1,129 @@
+{
+ "arquivo": "833514_brasildefarroupilha-x-criciuma_205101688b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "19866",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "BRASIL DE FARROUPILHA - RS X CRICIÚMA - SC",
+ "mandante": "BRASIL DE FARROUPILHA - RS",
+ "visitante": "CRICIÚMA - SC",
+ "data": "2026-05-02",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "88",
+ "estadio": "CASTANHEIRAS",
+ "cidade": "FARROUPILHA",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 91,
+   "vendidos": 9,
+   "preco": "10.00",
+   "arrecadacao": "90.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 100,
+  "devolvidos": 91,
+  "vendidos": 9
+ },
+ "receita_bruta": "90.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.29"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "4.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "4.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "601.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3005.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "90.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "850.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO / LOCUÇÃO / FOTO / FILMAGEM",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "4596.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.29",
+  "B2": "9.00",
+  "B3": "12242.20"
+ },
+ "total_despesas": "12251.49",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12161.49",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "298.65"
+  }
+ ],
+ "total_descontos": "298.65",
+ "divisao": [
+  {
+   "clube": "BRASIL DE FARROUPILHA - RS",
+   "cnpj": "87.500.278/0001-06",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12161.49"
+  },
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/05/2026 15:50:40",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

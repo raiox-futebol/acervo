@@ -1,0 +1,108 @@
+{
+ "arquivo": "834410_gazinportovelho-x-mixto-pb_96101638b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RO",
+ "federacao": "FEDERACAO DE FUTEBOL DO ESTADO DE RONDONIA",
+ "numero": "20568",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "GAZIN PORTO VELHO - RO X MIXTO - PB",
+ "mandante": "GAZIN PORTO VELHO - RO",
+ "visitante": "MIXTO - PB",
+ "data": "2026-06-20",
+ "horario": "16:00",
+ "rodada": "4",
+ "num_jogo": "38",
+ "estadio": "CDF - HEITOR COSTA",
+ "cidade": "PORTO VELHO",
+ "estadio_uf": "RO",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1900.48"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "210.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "9502.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "1050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS ESTÁDIO",
+   "valor": "1300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "13962.88"
+ },
+ "total_despesas": "13962.88",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13962.88",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "38.50"
+  }
+ ],
+ "total_descontos": "38.50",
+ "divisao": [
+  {
+   "clube": "GAZIN PORTO VELHO - RO",
+   "cnpj": "30.636.194/0001-87",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13962.88"
+  },
+  {
+   "clube": "MIXTO - PB",
+   "cnpj": "21.423.953/0001-32",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/06/2026 12:11:32",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

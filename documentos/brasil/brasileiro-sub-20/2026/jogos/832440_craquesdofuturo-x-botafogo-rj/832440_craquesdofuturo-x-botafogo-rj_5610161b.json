@@ -1,0 +1,129 @@
+{
+ "arquivo": "832440_craquesdofuturo-x-botafogo-rj_5610161b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AC",
+ "federacao": "FEDERACAO DE FUTEBOL DO ACRE",
+ "numero": "19130",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "CRAQUES DO FUTURO - AC X BOTAFOGO - RJ",
+ "mandante": "CRAQUES DO FUTURO - AC",
+ "visitante": "BOTAFOGO - RJ",
+ "data": "2026-03-08",
+ "horario": "18:00",
+ "rodada": "1",
+ "num_jogo": "1",
+ "estadio": "FLORESTÃO",
+ "cidade": "RIO BRANCO",
+ "estadio_uf": "AC",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - INTEIRA - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 23,
+   "vendidos": 27,
+   "preco": "20.00",
+   "arrecadacao": "540.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 1/2 ENTRADA ARQUIBANCADA - MEIA - MEIA",
+   "disponivel": 450,
+   "devolvidos": 292,
+   "vendidos": 158,
+   "preco": "10.00",
+   "arrecadacao": "1580.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 550,
+  "devolvidos": 315,
+  "vendidos": 235
+ },
+ "receita_bruta": "2120.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "7.52"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "106.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "587.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2935.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "2450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "1365.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA COM ÁGUA PARA POLICIAMENTOS E BOMBEIROS",
+   "valor": "198.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "7.52",
+  "B2": "106.00",
+  "B3": "7535.00"
+ },
+ "total_despesas": "7648.52",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5528.52",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "CRAQUES DO FUTURO - AC",
+   "cnpj": "58.081.446/0001-78",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5528.52"
+  },
+  {
+   "clube": "BOTAFOGO - RJ",
+   "cnpj": "44.705.141/0001-85",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/03/2026 19:43:57",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

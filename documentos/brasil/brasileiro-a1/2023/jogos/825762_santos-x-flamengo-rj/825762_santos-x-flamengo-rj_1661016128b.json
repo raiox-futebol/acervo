@@ -1,0 +1,139 @@
+{
+ "arquivo": "825762_santos-x-flamengo-rj_1661016128b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "128/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Santos x Flamengo (RJ)",
+ "mandante": "Santos",
+ "visitante": "Flamengo (RJ)",
+ "data": "2023-06-25",
+ "horario": "10:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Urbano Caldeira",
+ "cidade": "Santos",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "3544.27"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3543.05"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "606.42"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "17721.37"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "759.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OFICIAIS CBF (SUPERVISOR E COORDENADOR)",
+   "valor": "1400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Prestadores de Serviços",
+   "valor": "2220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Prestadores de Serviços - Diária, Alimentação e Transporte",
+   "valor": "5496.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "7100.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "3544.27",
+  "B3": "43251.44"
+ },
+ "total_despesas": "46795.71",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-46795.71",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "267.08"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-46795.71",
+   "desconto": "0.00",
+   "liquido": "-46795.71"
+  },
+  {
+   "clube": "Flamengo (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/06/2023 17:49",
+ "extras": {
+  "codigo_bf": "009155",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

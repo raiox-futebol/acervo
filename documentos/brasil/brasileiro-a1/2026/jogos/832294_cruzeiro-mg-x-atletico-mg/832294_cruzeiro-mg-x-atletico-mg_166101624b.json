@@ -1,0 +1,166 @@
+{
+ "arquivo": "832294_cruzeiro-mg-x-atletico-mg_166101624b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "19186",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO - MG X ATLÉTICO MINEIRO - MG",
+ "mandante": "CRUZEIRO - MG",
+ "visitante": "ATLÉTICO MINEIRO - MG",
+ "data": "2026-03-14",
+ "horario": "16:00",
+ "rodada": "3",
+ "num_jogo": "24",
+ "estadio": "ARENA DO JACARÉ",
+ "cidade": "SETE LAGOAS",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - MEIA",
+   "disponivel": 704,
+   "devolvidos": 0,
+   "vendidos": 704,
+   "preco": "10.00",
+   "arrecadacao": "7040.00"
+  },
+  {
+   "localizacao": "PORTAO 1 CADEIRA - ARQUIBANCADA MANDANTE - INTEIRA",
+   "disponivel": 429,
+   "devolvidos": 0,
+   "vendidos": 429,
+   "preco": "20.00",
+   "arrecadacao": "8580.00"
+  },
+  {
+   "localizacao": "PORTAO 2 CADEIRA - ARQUIBANCADA VISITANTE - INTEIRA",
+   "disponivel": 53,
+   "devolvidos": 0,
+   "vendidos": 53,
+   "preco": "20.00",
+   "arrecadacao": "1060.00"
+  },
+  {
+   "localizacao": "PORTAO 2 CADEIRA - ARQUIBANCADA VISITANTE - MEIA",
+   "disponivel": 71,
+   "devolvidos": 0,
+   "vendidos": 71,
+   "preco": "10.00",
+   "arrecadacao": "710.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 599,
+   "devolvidos": 0,
+   "vendidos": 599,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1856,
+  "devolvidos": 0,
+  "vendidos": 1856
+ },
+ "receita_bruta": "17390.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "59.39"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "869.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "869.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "461.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "522.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "4947.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2305.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2612.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "841.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "59.39",
+  "B2": "1739.00",
+  "B3": "11689.80"
+ },
+ "total_despesas": "13488.19",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "3901.81",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "253.55"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "287.33"
+  }
+ ],
+ "total_descontos": "540.88",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "3901.81"
+  },
+  {
+   "clube": "ATLÉTICO MINEIRO - MG",
+   "cnpj": "52.177.416/0001-83",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/03/2026 18:14:21",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

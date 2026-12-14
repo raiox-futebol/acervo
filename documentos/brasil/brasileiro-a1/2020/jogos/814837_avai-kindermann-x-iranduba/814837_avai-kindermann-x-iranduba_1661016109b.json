@@ -1,0 +1,103 @@
+{
+ "arquivo": "814837_avai-kindermann-x-iranduba_1661016109b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "10293",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "KINDERMANN - SC X IRANDUBA - AM",
+ "mandante": "KINDERMANN - SC",
+ "visitante": "IRANDUBA - AM",
+ "data": "2020-10-11",
+ "horario": "15:00",
+ "rodada": "14",
+ "num_jogo": "109",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "518.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2040.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "550.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE [FEDERAÇÃO]",
+   "valor": "940.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2650.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "6698.00"
+ },
+ "total_despesas": "6698.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6698.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "140.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "60.50"
+  }
+ ],
+ "total_descontos": "201.30",
+ "divisao": [
+  {
+   "clube": "KINDERMANN - SC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6698.00"
+  },
+  {
+   "clube": "IRANDUBA - AM",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "13/10/2020 14:12:53",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

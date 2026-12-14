@@ -1,0 +1,87 @@
+{
+ "arquivo": "819488_mixto-mt-x-alianca_167101631b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "11351",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "MIXTO - MT X ALIANÇA - GO",
+ "mandante": "MIXTO - MT",
+ "visitante": "ALIANÇA - GO",
+ "data": "2021-05-26",
+ "horario": "17:00",
+ "rodada": "2",
+ "num_jogo": "31",
+ "estadio": "DITO SOUZA",
+ "cidade": "VARZEA GRANDE",
+ "estadio_uf": "MT",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "16.50"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "346.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "16.50",
+  "B3": "2576.00"
+ },
+ "total_despesas": "2592.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2592.50",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2592.50"
+  },
+  {
+   "clube": "ALIANÇA - GO",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/05/2021 18:10:31",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

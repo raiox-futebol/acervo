@@ -1,0 +1,118 @@
+{
+ "arquivo": "823636_saopaulo-x-cruzeiro-mg_166101621b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "21/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "São Paulo x Cruzeiro SAF (MG)",
+ "mandante": "São Paulo",
+ "visitante": "Cruzeiro SAF (MG)",
+ "data": "2023-03-12",
+ "horario": "19:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": "Cotia",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1226.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "281.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6131.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "726.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "683.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "792.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "1406.88"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "1507.56",
+  "B3": "13539.08"
+ },
+ "total_despesas": "15046.64",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-15046.64",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "674.41"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "154.72"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-15046.64",
+   "desconto": "0.00",
+   "liquido": "-15046.64"
+  }
+ ],
+ "emissao": "15/03/2023 11:47",
+ "extras": {
+  "codigo_bf": "005941"
+ },
+ "avisos": [
+  "cabeçalho: nome do estádio não encontrado",
+  "divisão: linha não reconhecida: Cruzeiro SAF (MG) - (%) 0,00 0,000 0,000 0,00"
+ ],
+ "conferencia": []
+}

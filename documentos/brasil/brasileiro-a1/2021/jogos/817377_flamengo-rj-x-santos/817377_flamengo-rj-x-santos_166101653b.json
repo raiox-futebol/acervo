@@ -1,0 +1,146 @@
+{
+ "arquivo": "817377_flamengo-rj-x-santos_166101653b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "07",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A1 2021",
+ "jogo": "o CR FLAMENGO X SANTOS FC",
+ "mandante": "o CR FLAMENGO",
+ "visitante": "SANTOS FC",
+ "data": "2021-05-13",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "LUSO BRASILEIRO",
+ "cidade": "Rio de iansiio",
+ "estadio_uf": "RJ",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA",
+   "disponivel": 2,
+   "devolvidos": null,
+   "vendidos": null,
+   "preco": null,
+   "arrecadacao": null
+  }
+ ],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "9.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "3296.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM o",
+   "valor": "659.20"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DESPESA OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DELEGADO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DELEGADO",
+   "valor": "80.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,05)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "4435.20"
+ },
+ "total_despesas": "4435.20",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4435.20",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "109.45"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ DELEGADO",
+   "valor": "44.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "153.45",
+ "divisao": [
+  {
+   "clube": "CR FLAMENGO",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-4435.20",
+   "desconto": null,
+   "liquido": "-4435.20"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-4435.20"
+ },
+ "avisos": [
+  "OCR: somas não fecham e 0 leituras ambíguas (1 combinações): revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 4444.20 != total 4435.20",
+  "despesas: soma 4444.20 != total 4435.20"
+ ]
+}

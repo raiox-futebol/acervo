@@ -1,0 +1,113 @@
+{
+ "arquivo": "828306_brasildefarroupilha-x-coritiba_205101636b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "15924",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "BRASIL DE FARROUPILHA - RS X CORITIBA S.A.F. - PR",
+ "mandante": "BRASIL DE FARROUPILHA - RS",
+ "visitante": "CORITIBA S.A.F. - PR",
+ "data": "2024-06-08",
+ "horario": "15:30",
+ "rodada": "1",
+ "num_jogo": "36",
+ "estadio": "CASTANHEIRAS",
+ "cidade": "FARROUPILHA",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "610.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "17.59"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "4947.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "12494.59"
+ },
+ "total_despesas": "12494.59",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12494.59",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "345.17"
+  }
+ ],
+ "total_descontos": "345.17",
+ "divisao": [
+  {
+   "clube": "BRASIL DE FARROUPILHA - RS",
+   "cnpj": "87.500.278/0001-06",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12494.59"
+  },
+  {
+   "clube": "CORITIBA S.A.F. - PR",
+   "cnpj": "45.240.156/0001-88",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/06/2024 18:33:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

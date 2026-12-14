@@ -1,0 +1,137 @@
+{
+ "arquivo": "830795_atletico-mg-x-taubate_167101619b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "17552",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ATLÉTICO MINEIRO SAF - MG X ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+ "mandante": "ATLÉTICO MINEIRO SAF - MG",
+ "visitante": "ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+ "data": "2025-05-03",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "19",
+ "estadio": "ARENA GREGORÃO",
+ "cidade": "CONTAGEM",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 123,
+   "devolvidos": 0,
+   "vendidos": 123,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 123,
+  "devolvidos": 0,
+  "vendidos": 123
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "8000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.94"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "486.13"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "848.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - SOBRE ARBITRAGEM PRELIMINAR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "2026.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM PRELIMINAR",
+   "valor": "2430.67"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "4243.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2999.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "605.03"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8003.94",
+  "B3": "15689.85"
+ },
+ "total_despesas": "23693.79",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-23693.79",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "267.37"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "466.70"
+  }
+ ],
+ "total_descontos": "734.07",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO MINEIRO SAF - MG",
+   "cnpj": "52.177.416/0001-83",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-23693.79"
+  },
+  {
+   "clube": "ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+   "cnpj": "23.487.581/0001-33",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/05/2025 13:22:24",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

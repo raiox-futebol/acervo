@@ -1,0 +1,87 @@
+{
+ "arquivo": "831423_criciuma-x-gremio_96101651b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "18306",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "CRICIÚMA - SC X GRÊMIO - RS",
+ "mandante": "CRICIÚMA - SC",
+ "visitante": "GRÊMIO - RS",
+ "data": "2025-07-13",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "51",
+ "estadio": "CT DO CRICIÚMA 1",
+ "cidade": "CRICIUMA",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 29,
+   "devolvidos": 0,
+   "vendidos": 29,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 29,
+  "devolvidos": 0,
+  "vendidos": 29
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.93"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.93",
+  "B3": "1200.00"
+ },
+ "total_despesas": "1200.93",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1200.93",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "159.50"
+  }
+ ],
+ "total_descontos": "159.50",
+ "divisao": [
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1200.93"
+  },
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "14/07/2025 17:53:07",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

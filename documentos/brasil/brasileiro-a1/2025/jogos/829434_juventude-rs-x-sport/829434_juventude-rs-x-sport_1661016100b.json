@@ -1,0 +1,127 @@
+{
+ "arquivo": "829434_juventude-rs-x-sport_1661016100b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "17945",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "JUVENTUDE - RS X SPORT - PE",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "SPORT - PE",
+ "data": "2025-06-07",
+ "horario": "15:00",
+ "rodada": "13",
+ "num_jogo": "100",
+ "estadio": "ALFREDO JACONI",
+ "cidade": "CAXIAS DO SUL",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "CORTESIA DIVERSOS - CRIANÇAS - INTEIRA",
+   "disponivel": 40,
+   "devolvidos": 0,
+   "vendidos": 40,
+   "preco": "10.00",
+   "arrecadacao": "400.00"
+  },
+  {
+   "localizacao": "DESCOBERTA ARQUIBANCADA - - INTEIRA",
+   "disponivel": 372,
+   "devolvidos": 0,
+   "vendidos": 372,
+   "preco": "10.00",
+   "arrecadacao": "3720.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 412,
+  "devolvidos": 0,
+  "vendidos": 412
+ },
+ "receita_bruta": "4120.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "13.18"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "206.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "206.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "789.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "317.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3945.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "16452.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "4562.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "13.18",
+  "B2": "412.00",
+  "B3": "26065.32"
+ },
+ "total_despesas": "26490.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-22370.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "261.86"
+  }
+ ],
+ "total_descontos": "261.86",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-22370.50"
+  },
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/06/2025 15:51:54",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

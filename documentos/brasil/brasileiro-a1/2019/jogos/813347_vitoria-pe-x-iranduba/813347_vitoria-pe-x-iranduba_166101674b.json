@@ -1,0 +1,97 @@
+{
+ "arquivo": "813347_vitoria-pe-x-iranduba_166101674b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "8735",
+ "competicao": "BRASILEIRO FEMININO A-1 FEMININO",
+ "jogo": "VITÓRIA - PE X IRANDUBA - AM",
+ "mandante": "VITÓRIA - PE",
+ "visitante": "IRANDUBA - AM",
+ "data": "2019-07-10",
+ "horario": "15:00",
+ "rodada": "10",
+ "num_jogo": "74",
+ "estadio": "BARBOSÃO",
+ "cidade": "CHÃ GRANDE",
+ "estadio_uf": "PE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "394.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "20.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "248.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1970.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1241.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "3973.20"
+ },
+ "total_despesas": "3973.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3973.20",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "VITÓRIA - PE",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3973.20"
+  },
+  {
+   "clube": "IRANDUBA - AM",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/07/2019 16:14:42",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

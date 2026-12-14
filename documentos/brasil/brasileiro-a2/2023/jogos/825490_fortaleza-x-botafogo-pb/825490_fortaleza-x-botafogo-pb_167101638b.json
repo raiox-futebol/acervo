@@ -1,0 +1,108 @@
+{
+ "arquivo": "825490_fortaleza-x-botafogo-pb_167101638b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "14342",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "FORTALEZA - CE X BOTAFOGO - PB",
+ "mandante": "FORTALEZA - CE",
+ "visitante": "BOTAFOGO - PB",
+ "data": "2023-05-13",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "38",
+ "estadio": "CT RIBAMAR BEZERRA",
+ "cidade": "MARACANAU",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "20.95"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "284.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "1620.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SÓCIO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1306.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "20.95",
+  "B3": "4630.00"
+ },
+ "total_despesas": "4650.95",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4650.95",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "31.90"
+  }
+ ],
+ "total_descontos": "31.90",
+ "divisao": [
+  {
+   "clube": "FORTALEZA - CE",
+   "cnpj": "07.319.551/0001-61",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4650.95"
+  },
+  {
+   "clube": "BOTAFOGO - PB",
+   "cnpj": "08.951.311/0001-48",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/05/2023 15:30:12",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

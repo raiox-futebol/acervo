@@ -1,0 +1,130 @@
+{
+ "arquivo": "815047_botafogo-rj-x-atletico-mg_167101667b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "08",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A2 - 2020",
+ "jogo": "BOTAFOGO FR X CLUBE ATLÉTICO - MG",
+ "mandante": "BOTAFOGO FR",
+ "visitante": "CLUBE ATLÉTICO - MG",
+ "data": "2020-11-09",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "CEFAT",
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "360.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "REEMBOLSO PASSAGEM ARBITRAGEM",
+   "valor": "615.26"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "e S/ DESPESA OPERACIONAL",
+   "valor": null
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/DELEGADO",
+   "valor": null
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,04)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "3375.26"
+ },
+ "total_despesas": "3375.26",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "3875.26",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "95.70"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ OPERACIONAL",
+   "valor": "22.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ DELEGADO",
+   "valor": "33.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "150.70",
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-3375.26"
+ },
+ "avisos": [
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=1889-2000): conferir",
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 2975.26 != total 3375.26",
+  "despesas: soma 2975.26 != total 3375.26",
+  "renda líquida: 0.00 - 3375.26 - 0 != 3875.26"
+ ]
+}

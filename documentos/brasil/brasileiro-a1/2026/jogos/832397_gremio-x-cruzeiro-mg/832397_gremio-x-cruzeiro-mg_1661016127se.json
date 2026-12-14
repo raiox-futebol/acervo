@@ -1,0 +1,866 @@
+{
+ "arquivo": "832397_gremio-x-cruzeiro-mg_1661016127se.pdf",
+ "campeonato": "Brasileiro Feminino - A1/2026",
+ "rodada": "15",
+ "num_jogo": 127,
+ "data": "2026-08-09",
+ "horario": "11:00",
+ "estadio": "Francisco Novelletto Neto",
+ "cidade": "Porto Alegre",
+ "mandante": {
+  "clube": {
+   "nome": "Grêmio",
+   "uf": "RS"
+  },
+  "jogadoras": [
+   {
+    "numero": 50,
+    "apelido": "Sol",
+    "nome": "Suelane Frota de Castro",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "459713",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Allyne",
+    "nome": "Allyne Vithorya de O ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "777398",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Rodriguez",
+    "nome": "Mayerli Daniela Rodr ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "945006",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Daiana",
+    "nome": "Daiana Serafim da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "361564",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Camila Pini",
+    "nome": "Camila Pini Caldas M ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "373527",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Leidiane",
+    "nome": "Leidiane Vila Real d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "680726",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Monica",
+    "nome": "Monica Ramos Santana",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749867",
+    "nome_truncado": false
+   },
+   {
+    "numero": 27,
+    "apelido": "Dani Barao",
+    "nome": "Daniele de Almeida A ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "539764",
+    "nome_truncado": true
+   },
+   {
+    "numero": 77,
+    "apelido": "Gisele",
+    "nome": "Gisele Silva do Vale",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "801057",
+    "nome_truncado": false
+   },
+   {
+    "numero": 80,
+    "apelido": "Rafaela",
+    "nome": "Rafaela Marques da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "338413",
+    "nome_truncado": false
+   },
+   {
+    "numero": 99,
+    "apelido": "Giovaninha",
+    "nome": "Giovana dos Santos M ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "567408",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Lucilene",
+    "nome": "Lucilene Rodrigues d ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "617963",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Drika",
+    "nome": "Adriana Ferreira da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "556392",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Valeria",
+    "nome": "Valeria Paula de Lima",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "362465",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Brenda",
+    "nome": "Brenda Woch da Graca ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "519353",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Iara",
+    "nome": "Iara Alves de Araujo",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "582328",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Dudinha",
+    "nome": "Maria Eduarda Silvei ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "591941",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "Brito",
+    "nome": "Stephanie de Brito C ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "646032",
+    "nome_truncado": true
+   },
+   {
+    "numero": 30,
+    "apelido": "Kika Moreno",
+    "nome": "Lourdes Yaurimar Mor ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "839975",
+    "nome_truncado": true
+   },
+   {
+    "numero": 32,
+    "apelido": "Mari 32",
+    "nome": "Maria Eduarda dos Sa ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746531",
+    "nome_truncado": true
+   },
+   {
+    "numero": 79,
+    "apelido": "Leticia",
+    "nome": "Leticia Oliveira Nunes",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671720",
+    "nome_truncado": false
+   },
+   {
+    "numero": 95,
+    "apelido": "Maria Dias",
+    "nome": "Maria Sao Pedro Dias ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "453182",
+    "nome_truncado": true
+   },
+   {
+    "numero": 97,
+    "apelido": "Bia",
+    "nome": "Beatriz Pereira dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "466662",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Jessica De Lima Goncalves Lopes Ferreira"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Andreia Rosa De Andrade"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Kellwin Nery Teixeira"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Francisco Rodrigues Sobrinho"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Leonardo Salmentao Boff"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Gustavo Schantz Avila Araujo"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Cruzeiro",
+   "uf": "MG"
+  },
+  "jogadoras": [
+   {
+    "numero": 64,
+    "apelido": "Claudia",
+    "nome": "Claudia Luana de Oliveira",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "647792",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Yenifer Ga ...",
+    "nome": "Yenifer Yuliet Gimen ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "974661",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "BEDOYA",
+    "nome": "Lorena Bedoya Durango",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "794115",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Isabela",
+    "nome": "Isabela Cristina Sil ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "649085",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Vanessinha",
+    "nome": "Vanessa Lorrany Viei ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "447786",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Gisseli",
+    "nome": "Gisseli Mariano Calixto",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "556688",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Byanca Brasil",
+    "nome": "Byanca Beatriz Alves ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "364130",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Michelle C ...",
+    "nome": "Michelle Yeraldin Ro ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "975747",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Marilia",
+    "nome": "Marilia da Cruz Furiel",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672543",
+    "nome_truncado": false
+   },
+   {
+    "numero": 33,
+    "apelido": "V. Calhau",
+    "nome": "Vitoria de Jesus San ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "640205",
+    "nome_truncado": true
+   },
+   {
+    "numero": 93,
+    "apelido": "Pri Back",
+    "nome": "Priscila Back Selau",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "358202",
+    "nome_truncado": false
+   },
+   {
+    "numero": 1,
+    "apelido": "Leilane",
+    "nome": "Leilane Alves de Cas ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "679055",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Gaby",
+    "nome": "Gabriela Rodrigues S ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "894879",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Camila R.",
+    "nome": "Camila Fernanda Gome ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "608868",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "Milena",
+    "nome": "Milena Ferreira da C ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "634062",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "Rafa Levis",
+    "nome": "Rafaela Levis Marostica",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "640100",
+    "nome_truncado": false
+   },
+   {
+    "numero": 25,
+    "apelido": "Ketlin",
+    "nome": "Ketlin Rayne da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "651273",
+    "nome_truncado": false
+   },
+   {
+    "numero": 26,
+    "apelido": "Isadora",
+    "nome": "Isadora do Amaral",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "505170",
+    "nome_truncado": false
+   },
+   {
+    "numero": 28,
+    "apelido": "Mariana",
+    "nome": "Mariana Andrade Fausto",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "703401",
+    "nome_truncado": false
+   },
+   {
+    "numero": 99,
+    "apelido": "L. Alves",
+    "nome": "Leticia Alves de Souza",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "634102",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Jonas Urias Dos Santos"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Aliane Oliveira Barros"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Henrique Fonseca De Oliveira"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Eric Luiz Alcacis"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Nickolas Arthur Lopes Ferreira"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Ana Carolina Lopes De Oliveira"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Eduarda Marcos",
+   "categoria": "FEM",
+   "uf": "PR"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Ariela Duarte da Silveira",
+   "categoria": "FEM",
+   "uf": "RS"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Estefani Adriati Estrela da Rosa",
+   "categoria": "CD",
+   "uf": "RS"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Bruna de Miranda Martins",
+   "categoria": "FEM",
+   "uf": "RS"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "10:50",
+   "2T": "12:03"
+  },
+  "entrada_visitante": {
+   "1T": "10:50",
+   "2T": "12:04"
+  },
+  "inicio": {
+   "1T": "11:00",
+   "2T": "12:06"
+  },
+  "termino": {
+   "1T": "11:51",
+   "2T": "13:04"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "6 min",
+   "2T": "13 min"
+  },
+  "placar_1t": [
+   1,
+   0
+  ],
+  "placar_final": [
+   2,
+   0
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "1T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "numero": 13,
+   "tipo": "NR",
+   "jogadora": "Leidiane Vila Real de Andrade",
+   "equipe": "Grêmio/RS"
+  },
+  {
+   "momento": {
+    "tempo": "+6",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 6
+   },
+   "numero": 79,
+   "tipo": "NR",
+   "jogadora": "Leticia Oliveira Nunes",
+   "equipe": "Grêmio/RS"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "1T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 33,
+   "pessoa": "Vitoria de Jesus Santos Calhau",
+   "equipe": "Cruzeiro/MG",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por dar uma entrada temerária em sua adversária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "06:00",
+    "periodo": "2T",
+    "minuto": 6,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 6,
+   "pessoa": "Isabela Cristina Silva Rodrigues",
+   "equipe": "Cruzeiro/MG",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Por reclamar das decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "12:00",
+    "periodo": "2T",
+    "minuto": 12,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 99,
+   "pessoa": "Leticia Alves de Souza",
+   "equipe": "Cruzeiro/MG",
+   "motivo": "A1.14. Atuar de maneira a mostrar desrespeito ao jogo - Por mostrar desreipeito ao jogo, trocando empurrões com sua adversária.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "12:00",
+    "periodo": "2T",
+    "minuto": 12,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 2,
+   "pessoa": "Allyne Vithorya de Oliveira Sales Braga",
+   "equipe": "Grêmio/RS",
+   "motivo": "A1.14. Atuar de maneira a mostrar desrespeito ao jogo - Por mostrar desreipeito ao jogo, trocando empurrões com sua adversária.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "27:00",
+    "periodo": "2T",
+    "minuto": 27,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 4,
+   "pessoa": "Daiana Serafim da Silva",
+   "equipe": "Grêmio/RS",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Por desaprovar com palavras as decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "2T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 8,
+   "pessoa": "Gisseli Mariano Calixto",
+   "equipe": "Cruzeiro/MG",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Por jogar a bola no chão deliberadamente, reclamando das decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+03:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 3
+   },
+   "cor": "amarelo",
+   "numero": 50,
+   "pessoa": "Suelane Frota de Castro",
+   "equipe": "Grêmio/RS",
+   "motivo": "A3. Retardar o reinício do jogo - Por retardar o reinício do jogo.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+05:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 5
+   },
+   "cor": "amarelo",
+   "numero": 13,
+   "pessoa": "Leidiane Vila Real de Andrade",
+   "equipe": "Grêmio/RS",
+   "motivo": "A3.5. Retardar a saída de campo de jogo durante um substituição - Por retardar a saída de campo em uma substituição.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+07:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 7
+   },
+   "cor": "amarelo",
+   "numero": 21,
+   "pessoa": "Stephanie de Brito Cerqueira",
+   "equipe": "Grêmio/RS",
+   "motivo": "A8. Comemoração de um gol - Por após a marcação de um gol, provocar a equipe adversária.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "cor": "vermelho",
+   "numero": 23,
+   "pessoa": "Rafaela Levis Marostica",
+   "equipe": "Cruzeiro/MG",
+   "motivo": "V2.8. Outro motivo (detalhar no campo expulsões) - Relato que expulsei com cartão vermelho direto aos 21 minutos do segundo tempo, a atleta substituta da equipe do cruzeiro esporte clube sra. rafaela levis marostica, por após a marcação de uma falta a favor de sua própria equipe desferir as seguintes palavras para 4ª árbitra sra. bruna de miranda martins ''vai tomar no cu, porra!''. após sua expulsão, a atleta ainda desferiu as seguintes ofensas ''vai tomar no cu, suas ladronas, vai se fuder ladrona do caralho\" e logo após, saiu do campo de jogo.",
+   "tipo_vermelho": "Cartão Vermelho Direto",
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "5:00",
+    "periodo": "2T",
+    "minuto": 5,
+    "acrescimo": null
+   },
+   "cor": "vermelho",
+   "numero": 15,
+   "pessoa": "Michelle Yeraldin Romero Castillo",
+   "equipe": "Cruzeiro/MG",
+   "motivo": "V2.8. Outro motivo (detalhar no campo expulsões) - Relato que expulsei com cartão vermelho direto aos 5 minutos do segundo tempo a atleta da equipe do cruzeiro esporte clube sra. michelle yeraldin romelo catillo de número 15 por, impedindo uma clara e manifesta oportunidade de gol, dando um tranco nas costas de sua sua advervesária sra. geovana dos santos marcelino de número 99.",
+   "tipo_vermelho": "Cartão Vermelho Direto",
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "2T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "equipe": "Cruzeiro/MG",
+   "entrou_numero": 99,
+   "entrou": "Leticia Alves de Souza",
+   "saiu_numero": 93,
+   "saiu": "Priscila Back Selau"
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "equipe": "Cruzeiro/MG",
+   "entrou_numero": 21,
+   "entrou": "Milena Ferreira da Costa Leal",
+   "saiu_numero": 7,
+   "saiu": "Vanessa Lorrany Vieira Machado"
+  },
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "2T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "equipe": "Cruzeiro/MG",
+   "entrou_numero": 28,
+   "entrou": "Mariana Andrade Fausto",
+   "saiu_numero": 6,
+   "saiu": "Isabela Cristina Silva Rodri..."
+  },
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "2T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "equipe": "Cruzeiro/MG",
+   "entrou_numero": 25,
+   "entrou": "Ketlin Rayne da Silva",
+   "saiu_numero": 5,
+   "saiu": "Lorena Bedoya Durango"
+  },
+  {
+   "momento": {
+    "tempo": "39:00",
+    "periodo": "2T",
+    "minuto": 39,
+    "acrescimo": null
+   },
+   "equipe": "Grêmio/RS",
+   "entrou_numero": 10,
+   "entrou": "Brenda Woch da Graca Rodrigues",
+   "saiu_numero": 77,
+   "saiu": "Gisele Silva do Vale"
+  },
+  {
+   "momento": {
+    "tempo": "+5:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 5
+   },
+   "equipe": "Grêmio/RS",
+   "entrou_numero": 79,
+   "entrou": "Leticia Oliveira Nunes",
+   "saiu_numero": 13,
+   "saiu": "Leidiane Vila Real de Andrade"
+  },
+  {
+   "momento": {
+    "tempo": "+11:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 11
+   },
+   "equipe": "Grêmio/RS",
+   "entrou_numero": 95,
+   "entrou": "Maria Sao Pedro Dias de Jesus",
+   "saiu_numero": 27,
+   "saiu": "Daniele de Almeida Alves Dia..."
+  }
+ ],
+ "ocorrencias": "Informo que, aos 31 minutos do segundo tempo, após a marcação de um tiro livre indireto a favor da equipe visitante, o reinício da partida foi\nretardado devido ao retorno da atleta da equipe visitante, que já havia sido expulsa do campo de jogo. com a partida paralisada, foi\nconstatado pelo delegado do jogo, sr. elber brum felix, que a atleta expulsa, sra. rafaela levis marostica, nº 23, estava posicionada na área\ninterna do estádio, especificamente no vão de uma porta localizada imediatamente atrás da quarta árbitra, assistindo à partida e\nquestionando as decisões da arbitragem. a equipe de arbitragem solicitou a retirada da referida atleta para as dependências dos vestiários e\no fechamento da porta. o jogo foi retomado assim que a ordem foi cumprida.\nposteriormente, aos 53 minutos do segundo tempo, com a partida novamente paralisada para a cobrança de um tiro livre direto a favor de sua\nprópria equipe, a mesma atleta expulsa, sra. rafaela levis marostica, retornou ao mesmo local (porta atrás da quarta árbitra). desta vez, ela\nestava acompanhada por pessoas portando uniformes do cruzeiro esporte clube, as quais não foram identificadas. a equipe de arbitragem\nsolicitou imediatamente a saída de todos para que o jogo pudesse ser retomado. no entanto, os citados recusaram-se a sair, insistindo em\npermanecer no local. diante da negativa e do consequente atraso provocado pelos mesmos, a partida permaneceu paralisada por 3 (três)\nminutos. o jogo só foi reiniciado após os envolvidos cederem às insistentes cobranças da arbitragem e se retirarem definitivamente do local,\ndirecionando-se aos vestiários.",
+ "motivo_atraso_acrescimos": "Motivos de acrécimos do primeiro tempo por atendimentos de atletas e comemoração de gol. acréscimos do segundo tempo por atendimentos de atletas,\ncomoração de gol e substituições.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "",
+ "publicacao": "09/08/2026 16:26",
+ "emissao": "09/08/2026 16:26",
+ "avisos": []
+}

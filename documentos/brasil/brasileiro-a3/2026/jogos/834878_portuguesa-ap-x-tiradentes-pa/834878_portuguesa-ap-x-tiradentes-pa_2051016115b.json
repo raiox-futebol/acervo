@@ -1,0 +1,134 @@
+{
+ "arquivo": "834878_portuguesa-ap-x-tiradentes-pa_2051016115b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AP",
+ "federacao": "FEDERACAO AMAPAENSE DE FUTEBOL",
+ "numero": "20825",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PORTUGUESA - AP X TIRADENTES - PA",
+ "mandante": "PORTUGUESA - AP",
+ "visitante": "TIRADENTES - PA",
+ "data": "2026-08-01",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "115",
+ "estadio": "AUGUSTO ANTUNES",
+ "cidade": "SANTANA",
+ "estadio_uf": "AP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA INTEIRA CADEIRA - INTEIRA - INTEIRA",
+   "disponivel": 300,
+   "devolvidos": 295,
+   "vendidos": 5,
+   "preco": "20.00",
+   "arrecadacao": "100.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA MEIA CADEIRA - MEIA ENTRADA - MEIA",
+   "disponivel": 100,
+   "devolvidos": 96,
+   "vendidos": 4,
+   "preco": "10.00",
+   "arrecadacao": "40.00"
+  },
+  {
+   "localizacao": "CORTESIAS - GRATUIDADE CADEIRA - GRATUIDADE - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 88,
+   "vendidos": 12,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 500,
+  "devolvidos": 479,
+  "vendidos": 21
+ },
+ "receita_bruta": "140.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.67"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "7.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "581.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2905.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "980.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.67",
+  "B2": "7.00",
+  "B3": "4866.00"
+ },
+ "total_despesas": "4873.67",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4733.67",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "PORTUGUESA - AP",
+   "cnpj": "21.498.518/0001-77",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4733.67"
+  },
+  {
+   "clube": "TIRADENTES - PA",
+   "cnpj": "05.078.712/0001-47",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/08/2026 09:40:58",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

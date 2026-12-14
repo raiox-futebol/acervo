@@ -1,0 +1,175 @@
+{
+ "arquivo": "833458_prosperidade-x-guaranideparipueira_205101632b.pdf",
+ "layout": "sistema_comum",
+ "uf": "ES",
+ "federacao": "FEDERACAO DE FUTEBOL DO ESTADO DO ESPIRITO SANTO",
+ "numero": "19307",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PROSPERIDADE F. C. - ES X GUARANI DE PARIPUEIRA - AL",
+ "mandante": "PROSPERIDADE F. C. - ES",
+ "visitante": "GUARANI DE PARIPUEIRA - AL",
+ "data": "2026-03-28",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "32",
+ "estadio": "MUNICIPAL ALMIRO OFRANTI",
+ "cidade": "VARGEM ALTA",
+ "estadio_uf": "ES",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA GERAL - CORTESIA - PACOTE",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA GERAL - INTEIRA - INTEIRA",
+   "disponivel": 500,
+   "devolvidos": 389,
+   "vendidos": 111,
+   "preco": "10.00",
+   "arrecadacao": "1110.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA GERAL - MEIA - MEIA",
+   "disponivel": 1000,
+   "devolvidos": 962,
+   "vendidos": 38,
+   "preco": "5.00",
+   "arrecadacao": "190.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1600,
+  "devolvidos": 1351,
+  "vendidos": 249
+ },
+ "receita_bruta": "1300.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "7.97"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "65.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "65.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONFECÇÃO DE INGRESSOS INTEIRA E MEIA - R$0,60 CADA",
+   "valor": "89.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS DA EQUIPE DE ARBITRAGEM",
+   "valor": "1330.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE A REMUNERAÇÃO DA EQUIPE DE ARBITRAGEM",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE DIÁRIA DA EQUIPE DE ARBITRAGEM",
+   "valor": "266.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE O TRANSPORTE DA EQUIPE DE ARBITRAGEM",
+   "valor": "115.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE O QUADRO MÓVEL DA FES",
+   "valor": "266.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DA FES",
+   "valor": "1334.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERAÇÃO DA EQUIPE DE ARBITRAGEM",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE [FEDERAÇÃO]",
+   "valor": "1732.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DA EQUIPE DE ARBITRAGEM",
+   "valor": "575.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "7.97",
+  "B2": "130.00",
+  "B3": "7484.70"
+ },
+ "total_despesas": "7622.67",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6322.67",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS 11% DE DESCONTO SOBRE A REMUNERAÇÃO + DIÁRIAS DA EQUIPE DE ARBITRAGEM",
+   "valor": "309.10"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS 11% DE DESCONTO SOBRE A REMUNERAÇÃO DO TRANSPORTE DA EQUIPE DE ARBITRAGEM",
+   "valor": "63.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS 11% DE DESCONTO SOBRE A REMUNERAÇÃO DO QUADRO MÓVEL DA FES",
+   "valor": "93.61"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DO QUADRO MÓVEL DA FES E DA EQUIPE DE ARBITRAGEM",
+   "valor": "271.07"
+  }
+ ],
+ "total_descontos": "737.03",
+ "divisao": [
+  {
+   "clube": "PROSPERIDADE F. C. - ES",
+   "cnpj": "46.840.669/0001-92",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6322.67"
+  },
+  {
+   "clube": "GUARANI DE PARIPUEIRA - AL",
+   "cnpj": "24.109.404/0001-86",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/03/2026 16:35:29",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

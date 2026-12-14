@@ -1,0 +1,98 @@
+{
+ "arquivo": "825716_juventude-rs-x-pindaferroviaria_205101654b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "14445",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "JUVENTUDE - RS X PINDA FERROVIÁRIA SPORT CLUBE - SP",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "PINDA FERROVIÁRIA SPORT CLUBE - SP",
+ "data": "2023-05-27",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "54",
+ "estadio": "ALFREDO JACONI",
+ "cidade": "CAXIAS DO SUL",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "508.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2540.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "3670.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "4613.50"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "11331.50"
+ },
+ "total_despesas": "11331.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11331.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "279.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "90.93"
+  }
+ ],
+ "total_descontos": "370.33",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11331.50"
+  },
+  {
+   "clube": "PINDA FERROVIÁRIA SPORT CLUBE - SP",
+   "cnpj": "40.114.168/0001-42",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/05/2023 11:33:52",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

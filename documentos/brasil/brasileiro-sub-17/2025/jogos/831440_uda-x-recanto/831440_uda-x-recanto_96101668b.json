@@ -1,0 +1,97 @@
+{
+ "arquivo": "831440_uda-x-recanto_96101668b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "18415",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "UDA - AL X GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+ "mandante": "UDA - AL",
+ "visitante": "GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+ "data": "2025-07-19",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "68",
+ "estadio": "CT NINHO DO GALO",
+ "cidade": "BARRA DE SAO MIGUEL",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "3500.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "486.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2430.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "365.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "6630.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "945.45"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3500.00",
+  "B3": "10856.45"
+ },
+ "total_despesas": "14356.45",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14356.45",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-14356.45"
+  },
+  {
+   "clube": "GREMIO ESPORTIVO RECANTO DA CRIANÇA - AM",
+   "cnpj": "07.851.620/0001-83",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/07/2025 15:53:39",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,157 @@
+{
+ "arquivo": "822954_flamengo-rs-x-juventude-rs_205101620b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "13211",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "EC FLAMENGO DE SÃO PEDRO - RS X JUVENTUDE - RS",
+ "mandante": "EC FLAMENGO DE SÃO PEDRO - RS",
+ "visitante": "JUVENTUDE - RS",
+ "data": "2022-06-19",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "20",
+ "estadio": "CT FUTEBOL COM VIDA",
+ "cidade": "TRES PASSOS",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - INFERIOR - INTEIRA",
+   "disponivel": 250,
+   "devolvidos": 0,
+   "vendidos": 250,
+   "preco": "10.00",
+   "arrecadacao": "2500.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - SUPERIOR - INTEIRA",
+   "disponivel": 250,
+   "devolvidos": 0,
+   "vendidos": 250,
+   "preco": "10.00",
+   "arrecadacao": "2500.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 500,
+  "devolvidos": 0,
+  "vendidos": 500
+ },
+ "receita_bruta": "5000.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "20.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "548.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "70.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "416.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2740.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MATERIAL IMPRESSO",
+   "valor": "280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "94.98"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1060.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE [FEDERAÇÃO]",
+   "valor": "351.51"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "5809.19"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "920.00",
+  "B2": "500.00",
+  "B3": "11370.18"
+ },
+ "total_despesas": "12790.18",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7790.18",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "325.76"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "108.44"
+  }
+ ],
+ "total_descontos": "434.20",
+ "divisao": [
+  {
+   "clube": "EC FLAMENGO DE SÃO PEDRO - RS",
+   "cnpj": "12.126.874/0001-79",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7790.18"
+  },
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/06/2022 15:39:30",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

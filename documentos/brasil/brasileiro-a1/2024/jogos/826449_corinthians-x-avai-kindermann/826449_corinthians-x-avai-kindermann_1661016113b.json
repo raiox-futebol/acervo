@@ -1,0 +1,255 @@
+{
+ "arquivo": "826449_corinthians-x-avai-kindermann_1661016113b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "113/2024",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Corinthians x Ae Kindermann (SC)",
+ "mandante": "Corinthians",
+ "visitante": "Ae Kindermann (SC)",
+ "data": "2024-08-21",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Alfredo Schürig",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "SETOR LESTE - Visitante - Inteira",
+   "disponivel": 5,
+   "devolvidos": 0,
+   "vendidos": 5,
+   "preco": "20.00",
+   "arrecadacao": "100.00"
+  },
+  {
+   "localizacao": "SETOR LESTE - VENDA PROIBIDA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Inteira",
+   "disponivel": 98,
+   "devolvidos": 0,
+   "vendidos": 98,
+   "preco": "30.00",
+   "arrecadacao": "2940.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Meia",
+   "disponivel": 16,
+   "devolvidos": 0,
+   "vendidos": 16,
+   "preco": "15.00",
+   "arrecadacao": "240.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - VENDA PROIBIDA",
+   "disponivel": 940,
+   "devolvidos": 0,
+   "vendidos": 940,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Fiel Torcedor",
+   "disponivel": 1320,
+   "devolvidos": 0,
+   "vendidos": 1320,
+   "preco": "24.00",
+   "arrecadacao": "31680.00"
+  },
+  {
+   "localizacao": "SETOR SUL - VENDA PROIBIDA",
+   "disponivel": 253,
+   "devolvidos": 0,
+   "vendidos": 253,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR SUL - Fiel Torcedor",
+   "disponivel": 2250,
+   "devolvidos": 0,
+   "vendidos": 2250,
+   "preco": "16.00",
+   "arrecadacao": "36000.00"
+  },
+  {
+   "localizacao": "TRIBUNA - VENDA PROIBIDA",
+   "disponivel": 44,
+   "devolvidos": 0,
+   "vendidos": 44,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 4956,
+  "devolvidos": 0,
+  "vendidos": 4956
+ },
+ "receita_bruta": "70960.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "158.59"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2% ISS",
+   "valor": "1419.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1275.17"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "3548.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1837.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2860.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "1457.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6375.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Banheiros Químicos",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Controladores de Acesso",
+   "valor": "2106.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "735.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Emissão de Ingressos",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "694.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "2480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "750.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "158.59",
+  "B2": "6242.37",
+  "B3": "20995.20"
+ },
+ "total_despesas": "27396.16",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "43563.84",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "483.71"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "43563.84",
+   "desconto": "18.26",
+   "liquido": "43545.58"
+  },
+  {
+   "clube": "Ae Kindermann (SC)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/08/2024 17:13",
+ "extras": {
+  "codigo_bf": "017515"
+ },
+ "avisos": [],
+ "conferencia": []
+}

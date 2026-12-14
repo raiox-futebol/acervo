@@ -1,0 +1,191 @@
+{
+ "arquivo": "823274_gremio-x-palmeiras_1661016121b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "13641",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "GRÊMIO - RS X PALMEIRAS - SP",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "PALMEIRAS - SP",
+ "data": "2022-08-14",
+ "horario": "11:00",
+ "rodada": "1",
+ "num_jogo": "121",
+ "estadio": "ARENA DO GRÊMIO",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "GRAMADO CADEIRA - OESTE - MEIA",
+   "disponivel": 111,
+   "devolvidos": 0,
+   "vendidos": 111,
+   "preco": "5.00",
+   "arrecadacao": "555.00"
+  },
+  {
+   "localizacao": "GRAMADO CADEIRA - OESTE - INTEIRA",
+   "disponivel": 376,
+   "devolvidos": 0,
+   "vendidos": 376,
+   "preco": "10.00",
+   "arrecadacao": "3760.00"
+  },
+  {
+   "localizacao": "GRAMADO CADEIRA - OESTE - SÓCIO ACOMPANHANTE - INTEIRA",
+   "disponivel": 86,
+   "devolvidos": 0,
+   "vendidos": 86,
+   "preco": "1.00",
+   "arrecadacao": "86.00"
+  },
+  {
+   "localizacao": "GRAMADO CADEIRA - OESTE - SÓCIO DIAMANTE - INTEIRA",
+   "disponivel": 32,
+   "devolvidos": 0,
+   "vendidos": 32,
+   "preco": "5.00",
+   "arrecadacao": "160.00"
+  },
+  {
+   "localizacao": "GRAMADO CADEIRA - OESTE - SÓCIO OURO - INTEIRA",
+   "disponivel": 16,
+   "devolvidos": 0,
+   "vendidos": 16,
+   "preco": "5.00",
+   "arrecadacao": "80.00"
+  },
+  {
+   "localizacao": "NORTE ARQUIBANCADA - - MEIA",
+   "disponivel": 44,
+   "devolvidos": 0,
+   "vendidos": 44,
+   "preco": "5.00",
+   "arrecadacao": "220.00"
+  },
+  {
+   "localizacao": "NORTE ARQUIBANCADA - - INTEIRA",
+   "disponivel": 62,
+   "devolvidos": 0,
+   "vendidos": 62,
+   "preco": "10.00",
+   "arrecadacao": "620.00"
+  },
+  {
+   "localizacao": "NORTE ARQUIBANCADA - SÓCIO DIAMANTE - INTEIRA",
+   "disponivel": 29,
+   "devolvidos": 0,
+   "vendidos": 29,
+   "preco": "5.00",
+   "arrecadacao": "145.00"
+  },
+  {
+   "localizacao": "NORTE ARQUIBANCADA - SÓCIO OURO - INTEIRA",
+   "disponivel": 5,
+   "devolvidos": 0,
+   "vendidos": 5,
+   "preco": "5.00",
+   "arrecadacao": "25.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - SÓCIO ACOMPANHANTE - INTEIRA",
+   "disponivel": 14,
+   "devolvidos": 0,
+   "vendidos": 14,
+   "preco": "1.00",
+   "arrecadacao": "14.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 775,
+  "devolvidos": 0,
+  "vendidos": 775
+ },
+ "receita_bruta": "5665.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "31.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "283.25"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "283.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "784.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "17.02"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3920.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3800.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "31.00",
+  "B2": "566.50",
+  "B3": "8521.02"
+ },
+ "total_despesas": "9118.52",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3453.52",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "440.56"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "60.07"
+  }
+ ],
+ "total_descontos": "500.63",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3453.52"
+  },
+  {
+   "clube": "PALMEIRAS - SP",
+   "cnpj": "61.750.345/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/08/2022 13:30:51",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

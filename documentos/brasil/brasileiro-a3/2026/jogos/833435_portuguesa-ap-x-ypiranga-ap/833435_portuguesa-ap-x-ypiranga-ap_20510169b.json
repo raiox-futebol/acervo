@@ -1,0 +1,119 @@
+{
+ "arquivo": "833435_portuguesa-ap-x-ypiranga-ap_20510169b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AP",
+ "federacao": "FEDERACAO AMAPAENSE DE FUTEBOL",
+ "numero": "19217",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PORTUGUESA - AP X YPIRANGA CLUBE - AP",
+ "mandante": "PORTUGUESA - AP",
+ "visitante": "YPIRANGA CLUBE - AP",
+ "data": "2026-03-22",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "9",
+ "estadio": "AUGUSTO ANTUNES",
+ "cidade": "SANTANA",
+ "estadio_uf": "AP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA INTEIRA CADEIRA - INTEIRA - INTEIRA",
+   "disponivel": 400,
+   "devolvidos": 372,
+   "vendidos": 28,
+   "preco": "10.00",
+   "arrecadacao": "280.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA MEIA CADEIRA - MEIA ENTRADA - MEIA",
+   "disponivel": 100,
+   "devolvidos": 94,
+   "vendidos": 6,
+   "preco": "5.00",
+   "arrecadacao": "30.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 500,
+  "devolvidos": 466,
+  "vendidos": 34
+ },
+ "receita_bruta": "310.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.09"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "581.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2905.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "980.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.09",
+  "B3": "4866.00"
+ },
+ "total_despesas": "4867.09",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4557.09",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "PORTUGUESA - AP",
+   "cnpj": "21.498.518/0001-77",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4557.09"
+  },
+  {
+   "clube": "YPIRANGA CLUBE - AP",
+   "cnpj": "05.985.056/0001-66",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/03/2026 14:51:17",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,132 @@
+{
+ "arquivo": "822536_cresspom-x-palmeiras_1661016102b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "13231",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRESSPOM - DF X PALMEIRAS - SP",
+ "mandante": "CRESSPOM - DF",
+ "visitante": "PALMEIRAS - SP",
+ "data": "2022-06-19",
+ "horario": "11:00",
+ "rodada": "13",
+ "num_jogo": "102",
+ "estadio": "ABADIÃO",
+ "cidade": "CEILÂNDIA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 60,
+   "devolvidos": 0,
+   "vendidos": 60,
+   "preco": "10.00",
+   "arrecadacao": "600.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - PROMOCIONAL - INTEIRA",
+   "disponivel": 80,
+   "devolvidos": 0,
+   "vendidos": 80,
+   "preco": "1.00",
+   "arrecadacao": "80.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 140,
+  "devolvidos": 0,
+  "vendidos": 140
+ },
+ "receita_bruta": "680.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "34.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "34.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "429.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2145.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "658.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.60",
+  "B2": "68.00",
+  "B3": "4132.80"
+ },
+ "total_despesas": "4206.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3526.40",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "74.25"
+  }
+ ],
+ "total_descontos": "74.25",
+ "divisao": [
+  {
+   "clube": "CRESSPOM - DF",
+   "cnpj": "00.097.386/0001-00",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3526.40"
+  },
+  {
+   "clube": "PALMEIRAS - SP",
+   "cnpj": "61.750.345/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/06/2022 17:10:29",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

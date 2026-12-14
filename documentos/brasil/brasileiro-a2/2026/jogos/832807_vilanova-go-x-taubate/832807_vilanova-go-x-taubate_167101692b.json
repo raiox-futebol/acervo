@@ -1,0 +1,82 @@
+{
+ "arquivo": "832807_vilanova-go-x-taubate_167101692b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "20312",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "VILA NOVA - GO X ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+ "data": "2026-05-30",
+ "horario": "15:30",
+ "rodada": "12",
+ "num_jogo": "92",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "2% - ISS SOBRE MÃO DE OBRA DO EXAME ANTI DOPING",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MOVÉL [FGF]",
+   "valor": "250.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "550.00"
+ },
+ "total_despesas": "550.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-550.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-550.00"
+  },
+  {
+   "clube": "ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+   "cnpj": "23.487.581/0001-33",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "31/05/2026 17:25:55",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

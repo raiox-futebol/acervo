@@ -1,0 +1,780 @@
+{
+ "arquivo": "828592_saopaulo-x-internacional_96101626se.pdf",
+ "campeonato": "Brasileiro Feminino - Sub-17/2024",
+ "rodada": "1",
+ "num_jogo": 26,
+ "data": "2024-08-08",
+ "horario": "15:00",
+ "estadio": "Prefeito Gabriel Marques Silva",
+ "cidade": "Santana de Parnaiba",
+ "mandante": {
+  "clube": {
+   "nome": "São Paulo",
+   "uf": "SP"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Clara",
+    "nome": "Clara Sofia Azzi Godoy",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746311",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Helô",
+    "nome": "Heloisa Oliveira Baccan",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "712740",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Marina",
+    "nome": "Marina Campillo de O ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "769668",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Gi Mazzotti",
+    "nome": "Giovanna Conceição M ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "718535",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Julia",
+    "nome": "Julia Pereira dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "794737",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Maria Forner",
+    "nome": "Maria Clara Forner",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "760727",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Giovana Co ...",
+    "nome": "Giovana Campanher Co ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746405",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Francine M ...",
+    "nome": "Francine Moreira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746398",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Duda Pontes",
+    "nome": "Maria Eduarda Pontes ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "712702",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Lorenza",
+    "nome": "Lorenza de Almeida C ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "712744",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Gi Iseppe",
+    "nome": "Giovana Figueredo Iseppe",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746308",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Andressa B ...",
+    "nome": "Andressa Bastos da S ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "746379",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Pietra Maciel",
+    "nome": "Pietra Cherubini Maciel",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "780688",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Nick",
+    "nome": "Nicolle Dutra de Oli ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746302",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Isa Alexandre",
+    "nome": "Isabella Alexandre d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "826717",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Mirella",
+    "nome": "Mirella Lira Schuartz",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "780935",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Mariane",
+    "nome": "Mariane Nunes de Oliveira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "744732",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Micheli",
+    "nome": "Micheli Rezende Fior ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "712743",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Carol",
+    "nome": "Carolina Lasca Ribei ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "769684",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Alicia",
+    "nome": "Alicia de Souza Reis",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747704",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "Laura Costa",
+    "nome": "Laura Costa Silva Laredo",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "790656",
+    "nome_truncado": false
+   },
+   {
+    "numero": 22,
+    "apelido": "Mariane",
+    "nome": "Mariane Antonia Fuit ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "805982",
+    "nome_truncado": true
+   },
+   {
+    "numero": 25,
+    "apelido": "Gabi Chris ...",
+    "nome": "Gabriela Christofaro ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746304",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Douglas Oliveira Matsumoto"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Vanessa De Sousa Melo"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Marcello Fortes Lescura"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Rodrigo Esteves Dos Santos"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Morgana De Paula Americo"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Internacional",
+   "uf": "RS"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Camilly",
+    "nome": "Camilly Nascimento Rocha",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "757022",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Lara",
+    "nome": "Lara do Carmo Matos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "762686",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Kathrylin",
+    "nome": "Kathrylin Basilio Xisto",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747267",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Laura",
+    "nome": "Laura Isabelle Rodri ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746380",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Gabriella",
+    "nome": "Gabriella da Silva I ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "800160",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Pietra",
+    "nome": "Pietra Amanda Reichert",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "766350",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Stephanie",
+    "nome": "Stephanie da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747607",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Ana Clara",
+    "nome": "Ana Clara Alves Regio",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "745771",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Milenna",
+    "nome": "Milenna Nascimento Rocha",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "757027",
+    "nome_truncado": false
+   },
+   {
+    "numero": 27,
+    "apelido": "Yngrid",
+    "nome": "Yngrid Domingas da S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "793843",
+    "nome_truncado": true
+   },
+   {
+    "numero": 36,
+    "apelido": "Sarinha",
+    "nome": "Sarah Lanziotti Maciel",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "722325",
+    "nome_truncado": false
+   },
+   {
+    "numero": 1,
+    "apelido": "Vitória",
+    "nome": "Vitória Hanauer da Silva",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "793858",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Gi Bet",
+    "nome": "Giovanna Beterincosto",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "715948",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Maria Eduarda",
+    "nome": "Maria Eduarda de Abr ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747647",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Eduarda",
+    "nome": "Eduarda de Oliveira ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747260",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "Amanda",
+    "nome": "Amanda da Silva de Souza",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "745718",
+    "nome_truncado": false
+   },
+   {
+    "numero": 25,
+    "apelido": "Melyssa",
+    "nome": "Melyssa dos Santos R ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "769672",
+    "nome_truncado": true
+   },
+   {
+    "numero": 31,
+    "apelido": "Duda Stumpf",
+    "nome": "Maria Eduarda Amorim ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "787859",
+    "nome_truncado": true
+   },
+   {
+    "numero": 32,
+    "apelido": "Isadora",
+    "nome": "Isadora Rech da Fonseca",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "793826",
+    "nome_truncado": false
+   },
+   {
+    "numero": 39,
+    "apelido": "Clara",
+    "nome": "Clara Grinke Rückert",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746938",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "David Junior Da Silva"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Matheus Nakao De Sousa"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Diego Rodrigues Da Silva"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Joao Felipe Nonnig Feeburg"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Hebert Nunes Flores"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Marianna Nanni Batalha",
+   "categoria": "CD",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Patricia Carla de Oliveira",
+   "categoria": "CD",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Marcela de Almeida Silva",
+   "categoria": "CD",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Adeli Mara Monteiro",
+   "categoria": "FEM",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Quinto Arbitro",
+   "nome": "Viviane Pereira Lopes",
+   "categoria": "FEM",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Delegado Local",
+   "nome": "Ana Carolina Oettinger Guariento",
+   "categoria": "FD",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Eveliny Pereira de Almeida da Silva",
+   "categoria": "CBF",
+   "uf": "SP"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:03"
+  },
+  "termino": {
+   "1T": "15:48",
+   "2T": "16:56"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "03 min",
+   "2T": "08 min"
+  },
+  "placar_1t": [
+   0,
+   0
+  ],
+  "placar_final": [
+   0,
+   2
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "numero": 27,
+   "tipo": "NR",
+   "jogadora": "Yngrid Domingas da Silva Ribeiro",
+   "equipe": "Internacional/RS"
+  },
+  {
+   "momento": {
+    "tempo": "+1",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "numero": 25,
+   "tipo": "NR",
+   "jogadora": "Melyssa dos Santos Rodrigues Tulha",
+   "equipe": "Internacional/RS"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "33:00",
+    "periodo": "1T",
+    "minuto": 33,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 20,
+   "pessoa": "Milenna Nascimento Rocha",
+   "equipe": "Internacional/RS",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar sua adversária de forma temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "1T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": null,
+   "pessoa": "Joao Felipe Nonnig Feeburg",
+   "equipe": "Internacional/RS",
+   "motivo": "A2.1. Reclamar / protestar (verbalmente ou por gestos) ostensiva e ofensivamente contra decisão da arbitragem. - Por reclamar de forma acintosa contra as marcações da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": "PF"
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "São Paulo/SP",
+   "entrou_numero": 14,
+   "entrou": "Nicolle Dutra de Oliveira Si...",
+   "saiu_numero": 6,
+   "saiu": "Maria Clara Forner"
+  },
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "2T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "equipe": "São Paulo/SP",
+   "entrou_numero": 21,
+   "entrou": "Laura Costa Silva Laredo",
+   "saiu_numero": 9,
+   "saiu": "Maria Eduarda Pontes dos San..."
+  },
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "2T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "equipe": "São Paulo/SP",
+   "entrou_numero": 16,
+   "entrou": "Mirella Lira Schuartz",
+   "saiu_numero": 5,
+   "saiu": "Julia Pereira dos Santos"
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "equipe": "Internacional/RS",
+   "entrou_numero": 13,
+   "entrou": "Giovanna Beterincosto",
+   "saiu_numero": 17,
+   "saiu": "Stephanie da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "36:00",
+    "periodo": "2T",
+    "minuto": 36,
+    "acrescimo": null
+   },
+   "equipe": "Internacional/RS",
+   "entrou_numero": 15,
+   "entrou": "Eduarda de Oliveira Santana",
+   "saiu_numero": 27,
+   "saiu": "Yngrid Domingas da Silva Rib..."
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "equipe": "Internacional/RS",
+   "entrou_numero": 14,
+   "entrou": "Maria Eduarda de Abreu Avila",
+   "saiu_numero": 2,
+   "saiu": "Lara do Carmo Matos"
+  },
+  {
+   "momento": {
+    "tempo": "39:00",
+    "periodo": "2T",
+    "minuto": 39,
+    "acrescimo": null
+   },
+   "equipe": "São Paulo/SP",
+   "entrou_numero": 19,
+   "entrou": "Carolina Lasca Ribeiro Lima",
+   "saiu_numero": 10,
+   "saiu": "Lorenza de Almeida Cavalcante"
+  },
+  {
+   "momento": {
+    "tempo": "39:00",
+    "periodo": "2T",
+    "minuto": 39,
+    "acrescimo": null
+   },
+   "equipe": "São Paulo/SP",
+   "entrou_numero": 12,
+   "entrou": "Andressa Bastos da Silva Mac...",
+   "saiu_numero": 1,
+   "saiu": "Clara Sofia Azzi Godoy"
+  },
+  {
+   "momento": {
+    "tempo": "44:00",
+    "periodo": "2T",
+    "minuto": 44,
+    "acrescimo": null
+   },
+   "equipe": "Internacional/RS",
+   "entrou_numero": 39,
+   "entrou": "Clara Grinke Rückert",
+   "saiu_numero": 8,
+   "saiu": "Pietra Amanda Reichert"
+  },
+  {
+   "momento": {
+    "tempo": "44:00",
+    "periodo": "2T",
+    "minuto": 44,
+    "acrescimo": null
+   },
+   "equipe": "Internacional/RS",
+   "entrou_numero": 25,
+   "entrou": "Melyssa dos Santos Rodrigues...",
+   "saiu_numero": 7,
+   "saiu": "Gabriella da Silva Inácio Pa..."
+  }
+ ],
+ "ocorrencias": "Atendimentos médico em campo: equipe são paulo futebol clube aos 37' do 1ª tempo nº 04, aos 12' do 2º tempo nº05, aos 31' do 2º tempo\nnº01, aos 38' do 2º tempo nº01 e aos 45'+5' do 2º tempo nº 08. equipe sport club internacional aos 17' do 1º tempo nº 12, aos 17' do 2º tempo\nnº 17 e aos 23' e 35' do 2º tempo nº27.",
+ "motivo_atraso_acrescimos": "Acréscimos devido as substituições, atendimentos médico as atletas, parada hidratações e paralisações diversas.",
+ "observacoes_eventuais": "Nada houve de anormal",
+ "relatorio_assistente": "",
+ "publicacao": "25/08/2024 15:56",
+ "emissao": "25/08/2024 15:56",
+ "avisos": []
+}

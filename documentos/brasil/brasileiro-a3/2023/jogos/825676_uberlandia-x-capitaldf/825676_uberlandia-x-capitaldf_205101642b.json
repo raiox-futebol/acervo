@@ -1,0 +1,181 @@
+{
+ "arquivo": "825676_uberlandia-x-capitaldf_205101642b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "14331",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "UBERLÂNDIA - MG X CAPITAL - DF",
+ "mandante": "UBERLÂNDIA - MG",
+ "visitante": "CAPITAL - DF",
+ "data": "2023-05-13",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "42",
+ "estadio": "PARQUE DO SABIÁ",
+ "cidade": "UBERLANDIA",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "AMARELA CADEIRA - - INTEIRA",
+   "disponivel": 300,
+   "devolvidos": 281,
+   "vendidos": 19,
+   "preco": "15.00",
+   "arrecadacao": "285.00"
+  },
+  {
+   "localizacao": "AMARELA CADEIRA - - MEIA",
+   "disponivel": 200,
+   "devolvidos": 184,
+   "vendidos": 16,
+   "preco": "7.50",
+   "arrecadacao": "120.00"
+  },
+  {
+   "localizacao": "CATIVA CADEIRA - - INTEIRA",
+   "disponivel": 300,
+   "devolvidos": 257,
+   "vendidos": 43,
+   "preco": "15.00",
+   "arrecadacao": "645.00"
+  },
+  {
+   "localizacao": "CATIVA CADEIRA - - MEIA",
+   "disponivel": 200,
+   "devolvidos": 151,
+   "vendidos": 49,
+   "preco": "7.50",
+   "arrecadacao": "367.50"
+  },
+  {
+   "localizacao": "CATIVA CADEIRA - CONVÊNIO - INTEIRA",
+   "disponivel": 300,
+   "devolvidos": 244,
+   "vendidos": 56,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1300,
+  "devolvidos": 1117,
+  "vendidos": 183
+ },
+ "receita_bruta": "1417.50",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "7.32"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - FEDERAÇÃO LOCAL",
+   "valor": "56.70"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "70.88"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "1% - LIGA LOCAL",
+   "valor": "14.18"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "980.79"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "1388.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "4903.96"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "637.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "6940.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE [FEDERAÇÃO]",
+   "valor": "65.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1354.44"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "7.32",
+  "B2": "127.58",
+  "B3": "16283.37"
+ },
+ "total_despesas": "16418.27",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-15000.77",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "539.44"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "572.55"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "287.38"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "659.23"
+  }
+ ],
+ "total_descontos": "2058.60",
+ "divisao": [
+  {
+   "clube": "UBERLÂNDIA - MG",
+   "cnpj": "25.651.936/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-15000.77"
+  },
+  {
+   "clube": "CAPITAL - DF",
+   "cnpj": "07.586.163/0001-47",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/05/2023 18:08:43",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

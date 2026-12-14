@@ -1,0 +1,176 @@
+{
+ "arquivo": "831561_mixto-mt-x-botafogo-rj_167101660b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "18081",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "MIXTO - MT X BOTAFOGO - RJ",
+ "mandante": "MIXTO - MT",
+ "visitante": "BOTAFOGO - RJ",
+ "data": "2025-06-22",
+ "horario": "18:00",
+ "rodada": "1",
+ "num_jogo": "60",
+ "estadio": "DUTRINHA",
+ "cidade": "CUIABA",
+ "estadio_uf": "MT",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - CORTESIAS - INTEIRA",
+   "disponivel": 104,
+   "devolvidos": 0,
+   "vendidos": 104,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - GRATUIDADE - PARA CRIANÇAS DE ATÉ 12 ANOS - INTEIRA",
+   "disponivel": 80,
+   "devolvidos": 29,
+   "vendidos": 51,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - GRATUIDADE PCD E IDOSOS - INTEIRA",
+   "disponivel": 80,
+   "devolvidos": 12,
+   "vendidos": 68,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - INTEIRA - INTEIRA",
+   "disponivel": 296,
+   "devolvidos": 187,
+   "vendidos": 109,
+   "preco": "20.00",
+   "arrecadacao": "2180.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - MEIA-ENTRADA - MEIA",
+   "disponivel": 256,
+   "devolvidos": 66,
+   "vendidos": 190,
+   "preco": "10.00",
+   "arrecadacao": "1900.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 816,
+  "devolvidos": 294,
+  "vendidos": 522
+ },
+ "receita_bruta": "4080.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "16.70"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "204.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "204.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "314.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "70.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "327.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "240.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "HOSPEDAGEM, ALIMENTAÇÃO E TRANSPORTE COM COMPROVANTES",
+   "valor": "40.82"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "380.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1639.18"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "27.70",
+  "B2": "408.00",
+  "B3": "4931.84"
+ },
+ "total_despesas": "5367.54",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1287.54",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "353.01"
+  }
+ ],
+ "total_descontos": "353.01",
+ "divisao": [
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1287.54"
+  },
+  {
+   "clube": "BOTAFOGO - RJ",
+   "cnpj": "44.705.141/0001-85",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/06/2025 15:27:07",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,103 @@
+{
+ "arquivo": "833472_ipojuca-x-r4_205101646b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "19406",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "IPOJUCA - PE X R4 - CE",
+ "mandante": "IPOJUCA - PE",
+ "visitante": "R4 - CE",
+ "data": "2026-04-04",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "46",
+ "estadio": "CT DO RETRÔ",
+ "cidade": "CAMARAGIBE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 70,
+   "devolvidos": 0,
+   "vendidos": 70,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 70,
+  "devolvidos": 0,
+  "vendidos": 70
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.24"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1789.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.24",
+  "B2": "0.00",
+  "B3": "3565.00"
+ },
+ "total_despesas": "3567.24",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3567.24",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "IPOJUCA - PE",
+   "cnpj": "08.952.505/0001-68",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3567.24"
+  },
+  {
+   "clube": "R4 - CE",
+   "cnpj": "49.465.464/0001-62",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/04/2026 18:48:33",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,97 @@
+{
+ "arquivo": "833430_planalto-x-vge_20510164b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "19245",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PLANALTO ESPORTE CLUBE - GO X VÁRZEA GRANDE - MT",
+ "mandante": "PLANALTO ESPORTE CLUBE - GO",
+ "visitante": "VÁRZEA GRANDE - MT",
+ "data": "2026-03-24",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "4",
+ "estadio": "ANIBAL BATISTA DE TOLEDO",
+ "cidade": "APARECIDA DE GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 147,
+   "devolvidos": 0,
+   "vendidos": 147,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 147,
+  "devolvidos": 0,
+  "vendidos": 147
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "62.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MOVÉL [FGF]",
+   "valor": "310.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FISCAL",
+   "valor": "310.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.70",
+  "B3": "682.00"
+ },
+ "total_despesas": "686.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-686.70",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "34.10"
+  }
+ ],
+ "total_descontos": "34.10",
+ "divisao": [
+  {
+   "clube": "PLANALTO ESPORTE CLUBE - GO",
+   "cnpj": "05.501.161/0001-82",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-686.70"
+  },
+  {
+   "clube": "VÁRZEA GRANDE - MT",
+   "cnpj": "05.273.381/0001-04",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/03/2026 08:23:46",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

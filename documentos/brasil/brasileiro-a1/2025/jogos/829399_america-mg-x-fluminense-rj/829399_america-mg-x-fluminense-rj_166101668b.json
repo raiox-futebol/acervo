@@ -1,0 +1,176 @@
+{
+ "arquivo": "829399_america-mg-x-fluminense-rj_166101668b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "17557",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "AMERICA SAF - MG X FLUMINENSE - RJ",
+ "mandante": "AMERICA SAF - MG",
+ "visitante": "FLUMINENSE - RJ",
+ "data": "2025-05-04",
+ "horario": "15:00",
+ "rodada": "9",
+ "num_jogo": "68",
+ "estadio": "ARENA GREGORÃO",
+ "cidade": "CONTAGEM",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MANDANTE - INTEIRA",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "10.00",
+   "arrecadacao": "60.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MANDANTE - MEIA",
+   "disponivel": 3,
+   "devolvidos": 0,
+   "vendidos": 3,
+   "preco": "5.00",
+   "arrecadacao": "15.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - VISITANTE - INTEIRA",
+   "disponivel": 44,
+   "devolvidos": 0,
+   "vendidos": 44,
+   "preco": "10.00",
+   "arrecadacao": "440.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - VISITANTE - MEIA",
+   "disponivel": 11,
+   "devolvidos": 0,
+   "vendidos": 11,
+   "preco": "5.00",
+   "arrecadacao": "55.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 88,
+   "devolvidos": 0,
+   "vendidos": 88,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 152,
+  "devolvidos": 0,
+  "vendidos": 152
+ },
+ "receita_bruta": "570.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "8000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.86"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "28.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "451.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "421.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - SOBRE ARBITRAGEM PRELIMINAR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "2605.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM PRELIMINAR",
+   "valor": "2259.51"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2107.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "3278.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1064.39"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8004.86",
+  "B2": "28.50",
+  "B3": "12637.40"
+ },
+ "total_despesas": "20670.76",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-20100.76",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "248.55"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "231.76"
+  }
+ ],
+ "total_descontos": "480.31",
+ "divisao": [
+  {
+   "clube": "AMERICA SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-20100.76"
+  },
+  {
+   "clube": "FLUMINENSE - RJ",
+   "cnpj": "33.647.553/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/05/2025 14:04:10",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

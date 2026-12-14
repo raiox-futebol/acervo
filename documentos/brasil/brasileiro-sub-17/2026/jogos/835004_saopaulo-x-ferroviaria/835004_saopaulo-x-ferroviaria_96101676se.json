@@ -1,0 +1,842 @@
+{
+ "arquivo": "835004_saopaulo-x-ferroviaria_96101676se.pdf",
+ "campeonato": "Brasileiro Feminino - Sub-17/2026",
+ "rodada": "1",
+ "num_jogo": 76,
+ "data": "2026-07-24",
+ "horario": "15:00",
+ "estadio": "Prefeito Gabriel Marques Silva",
+ "cidade": "Santana de Parnaiba",
+ "mandante": {
+  "clube": {
+   "nome": "São Paulo",
+   "uf": "SP"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Clara",
+    "nome": "Clara Sofia Azzi Godoy",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "746311",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Elo",
+    "nome": "Eloisa Figueiredo de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "780449",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Mirella",
+    "nome": "Mirella Lira Schuartz",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "780935",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Juliana",
+    "nome": "Juliana Cardoso Font ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "840887",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Pedot",
+    "nome": "Sara Pedot",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "780910",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Mariane",
+    "nome": "Mariane Antonia Fuit ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "805982",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Sofia",
+    "nome": "Sofia Gamonal de Souza",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "851673",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Lucci",
+    "nome": "Pietra Nobrega de Al ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "793739",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Gabi Alves",
+    "nome": "Gabrielle Alves Fernandes",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "780944",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Gigi Pires",
+    "nome": "Giovanna Ferreira Pires",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "780870",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Helena",
+    "nome": "Helena Vieira Rodrigues",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746316",
+    "nome_truncado": false
+   },
+   {
+    "numero": 23,
+    "apelido": "Yasmin",
+    "nome": "Yasmin Loren Madalen ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "838179",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Andressa",
+    "nome": "Andressa Marques de ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746317",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Acosta",
+    "nome": "Alice Acosta Dallazen",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "843245",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Kaka",
+    "nome": "Kalena Faria Attis",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "780855",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Sophia",
+    "nome": "Sophia Avance Faustinoni",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "850781",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Júlia Corr ...",
+    "nome": "Júlia Correia de Oli ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "787783",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Mari Copola",
+    "nome": "Mariana Copola Maranho",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "855304",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Lais Ampessan",
+    "nome": "Lais Duailibi Ampessan",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "894928",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Jheniffer",
+    "nome": "Jheniffer Coutinho d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "824450",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Raíssa",
+    "nome": "Raíssa Gabriele Boni ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "810959",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "Pietra Mar ...",
+    "nome": "Pietra Lima Mariani",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "801429",
+    "nome_truncado": true
+   },
+   {
+    "numero": 24,
+    "apelido": "Sarah Coelho",
+    "nome": "Sarah Coelho Evangel ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "827643",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Vinicius De Oliveira Santos"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "BEATRIZ VALENTE BAETAS"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Camila De Lima"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Tamires Alves Dos Santos"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Roberta De Mello Pinho Venchiarutti"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Ferroviária",
+   "uf": "SP"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "ISADORA",
+    "nome": "Isadora Alves dos Sa ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "806455",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Yasmin Que ...",
+    "nome": "Yasmin Lima de Queir ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "771541",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Adriely",
+    "nome": "Adriely Moraes Teles",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "885283",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Andreyna",
+    "nome": "Andreyna Santiago Go ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "770096",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Surian",
+    "nome": "Julia Rodegher Monte ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "842252",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Marina",
+    "nome": "Marina Silva Tiago",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "818488",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Sofia",
+    "nome": "Sofia de Queiroz Cartone",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746890",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Evelyn",
+    "nome": "Evelyn Geovanna Souz ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746964",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Pozzer",
+    "nome": "Isadora Freitas Pozzer",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "898633",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Julia Fern ...",
+    "nome": "Julia Fernanda Perei ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "898643",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Greise",
+    "nome": "Greise Kelly Silva F ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "870417",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Mirella",
+    "nome": "Mirella Timmermans C ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "818494",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Clarinha",
+    "nome": "Clara Martins Balbin ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "825588",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Rafinha",
+    "nome": "Rafaela Peres Cozine",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "852041",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "DUDA BAHIA",
+    "nome": "Maria Eduarda Santos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "891890",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "NAYANE DE ...",
+    "nome": "Nayane de Souza Rodrigues",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "825236",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Marcelinha",
+    "nome": "Marcela Vitoria Silv ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "842630",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Emilly",
+    "nome": "Emilly Ferreira Alves",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "825573",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Lizandra",
+    "nome": "Lizandra Cavalcanti ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "801634",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "ESTEPHANY",
+    "nome": "Estephany Cristina d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "906670",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Douglas Oliveira Matsumoto"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Lucas Caride Dupas"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "RODRIGO VIEIRA MODERNO"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Julio Cesar Cominotte"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Gabriel Antonio Veronese"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Murilo Leonildo Bonasina"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Ana Caroline D Eleuterio de Sousa Carvalho",
+   "categoria": "FEM",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Leandra Aires Cossette",
+   "categoria": "AB",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Marcela de Almeida Silva",
+   "categoria": "BAS",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Renan Pantoja de Quequi",
+   "categoria": "BAS",
+   "uf": "SP"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "15:59"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:02"
+  },
+  "termino": {
+   "1T": "15:47",
+   "2T": "16:53"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "2 min",
+   "2T": "6 min"
+  },
+  "placar_1t": [
+   1,
+   1
+  ],
+  "placar_final": [
+   4,
+   4
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "36:00",
+    "periodo": "1T",
+    "minuto": 36,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Isadora Freitas Pozzer",
+   "equipe": "Ferroviária/SP"
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "1T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "numero": 11,
+   "tipo": "NR",
+   "jogadora": "Helena Vieira Rodrigues",
+   "equipe": "São Paulo/SP"
+  },
+  {
+   "momento": {
+    "tempo": "09:00",
+    "periodo": "2T",
+    "minuto": 9,
+    "acrescimo": null
+   },
+   "numero": 11,
+   "tipo": "NR",
+   "jogadora": "Helena Vieira Rodrigues",
+   "equipe": "São Paulo/SP"
+  },
+  {
+   "momento": {
+    "tempo": "11:00",
+    "periodo": "2T",
+    "minuto": 11,
+    "acrescimo": null
+   },
+   "numero": 10,
+   "tipo": "NR",
+   "jogadora": "Giovanna Ferreira Pires",
+   "equipe": "São Paulo/SP"
+  },
+  {
+   "momento": {
+    "tempo": "14:00",
+    "periodo": "2T",
+    "minuto": 14,
+    "acrescimo": null
+   },
+   "numero": 10,
+   "tipo": "NR",
+   "jogadora": "Giovanna Ferreira Pires",
+   "equipe": "São Paulo/SP"
+  },
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "2T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "numero": 4,
+   "tipo": "NR",
+   "jogadora": "Andreyna Santiago Gonçalves da Silva",
+   "equipe": "Ferroviária/SP"
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "numero": 17,
+   "tipo": "NR",
+   "jogadora": "Marcela Vitoria Silva Bontorim",
+   "equipe": "Ferroviária/SP"
+  },
+  {
+   "momento": {
+    "tempo": "+4",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 4
+   },
+   "numero": 17,
+   "tipo": "NR",
+   "jogadora": "Marcela Vitoria Silva Bontorim",
+   "equipe": "Ferroviária/SP"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "42:00",
+    "periodo": "1T",
+    "minuto": 42,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 2,
+   "pessoa": "Yasmin Lima de Queiroz Azevedo",
+   "equipe": "Ferroviária/SP",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar sua adversária de maneira temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "06:00",
+    "periodo": "2T",
+    "minuto": 6,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 11,
+   "pessoa": "Greise Kelly Silva Firmino",
+   "equipe": "Ferroviária/SP",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar sua adversária de maneira temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "2T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 7,
+   "pessoa": "Sofia Gamonal de Souza",
+   "equipe": "São Paulo/SP",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar sua adversária de maneira temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 9,
+   "pessoa": "Gabrielle Alves Fernandes",
+   "equipe": "São Paulo/SP",
+   "motivo": "A3. Retardar o reinício do jogo - Por chutar a bola com o jogo paralisado com objetivo de retardar o reinício de jogo.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "04:00",
+    "periodo": "2T",
+    "minuto": 4,
+    "acrescimo": null
+   },
+   "equipe": "Ferroviária/SP",
+   "entrou_numero": 20,
+   "entrou": "Estephany Cristina de Oliveira",
+   "saiu_numero": 9,
+   "saiu": "Isadora Freitas Pozzer"
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "2T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "equipe": "Ferroviária/SP",
+   "entrou_numero": 17,
+   "entrou": "Marcela Vitoria Silva Bontorim",
+   "saiu_numero": 7,
+   "saiu": "Sofia de Queiroz Cartone"
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "2T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "equipe": "Ferroviária/SP",
+   "entrou_numero": 15,
+   "entrou": "Maria Eduarda Santos Ferreri...",
+   "saiu_numero": 8,
+   "saiu": "Evelyn Geovanna Souza Carrijo"
+  },
+  {
+   "momento": {
+    "tempo": "27:00",
+    "periodo": "2T",
+    "minuto": 27,
+    "acrescimo": null
+   },
+   "equipe": "São Paulo/SP",
+   "entrou_numero": 20,
+   "entrou": "Raíssa Gabriele Bonifácio Pe...",
+   "saiu_numero": 9,
+   "saiu": "Gabrielle Alves Fernandes"
+  },
+  {
+   "momento": {
+    "tempo": "33:00",
+    "periodo": "2T",
+    "minuto": 33,
+    "acrescimo": null
+   },
+   "equipe": "Ferroviária/SP",
+   "entrou_numero": 19,
+   "entrou": "Lizandra Cavalcanti Araujo",
+   "saiu_numero": 10,
+   "saiu": "Julia Fernanda Pereira da Si..."
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "equipe": "São Paulo/SP",
+   "entrou_numero": 19,
+   "entrou": "Jheniffer Coutinho da Silva",
+   "saiu_numero": 8,
+   "saiu": "Pietra Nobrega de Almeida Lu..."
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "2T",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "São Paulo/SP",
+   "entrou_numero": 16,
+   "entrou": "Júlia Correia de Oliveira",
+   "saiu_numero": 6,
+   "saiu": "Mariane Antonia Fuitem Martins"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "2T",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "São Paulo/SP",
+   "entrou_numero": 14,
+   "entrou": "Kalena Faria Attis",
+   "saiu_numero": 4,
+   "saiu": "Juliana Cardoso Fontes Lopes"
+  }
+ ],
+ "ocorrencias": "Informo que as atleta número 09 da equipe são paulo futebol clube, sra. gabrielle alves fernadnes e a atleta número 05 da equipe ferroviária\nsaf, sra. julia rodegher monteiro surian, foram sorteadas para o exame doping.",
+ "motivo_atraso_acrescimos": "Acréscimos devido a substituições, atendimento médico às atletas e demais paralisações.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nada a relatar.",
+ "publicacao": "24/07/2026 18:12",
+ "emissao": "24/07/2026 18:12",
+ "avisos": []
+}

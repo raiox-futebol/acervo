@@ -1,0 +1,119 @@
+{
+ "arquivo": "819547_pontepreta-x-athletico-pr_167101690b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "90/2021",
+ "competicao": "BRASILEIRO FEMININO A-2 - Amador",
+ "jogo": "Ponte Preta x Athletico Paranaense (PR)",
+ "mandante": "Ponte Preta",
+ "visitante": "Athletico Paranaense (PR)",
+ "data": "2021-06-18",
+ "horario": "16:30",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Moisés Lucarelli",
+ "cidade": "Campinas",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "637.37"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "3186.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - DIARIA/TRANSPORTE",
+   "valor": "210.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLADORES DE ACESSO",
+   "valor": "515.29"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, ARRECADADOR E SUPERVISOR",
+   "valor": "631.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PRESTADORES DE SERVICOS",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "614.53"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "637.37",
+  "B3": "6457.82"
+ },
+ "total_despesas": "7095.19",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7095.19",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "50.58"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ponte Preta",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-7095.19",
+   "desconto": null,
+   "liquido": "-7095.19"
+  },
+  {
+   "clube": "Athletico Paranaense (PR)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/06/2021 14:46",
+ "extras": {
+  "codigo_bf": "000564",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

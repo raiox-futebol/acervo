@@ -1,0 +1,271 @@
+{
+ "arquivo": "832373_corinthians-x-mixto-mt_1661016103b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "103/2026",
+ "competicao": "Brasileiro Feminino A-1 - Amador",
+ "jogo": "Corinthians x Mixto (MT)",
+ "mandante": "Corinthians",
+ "visitante": "Mixto (MT)",
+ "data": "2026-05-25",
+ "horario": "21:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Oswaldo Teixeira Duarte",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA MANDANTE - Inteira",
+   "disponivel": 29,
+   "devolvidos": 0,
+   "vendidos": 29,
+   "preco": "23.00",
+   "arrecadacao": "667.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA MANDANTE - Meia",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "11.50",
+   "arrecadacao": "46.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA MANDANTE - VENDA PROIBIDA",
+   "disponivel": 241,
+   "devolvidos": 0,
+   "vendidos": 241,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA MANDANTE - Fiel Torcedor",
+   "disponivel": 1553,
+   "devolvidos": 0,
+   "vendidos": 1553,
+   "preco": "18.00",
+   "arrecadacao": "27954.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA* - Visitante - Inteira",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "23.00",
+   "arrecadacao": "46.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA* - VENDA PROIBIDA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "NUMERADA COBERTA - Inteira",
+   "disponivel": 23,
+   "devolvidos": 0,
+   "vendidos": 23,
+   "preco": "35.00",
+   "arrecadacao": "805.00"
+  },
+  {
+   "localizacao": "NUMERADA COBERTA - Promoção - Inteira",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "28.00",
+   "arrecadacao": "56.00"
+  },
+  {
+   "localizacao": "NUMERADA COBERTA - VENDA PROIBIDA",
+   "disponivel": 972,
+   "devolvidos": 0,
+   "vendidos": 972,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "NUMERADA COBERTA - Fiel Torcedor",
+   "disponivel": 28,
+   "devolvidos": 0,
+   "vendidos": 28,
+   "preco": "28.00",
+   "arrecadacao": "784.00"
+  },
+  {
+   "localizacao": "TRIBUNA - VENDA PROIBIDA",
+   "disponivel": 44,
+   "devolvidos": 0,
+   "vendidos": 44,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2928,
+  "devolvidos": 0,
+  "vendidos": 2928
+ },
+ "receita_bruta": "30358.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "25000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "93.70"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2% ISS",
+   "valor": "607.16"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL CANINDÉ",
+   "valor": "2400.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "1517.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "5150.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "6809.34"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "2960.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "870.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "769.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1649.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "1200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "8200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "4621.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL CANINDÉ",
+   "valor": "12000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "10361.88"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "750.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "25093.70",
+  "B2": "4745.06",
+  "B3": "58500.72"
+ },
+ "total_despesas": "88339.48",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-57981.48",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "121.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-57981.48",
+   "desconto": "0.00",
+   "liquido": "-57981.48"
+  },
+  {
+   "clube": "Mixto (MT)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/05/2026 10:48",
+ "extras": {
+  "codigo_bf": "031369"
+ },
+ "avisos": [],
+ "conferencia": []
+}

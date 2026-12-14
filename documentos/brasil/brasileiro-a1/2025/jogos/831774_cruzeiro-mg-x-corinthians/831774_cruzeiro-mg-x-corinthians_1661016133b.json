@@ -1,0 +1,210 @@
+{
+ "arquivo": "831774_cruzeiro-mg-x-corinthians_1661016133b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "18741",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO SAF - MG X CORINTHIANS - SP",
+ "mandante": "CRUZEIRO SAF - MG",
+ "visitante": "CORINTHIANS - SP",
+ "data": "2025-09-07",
+ "horario": "10:30",
+ "rodada": "1",
+ "num_jogo": "133",
+ "estadio": "INDEPENDÊNCIA",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA VISITANTE - CADEIRA ISMENIA - INTEIRA",
+   "disponivel": 993,
+   "devolvidos": 0,
+   "vendidos": 993,
+   "preco": "20.00",
+   "arrecadacao": "19860.00"
+  },
+  {
+   "localizacao": "CADEIRA VISITANTE - CONVENIOS, AUTORIDADES E SERVIÇOS - INTEIRA",
+   "disponivel": 3325,
+   "devolvidos": 0,
+   "vendidos": 3325,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - CADEIRA ISMENIA VISITANTE - INTEIRA",
+   "disponivel": 120,
+   "devolvidos": 0,
+   "vendidos": 120,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - CADEIRA PITANGUI/MINAS/ISMENIA - INTEIRA",
+   "disponivel": 2857,
+   "devolvidos": 0,
+   "vendidos": 2857,
+   "preco": "40.00",
+   "arrecadacao": "114280.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - CADEIRA PITANGUI/MINAS/ISMENIA - MEIA",
+   "disponivel": 2151,
+   "devolvidos": 0,
+   "vendidos": 2151,
+   "preco": "20.00",
+   "arrecadacao": "43020.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - ESPECIAL PITANGUI/MINAS/ISMENIA - INTEIRA",
+   "disponivel": 9308,
+   "devolvidos": 0,
+   "vendidos": 9308,
+   "preco": "20.00",
+   "arrecadacao": "186160.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - ESPECIAL PITANGUI/MINAS/ISMENIA - INTEIRA",
+   "disponivel": 176,
+   "devolvidos": 0,
+   "vendidos": 176,
+   "preco": "20.00",
+   "arrecadacao": "3520.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - VIP ESPEICAIL MINAS/PITANGUI/ISMENIA - INTEIRA",
+   "disponivel": 245,
+   "devolvidos": 0,
+   "vendidos": 245,
+   "preco": "20.00",
+   "arrecadacao": "4900.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 19175,
+  "devolvidos": 0,
+  "vendidos": 19175
+ },
+ "receita_bruta": "371740.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "613.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "3% - ISS [RENDA BRUTA] CLUBE",
+   "valor": "11152.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "18587.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DE SERVIÇOS TERCEIRIZADOS",
+   "valor": "5029.04"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "1035.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "7746.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "25145.22"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "5175.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SUPERVISORES IMPRENSA E ACESSO AO CAMPO",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "667.03"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "613.60",
+  "B2": "29739.20",
+  "B3": "46297.59"
+ },
+ "total_despesas": "76650.39",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "295089.61",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1970.39"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "534.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "56.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "233.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1201.68"
+  }
+ ],
+ "total_descontos": "3996.17",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO SAF - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "295089.61"
+  },
+  {
+   "clube": "CORINTHIANS - SP",
+   "cnpj": "61.902.722/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/09/2025 16:50:50",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

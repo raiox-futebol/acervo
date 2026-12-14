@@ -1,0 +1,755 @@
+{
+ "arquivo": "828243_nautico-x-acaua_205101631se.pdf",
+ "campeonato": "Brasileiro Feminino - A3/2024",
+ "rodada": "2",
+ "num_jogo": 31,
+ "data": "2024-04-28",
+ "horario": "15:00",
+ "estadio": "Eládio de Barros Carvalho",
+ "cidade": "Recife",
+ "mandante": {
+  "clube": {
+   "nome": "Náutico",
+   "uf": "PE"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "IARA",
+    "nome": "Iara Maria Alves Bezerra",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "827385",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "tania",
+    "nome": "Tania Silva da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "827864",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "THAY SANTOS",
+    "nome": "Tainara Luiza dos Sa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "669272",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Grazy",
+    "nome": "Graziely da Silva Romero",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "696183",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Ana",
+    "nome": "Ana Laís da Conceiçã ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "673734",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Talya",
+    "nome": "Talya Thially Bezerr ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "716640",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Lêlê",
+    "nome": "Leticia Melo Andrade ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "789609",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Eduarda",
+    "nome": "Maria Eduarda Gomes ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "733395",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Manu",
+    "nome": "Marnuella Collier de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "827851",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Luisa",
+    "nome": "Luisa Tannus Farias",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "829640",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "CAROL",
+    "nome": "Caroline Dias de Araujo",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "609399",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Livian",
+    "nome": "Livian Sabryna dos S ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "790585",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Emily",
+    "nome": "Emily Maria da Silva ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "673813",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Geovanna",
+    "nome": "Geovanna Karen Santo ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "716639",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "BRUNA",
+    "nome": "Bruna Carvalho Veloz ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "847997",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "EDNA",
+    "nome": "Edna da Conceicao Li ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "813619",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Aninha",
+    "nome": "Anna Beatriz Oliveir ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "696516",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "LARA",
+    "nome": "Lara de Vasconcelos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "844983",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Ester",
+    "nome": "Maria Ester Alves Si ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "587188",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Lucelia",
+    "nome": "Lucelia Maria de Farias",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "455312",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "Manu",
+    "nome": "Manuela Rodrigues da ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "673479",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "ANA",
+    "nome": "Ana Carolina dos San ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "848000",
+    "nome_truncado": true
+   },
+   {
+    "numero": 31,
+    "apelido": "THACIANE",
+    "nome": "Thaciane Vitoria do ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "848001",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Fabya Cavalcante Dos Santos"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Jefferson Felipe Alves De Almeida"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Felipe Silva Fragoso"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Hugo Albuquerque Felix De Moura"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Micael De Oliveira Vasconcelos"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Paulo Sergio Renne Gomes Silva"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Acauã Futebol Clube",
+   "uf": "AL"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Ninha",
+    "nome": "Maria Nierys Goncalv ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "747961",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "BEATRIZ",
+    "nome": "Beatriz Andrade",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "787821",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "MILENA",
+    "nome": "Milena Mirna dos San ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "709779",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Bido",
+    "nome": "Maria Aldenisia dos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "593655",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "ANDRESSA",
+    "nome": "Andressa Silva Nascimento",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "595999",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "KASSINHA",
+    "nome": "Kassia Lydiane dos S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "638759",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Daiane",
+    "nome": "Daiane da Silva Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "395559",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "ARIELLY",
+    "nome": "Arielly dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "764357",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Valeria",
+    "nome": "Josefa Valeria dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "677810",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "DAYANE",
+    "nome": "Dayane Pereira de Souza",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "780007",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "ERICA",
+    "nome": "Erica Maria Souza Lira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "591546",
+    "nome_truncado": false
+   },
+   {
+    "numero": 1,
+    "apelido": "Ana",
+    "nome": "Ana Carolina Alves d ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "370052",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Evellyn",
+    "nome": "Maria Evellyn Quitin ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "729364",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "JENI",
+    "nome": "Jennifer Batista Sil ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "591371",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Deyse",
+    "nome": "Deyse Gabriele Gomes ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "764402",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Ana",
+    "nome": "Ana Cristina da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "457535",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "SAMARA",
+    "nome": "Samara Raisa dos San ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "591530",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Bruno César Lima Dos Santos"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "John Victor Teixeira Santos"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Beatriz Pereira Braga"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Jorge Ricardo Queiroz De Andrade"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Kaique Ismael Cruz Dos Santos"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Nairon Pereira de Lira",
+   "categoria": "CD",
+   "uf": "PE"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Priscilla Fernandes E Silva",
+   "categoria": "CD",
+   "uf": "PE"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Victor Matheus de Lavor Paes Barreto",
+   "categoria": "AB",
+   "uf": "PE"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Luiz Fernando do Nascimento Silva",
+   "categoria": "ASPIRANTE",
+   "uf": "PE"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Ana Karina Marques Valentin",
+   "categoria": "CBF",
+   "uf": "PE"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:03"
+  },
+  "termino": {
+   "1T": "15:48",
+   "2T": "16:54"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "3 min",
+   "2T": "6 min"
+  },
+  "placar_1t": [
+   0,
+   1
+  ],
+  "placar_final": [
+   2,
+   2
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "1T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Arielly dos Santos",
+   "equipe": "Acauã Futebol Clube/AL"
+  },
+  {
+   "momento": {
+    "tempo": "01:00",
+    "periodo": "2T",
+    "minuto": 1,
+    "acrescimo": null
+   },
+   "numero": 20,
+   "tipo": "NR",
+   "jogadora": "Lucelia Maria de Farias",
+   "equipe": "Náutico/PE"
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "2T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Arielly dos Santos",
+   "equipe": "Acauã Futebol Clube/AL"
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "numero": 20,
+   "tipo": "PN",
+   "jogadora": "Lucelia Maria de Farias",
+   "equipe": "Náutico/PE"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "1T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 2,
+   "pessoa": "Tania Silva da Silva",
+   "equipe": "Náutico/PE",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por dar uma entrada de maneira temeráia na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "28:00",
+    "periodo": "1T",
+    "minuto": 28,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Maria Aldenisia dos Santos Silva",
+   "equipe": "Acauã Futebol Clube/AL",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por dar um calço de maneira temerária em sua adversária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "28:00",
+    "periodo": "1T",
+    "minuto": 28,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 12,
+   "pessoa": "Maria Nierys Goncalves Farias",
+   "equipe": "Acauã Futebol Clube/AL",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Por desaprovar com palavras as decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "1T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "equipe": "Náutico/PE",
+   "entrou_numero": 20,
+   "entrou": "Lucelia Maria de Farias",
+   "saiu_numero": 9,
+   "saiu": "Marnuella Collier de Brito"
+  },
+  {
+   "momento": {
+    "tempo": "12:00",
+    "periodo": "2T",
+    "minuto": 12,
+    "acrescimo": null
+   },
+   "equipe": "Náutico/PE",
+   "entrou_numero": 17,
+   "entrou": "Anna Beatriz Oliveira Souza ...",
+   "saiu_numero": 10,
+   "saiu": "Luisa Tannus Farias"
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "equipe": "Náutico/PE",
+   "entrou_numero": 15,
+   "entrou": "Bruna Carvalho Velozo de Melo",
+   "saiu_numero": 2,
+   "saiu": "Tania Silva da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "equipe": "Náutico/PE",
+   "entrou_numero": 16,
+   "entrou": "Edna da Conceicao Lima de As...",
+   "saiu_numero": 11,
+   "saiu": "Caroline Dias de Araujo"
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "equipe": "Acauã Futebol Clube/AL",
+   "entrou_numero": 15,
+   "entrou": "Deyse Gabriele Gomes dos San...",
+   "saiu_numero": 10,
+   "saiu": "Josefa Valeria dos Santos"
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "equipe": "Náutico/PE",
+   "entrou_numero": 31,
+   "entrou": "Thaciane Vitoria do Nascimento",
+   "saiu_numero": 6,
+   "saiu": "Talya Thially Bezerra da Costa"
+  },
+  {
+   "momento": {
+    "tempo": "27:00",
+    "periodo": "2T",
+    "minuto": 27,
+    "acrescimo": null
+   },
+   "equipe": "Acauã Futebol Clube/AL",
+   "entrou_numero": 4,
+   "entrou": "Maria Evellyn Quitino da Silva",
+   "saiu_numero": 7,
+   "saiu": "Kassia Lydiane dos Santos Fa..."
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "equipe": "Acauã Futebol Clube/AL",
+   "entrou_numero": 17,
+   "entrou": "Samara Raisa dos Santos Aruajo",
+   "saiu_numero": 13,
+   "saiu": "Erica Maria Souza Lira"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal",
+ "motivo_atraso_acrescimos": "Não houve atrasos.\nacréscimos devido as paradas para substituições e atendimentos as jogadoras supostamente lesionadas.",
+ "observacoes_eventuais": "Aos 33 minutos do primeiro tempo a partida foi paralisada para um atendimento médico a atleta da equipe do acauã futebol clube a sra\nmilena mirna dos santos morais nº03, após a entrada da médica a dra. beatriz pereira braga, um torcedor da equipe do clube náutico\ncapibaribe não identificado, proferiu de forma preconceituosa as seguintes palavras, \"para essa médica entrar tem que ter um carrinho só pra\nela, que ela ta gorda.\" após isso o referido torcedor foi retirado do estadio por um segurança privado, não sendo possivel identifica-lo.",
+ "relatorio_assistente": "Nada houve",
+ "publicacao": "28/04/2024 18:29",
+ "emissao": "28/04/2024 18:29",
+ "avisos": []
+}

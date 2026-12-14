@@ -1,0 +1,144 @@
+{
+ "arquivo": "823664_bahia-x-realbrasilia_166101649b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "14124",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "BAHIA - BA X REAL BRASÍLIA - DF",
+ "mandante": "BAHIA - BA",
+ "visitante": "REAL BRASÍLIA - DF",
+ "data": "2023-04-16",
+ "horario": "18:00",
+ "rodada": "7",
+ "num_jogo": "49",
+ "estadio": "PITUAÇU",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "LESTE ARQUIBANCADA - PROMOCIONAL - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 0,
+   "vendidos": 200,
+   "preco": "1.00",
+   "arrecadacao": "200.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 200,
+  "devolvidos": 0,
+  "vendidos": 200
+ },
+ "receita_bruta": "200.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "8.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "5.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "10.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "10.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1117.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "332.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "5585.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS QUADRO MÓVEL",
+   "valor": "550.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "755.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "481.11"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1660.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8.00",
+  "B2": "25.00",
+  "B3": "10481.19"
+ },
+ "total_despesas": "10514.19",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10314.19",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "182.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "128.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "83.00"
+  }
+ ],
+ "total_descontos": "394.10",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "15.193.923/0001-84",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-10314.19"
+  },
+  {
+   "clube": "REAL BRASÍLIA - DF",
+   "cnpj": "00.069.949/0001-48",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/04/2023 10:03:36",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

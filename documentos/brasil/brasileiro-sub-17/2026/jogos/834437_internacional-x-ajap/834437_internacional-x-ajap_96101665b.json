@@ -1,0 +1,134 @@
+{
+ "arquivo": "834437_internacional-x-ajap_96101665b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "20666",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "INTERNACIONAL - RS X SOCIEDADADE ESPORTIVA E RECREATIVA AJAP - SC",
+ "mandante": "INTERNACIONAL - RS",
+ "visitante": "SOCIEDADADE ESPORTIVA E RECREATIVA AJAP - SC",
+ "data": "2026-07-04",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "65",
+ "estadio": "CT FUTVIDA",
+ "cidade": "VIAMAO",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 99,
+   "devolvidos": 0,
+   "vendidos": 99,
+   "preco": "10.00",
+   "arrecadacao": "990.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 99,
+  "devolvidos": 0,
+  "vendidos": 99
+ },
+ "receita_bruta": "990.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.17"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "49.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "49.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "649.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "981.64"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3245.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "6228.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "4908.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE BOMBEIRO",
+   "valor": "380.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2906.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.17",
+  "B2": "99.00",
+  "B3": "19298.04"
+ },
+ "total_despesas": "19400.21",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-18410.21",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "338.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "245.41"
+  }
+ ],
+ "total_descontos": "583.66",
+ "divisao": [
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": "92.894.500/0001-32",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-18410.21"
+  },
+  {
+   "clube": "SOCIEDADADE ESPORTIVA E RECREATIVA AJAP - SC",
+   "cnpj": "83.524.082/0001-09",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/07/2026 14:59:40",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

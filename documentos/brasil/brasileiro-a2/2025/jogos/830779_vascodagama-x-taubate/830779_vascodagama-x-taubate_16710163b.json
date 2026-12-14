@@ -1,0 +1,110 @@
+{
+ "arquivo": "830779_vascodagama-x-taubate_16710163b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "01",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO AZ - 2025",
+ "jogo": "VASCO DA GAMA SAF X AD TAUBATÉ - SP",
+ "mandante": "VASCO DA GAMA SAF",
+ "visitante": "AD TAUBATÉ - SP",
+ "data": "2025-04-20",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "NIVALDO PEREIRA",
+ "cidade": "Mad",
+ "estadio_uf": "RJ",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "3631.50"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "134.54"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL E DELEGADO",
+   "valor": "990.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,032)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "4756.04"
+ },
+ "total_despesas": "4756.04",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4756.04",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "35.20"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "35.20",
+ "divisao": [
+  {
+   "clube": "VASCO DA GAMA SAF",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-4756.04",
+   "desconto": null,
+   "liquido": "-4756.04"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "4756.04",
+  "ocr_ajustes": "receita líquida: 4756.04 -> -4756.04; divisão VASCO DA GAMA SAF saldo: 4756.04 -> -4756.04"
+ },
+ "avisos": [
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=1605-1714): conferir"
+ ],
+ "conferencia": []
+}

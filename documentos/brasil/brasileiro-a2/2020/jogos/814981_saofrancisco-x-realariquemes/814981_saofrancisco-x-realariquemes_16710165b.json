@@ -1,0 +1,139 @@
+{
+ "arquivo": "814981_saofrancisco-x-realariquemes_16710165b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "9892",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "SÃO FRANCISCO - BA X REAL DESPORTIVO - RO",
+ "mandante": "SÃO FRANCISCO - BA",
+ "visitante": "REAL DESPORTIVO - RO",
+ "data": "2020-03-15",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "5",
+ "estadio": "JUNQUEIRA AYRES",
+ "cidade": "SAO FRANCISCO DO CONDE",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - PROMOCIONAL - INTEIRA",
+   "disponivel": 31,
+   "devolvidos": 0,
+   "vendidos": 31,
+   "preco": "1.00",
+   "arrecadacao": "31.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 31,
+  "devolvidos": 0,
+  "vendidos": 31
+ },
+ "receita_bruta": "31.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.24"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "1.55"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "1.55"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "1.55"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "479.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "54.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2396.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "30.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "274.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "962.45"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.24",
+  "B2": "4.65",
+  "B3": "4196.57"
+ },
+ "total_despesas": "4202.46",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4171.46",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "29.70"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "55.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "13.50"
+  }
+ ],
+ "total_descontos": "98.20",
+ "divisao": [
+  {
+   "clube": "SÃO FRANCISCO - BA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4171.46"
+  },
+  {
+   "clube": "REAL DESPORTIVO - RO",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/03/2020 10:05:39",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,87 @@
+{
+ "arquivo": "830954_criciuma-x-toledo_205101623b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "17578",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CRICIÚMA - SC X TOLEDO - PR",
+ "mandante": "CRICIÚMA - SC",
+ "visitante": "TOLEDO - PR",
+ "data": "2025-05-04",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "23",
+ "estadio": "CT DO CRICIÚMA 1",
+ "cidade": "CRICIUMA",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 25,
+   "devolvidos": 0,
+   "vendidos": 25,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 25,
+  "devolvidos": 0,
+  "vendidos": 25
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1050.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.80",
+  "B3": "1050.00"
+ },
+ "total_despesas": "1050.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1050.80",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "156.20"
+  }
+ ],
+ "total_descontos": "156.20",
+ "divisao": [
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1050.80"
+  },
+  {
+   "clube": "TOLEDO - PR",
+   "cnpj": "06.088.675/0001-10",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/05/2025 15:57:12",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

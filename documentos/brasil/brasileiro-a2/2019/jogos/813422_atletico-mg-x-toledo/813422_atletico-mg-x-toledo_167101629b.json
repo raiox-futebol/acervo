@@ -1,0 +1,132 @@
+{
+ "arquivo": "813422_atletico-mg-x-toledo_167101629b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "6958",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "ATLÉTICO - MG X TOLEDO ESPORTE CLUBE - PR",
+ "mandante": "ATLÉTICO - MG",
+ "visitante": "TOLEDO ESPORTE CLUBE - PR",
+ "data": "2019-04-11",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "29",
+ "estadio": "ESTÁDIO DAS ALTEROSAS",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 0,
+   "vendidos": 200,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 200,
+  "devolvidos": 0,
+  "vendidos": 200
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "16.76"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "10.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "472.06"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "228.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2360.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INGRESSOS [R$0,18 POR INGRESSO]",
+   "valor": "36.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "1140.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "26.76",
+  "B3": "5236.36"
+ },
+ "total_despesas": "5263.12",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5263.12",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "259.63"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "125.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "25.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "51.50"
+  }
+ ],
+ "total_descontos": "461.78",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO - MG",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5263.12"
+  },
+  {
+   "clube": "TOLEDO ESPORTE CLUBE - PR",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/04/2019 18:47:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

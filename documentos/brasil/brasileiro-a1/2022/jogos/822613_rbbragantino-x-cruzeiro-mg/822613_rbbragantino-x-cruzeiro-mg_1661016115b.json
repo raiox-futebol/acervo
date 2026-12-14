@@ -1,0 +1,156 @@
+{
+ "arquivo": "822613_rbbragantino-x-cruzeiro-mg_1661016115b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "115/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Red Bull Bragantino x Cruzeiro SAF (MG)",
+ "mandante": "Red Bull Bragantino",
+ "visitante": "Cruzeiro SAF (MG)",
+ "data": "2022-08-07",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "CT Red Bull Brasil",
+ "cidade": "Jarinu",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Arquibancada - Meia",
+   "disponivel": 72,
+   "devolvidos": 0,
+   "vendidos": 72,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 72,
+  "devolvidos": 0,
+  "vendidos": 72
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "2.88"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "762.88"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "585.35"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "5000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "452.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "3814.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "726.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "469.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "660.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Prestadores de Serviços",
+   "valor": "5637.77"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "2000.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.88",
+  "B2": "762.88",
+  "B3": "19745.92"
+ },
+ "total_despesas": "20511.68",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-20511.68",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "230.30"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Red Bull Bragantino",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-20511.68",
+   "desconto": "500.00",
+   "liquido": "-21011.68"
+  },
+  {
+   "clube": "Cruzeiro SAF (MG)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/08/2022 12:03",
+ "extras": {
+  "codigo_bf": "003695"
+ },
+ "avisos": [],
+ "conferencia": []
+}

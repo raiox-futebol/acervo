@@ -1,0 +1,102 @@
+{
+ "arquivo": "813341_avai-kindermann-x-audax_166101668b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "8207",
+ "competicao": "BRASILEIRO FEMININO A-1 FEMININO",
+ "jogo": "KINDERMANN - SC X AUDAX - SP",
+ "mandante": "KINDERMANN - SC",
+ "visitante": "AUDAX - SP",
+ "data": "2019-05-15",
+ "horario": "15:00",
+ "rodada": "9",
+ "num_jogo": "68",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 182,
+   "devolvidos": 0,
+   "vendidos": 182,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 182,
+  "devolvidos": 0,
+  "vendidos": 182
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "9.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "503.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2516.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3100.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "9.10",
+  "B3": "6119.20"
+ },
+ "total_despesas": "6128.30",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6128.30",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "196.46"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "60.50"
+  }
+ ],
+ "total_descontos": "256.96",
+ "divisao": [
+  {
+   "clube": "KINDERMANN - SC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6128.30"
+  },
+  {
+   "clube": "AUDAX - SP",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/05/2019 14:53:36",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

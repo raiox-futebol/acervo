@@ -1,0 +1,106 @@
+{
+ "arquivo": "830787_minasbrasilia-x-vascodagama_167101611b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": null,
+ "numero": "17455",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "MINAS BRASILIA - DF X VASCO DA GAMA S.A.F. - RJ",
+ "mandante": "MINAS BRASILIA - DF",
+ "visitante": "VASCO DA GAMA S.A.F. - RJ",
+ "data": "2025-04-27",
+ "horario": "16:00",
+ "rodada": "2",
+ "num_jogo": "11",
+ "estadio": "VALMIR BEZERRA",
+ "cidade": "GAMA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "OESTE ARQUIBANCADA - IGRESSO PROMOCIONAL - MEIA",
+   "disponivel": 117,
+   "devolvidos": 0,
+   "vendidos": 117,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 117,
+  "devolvidos": 0,
+  "vendidos": 117
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.74"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "314.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1585.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2003.74",
+  "B3": "4789.80"
+ },
+ "total_despesas": "6793.54",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6793.54",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "MINAS BRASILIA - DF",
+   "cnpj": "00.039.248/0001-66",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6793.54"
+  },
+  {
+   "clube": "VASCO DA GAMA S.A.F. - RJ",
+   "cnpj": "47.589.413/0001-17",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2025 10:41:44",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

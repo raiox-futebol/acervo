@@ -1,0 +1,118 @@
+{
+ "arquivo": "832779_paysandu-x-vilanova-go_167101664b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "20022",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "PAYSANDU - PA X VILA NOVA - GO",
+ "mandante": "PAYSANDU - PA",
+ "visitante": "VILA NOVA - GO",
+ "data": "2026-05-09",
+ "horario": "15:30",
+ "rodada": "8",
+ "num_jogo": "64",
+ "estadio": "ESTÁDIO MUNICIPAL DE AUGUSTO CORRÊA - ESTRELÃO",
+ "cidade": "AUGUSTO CORREA",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "238.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO",
+   "valor": "4300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GANDULAS",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "HOSPEDAGEM",
+   "valor": "5100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE",
+   "valor": "391.14"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "2270.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE",
+   "valor": "6500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "VAR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "VAR",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "19399.14"
+ },
+ "total_despesas": "19399.14",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-19399.14",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "130.89"
+  }
+ ],
+ "total_descontos": "130.89",
+ "divisao": [
+  {
+   "clube": "PAYSANDU - PA",
+   "cnpj": "04.982.484/0001-72",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-19399.14"
+  },
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "12/05/2026 14:51:15",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

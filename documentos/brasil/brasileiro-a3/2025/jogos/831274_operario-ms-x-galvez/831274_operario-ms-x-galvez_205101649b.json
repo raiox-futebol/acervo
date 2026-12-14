@@ -1,0 +1,101 @@
+{
+ "arquivo": "831274_operario-ms-x-galvez_205101649b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MS",
+ "federacao": "FEDERACAO DE FUTEBOL DO MATO GROSSO DO SUL",
+ "numero": "17723",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "OPERÁRIO - MS X GALVEZ - AC",
+ "mandante": "OPERÁRIO - MS",
+ "visitante": "GALVEZ - AC",
+ "data": "2025-05-18",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "49",
+ "estadio": "JACQUES DA LUZ",
+ "cidade": "CAMPO GRANDE",
+ "estadio_uf": "MS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 250,
+   "devolvidos": 32,
+   "vendidos": 218,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 250,
+  "devolvidos": 32,
+  "vendidos": 218
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.98"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GANDULAS",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MAQUEIROS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "900.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.98",
+  "B3": "4100.00"
+ },
+ "total_despesas": "4106.98",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4106.98",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "OPERÁRIO - MS",
+   "cnpj": "03.124.229/0001-26",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4106.98"
+  },
+  {
+   "clube": "GALVEZ - AC",
+   "cnpj": "16.807.105/0001-97",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/05/2025 18:13:00",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

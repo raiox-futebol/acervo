@@ -1,0 +1,144 @@
+{
+ "arquivo": "826437_realbrasilia-x-flamengo-rj_1661016101b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "16045",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "REAL BRASÍLIA - DF X FLAMENGO - RJ",
+ "mandante": "REAL BRASÍLIA - DF",
+ "visitante": "FLAMENGO - RJ",
+ "data": "2024-06-15",
+ "horario": "21:00",
+ "rodada": "13",
+ "num_jogo": "101",
+ "estadio": "VALMIR BEZERRA",
+ "cidade": "GAMA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA PROMOCIONAL - ARQUIBANCADA - MEIA",
+   "disponivel": 54,
+   "devolvidos": 0,
+   "vendidos": 54,
+   "preco": "15.00",
+   "arrecadacao": "810.00"
+  },
+  {
+   "localizacao": "OESTE ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 170,
+   "devolvidos": 0,
+   "vendidos": 170,
+   "preco": "15.00",
+   "arrecadacao": "2550.00"
+  },
+  {
+   "localizacao": "OESTE ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 13,
+   "devolvidos": 0,
+   "vendidos": 13,
+   "preco": "30.00",
+   "arrecadacao": "390.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 237,
+  "devolvidos": 0,
+  "vendidos": 237
+ },
+ "receita_bruta": "3750.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "7.58"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "187.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "187.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "540.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULATÓRIO",
+   "valor": "2800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2683.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2007.58",
+  "B2": "375.00",
+  "B3": "11093.00"
+ },
+ "total_despesas": "13475.58",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9725.58",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "REAL BRASÍLIA - DF",
+   "cnpj": "00.069.949/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9725.58"
+  },
+  {
+   "clube": "FLAMENGO - RJ",
+   "cnpj": "33.649.575/0001-99",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/06/2024 13:30:24",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

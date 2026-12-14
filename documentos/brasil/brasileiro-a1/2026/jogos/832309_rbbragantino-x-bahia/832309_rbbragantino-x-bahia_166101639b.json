@@ -1,0 +1,144 @@
+{
+ "arquivo": "832309_rbbragantino-x-bahia_166101639b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "39/2026",
+ "competicao": "Brasileiro Feminino A-1 - Amador",
+ "jogo": "Red Bull Bragantino x Bahia SAF (BA)",
+ "mandante": "Red Bull Bragantino",
+ "visitante": "Bahia SAF (BA)",
+ "data": "2026-03-28",
+ "horario": "17:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Benito Agnelo Castellano",
+ "cidade": "Rio Claro",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA COBERTA - VENDA PROIBIDA",
+   "disponivel": 48,
+   "devolvidos": 0,
+   "vendidos": 48,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA DESCOBERTA SUL - VENDA PROIBIDA",
+   "disponivel": 12,
+   "devolvidos": 0,
+   "vendidos": 12,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 60,
+  "devolvidos": 0,
+  "vendidos": 60
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "14000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "1.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "9800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "1126.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "7179.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "1261.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1091.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "10100.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "14001.92",
+  "B2": "0.00",
+  "B3": "30558.76"
+ },
+ "total_despesas": "44560.68",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-44560.68",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Red Bull Bragantino",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-44560.68",
+   "desconto": "0.00",
+   "liquido": "-44560.68"
+  },
+  {
+   "clube": "Bahia SAF (BA)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/03/2026 15:08",
+ "extras": {
+  "codigo_bf": "028643"
+ },
+ "avisos": [],
+ "conferencia": []
+}

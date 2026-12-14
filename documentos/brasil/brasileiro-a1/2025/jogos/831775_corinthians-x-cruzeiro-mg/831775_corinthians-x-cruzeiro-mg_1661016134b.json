@@ -1,0 +1,719 @@
+{
+ "arquivo": "831775_corinthians-x-cruzeiro-mg_1661016134b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "134/2025",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Corinthians x Cruzeiro SAF (MG)",
+ "mandante": "Corinthians",
+ "visitante": "Cruzeiro SAF (MG)",
+ "data": "2025-09-14",
+ "horario": "10:30",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Neo Química Arena",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CAMAROTES - Carnê de Relacionamento",
+   "disponivel": 206,
+   "devolvidos": 0,
+   "vendidos": 206,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTES - Carnê - Venda Proibida",
+   "disponivel": 487,
+   "devolvidos": 0,
+   "vendidos": 487,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "LESTE INFERIOR CENTRAL - Inteira",
+   "disponivel": 1606,
+   "devolvidos": 0,
+   "vendidos": 1606,
+   "preco": "50.00",
+   "arrecadacao": "80300.00"
+  },
+  {
+   "localizacao": "LESTE INFERIOR CENTRAL - Meia",
+   "disponivel": 70,
+   "devolvidos": 0,
+   "vendidos": 70,
+   "preco": "25.00",
+   "arrecadacao": "1750.00"
+  },
+  {
+   "localizacao": "LESTE INFERIOR CENTRAL - Fiel Torcedor",
+   "disponivel": 2488,
+   "devolvidos": 0,
+   "vendidos": 2488,
+   "preco": "33.00",
+   "arrecadacao": "82104.00"
+  },
+  {
+   "localizacao": "LESTE INFERIOR CENTRAL - Fiel Torcedor",
+   "disponivel": 541,
+   "devolvidos": 0,
+   "vendidos": 541,
+   "preco": "30.00",
+   "arrecadacao": "16230.00"
+  },
+  {
+   "localizacao": "LESTE INFERIOR CENTRAL - Carnê - Venda Proibida",
+   "disponivel": 160,
+   "devolvidos": 0,
+   "vendidos": 160,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "LESTE INFERIOR CENTRAL - Lei nº18.159- Gratuidade menor de 2 anos",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "LESTE INFERIOR LATERAL - Inteira",
+   "disponivel": 2646,
+   "devolvidos": 0,
+   "vendidos": 2646,
+   "preco": "50.00",
+   "arrecadacao": "132300.00"
+  },
+  {
+   "localizacao": "LESTE INFERIOR LATERAL - Meia",
+   "disponivel": 84,
+   "devolvidos": 0,
+   "vendidos": 84,
+   "preco": "25.00",
+   "arrecadacao": "2100.00"
+  },
+  {
+   "localizacao": "LESTE INFERIOR LATERAL - Fiel Torcedor",
+   "disponivel": 198,
+   "devolvidos": 0,
+   "vendidos": 198,
+   "preco": "30.00",
+   "arrecadacao": "5940.00"
+  },
+  {
+   "localizacao": "LESTE INFERIOR LATERAL - Fiel Torcedor",
+   "disponivel": 1023,
+   "devolvidos": 0,
+   "vendidos": 1023,
+   "preco": "33.00",
+   "arrecadacao": "33759.00"
+  },
+  {
+   "localizacao": "LESTE INFERIOR LATERAL - Carnê - Venda Proibida",
+   "disponivel": 223,
+   "devolvidos": 0,
+   "vendidos": 223,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "LESTE SUPERIOR CENTRAL - Inteira",
+   "disponivel": 2791,
+   "devolvidos": 0,
+   "vendidos": 2791,
+   "preco": "40.00",
+   "arrecadacao": "111640.00"
+  },
+  {
+   "localizacao": "LESTE SUPERIOR CENTRAL - Meia",
+   "disponivel": 45,
+   "devolvidos": 0,
+   "vendidos": 45,
+   "preco": "20.00",
+   "arrecadacao": "900.00"
+  },
+  {
+   "localizacao": "LESTE SUPERIOR CENTRAL - Fiel Torcedor",
+   "disponivel": 711,
+   "devolvidos": 0,
+   "vendidos": 711,
+   "preco": "25.00",
+   "arrecadacao": "17775.00"
+  },
+  {
+   "localizacao": "LESTE SUPERIOR CENTRAL - Fiel Torcedor",
+   "disponivel": 303,
+   "devolvidos": 0,
+   "vendidos": 303,
+   "preco": "23.00",
+   "arrecadacao": "6969.00"
+  },
+  {
+   "localizacao": "LESTE SUPERIOR LATERAL - Inteira",
+   "disponivel": 2072,
+   "devolvidos": 0,
+   "vendidos": 2072,
+   "preco": "40.00",
+   "arrecadacao": "82880.00"
+  },
+  {
+   "localizacao": "LESTE SUPERIOR LATERAL - Meia",
+   "disponivel": 34,
+   "devolvidos": 0,
+   "vendidos": 34,
+   "preco": "20.00",
+   "arrecadacao": "680.00"
+  },
+  {
+   "localizacao": "LESTE SUPERIOR LATERAL - Fiel Torcedor",
+   "disponivel": 428,
+   "devolvidos": 0,
+   "vendidos": 428,
+   "preco": "25.00",
+   "arrecadacao": "10700.00"
+  },
+  {
+   "localizacao": "LESTE SUPERIOR LATERAL - Fiel Torcedor",
+   "disponivel": 278,
+   "devolvidos": 0,
+   "vendidos": 278,
+   "preco": "23.00",
+   "arrecadacao": "6394.00"
+  },
+  {
+   "localizacao": "LESTE SUPERIOR LATERAL - Lei nº18.159- Gratuidade menor de 2 anos",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "NORTE - Inteira",
+   "disponivel": 4689,
+   "devolvidos": 0,
+   "vendidos": 4689,
+   "preco": "30.00",
+   "arrecadacao": "140670.00"
+  },
+  {
+   "localizacao": "NORTE - Meia",
+   "disponivel": 88,
+   "devolvidos": 0,
+   "vendidos": 88,
+   "preco": "15.00",
+   "arrecadacao": "1320.00"
+  },
+  {
+   "localizacao": "NORTE - Fiel Torcedor",
+   "disponivel": 3501,
+   "devolvidos": 0,
+   "vendidos": 3501,
+   "preco": "20.00",
+   "arrecadacao": "70020.00"
+  },
+  {
+   "localizacao": "NORTE - Carnê - Venda Proibida",
+   "disponivel": 415,
+   "devolvidos": 0,
+   "vendidos": 415,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "NORTE - Lei nº18.159- Gratuidade menor de 2 anos",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "OESTE BUSINESS - Carnê de Relacionamento",
+   "disponivel": 504,
+   "devolvidos": 0,
+   "vendidos": 504,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "OESTE BUSINESS - Carnê - Venda Proibida",
+   "disponivel": 54,
+   "devolvidos": 0,
+   "vendidos": 54,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR CENTRAL - Inteira",
+   "disponivel": 16,
+   "devolvidos": 0,
+   "vendidos": 16,
+   "preco": "80.00",
+   "arrecadacao": "1280.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR CENTRAL - Carnê de Relacionamento",
+   "disponivel": 447,
+   "devolvidos": 0,
+   "vendidos": 447,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR CENTRAL - Carnê - Venda Proibida",
+   "disponivel": 57,
+   "devolvidos": 0,
+   "vendidos": 57,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR CENTRAL - Lei nº18.159- Gratuidade menor de 2 anos",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR CORNER - Inteira",
+   "disponivel": 1729,
+   "devolvidos": 0,
+   "vendidos": 1729,
+   "preco": "60.00",
+   "arrecadacao": "103740.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR CORNER - Meia",
+   "disponivel": 49,
+   "devolvidos": 0,
+   "vendidos": 49,
+   "preco": "30.00",
+   "arrecadacao": "1470.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR CORNER - Carnê de Relacionamento",
+   "disponivel": 330,
+   "devolvidos": 0,
+   "vendidos": 330,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR CORNER - Fiel Torcedor",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "42.00",
+   "arrecadacao": "2100.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR CORNER - Fiel Torcedor",
+   "disponivel": 145,
+   "devolvidos": 0,
+   "vendidos": 145,
+   "preco": "40.00",
+   "arrecadacao": "5800.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR CORNER - Carnê - Venda Proibida",
+   "disponivel": 96,
+   "devolvidos": 0,
+   "vendidos": 96,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR LATERAL - Inteira",
+   "disponivel": 595,
+   "devolvidos": 0,
+   "vendidos": 595,
+   "preco": "60.00",
+   "arrecadacao": "35700.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR LATERAL - Meia",
+   "disponivel": 17,
+   "devolvidos": 0,
+   "vendidos": 17,
+   "preco": "30.00",
+   "arrecadacao": "510.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR LATERAL - Carnê de Relacionamento",
+   "disponivel": 409,
+   "devolvidos": 0,
+   "vendidos": 409,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR LATERAL - Fiel Torcedor",
+   "disponivel": 23,
+   "devolvidos": 0,
+   "vendidos": 23,
+   "preco": "42.00",
+   "arrecadacao": "966.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR LATERAL - Fiel Torcedor",
+   "disponivel": 23,
+   "devolvidos": 0,
+   "vendidos": 23,
+   "preco": "48.00",
+   "arrecadacao": "1104.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR LATERAL - Fiel Torcedor",
+   "disponivel": 56,
+   "devolvidos": 0,
+   "vendidos": 56,
+   "preco": "40.00",
+   "arrecadacao": "2240.00"
+  },
+  {
+   "localizacao": "OESTE INFERIOR LATERAL - Carnê - Venda Proibida",
+   "disponivel": 1309,
+   "devolvidos": 0,
+   "vendidos": 1309,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "OESTE SUPERIOR - Inteira",
+   "disponivel": 2324,
+   "devolvidos": 0,
+   "vendidos": 2324,
+   "preco": "50.00",
+   "arrecadacao": "116200.00"
+  },
+  {
+   "localizacao": "OESTE SUPERIOR - Meia",
+   "disponivel": 135,
+   "devolvidos": 0,
+   "vendidos": 135,
+   "preco": "25.00",
+   "arrecadacao": "3375.00"
+  },
+  {
+   "localizacao": "OESTE SUPERIOR - Carnê de Relacionamento",
+   "disponivel": 77,
+   "devolvidos": 0,
+   "vendidos": 77,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "OESTE SUPERIOR - Fiel Torcedor",
+   "disponivel": 11,
+   "devolvidos": 0,
+   "vendidos": 11,
+   "preco": "35.00",
+   "arrecadacao": "385.00"
+  },
+  {
+   "localizacao": "OESTE SUPERIOR - Fiel Torcedor",
+   "disponivel": 73,
+   "devolvidos": 0,
+   "vendidos": 73,
+   "preco": "40.00",
+   "arrecadacao": "2920.00"
+  },
+  {
+   "localizacao": "OESTE SUPERIOR - Fiel Torcedor",
+   "disponivel": 726,
+   "devolvidos": 0,
+   "vendidos": 726,
+   "preco": "33.00",
+   "arrecadacao": "23958.00"
+  },
+  {
+   "localizacao": "OESTE SUPERIOR - Fiel Torcedor",
+   "disponivel": 140,
+   "devolvidos": 0,
+   "vendidos": 140,
+   "preco": "30.00",
+   "arrecadacao": "4200.00"
+  },
+  {
+   "localizacao": "OESTE SUPERIOR - Carnê - Venda Proibida",
+   "disponivel": 281,
+   "devolvidos": 0,
+   "vendidos": 281,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "OESTE SUPERIOR - Lei nº18.159- Gratuidade menor de 2 anos",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SUL - Inteira",
+   "disponivel": 347,
+   "devolvidos": 0,
+   "vendidos": 347,
+   "preco": "40.00",
+   "arrecadacao": "13880.00"
+  },
+  {
+   "localizacao": "SUL - Meia",
+   "disponivel": 10,
+   "devolvidos": 0,
+   "vendidos": 10,
+   "preco": "20.00",
+   "arrecadacao": "200.00"
+  },
+  {
+   "localizacao": "SUL - Visitante - Inteira",
+   "disponivel": 576,
+   "devolvidos": 0,
+   "vendidos": 576,
+   "preco": "40.00",
+   "arrecadacao": "23040.00"
+  },
+  {
+   "localizacao": "SUL - Visitante - Meia",
+   "disponivel": 288,
+   "devolvidos": 0,
+   "vendidos": 288,
+   "preco": "20.00",
+   "arrecadacao": "5760.00"
+  },
+  {
+   "localizacao": "SUL - Fiel Torcedor",
+   "disponivel": 4222,
+   "devolvidos": 0,
+   "vendidos": 4222,
+   "preco": "20.00",
+   "arrecadacao": "84440.00"
+  },
+  {
+   "localizacao": "SUL - Carnê - Venda Proibida",
+   "disponivel": 291,
+   "devolvidos": 0,
+   "vendidos": 291,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SUL - Lei nº18.159- Gratuidade menor de 2 anos",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 40727,
+  "devolvidos": 0,
+  "vendidos": 40727
+ },
+ "receita_bruta": "1237699.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "1303.26"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2% ISS",
+   "valor": "24753.98"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "4567.99"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "61884.95"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "14873.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "7450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "8100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "4724.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "33359.94"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "870.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Banheiros Químicos",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "19680.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CET",
+   "valor": "14870.24"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "769.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Emissão de Ingressos",
+   "valor": "92976.32"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "9049.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "3578.69"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "1200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gradeamento",
+   "valor": "8682.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "73390.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "4900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Monitoramento Por Imagem",
+   "valor": "3476.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OFICIAIS CBF (SUPERVISOR E COORDENADOR)",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "70640.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "193335.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "7480.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1303.26",
+  "B2": "91206.92",
+  "B3": "577403.39"
+ },
+ "total_despesas": "669913.57",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "567785.43",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "1639.54"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "567785.43",
+   "desconto": "134101.00",
+   "liquido": "433684.43"
+  },
+  {
+   "clube": "Cruzeiro SAF (MG)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/09/2025 11:53",
+ "extras": {
+  "codigo_bf": "026686"
+ },
+ "avisos": [],
+ "conferencia": []
+}

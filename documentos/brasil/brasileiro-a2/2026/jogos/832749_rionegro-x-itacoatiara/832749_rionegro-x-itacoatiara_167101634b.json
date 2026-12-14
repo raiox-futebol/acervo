@@ -1,0 +1,126 @@
+{
+ "arquivo": "832749_rionegro-x-itacoatiara_167101634b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RR",
+ "federacao": "FEDERACAO RORAIMENSE DE FUTEBOL",
+ "numero": "19608",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ATLETICO RIO NEGRO CLUBE - RR X ITACOATIARA FUTEBOL CLUBE - AM",
+ "mandante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "visitante": "ITACOATIARA FUTEBOL CLUBE - AM",
+ "data": "2026-04-17",
+ "horario": "20:00",
+ "rodada": "5",
+ "num_jogo": "34",
+ "estadio": "CANARINHO",
+ "cidade": "BOA VISTA",
+ "estadio_uf": "RR",
+ "receitas": [
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - PROMOCIONAL 1 KL DE ALIMENTO - MEIA",
+   "disponivel": 2500,
+   "devolvidos": 2100,
+   "vendidos": 400,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2500,
+  "devolvidos": 2100,
+  "vendidos": 400
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "12.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BILHETEIROS / PORTEIROS",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "3666.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOCAÇÃO DE GRADES",
+   "valor": "260.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "430.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "490.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "480.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "12.80",
+  "B3": "8406.00"
+ },
+ "total_despesas": "8418.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8418.80",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8418.80"
+  },
+  {
+   "clube": "ITACOATIARA FUTEBOL CLUBE - AM",
+   "cnpj": "33.309.936/0001-58",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/04/2026 16:37:52",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

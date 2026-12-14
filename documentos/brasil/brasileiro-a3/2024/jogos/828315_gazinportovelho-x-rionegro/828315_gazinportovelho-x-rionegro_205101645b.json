@@ -1,0 +1,167 @@
+{
+ "arquivo": "828315_gazinportovelho-x-rionegro_205101645b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RO",
+ "federacao": "FEDERACAO DE FUTEBOL DO ESTADO DE RONDONIA",
+ "numero": "15835",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "GAZIN PORTO VELHO - RO X ATLETICO RIO NEGRO CLUBE - RR",
+ "mandante": "GAZIN PORTO VELHO - RO",
+ "visitante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "data": "2024-05-13",
+ "horario": "16:30",
+ "rodada": "2",
+ "num_jogo": "45",
+ "estadio": "ALUIZIO FERREIRA",
+ "cidade": "PORTO VELHO",
+ "estadio_uf": "RO",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - INTEIRAS - INTEIRA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "10.00",
+   "arrecadacao": "300.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MEIA ENTRADA - MEIA",
+   "disponivel": 20,
+   "devolvidos": 9,
+   "vendidos": 11,
+   "preco": "5.00",
+   "arrecadacao": "55.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 50,
+  "devolvidos": 9,
+  "vendidos": 41
+ },
+ "receita_bruta": "355.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.31"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "17.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "17.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% FEDERAÇÃO MANDANTE",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ISS [RENDA BRUTA]",
+   "valor": "7.10"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "268.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "114.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1340.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA ADMINISTRATIVA",
+   "valor": "25.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "6066.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.31",
+  "B2": "42.60",
+  "B3": "8803.40"
+ },
+ "total_despesas": "8847.31",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8492.31",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "187.15"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "62.70"
+  }
+ ],
+ "total_descontos": "249.85",
+ "divisao": [
+  {
+   "clube": "GAZIN PORTO VELHO - RO",
+   "cnpj": "30.636.194/0001-87",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8492.31"
+  },
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/05/2024 12:49:15",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

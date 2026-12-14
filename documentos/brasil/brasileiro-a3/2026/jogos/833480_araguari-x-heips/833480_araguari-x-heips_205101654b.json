@@ -1,0 +1,108 @@
+{
+ "arquivo": "833480_araguari-x-heips_205101654b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "19637",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ARAGUARI A.C. - MG X HEIPS - RJ",
+ "mandante": "ARAGUARI A.C. - MG",
+ "visitante": "HEIPS - RJ",
+ "data": "2026-04-17",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "54",
+ "estadio": "ARENA FRIMISA",
+ "cidade": "SANTA LUZIA",
+ "estadio_uf": "MG",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "390.18"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "422.56"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "2421.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1950.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2112.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "548.08"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "7845.54"
+ },
+ "total_despesas": "7845.54",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7845.54",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "214.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "232.40"
+  }
+ ],
+ "total_descontos": "447.00",
+ "divisao": [
+  {
+   "clube": "ARAGUARI A.C. - MG",
+   "cnpj": "16.830.010/0001-94",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7845.54"
+  },
+  {
+   "clube": "HEIPS - RJ",
+   "cnpj": "73.876.856/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/04/2026 16:51:42",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

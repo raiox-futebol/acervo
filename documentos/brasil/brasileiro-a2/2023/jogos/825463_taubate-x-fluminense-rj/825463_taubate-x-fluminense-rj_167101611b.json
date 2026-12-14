@@ -1,0 +1,151 @@
+{
+ "arquivo": "825463_taubate-x-fluminense-rj_167101611b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "11/2023",
+ "competicao": "BRASILEIRO FEMININO A-2 - Amador",
+ "jogo": "Taubaté Futebol Feminino x Fluminense (RJ)",
+ "mandante": "Taubaté Futebol Feminino",
+ "visitante": "Fluminense (RJ)",
+ "data": "2023-04-23",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Joaquim de Morais Filho",
+ "cidade": "Taubaté",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA GERAL - VENDA PROIBIDA",
+   "disponivel": 200,
+   "devolvidos": 0,
+   "vendidos": 200,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 200,
+  "devolvidos": 0,
+  "vendidos": 200
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "5000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "6.40"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "991.56"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "562.42"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "267.79"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4957.79"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "1019.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "856.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Transporte - Pessoal à Serviço",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5006.40",
+  "B2": "991.56",
+  "B3": "9514.00"
+ },
+ "total_despesas": "15511.96",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-15511.96",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "414.02"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Taubaté Futebol Feminino",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-15511.96",
+   "desconto": "0.00",
+   "liquido": "-15511.96"
+  },
+  {
+   "clube": "Fluminense (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/09/2023 11:29",
+ "extras": {
+  "codigo_bf": "006588"
+ },
+ "avisos": [],
+ "conferencia": []
+}

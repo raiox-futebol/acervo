@@ -1,0 +1,215 @@
+{
+ "arquivo": "822514_corinthians-x-avai-kindermann_166101680b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "80/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Corinthians x Ae Kindermann (SC)",
+ "mandante": "Corinthians",
+ "visitante": "Ae Kindermann (SC)",
+ "data": "2022-05-28",
+ "horario": "14:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Alfredo Schuring",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Setor Leste - Setor 15 - Visitante - Inteira",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "30.00",
+   "arrecadacao": "60.00"
+  },
+  {
+   "localizacao": "Setor Norte - Fiel Torcedor",
+   "disponivel": 1648,
+   "devolvidos": 0,
+   "vendidos": 1648,
+   "preco": "0.00",
+   "arrecadacao": "36312.00"
+  },
+  {
+   "localizacao": "Setor Norte - Inteira",
+   "disponivel": 449,
+   "devolvidos": 0,
+   "vendidos": 449,
+   "preco": "30.00",
+   "arrecadacao": "13470.00"
+  },
+  {
+   "localizacao": "Setor Norte - Meia",
+   "disponivel": 31,
+   "devolvidos": 0,
+   "vendidos": 31,
+   "preco": "15.00",
+   "arrecadacao": "465.00"
+  },
+  {
+   "localizacao": "Setor Norte - Tribuna - Fiel Torcedor",
+   "disponivel": 137,
+   "devolvidos": 0,
+   "vendidos": 137,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2267,
+  "devolvidos": 0,
+  "vendidos": 2267
+ },
+ "receita_bruta": "50307.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO PÚBLICO PAGANTE - CBF",
+   "valor": "90.68"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "694.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "1783.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "3470.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - DIARIA/TRANSPORTE",
+   "valor": "517.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO/BOMBEIRO",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLADORES DE ACESSO",
+   "valor": "5500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO",
+   "valor": "639.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "409.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GANDULAS E MAQUEIROS",
+   "valor": "320.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INGRESSOS E CONTROLE DE ACESSO",
+   "valor": "202.91"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA, HIGIENIZAÇÃO E SANITIZAÇÃO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ORIENTADORES",
+   "valor": "1608.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO",
+   "valor": "200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "90.68",
+  "B2": "694.08",
+  "B3": "19650.96"
+ },
+ "total_despesas": "20435.72",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "29871.28",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS - QUADRO MOVEL FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "251.94"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "29871.28",
+   "desconto": "1304.24",
+   "liquido": "28567.04"
+  },
+  {
+   "clube": "Ae Kindermann (SC)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/05/2022 14:15",
+ "extras": {
+  "codigo_bf": "001909"
+ },
+ "avisos": [],
+ "conferencia": [
+  "receita \"Setor Norte - Fiel Torcedor\": 1648 x 0.00 != 36312.00"
+ ]
+}

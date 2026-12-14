@@ -1,0 +1,129 @@
+{
+ "arquivo": "829415_realbrasilia-x-america-mg_166101684b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": null,
+ "numero": "17713",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "REAL BRASÍLIA - DF X AMERICA SAF - MG",
+ "mandante": "REAL BRASÍLIA - DF",
+ "visitante": "AMERICA SAF - MG",
+ "data": "2025-05-18",
+ "horario": "15:00",
+ "rodada": "11",
+ "num_jogo": "84",
+ "estadio": "DEFELÊ",
+ "cidade": "BRASILIA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "INTEIRA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 27,
+   "devolvidos": 0,
+   "vendidos": 27,
+   "preco": "20.00",
+   "arrecadacao": "540.00"
+  },
+  {
+   "localizacao": "MEIA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 33,
+   "devolvidos": 0,
+   "vendidos": 33,
+   "preco": "10.00",
+   "arrecadacao": "330.00"
+  },
+  {
+   "localizacao": "MEIA ARQUIBANCADA - INGRESSO PROMOCIONAL - MEIA",
+   "disponivel": 35,
+   "devolvidos": 0,
+   "vendidos": 35,
+   "preco": "10.00",
+   "arrecadacao": "350.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 95,
+  "devolvidos": 0,
+  "vendidos": 95
+ },
+ "receita_bruta": "1220.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.04"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "61.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "61.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "566.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2830.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2478.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.04",
+  "B2": "122.00",
+  "B3": "7194.60"
+ },
+ "total_despesas": "7319.64",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6099.64",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "REAL BRASÍLIA - DF",
+   "cnpj": "00.069.949/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6099.64"
+  },
+  {
+   "clube": "AMERICA SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/05/2025 16:21:53",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,788 @@
+{
+ "arquivo": "825673_vf4-x-guaranidejuazeiro_205101639se.pdf",
+ "campeonato": "Brasileiro Feminino - A3/2023",
+ "rodada": "1",
+ "num_jogo": 39,
+ "data": "2023-05-08",
+ "horario": "20:00",
+ "estadio": "José Américo de Almeida Filho",
+ "cidade": "Joao Pessoa",
+ "mandante": {
+  "clube": {
+   "nome": "Vf4",
+   "uf": "PB"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Gabi",
+    "nome": "Gabrielli Croco",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "460218",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Rayza",
+    "nome": "Rayza Filgueira de Araujo",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540705",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Zayra",
+    "nome": "Zayra Talitha dos Sa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540700",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Ellen",
+    "nome": "Ellen Lopez de Oliveira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671847",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Luisa",
+    "nome": "Luisa Rebeca de Jesu ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672868",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Raissa",
+    "nome": "Raissa Alexandre de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "633483",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Barbara",
+    "nome": "Maria Barbara Bezerr ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "546872",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Lu",
+    "nome": "Lucilene Firmino Meireles",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "190789",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Moretti",
+    "nome": "Daiane Moretti",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "190802",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Mataraca",
+    "nome": "Rafaela de Araujo Batista",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "608558",
+    "nome_truncado": false
+   },
+   {
+    "numero": 23,
+    "apelido": "RAI",
+    "nome": "Raissa Moreira Nascimento",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "704724",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "GABRIELLE",
+    "nome": "Gabrielle Joana Beni ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "758159",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Jéssika",
+    "nome": "Jéssika Souza Goveia",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "565148",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Kaline",
+    "nome": "Kaline Eloi Duarte",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "782561",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Leticia",
+    "nome": "Leticia Nataly dos Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "588833",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "EKISULA",
+    "nome": "Ekisula Vanessa da S ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "684515",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "GABRIELLY",
+    "nome": "Gabrielly Carneiro d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "703539",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Rawena",
+    "nome": "Rawena Bastista Xavi ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540570",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Paula",
+    "nome": "Paula Passuello Alve ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "425448",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Rayanne",
+    "nome": "Rayanne Kelly de Souza",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "428998",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "TAMIRES",
+    "nome": "Tamires Lorraine Nar ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "615469",
+    "nome_truncado": true
+   },
+   {
+    "numero": 24,
+    "apelido": "TITA",
+    "nome": "Jucileide Brito Souza",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "708691",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Guilherme Paiva De Oliveira"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Jose Renntonny Da Silva"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Pedro Hugo Vieira Da Silva"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Carlos Alberto Pedrosa Da Silva"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Luis Ferreira"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Eudes De Almeida Marques"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Guarani de Juazeiro",
+   "uf": "CE"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "THAIS",
+    "nome": "Thais Maria Vieira R ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "642910",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "IZABEL",
+    "nome": "Maria Isabel Tomas d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746694",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "NAYARA",
+    "nome": "Nayara Maria Nogueira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "786568",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "RAMILA",
+    "nome": "Ramila Francisca dos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "786299",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "COSMA",
+    "nome": "Cosma Ferreira Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "786559",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "MIRIAN",
+    "nome": "Maria Mirian Dantas Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "646102",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "CAMILA",
+    "nome": "Camila de Lima Angelim",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "786578",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "JANAINA",
+    "nome": "Maria Janaina Izidio ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747940",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "DANIELA",
+    "nome": "Daniela Goncalves de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "786564",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "ALANE",
+    "nome": "Maria Alane Vieira d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "769464",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "JUSSARA",
+    "nome": "Jussara dos Santos Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "682727",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "DAY",
+    "nome": "Cicera Dayane Santos ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "690662",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "CHAIANE",
+    "nome": "Ana Chaiane Gregorio ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "786585",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "BIA",
+    "nome": "Ana Beatriz Pereira Sousa",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "786601",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "VALESSA",
+    "nome": "Valessa Guedes Sales",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "790849",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "ANA MARIA",
+    "nome": "Ana Maria dos Santos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "763312",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "EMYLLE",
+    "nome": "Emylle Lais Santos R ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746138",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "CAROLINE",
+    "nome": "Ana Caroline Gomes d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "773144",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "EDUARDA",
+    "nome": "Maria Eduarda de Sou ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "680902",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Arclebio Soares Silva"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Ronaldo Simoes Angelim"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Isadora Gomes Tavares"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Rivaldo De Lima Ferreira"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Brunno Bernardo Mendes"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Venancio Ferreira Da Silva"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Ruthyanna Camila Medeiros da Silva",
+   "categoria": "CD",
+   "uf": "PB"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Luis Filipe Goncalves Correa",
+   "categoria": "AB",
+   "uf": "PB"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Rafael Guedes de Lima",
+   "categoria": "CD",
+   "uf": "PB"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Diego Roberto Souza de Melo",
+   "categoria": "CD",
+   "uf": "PB"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Adriana Basilio Soares Baracho",
+   "categoria": "CBF",
+   "uf": "PB"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "19:50",
+   "2T": "21:01"
+  },
+  "entrada_visitante": {
+   "1T": "19:56",
+   "2T": "21:01"
+  },
+  "inicio": {
+   "1T": "20:00",
+   "2T": "21:03"
+  },
+  "termino": {
+   "1T": "20:48",
+   "2T": "21:55"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "6 min",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "03 min",
+   "2T": "07 min"
+  },
+  "placar_1t": [
+   0,
+   0
+  ],
+  "placar_final": [
+   1,
+   1
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "03:00",
+    "periodo": "2T",
+    "minuto": 3,
+    "acrescimo": null
+   },
+   "numero": 10,
+   "tipo": "NR",
+   "jogadora": "Daiane Moretti",
+   "equipe": "Vf4/PB"
+  },
+  {
+   "momento": {
+    "tempo": "06:00",
+    "periodo": "2T",
+    "minuto": 6,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Daniela Goncalves de Almeida",
+   "equipe": "Guarani de Juazeiro/CE"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "03:00",
+    "periodo": "1T",
+    "minuto": 3,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 10,
+   "pessoa": "Maria Alane Vieira da Silva",
+   "equipe": "Guarani de Juazeiro/CE",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por calçar seu adversário de forma temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "2T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 2,
+   "pessoa": "Maria Isabel Tomas da Silva",
+   "equipe": "Guarani de Juazeiro/CE",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por calçar seu adversário de forma temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+01:00",
+    "periodo": "1T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "cor": "amarelo",
+   "numero": null,
+   "pessoa": "Ronaldo Simoes Angelim",
+   "equipe": "Guarani de Juazeiro/CE",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Por reclamar de forma acintosa contra as decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": "AT"
+  },
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "2T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 2,
+   "pessoa": "Rayza Filgueira de Araujo",
+   "equipe": "Vf4/PB",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por calçar seu adversário de forma temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Luisa Rebeca de Jesus Arruda",
+   "equipe": "Vf4/PB",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por calçar seu adversário de forma temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "+1:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "equipe": "Guarani de Juazeiro/CE",
+   "entrou_numero": 17,
+   "entrou": "Emylle Lais Santos Ribeiro",
+   "saiu_numero": 19,
+   "saiu": "Maria Eduarda de Souza Falcão"
+  },
+  {
+   "momento": {
+    "tempo": "+4:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 4
+   },
+   "equipe": "Guarani de Juazeiro/CE",
+   "entrou_numero": 15,
+   "entrou": "Valessa Guedes Sales",
+   "saiu_numero": 11,
+   "saiu": "Jussara dos Santos Lima"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Vf4/PB",
+   "entrou_numero": 15,
+   "entrou": "Leticia Nataly dos Santos",
+   "saiu_numero": 3,
+   "saiu": "Zayra Talitha dos Santos Fer..."
+  },
+  {
+   "momento": {
+    "tempo": "09:00",
+    "periodo": "2T",
+    "minuto": 9,
+    "acrescimo": null
+   },
+   "equipe": "Guarani de Juazeiro/CE",
+   "entrou_numero": 19,
+   "entrou": "Maria Eduarda de Souza Falcão",
+   "saiu_numero": 8,
+   "saiu": "Maria Janaina Izidio Pereira"
+  },
+  {
+   "momento": {
+    "tempo": "09:00",
+    "periodo": "2T",
+    "minuto": 9,
+    "acrescimo": null
+   },
+   "equipe": "Guarani de Juazeiro/CE",
+   "entrou_numero": 14,
+   "entrou": "Ana Beatriz Pereira Sousa",
+   "saiu_numero": 7,
+   "saiu": "Camila de Lima Angelim"
+  },
+  {
+   "momento": {
+    "tempo": "33:00",
+    "periodo": "2T",
+    "minuto": 33,
+    "acrescimo": null
+   },
+   "equipe": "Vf4/PB",
+   "entrou_numero": 20,
+   "entrou": "Rayanne Kelly de Souza",
+   "saiu_numero": 23,
+   "saiu": "Raissa Moreira Nascimento"
+  },
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "2T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "equipe": "Vf4/PB",
+   "entrou_numero": 16,
+   "entrou": "Ekisula Vanessa da Silva Rod...",
+   "saiu_numero": 11,
+   "saiu": "Rafaela de Araujo Batista"
+  },
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "2T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "equipe": "Vf4/PB",
+   "entrou_numero": 17,
+   "entrou": "Gabrielly Carneiro da Silva",
+   "saiu_numero": 9,
+   "saiu": "Lucilene Firmino Meireles"
+  },
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "2T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "equipe": "Vf4/PB",
+   "entrou_numero": 24,
+   "entrou": "Jucileide Brito Souza",
+   "saiu_numero": 10,
+   "saiu": "Daiane Moretti"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal",
+ "motivo_atraso_acrescimos": "Acréscimos devido a substituições, atendimento médico e retiradas de atletas do campo de jogo. informo que a equipe do guarani esporte clube atrasou o\nprotocolo em 06 minutos. informo também que o protocolo foi iniciado apenas com a equipe mandante.",
+ "observacoes_eventuais": "Nada houve de anormal",
+ "relatorio_assistente": "Nada a relatar",
+ "publicacao": "08/05/2023 23:04",
+ "emissao": "08/05/2023 23:04",
+ "avisos": []
+}

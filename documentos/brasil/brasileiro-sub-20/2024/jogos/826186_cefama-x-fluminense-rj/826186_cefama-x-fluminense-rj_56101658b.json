@@ -1,0 +1,145 @@
+{
+ "arquivo": "826186_cefama-x-fluminense-rj_56101658b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MA",
+ "federacao": "FEDERACAO MARANHENSE DE FUTEBOL",
+ "numero": "15684",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "CEFAMA - MA X FLUMINENSE - RJ",
+ "mandante": "CEFAMA - MA",
+ "visitante": "FLUMINENSE - RJ",
+ "data": "2024-05-09",
+ "horario": "15:30",
+ "rodada": "6",
+ "num_jogo": "58",
+ "estadio": "NHOZINHO SANTOS",
+ "cidade": "SAO LUIS",
+ "estadio_uf": "MA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO (SEM COBRANÇA PELOS ENTES PÚBLICOS)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "16.76"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS - 5% SOBRE A RENDA BRUTA",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "496.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA E SERVIÇO MÉDICO",
+   "valor": "950.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ANALISTA DE ARBITRAGEM (PAGAMENTO EFETUADO PELA FEDERAÇÃO - SEM ÔNUS AO CLUBE)",
+   "valor": "505.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "355.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS - 20% SOBRE QUADRO MÓVEL (CLUBE)",
+   "valor": "88.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "4434.67"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL (CLUBE)",
+   "valor": "440.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2240.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "16.76",
+  "B2": "0.00",
+  "B3": "11988.67"
+ },
+ "total_despesas": "12005.43",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12005.43",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "48.40"
+  }
+ ],
+ "total_descontos": "48.40",
+ "divisao": [
+  {
+   "clube": "CEFAMA - MA",
+   "cnpj": "15.063.252/0001-37",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12005.43"
+  },
+  {
+   "clube": "FLUMINENSE - RJ",
+   "cnpj": "33.647.553/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "13/05/2024 09:58:51",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,127 @@
+{
+ "arquivo": "830956_saoraimundo-rr-x-manaus_205101625b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RR",
+ "federacao": "FEDERACAO RORAIMENSE DE FUTEBOL",
+ "numero": "17562",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "SÃO RAIMUNDO - RR X MANAUS - AM",
+ "mandante": "SÃO RAIMUNDO - RR",
+ "visitante": "MANAUS - AM",
+ "data": "2025-05-02",
+ "horario": "20:00",
+ "rodada": "2",
+ "num_jogo": "25",
+ "estadio": "CANARINHO",
+ "cidade": "BOA VISTA",
+ "estadio_uf": "RR",
+ "receitas": [
+  {
+   "localizacao": "CADEIRAS ARQUIBANCADA - INTEIRA - INTEIRA",
+   "disponivel": 1000,
+   "devolvidos": 986,
+   "vendidos": 14,
+   "preco": "20.00",
+   "arrecadacao": "280.00"
+  },
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - MEIA - MEIA",
+   "disponivel": 500,
+   "devolvidos": 444,
+   "vendidos": 56,
+   "preco": "10.00",
+   "arrecadacao": "560.00"
+  },
+  {
+   "localizacao": "TRIBUNA DE HONRA TRIBUNA - CORTESIA - PACOTE",
+   "disponivel": 100,
+   "devolvidos": 36,
+   "vendidos": 64,
+   "preco": "0.00",
+   "arrecadacao": "0.01"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1600,
+  "devolvidos": 1466,
+  "vendidos": 134
+ },
+ "receita_bruta": "840.01",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.29"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "572.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "2860.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS QUADRO MÓVEL [F]",
+   "valor": "520.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.29",
+  "B3": "7352.00"
+ },
+ "total_despesas": "7356.29",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6516.28",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "SÃO RAIMUNDO - RR",
+   "cnpj": "00.510.809/0001-63",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6516.28"
+  },
+  {
+   "clube": "MANAUS - AM",
+   "cnpj": "18.367.669/0001-81",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/05/2025 10:29:38",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

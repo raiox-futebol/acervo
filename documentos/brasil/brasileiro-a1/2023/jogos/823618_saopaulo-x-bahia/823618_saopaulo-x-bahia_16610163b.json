@@ -1,0 +1,123 @@
+{
+ "arquivo": "823618_saopaulo-x-bahia_16610163b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "3/2023",
+ "competicao": null,
+ "jogo": "São Paulo x Bahia (BA)",
+ "mandante": "São Paulo",
+ "visitante": "Bahia (BA)",
+ "data": "2023-02-25",
+ "horario": "16:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": "Cotia",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1108.85"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "351.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "180.15"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5544.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "726.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "683.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "792.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "1758.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "1460.55",
+  "B3": "13484.20"
+ },
+ "total_despesas": "14944.75",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14944.75",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "279.73"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "193.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-14944.75",
+   "desconto": "0.00",
+   "liquido": "-14944.75"
+  }
+ ],
+ "emissao": "27/02/2023 17:39",
+ "extras": {
+  "codigo_bf": "005830"
+ },
+ "avisos": [
+  "cabeçalho: nome do estádio não encontrado",
+  "divisão: linha não reconhecida: Bahia (BA) - (%) 0,00 0,000 0,000 0,00"
+ ],
+ "conferencia": []
+}

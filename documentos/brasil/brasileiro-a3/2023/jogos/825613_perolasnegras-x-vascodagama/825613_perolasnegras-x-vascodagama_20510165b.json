@@ -1,0 +1,164 @@
+{
+ "arquivo": "825613_perolasnegras-x-vascodagama_20510165b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "01",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A3 - 2023",
+ "jogo": "PÉROLAS NEGRAS X VASCO DA GAMA SAF",
+ "mandante": "PÉROLAS NEGRAS",
+ "visitante": "VASCO DA GAMA SAF",
+ "data": null,
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "TRABALHADOR",
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA",
+   "disponivel": 100,
+   "devolvidos": 33,
+   "vendidos": 67,
+   "preco": "10.00",
+   "arrecadacao": "670.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA MEIA",
+   "disponivel": 170,
+   "devolvidos": 170,
+   "vendidos": 0,
+   "preco": "5.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "GRATUIDADES POR FORÇA DE LEI",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": null,
+   "arrecadacao": null
+  }
+ ],
+ "total_publico": {
+  "disponivel": 300,
+  "devolvidos": 203,
+  "vendidos": 97
+ },
+ "receita_bruta": "670.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "33.50"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "33.50"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "3235.60"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "647.12"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "320.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DESPESA OPERACIONAL",
+   "valor": "64.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DELEGADO",
+   "valor": "470.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DELEGADO",
+   "valor": "94.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "1600.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,032)",
+   "valor": "3.10"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "285.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "6785.82"
+ },
+ "total_despesas": "6785.82",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6115.82",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "92.40"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ OPERACIONAL",
+   "valor": "22.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ DELEGADO",
+   "valor": "38.50"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "152.90",
+ "divisao": [
+  {
+   "clube": "PÉROLAS NEGRAS",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-6115.82",
+   "desconto": null,
+   "liquido": "-6115.82"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "resultado_final": "-6115.82"
+ },
+ "avisos": [
+  "OCR: somas não fecham e 0 leituras ambíguas (1 combinações): revisar"
+ ],
+ "conferencia": [
+  "receita \"GRATUIDADES POR FORÇA DE LEI\": sem arrecadação"
+ ]
+}

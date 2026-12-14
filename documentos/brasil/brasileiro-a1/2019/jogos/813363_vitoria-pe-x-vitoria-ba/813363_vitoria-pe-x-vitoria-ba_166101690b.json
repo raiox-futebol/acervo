@@ -1,0 +1,97 @@
+{
+ "arquivo": "813363_vitoria-pe-x-vitoria-ba_166101690b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "8816",
+ "competicao": "BRASILEIRO FEMININO A-1 FEMININO",
+ "jogo": "VITÓRIA - PE X VITÓRIA - BA",
+ "mandante": "VITÓRIA - PE",
+ "visitante": "VITÓRIA - BA",
+ "data": "2019-07-17",
+ "horario": "15:00",
+ "rodada": "12",
+ "num_jogo": "90",
+ "estadio": "BARBOSÃO",
+ "cidade": "CHÃ GRANDE",
+ "estadio_uf": "PE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "394.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "219.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1970.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1097.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "3980.40"
+ },
+ "total_despesas": "3980.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3980.40",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "VITÓRIA - PE",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3980.40"
+  },
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/07/2019 14:59:59",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

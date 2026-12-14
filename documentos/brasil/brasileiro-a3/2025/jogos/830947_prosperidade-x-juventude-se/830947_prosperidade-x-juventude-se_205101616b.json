@@ -1,0 +1,180 @@
+{
+ "arquivo": "830947_prosperidade-x-juventude-se_205101616b.pdf",
+ "layout": "sistema_comum",
+ "uf": "ES",
+ "federacao": "FEDERACAO DE FUTEBOL DO ESTADO DO ESPIRITO SANTO",
+ "numero": "17457",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PROSPERIDADE F. C. - ES X JUVENTUDE - SE",
+ "mandante": "PROSPERIDADE F. C. - ES",
+ "visitante": "JUVENTUDE - SE",
+ "data": "2025-04-26",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "16",
+ "estadio": "MUNICIPAL ALMIRO OFRANTI",
+ "cidade": "VARGEM ALTA",
+ "estadio_uf": "ES",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA GERAL - CORTESIA - PACOTE",
+   "disponivel": 200,
+   "devolvidos": 0,
+   "vendidos": 200,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA GERAL - INTEIRA - INTEIRA",
+   "disponivel": 250,
+   "devolvidos": 24,
+   "vendidos": 226,
+   "preco": "10.00",
+   "arrecadacao": "2260.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA GERAL - MEIA - MEIA",
+   "disponivel": 1950,
+   "devolvidos": 1844,
+   "vendidos": 106,
+   "preco": "5.00",
+   "arrecadacao": "530.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2400,
+  "devolvidos": 1868,
+  "vendidos": 532
+ },
+ "receita_bruta": "2790.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "17.02"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "139.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "139.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONFECÇÃO DE INGRESSOS INTEIRA E MEIA - R$0,60 CADA",
+   "valor": "171.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS DA EQUIPE DE ARBITRAGEM",
+   "valor": "1300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE A REMUNERAÇÃO DA EQUIPE DE ARBITRAGEM",
+   "valor": "284.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE DIÁRIA DA EQUIPE DE ARBITRAGEM",
+   "valor": "260.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE O TRANSPORTE DA EQUIPE DE ARBITRAGEM",
+   "valor": "44.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% SOBRE O QUADRO MÓVEL DA FES",
+   "valor": "254.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DA FES",
+   "valor": "1270.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REEMBOLSO DE TRANSPORTE / HOSPEDAGEM / ALIMENTAÇÃO DA EQUIPE DE ARBITRAGEM - COMPROVADOS",
+   "valor": "942.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERAÇÃO DA EQUIPE DE ARBITRAGEM",
+   "valor": "1420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE [FEDERAÇÃO]",
+   "valor": "1505.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DA EQUIPE DE ARBITRAGEM",
+   "valor": "220.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "17.02",
+  "B2": "279.00",
+  "B3": "7670.90"
+ },
+ "total_despesas": "7966.92",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5176.92",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS 11% DE DESCONTO SOBRE A REMUNERAÇÃO + DIÁRIAS DA EQUIPE DE ARBITRAGEM",
+   "valor": "299.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS 11% DE DESCONTO SOBRE A REMUNERAÇÃO DO TRANSPORTE DA EQUIPE DE ARBITRAGEM",
+   "valor": "24.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS 11% DE DESCONTO SOBRE A REMUNERAÇÃO DO QUADRO MÓVEL DA FES",
+   "valor": "89.10"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "126.50"
+  }
+ ],
+ "total_descontos": "539.00",
+ "divisao": [
+  {
+   "clube": "PROSPERIDADE F. C. - ES",
+   "cnpj": "46.840.669/0001-92",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5176.92"
+  },
+  {
+   "clube": "JUVENTUDE - SE",
+   "cnpj": "04.663.729/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2025 17:18:56",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

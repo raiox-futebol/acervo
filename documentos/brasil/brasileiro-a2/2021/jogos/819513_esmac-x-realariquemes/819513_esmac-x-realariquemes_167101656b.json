@@ -1,0 +1,113 @@
+{
+ "arquivo": "819513_esmac-x-realariquemes_167101656b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "11449",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ESMAC - PA X REAL ARIQUEMES - RO",
+ "mandante": "ESMAC - PA",
+ "visitante": "REAL ARIQUEMES - RO",
+ "data": "2021-06-06",
+ "horario": "10:00",
+ "rodada": "4",
+ "num_jogo": "56",
+ "estadio": "FRANCISCO VASQUES",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "281.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE REMUNERAÇÃO DE DIÁRIA",
+   "valor": "89.89"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES E ASSESSORES",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1405.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA DO QUADRO MÓVEL (F)",
+   "valor": "449.44"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "2525.33"
+ },
+ "total_despesas": "2525.33",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2525.33",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "132.55"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "24.72"
+  }
+ ],
+ "total_descontos": "157.27",
+ "divisao": [
+  {
+   "clube": "ESMAC - PA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2525.33"
+  },
+  {
+   "clube": "REAL ARIQUEMES - RO",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/06/2021 15:41:44",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

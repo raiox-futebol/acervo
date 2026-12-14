@@ -1,0 +1,91 @@
+{
+ "arquivo": "832783_vilanova-go-x-atletico-pi_167101668b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "20083",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "VILA NOVA - GO X C.A.P. - PI",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "C.A.P. - PI",
+ "data": "2026-05-16",
+ "horario": "15:30",
+ "rodada": "9",
+ "num_jogo": "68",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - 1 KG DE ALIMENTO - INTEIRA",
+   "disponivel": 52,
+   "devolvidos": 0,
+   "vendidos": 52,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 52,
+  "devolvidos": 0,
+  "vendidos": 52
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.66"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE O QUADRO MÓVEL [FGF]",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MOVÉL [FGF]",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FISCAL",
+   "valor": "250.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.66",
+  "B3": "550.00"
+ },
+ "total_despesas": "551.66",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-551.66",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-551.66"
+  },
+  {
+   "clube": "C.A.P. - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/05/2026 16:26:58",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

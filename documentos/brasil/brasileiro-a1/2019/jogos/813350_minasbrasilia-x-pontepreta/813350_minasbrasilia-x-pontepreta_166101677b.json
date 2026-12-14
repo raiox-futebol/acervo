@@ -1,0 +1,103 @@
+{
+ "arquivo": "813350_minasbrasilia-x-pontepreta_166101677b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "8762",
+ "competicao": "BRASILEIRO FEMININO A-1 FEMININO",
+ "jogo": "MINAS ICESP - DF X PONTE PRETA - SP",
+ "mandante": "MINAS ICESP - DF",
+ "visitante": "PONTE PRETA - SP",
+ "data": "2019-07-10",
+ "horario": "15:00",
+ "rodada": "10",
+ "num_jogo": "77",
+ "estadio": "MARIA ABADIA",
+ "cidade": "CEILÂNDIA",
+ "estadio_uf": "DF",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "494.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "70.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2470.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "4000.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "7384.00"
+ },
+ "total_despesas": "7384.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7384.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "90.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "38.50"
+  }
+ ],
+ "total_descontos": "128.70",
+ "divisao": [
+  {
+   "clube": "MINAS ICESP - DF",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7384.00"
+  },
+  {
+   "clube": "PONTE PRETA - SP",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/07/2019 15:02:00",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

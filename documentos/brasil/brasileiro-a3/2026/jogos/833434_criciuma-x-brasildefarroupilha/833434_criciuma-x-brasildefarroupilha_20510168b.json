@@ -1,0 +1,87 @@
+{
+ "arquivo": "833434_criciuma-x-brasildefarroupilha_20510168b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "19228",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CRICIÚMA - SC X BRASIL DE FARROUPILHA - RS",
+ "mandante": "CRICIÚMA - SC",
+ "visitante": "BRASIL DE FARROUPILHA - RS",
+ "data": "2026-03-22",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "8",
+ "estadio": "CT ANTENOR ANGELONI (CRICIÚMA/SC)",
+ "cidade": "CURITIBA",
+ "estadio_uf": "PR",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 18,
+   "devolvidos": 0,
+   "vendidos": 18,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 18,
+  "devolvidos": 0,
+  "vendidos": 18
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.58"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.58",
+  "B3": "1200.00"
+ },
+ "total_despesas": "1200.58",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1200.58",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "139.70"
+  }
+ ],
+ "total_descontos": "139.70",
+ "divisao": [
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1200.58"
+  },
+  {
+   "clube": "BRASIL DE FARROUPILHA - RS",
+   "cnpj": "87.500.278/0001-06",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/03/2026 15:50:51",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

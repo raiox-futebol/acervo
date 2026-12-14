@@ -1,0 +1,186 @@
+{
+ "arquivo": "832395_santos-x-juventude-rs_1661016125b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "125/2026",
+ "competicao": "Brasileiro Feminino A-1 - Amador",
+ "jogo": "Santos x Juventude (RS)",
+ "mandante": "Santos",
+ "visitante": "Juventude (RS)",
+ "data": "2026-08-02",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Urbano Caldeira",
+ "cidade": "Santos",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA COSMO DAMIÃO - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 8,
+   "devolvidos": 0,
+   "vendidos": 8,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA PRINCESA ISABEL* - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 26,
+   "devolvidos": 0,
+   "vendidos": 26,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA CATIVA PRINCESA ISABEL - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 59,
+   "devolvidos": 0,
+   "vendidos": 59,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA SOCIAL DOM PEDRO - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 458,
+   "devolvidos": 0,
+   "vendidos": 458,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE PRESIDÊNCIA - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTES DEFENSORES (01 AO 21) - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 88,
+   "devolvidos": 0,
+   "vendidos": 88,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 641,
+  "devolvidos": 0,
+  "vendidos": 641
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "20.51"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "274.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3719.63"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3960.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "2672.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5702.09"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "901.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1091.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "7620.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "8140.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "20.51",
+  "B2": "274.00",
+  "B3": "33807.82"
+ },
+ "total_despesas": "34102.33",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-34102.33",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "121.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-34102.33",
+   "desconto": "0.00",
+   "liquido": "-34102.33"
+  },
+  {
+   "clube": "Juventude (RS)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "03/08/2026 11:45",
+ "extras": {
+  "codigo_bf": "034198"
+ },
+ "avisos": [],
+ "conferencia": []
+}

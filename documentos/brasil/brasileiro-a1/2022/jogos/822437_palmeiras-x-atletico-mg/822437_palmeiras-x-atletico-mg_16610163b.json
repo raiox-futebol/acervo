@@ -1,0 +1,236 @@
+{
+ "arquivo": "822437_palmeiras-x-atletico-mg_16610163b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "3/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x Atlético Mineiro (MG)",
+ "mandante": "Palmeiras",
+ "visitante": "Atlético Mineiro (MG)",
+ "data": "2022-03-04",
+ "horario": "21:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Allianz Parque",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Central Leste - Inteira",
+   "disponivel": 406,
+   "devolvidos": 0,
+   "vendidos": 406,
+   "preco": "30.00",
+   "arrecadacao": "12180.00"
+  },
+  {
+   "localizacao": "Central Leste - Meia",
+   "disponivel": 592,
+   "devolvidos": 0,
+   "vendidos": 592,
+   "preco": "15.00",
+   "arrecadacao": "8880.00"
+  },
+  {
+   "localizacao": "Central Leste - Avanti 50% Desc",
+   "disponivel": 144,
+   "devolvidos": 0,
+   "vendidos": 144,
+   "preco": "15.00",
+   "arrecadacao": "2160.00"
+  },
+  {
+   "localizacao": "Gol Sul - Visitante",
+   "disponivel": 21,
+   "devolvidos": 0,
+   "vendidos": 21,
+   "preco": "30.00",
+   "arrecadacao": "630.00"
+  },
+  {
+   "localizacao": "Gol Sul - Visitante -meia",
+   "disponivel": 9,
+   "devolvidos": 0,
+   "vendidos": 9,
+   "preco": "15.00",
+   "arrecadacao": "135.00"
+  },
+  {
+   "localizacao": "Gol Sul - Carnê de Relacionamento",
+   "disponivel": 60,
+   "devolvidos": 0,
+   "vendidos": 60,
+   "preco": "20.00",
+   "arrecadacao": "1200.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1232,
+  "devolvidos": 0,
+  "vendidos": 1232
+ },
+ "receita_bruta": "25185.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "26429.92"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO PÚBLICO PAGANTE - CBF",
+   "valor": "49.28"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "741.28"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL- CLUBE",
+   "valor": "476.67"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "1267.23"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "1295.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "3706.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BILHETEIROS",
+   "valor": "725.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO/BOMBEIRO",
+   "valor": "1225.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLADORES DE ACESSO",
+   "valor": "1580.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO",
+   "valor": "639.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "409.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "FUNCIONÁRIOS",
+   "valor": "2497.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GERADORES",
+   "valor": "12000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA, HIGIENIZAÇÃO E SANITIZAÇÃO",
+   "valor": "3136.59"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ORIENTADORES",
+   "valor": "5980.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PRESTADORES DE SERVICOS",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "2383.33"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2560.94"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO",
+   "valor": "1000.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "26479.20",
+  "B2": "1217.95",
+  "B3": "40654.99"
+ },
+ "total_despesas": "68352.14",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-43167.14",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS - QUADRO MOVEL FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "302.10"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-43167.14",
+   "desconto": "13825.08",
+   "liquido": "-56992.22"
+  },
+  {
+   "clube": "Atlético Mineiro (MG)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/03/2022 18:21",
+ "extras": {
+  "codigo_bf": "000283"
+ },
+ "avisos": [],
+ "conferencia": []
+}

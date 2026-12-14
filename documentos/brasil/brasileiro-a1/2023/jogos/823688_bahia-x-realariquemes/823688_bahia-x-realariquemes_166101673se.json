@@ -1,0 +1,859 @@
+{
+ "arquivo": "823688_bahia-x-realariquemes_166101673se.pdf",
+ "campeonato": "Brasileiro Feminino - A1/2023",
+ "rodada": "10",
+ "num_jogo": 73,
+ "data": "2023-05-07",
+ "horario": "18:00",
+ "estadio": "Roberto Santos",
+ "cidade": "Salvador",
+ "mandante": {
+  "clube": {
+   "nome": "Bahia",
+   "uf": "BA"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Camila",
+    "nome": "Camila de Jesus Ferreira",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "593561",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Ariely",
+    "nome": "Ariely Araujo da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "641466",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Thayna",
+    "nome": "Thayna Munique da Si ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "420872",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Tchula",
+    "nome": "Thiellen Goncalves d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "556029",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Fabi Ramos",
+    "nome": "Fabiana Ramos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "334011",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Sorriso",
+    "nome": "Debora Oliveira dos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "368700",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Juliana",
+    "nome": "Juliana Silva de Faria",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "615294",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Taba",
+    "nome": "Elisandra Madeira Guerra",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191285",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Nathane",
+    "nome": "Nathane Cadorini Fabem",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "324880",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Flavia Pis ...",
+    "nome": "Ana Flavia Pissaia",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "567839",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Aryane",
+    "nome": "Aryane Pereira de Moura",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "429972",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Lorraana",
+    "nome": "Lorrana Oliveira de ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "588158",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Mila Santos",
+    "nome": "Camila Araujo dos Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "650131",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Leticia",
+    "nome": "Leticia da Silva Fagundes",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "354514",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Lane",
+    "nome": "Irlane Alves de Jesus",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "564546",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Dymenor",
+    "nome": "Barbara Almeida da Cruz",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "337355",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Yenny",
+    "nome": "Yenny Andréa Acuña B ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "795611",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Jordana",
+    "nome": "Jordana Soares dos S ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "614219",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Miúda",
+    "nome": "Zaildes Teixeira Matos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "591303",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Vilma",
+    "nome": "Vilma do Nascimento",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "403516",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "Suelen",
+    "nome": "Suelen dos Santos da ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "656454",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "Aila",
+    "nome": "Aila Santana Carneiro",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "539923",
+    "nome_truncado": false
+   },
+   {
+    "numero": 24,
+    "apelido": "Kaiuska",
+    "nome": "Kaiuska Kelli Santos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "691185",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Igor Morena Reis"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Manoel Alex Lima De Jesus"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Marco Antonio Goncalves Barreto Filho"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Antônio Luz De Jesus"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Rafael Pinto Carneiro De Oliveira Sousa"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Manoela Reis Dos Santos"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Real Ariquemes",
+   "uf": "RO"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Leticia",
+    "nome": "Leticia Antas Rodrigues",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "544829",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Victoria",
+    "nome": "Victoria Moura da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "567435",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Amanda",
+    "nome": "Amanda Christina Cos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "526049",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Luana",
+    "nome": "Luana Marques dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "412538",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Laura",
+    "nome": "Laura Marin Caetano",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540892",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Nayra",
+    "nome": "Nayra Marceli Coelho ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671915",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Mafe",
+    "nome": "Maria Fernanda Ponte ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "694718",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Karol Lins",
+    "nome": "Ane Karoline de Alme ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "389021",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Lira",
+    "nome": "Gabrielle Stephanie Lira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357253",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Naiane",
+    "nome": "Naiane Alice Apareci ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "693945",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Maria",
+    "nome": "Maria Vitoria Soares ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "567302",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Ariane",
+    "nome": "Ariane Aparecida Dias",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "357311",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Dulcia",
+    "nome": "Dulcia Maria Davi",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191031",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Monik",
+    "nome": "Monik Hevillin Ramos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "770299",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Graci",
+    "nome": "Graciela Esmilce Mar ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "715241",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Martinha",
+    "nome": "Marta da Silva Matos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "694719",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Geisiane",
+    "nome": "Geisiane de Oliveira ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "555097",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Alice Pant ...",
+    "nome": "Alice Pantoja da Costa",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "521187",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Paulo Eduardo Pereira E Silva"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Jair Da Silva Santos Junior"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Julio Cesar Oliveira De Franca"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Jair Da Silva Da Costa"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Maicom Douglas Ribeiro Chaves"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Lorena Costa Filipin"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Jailton Moura Silva Filho",
+   "categoria": "BAS",
+   "uf": "BA"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Jamilly Costa Oliveira",
+   "categoria": "FEM",
+   "uf": "BA"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Isadora Brizolara Damasceno Moreira",
+   "categoria": "BAS",
+   "uf": "BA"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Emerson Souza Silva",
+   "categoria": "BAS",
+   "uf": "BA"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Kleber Moradillo da Silva",
+   "categoria": "CBF",
+   "uf": "BA"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "17:50",
+   "2T": "19:05"
+  },
+  "entrada_visitante": {
+   "1T": "17:50",
+   "2T": "19:05"
+  },
+  "inicio": {
+   "1T": "18:00",
+   "2T": "19:08"
+  },
+  "termino": {
+   "1T": "18:53",
+   "2T": "20:00"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "8 min",
+   "2T": "7 min"
+  },
+  "placar_1t": [
+   0,
+   3
+  ],
+  "placar_final": [
+   1,
+   3
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "11:00",
+    "periodo": "1T",
+    "minuto": 11,
+    "acrescimo": null
+   },
+   "numero": 8,
+   "tipo": "PN",
+   "jogadora": "Maria Fernanda Pontes Pereira",
+   "equipe": "Real Ariquemes/RO"
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "1T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Ane Karoline de Almeida Lins",
+   "equipe": "Real Ariquemes/RO"
+  },
+  {
+   "momento": {
+    "tempo": "43:00",
+    "periodo": "1T",
+    "minuto": 43,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Ane Karoline de Almeida Lins",
+   "equipe": "Real Ariquemes/RO"
+  },
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "2T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Nathane Cadorini Fabem",
+   "equipe": "Bahia/BA"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "07:00",
+    "periodo": "2T",
+    "minuto": 7,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 8,
+   "pessoa": "Maria Fernanda Pontes Pereira",
+   "equipe": "Real Ariquemes/RO",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por dar um calço de forma temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 7,
+   "pessoa": "Nayra Marceli Coelho Quaresma",
+   "equipe": "Real Ariquemes/RO",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por dar um calço de forma temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "1T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 6,
+   "pessoa": "Laura Marin Caetano",
+   "equipe": "Real Ariquemes/RO",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por dar um calço de forma temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "1T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Luana Marques dos Santos",
+   "equipe": "Real Ariquemes/RO",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por impedir um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "1T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 3,
+   "pessoa": "Thayna Munique da Silva Marins",
+   "equipe": "Bahia/BA",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por impedir um ataque promissor com o uso dos braços.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "1T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 10,
+   "pessoa": "Ana Flavia Pissaia",
+   "equipe": "Bahia/BA",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por dar um carrinho de forma temerária.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "2T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 19,
+   "pessoa": "Zaildes Teixeira Matos",
+   "equipe": "Bahia/BA",
+   "motivo": "A1.4. Segurar um adversário por motivo tático para afastá-lo da bola - Por segurar sua adversária impedindo um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+6:00",
+    "periodo": "1T",
+    "minuto": null,
+    "acrescimo": 6
+   },
+   "cor": "vermelho",
+   "numero": 6,
+   "pessoa": "Laura Marin Caetano",
+   "equipe": "Real Ariquemes/RO",
+   "motivo": "V2.8. Outro motivo (detalhar no campo expulsões) - Expulsei a atleta de nº 06 da equipe real ariquemes, a sra. laura marin caetano, por receber a segunda advertência, por retardar o reinicio da partida, chutando a bola para longe, quando a mesma estava fora de jogo, a atleta expulsa saiu do campo de jogo sem problemas.",
+   "tipo_vermelho": "2º Cartão Amarelo",
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "1T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "cor": "vermelho",
+   "numero": 10,
+   "pessoa": "Ana Flavia Pissaia",
+   "equipe": "Bahia/BA",
+   "motivo": "V2.8. Outro motivo (detalhar no campo expulsões) - Expulsei a atleta de nº 10 da equipe bahia, a sra. ana flavia pissaia, por receber a segunda advertência, por atingir com a sola da chuteira o pé da adversária de forma temerária na disputa da bola, informo que a atleta atingida necessitou de atendimento médico, porém não precisou ser substituída da partida, a atleta expulsa saiu do campo de jogo sem problemas.",
+   "tipo_vermelho": "2º Cartão Amarelo",
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Bahia/BA",
+   "entrou_numero": 19,
+   "entrou": "Zaildes Teixeira Matos",
+   "saiu_numero": 8,
+   "saiu": "Elisandra Madeira Guerra"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Bahia/BA",
+   "entrou_numero": 22,
+   "entrou": "Aila Santana Carneiro",
+   "saiu_numero": 3,
+   "saiu": "Thayna Munique da Silva Marins"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Bahia/BA",
+   "entrou_numero": 15,
+   "entrou": "Irlane Alves de Jesus",
+   "saiu_numero": 2,
+   "saiu": "Ariely Araujo da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "11:00",
+    "periodo": "2T",
+    "minuto": 11,
+    "acrescimo": null
+   },
+   "equipe": "Real Ariquemes/RO",
+   "entrou_numero": 16,
+   "entrou": "Geisiane de Oliveira Fiorotti",
+   "saiu_numero": 17,
+   "saiu": "Maria Vitoria Soares Silva"
+  },
+  {
+   "momento": {
+    "tempo": "25:00",
+    "periodo": "2T",
+    "minuto": 25,
+    "acrescimo": null
+   },
+   "equipe": "Real Ariquemes/RO",
+   "entrou_numero": 15,
+   "entrou": "Marta da Silva Matos",
+   "saiu_numero": 9,
+   "saiu": "Ane Karoline de Almeida Lins"
+  },
+  {
+   "momento": {
+    "tempo": "26:00",
+    "periodo": "2T",
+    "minuto": 26,
+    "acrescimo": null
+   },
+   "equipe": "Bahia/BA",
+   "entrou_numero": 20,
+   "entrou": "Vilma do Nascimento",
+   "saiu_numero": 11,
+   "saiu": "Aryane Pereira de Moura"
+  },
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "2T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "equipe": "Bahia/BA",
+   "entrou_numero": 17,
+   "entrou": "Yenny Andréa Acuña Berríos",
+   "saiu_numero": 7,
+   "saiu": "Juliana Silva de Faria"
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "equipe": "Real Ariquemes/RO",
+   "entrou_numero": 19,
+   "entrou": "Alice Pantoja da Costa",
+   "saiu_numero": 7,
+   "saiu": "Nayra Marceli Coelho Quaresma"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal.",
+ "motivo_atraso_acrescimos": "Acréscimos devido a paradas para atendimento e retirada de atletas supostamente lesionadas, substituições e reposições de bola em jogo.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "",
+ "publicacao": "07/05/2023 21:46",
+ "emissao": "07/05/2023 21:46",
+ "avisos": []
+}

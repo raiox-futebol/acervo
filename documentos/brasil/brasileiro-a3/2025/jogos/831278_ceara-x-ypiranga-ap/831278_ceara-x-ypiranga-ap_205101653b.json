@@ -1,0 +1,85 @@
+{
+ "arquivo": "831278_ceara-x-ypiranga-ap_205101653b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "17699",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CEARÁ - CE X YPIRANGA CLUBE - AP",
+ "mandante": "CEARÁ - CE",
+ "visitante": "YPIRANGA CLUBE - AP",
+ "data": "2025-05-18",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "53",
+ "estadio": "CIDADE VOZÃO",
+ "cidade": "ITAITINGA",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "8% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "6186.95"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "6186.95"
+ },
+ "total_despesas": "6186.95",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6186.95",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "52.80"
+  }
+ ],
+ "total_descontos": "52.80",
+ "divisao": [
+  {
+   "clube": "CEARÁ - CE",
+   "cnpj": "07.369.226/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6186.95"
+  },
+  {
+   "clube": "YPIRANGA CLUBE - AP",
+   "cnpj": "05.985.056/0001-66",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/05/2025 13:31:21",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,103 @@
+{
+ "arquivo": "833449_coritiba-x-criciuma_205101623b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PR",
+ "federacao": "FEDERACAO PARANAENSE DE FUTEBOL",
+ "numero": "19326",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CORITIBA SAF - PR X CRICIÚMA - SC",
+ "mandante": "CORITIBA SAF - PR",
+ "visitante": "CRICIÚMA - SC",
+ "data": "2026-03-28",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "23",
+ "estadio": "COUTO PEREIRA",
+ "cidade": "CURITIBA",
+ "estadio_uf": "PR",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM,AUXILIARES , 4°ARB .ANALISTA DE CAMPO, OUTROS",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D",
+   "valor": "340.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D [CBF]",
+   "valor": "3383.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "850.00"
+  },
+  {
+   "grupo": "B4",
+   "descricao": "REEMBOLSO CBF",
+   "valor": "5835.84"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "6519.20",
+  "B4": "5835.84"
+ },
+ "total_despesas": "6519.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": "-6519.20",
+ "renda_liquida": "-12355.04",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "CORITIBA SAF - PR",
+   "cnpj": "45.240.156/0001-88",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "5835.84",
+   "liquido": "-12355.04"
+  },
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/04/2026 08:45:47",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

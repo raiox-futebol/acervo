@@ -1,0 +1,123 @@
+{
+ "arquivo": "826380_avai-kindermann-x-santos_166101644b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "15505",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "AVAÍ-KINDERMANN - SC X SANTOS - SP",
+ "mandante": "AVAÍ-KINDERMANN - SC",
+ "visitante": "SANTOS - SP",
+ "data": "2024-04-20",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "44",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 40,
+   "devolvidos": 0,
+   "vendidos": 40,
+   "preco": "20.00",
+   "arrecadacao": "800.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 101,
+   "devolvidos": 0,
+   "vendidos": 101,
+   "preco": "10.00",
+   "arrecadacao": "1010.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MENORES - INTEIRA",
+   "disponivel": 22,
+   "devolvidos": 0,
+   "vendidos": 22,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 38,
+   "devolvidos": 0,
+   "vendidos": 38,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 201,
+  "devolvidos": 0,
+  "vendidos": 201
+ },
+ "receita_bruta": "1810.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.43"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "90.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "CLUBES SC 1% SOBRE A RECEITA BRUTA",
+   "valor": "18.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1920.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.43",
+  "B2": "108.60",
+  "B3": "1920.00"
+ },
+ "total_despesas": "2035.03",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-225.03",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "348.35"
+  }
+ ],
+ "total_descontos": "348.35",
+ "divisao": [
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-225.03"
+  },
+  {
+   "clube": "SANTOS - SP",
+   "cnpj": "58.196.684/0001-29",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/04/2024 18:25:57",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

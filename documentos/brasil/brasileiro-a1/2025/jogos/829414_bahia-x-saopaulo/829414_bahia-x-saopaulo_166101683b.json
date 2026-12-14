@@ -1,0 +1,134 @@
+{
+ "arquivo": "829414_bahia-x-saopaulo_166101683b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "17689",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "BAHIA - BA X SÃO PAULO - SP",
+ "mandante": "BAHIA - BA",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2025-05-18",
+ "horario": "15:00",
+ "rodada": "11",
+ "num_jogo": "83",
+ "estadio": "JÓIA DA PRINCESA",
+ "cidade": "FEIRA DE SANTANA",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - PROMOCIONAL - INTEIRA",
+   "disponivel": 90,
+   "devolvidos": 0,
+   "vendidos": 90,
+   "preco": "1.00",
+   "arrecadacao": "90.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 90,
+  "devolvidos": 0,
+  "vendidos": 90
+ },
+ "receita_bruta": "90.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "9.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.88"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "4.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "4.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1807.54"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM VAR, AVAR, SUPERVISOR VAR E QUALITY MANAGER",
+   "valor": "9037.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS QUADRO MÓVEL",
+   "valor": "1331.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1480.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "11.88",
+  "B2": "9.00",
+  "B3": "13953.04"
+ },
+ "total_despesas": "13973.92",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13883.92",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "162.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "145.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "74.00"
+  }
+ ],
+ "total_descontos": "382.30",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13883.92"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": "60.517.984/0001-04",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/05/2025 10:06:32",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

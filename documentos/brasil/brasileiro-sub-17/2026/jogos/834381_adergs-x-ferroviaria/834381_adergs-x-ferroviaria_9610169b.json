@@ -1,0 +1,104 @@
+{
+ "arquivo": "834381_adergs-x-ferroviaria_9610169b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "20332",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "ADERGS - RS X FERROVIÁRIA - SP",
+ "mandante": "ADERGS - RS",
+ "visitante": "FERROVIÁRIA - SP",
+ "data": "2026-05-30",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "9",
+ "estadio": "CAMPO ATLÉTICO TAPEJARENSE",
+ "cidade": "TAPEJARA",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 35,
+   "vendidos": 15,
+   "preco": "5.00",
+   "arrecadacao": "75.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 50,
+  "devolvidos": 35,
+  "vendidos": 15
+ },
+ "receita_bruta": "75.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.48"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "3.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "3.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "649.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3245.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.48",
+  "B2": "7.50",
+  "B3": "3894.00"
+ },
+ "total_despesas": "3901.98",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3826.98",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "338.25"
+  }
+ ],
+ "total_descontos": "338.25",
+ "divisao": [
+  {
+   "clube": "ADERGS - RS",
+   "cnpj": "16.844.760/0001-15",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3826.98"
+  },
+  {
+   "clube": "FERROVIÁRIA - SP",
+   "cnpj": "06.020.811/0001-30",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/06/2026 15:30:47",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

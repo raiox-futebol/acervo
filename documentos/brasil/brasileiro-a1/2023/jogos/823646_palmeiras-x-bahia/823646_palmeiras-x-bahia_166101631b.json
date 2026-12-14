@@ -1,0 +1,251 @@
+{
+ "arquivo": "823646_palmeiras-x-bahia_166101631b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "31/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x Bahia (BA)",
+ "mandante": "Palmeiras",
+ "visitante": "Bahia (BA)",
+ "data": "2023-03-17",
+ "horario": "20:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Arena Allianz Parque",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CENTRAL LESTE - Inteira",
+   "disponivel": 477,
+   "devolvidos": 0,
+   "vendidos": 477,
+   "preco": "20.00",
+   "arrecadacao": "9540.00"
+  },
+  {
+   "localizacao": "CENTRAL LESTE - Meia",
+   "disponivel": 611,
+   "devolvidos": 0,
+   "vendidos": 611,
+   "preco": "10.00",
+   "arrecadacao": "6110.00"
+  },
+  {
+   "localizacao": "CENTRAL LESTE - Carnê de Relacionamento",
+   "disponivel": 152,
+   "devolvidos": 0,
+   "vendidos": 152,
+   "preco": "20.00",
+   "arrecadacao": "3040.00"
+  },
+  {
+   "localizacao": "CENTRAL LESTE - Avanti - 50% Desconto",
+   "disponivel": 217,
+   "devolvidos": 0,
+   "vendidos": 217,
+   "preco": "10.00",
+   "arrecadacao": "2170.00"
+  },
+  {
+   "localizacao": "CENTRAL LESTE - P.C.D. - Meia",
+   "disponivel": 45,
+   "devolvidos": 0,
+   "vendidos": 45,
+   "preco": "10.00",
+   "arrecadacao": "450.00"
+  },
+  {
+   "localizacao": "CENTRAL OESTE - Carnê de Relacionamento",
+   "disponivel": 120,
+   "devolvidos": 0,
+   "vendidos": 120,
+   "preco": "20.00",
+   "arrecadacao": "2400.00"
+  },
+  {
+   "localizacao": "SUPERIOR SUL - Visitante - Inteira",
+   "disponivel": 8,
+   "devolvidos": 0,
+   "vendidos": 8,
+   "preco": "20.00",
+   "arrecadacao": "160.00"
+  },
+  {
+   "localizacao": "SUPERIOR SUL - Visitante - Meia",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "10.00",
+   "arrecadacao": "40.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1634,
+  "devolvidos": 0,
+  "vendidos": 1634
+ },
+ "receita_bruta": "23910.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "40000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "65.36"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1058.67"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "303.81"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "1195.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "2253.94"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2740.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "1083.64"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5293.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "1470.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ESTACIONAMENTO",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "7335.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "18018.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "668.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "3520.26"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "17365.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "1519.04"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "10035.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "40065.36",
+  "B2": "2557.98",
+  "B3": "73562.52"
+ },
+ "total_despesas": "116185.86",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-92275.86",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "434.47"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-92275.86",
+   "desconto": "0.00",
+   "liquido": "-92275.86"
+  }
+ ],
+ "emissao": "20/03/2023 17:26",
+ "extras": {
+  "codigo_bf": "005981"
+ },
+ "avisos": [
+  "divisão: linha não reconhecida: Bahia (BA) - (%) 0,00 0,000 0,000 0,00"
+ ],
+ "conferencia": []
+}

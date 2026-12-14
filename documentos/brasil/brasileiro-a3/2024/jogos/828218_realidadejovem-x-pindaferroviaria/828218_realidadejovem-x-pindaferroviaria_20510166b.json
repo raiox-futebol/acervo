@@ -1,0 +1,123 @@
+{
+ "arquivo": "828218_realidadejovem-x-pindaferroviaria_20510166b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "6/2024",
+ "competicao": "BRASILEIRO FEMININO A-3 - Amador",
+ "jogo": "Realidade Jovem x Pinda Ferroviária SC",
+ "mandante": "Realidade Jovem",
+ "visitante": "Pinda Ferroviária SC",
+ "data": "2024-04-13",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Benedito Teixeira",
+ "cidade": "José do Rio Preto",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1555.42"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "4300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "762.71"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "7777.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Controladores de Acesso",
+   "valor": "1057.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "1162.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Prestadores de Serviços",
+   "valor": "1260.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "1555.42",
+  "B3": "17618.79"
+ },
+ "total_despesas": "19174.21",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-19174.21",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "855.49"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Realidade Jovem",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-19174.21",
+   "desconto": "0.00",
+   "liquido": "-19174.21"
+  },
+  {
+   "clube": "Pinda Ferroviária SC",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/04/2024 16:00",
+ "extras": {
+  "codigo_bf": "013349"
+ },
+ "avisos": [],
+ "conferencia": []
+}

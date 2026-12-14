@@ -1,0 +1,138 @@
+{
+ "arquivo": "827949_bahia-x-juventude-rs_167101635b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "15931",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "BAHIA - BA X JUVENTUDE - RS",
+ "mandante": "BAHIA - BA",
+ "visitante": "JUVENTUDE - RS",
+ "data": "2024-06-08",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "35",
+ "estadio": "ARENA FONTE NOVA",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "NORTE ASSENTO - CADEIRA SUPERIOR PROMOCIONAL - INTEIRA",
+   "disponivel": 2949,
+   "devolvidos": 0,
+   "vendidos": 2949,
+   "preco": "1.00",
+   "arrecadacao": "2949.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2949,
+  "devolvidos": 0,
+  "vendidos": 2949
+ },
+ "receita_bruta": "2949.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "94.37"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "73.73"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "147.45"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ABCD",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ARFOC",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "591.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "572.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2955.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "20144.86"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS QUADRO MÓVEL",
+   "valor": "687.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "528.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "3874.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2860.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "94.37",
+  "B2": "221.18",
+  "B3": "32212.58"
+ },
+ "total_despesas": "32528.13",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-29579.13",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-29579.13"
+  },
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/06/2024 15:13:58",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

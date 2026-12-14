@@ -1,0 +1,154 @@
+{
+ "arquivo": "832752_docemel-x-atletico-pi_167101637b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "19589",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "DOCE MEL - BA X C.A.P. - PI",
+ "mandante": "DOCE MEL - BA",
+ "visitante": "C.A.P. - PI",
+ "data": "2026-04-19",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "37",
+ "estadio": "WALDOMIRO BORGES",
+ "cidade": "JEQUIE",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ASSENTO - INGRESSO PROMOCIONAL - MEIA",
+   "disponivel": 132,
+   "devolvidos": 0,
+   "vendidos": 132,
+   "preco": "1.00",
+   "arrecadacao": "132.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 132,
+  "devolvidos": 0,
+  "vendidos": 132
+ },
+ "receita_bruta": "132.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.22"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - ISS SOBRE RENDA BRUTA",
+   "valor": "5.28"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "6.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "6.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ABCD",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ARFOC",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1606.96"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "370.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "8034.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM MÃO DE OBRA DO EXAME ANTIDOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "2897.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "385.68"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1850.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.22",
+  "B2": "18.48",
+  "B3": "15144.94"
+ },
+ "total_despesas": "15167.64",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-15035.64",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "203.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "65.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "74.00"
+  }
+ ],
+ "total_descontos": "342.70",
+ "divisao": [
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-15035.64"
+  },
+  {
+   "clube": "C.A.P. - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/04/2026 22:17:27",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,123 @@
+{
+ "arquivo": "826365_avai-kindermann-x-america-mg_166101629b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "15412",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "AVAÍ-KINDERMANN - SC X AMERICA SAF - MG",
+ "mandante": "AVAÍ-KINDERMANN - SC",
+ "visitante": "AMERICA SAF - MG",
+ "data": "2024-03-27",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "29",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "20.00",
+   "arrecadacao": "140.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 43,
+   "devolvidos": 0,
+   "vendidos": 43,
+   "preco": "10.00",
+   "arrecadacao": "430.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MENORES - INTEIRA",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 17,
+   "devolvidos": 0,
+   "vendidos": 17,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 73,
+  "devolvidos": 0,
+  "vendidos": 73
+ },
+ "receita_bruta": "570.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.34"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "28.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "CLUBES SC 1% SOBRE A RECEITA BRUTA",
+   "valor": "5.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1920.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.34",
+  "B2": "34.20",
+  "B3": "1920.00"
+ },
+ "total_despesas": "1956.54",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1386.54",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "187.00"
+  }
+ ],
+ "total_descontos": "187.00",
+ "divisao": [
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1386.54"
+  },
+  {
+   "clube": "AMERICA SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "03/04/2024 16:53:54",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

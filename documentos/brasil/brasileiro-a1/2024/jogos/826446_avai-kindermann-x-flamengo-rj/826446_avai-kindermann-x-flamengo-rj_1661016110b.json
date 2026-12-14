@@ -1,0 +1,118 @@
+{
+ "arquivo": "826446_avai-kindermann-x-flamengo-rj_1661016110b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "16648",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "AVAÍ-KINDERMANN - SC X FLAMENGO - RJ",
+ "mandante": "AVAÍ-KINDERMANN - SC",
+ "visitante": "FLAMENGO - RJ",
+ "data": "2024-08-17",
+ "horario": "11:00",
+ "rodada": "14",
+ "num_jogo": "110",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 28,
+   "devolvidos": 0,
+   "vendidos": 28,
+   "preco": "30.00",
+   "arrecadacao": "840.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 60,
+   "devolvidos": 0,
+   "vendidos": 60,
+   "preco": "15.00",
+   "arrecadacao": "900.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MENORES - INTEIRA",
+   "disponivel": 22,
+   "devolvidos": 0,
+   "vendidos": 22,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 48,
+   "devolvidos": 0,
+   "vendidos": 48,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 158,
+  "devolvidos": 0,
+  "vendidos": 158
+ },
+ "receita_bruta": "1740.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.06"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "CLUBES SC 1% SOBRE A RECEITA BRUTA",
+   "valor": "17.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1920.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.06",
+  "B2": "17.40",
+  "B3": "1920.00"
+ },
+ "total_despesas": "1942.46",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-202.46",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "269.50"
+  }
+ ],
+ "total_descontos": "269.50",
+ "divisao": [
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-202.46"
+  },
+  {
+   "clube": "FLAMENGO - RJ",
+   "cnpj": "33.649.575/0001-99",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/08/2024 17:59:32",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

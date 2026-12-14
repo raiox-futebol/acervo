@@ -1,0 +1,123 @@
+{
+ "arquivo": "819505_sport-x-vilanova-es_167101648b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "11383",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "SPORT - PE X VILA NOVA F. C. - ES",
+ "mandante": "SPORT - PE",
+ "visitante": "VILA NOVA F. C. - ES",
+ "data": "2021-05-30",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "48",
+ "estadio": "CT DO RETRÔ",
+ "cidade": "CAMARAGIBE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 68,
+   "devolvidos": 0,
+   "vendidos": 68,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 68,
+  "devolvidos": 0,
+  "vendidos": 68
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.72"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "TAXA FPF",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "236.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "141.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "140.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE TRANSPORTE E HOSPEDAGEM DO DELEGADO",
+   "valor": "54.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "270.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "709.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.72",
+  "B2": "0.00",
+  "B3": "3430.80"
+ },
+ "total_despesas": "3433.52",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3433.52",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "SPORT - PE",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3433.52"
+  },
+  {
+   "clube": "VILA NOVA F. C. - ES",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/06/2021 09:36:51",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

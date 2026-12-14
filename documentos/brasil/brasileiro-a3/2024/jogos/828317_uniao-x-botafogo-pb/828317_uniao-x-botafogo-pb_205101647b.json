@@ -1,0 +1,132 @@
+{
+ "arquivo": "828317_uniao-x-botafogo-pb_205101647b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RN",
+ "federacao": "FEDERACAO NORTE-RIOGRANDENSE DE FUTEBOL",
+ "numero": "15693",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "UNIÃO - RN X BOTAFOGO - PB",
+ "mandante": "UNIÃO - RN",
+ "visitante": "BOTAFOGO - PB",
+ "data": "2024-05-12",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "47",
+ "estadio": "FRASQUEIRÃO",
+ "cidade": "NATAL",
+ "estadio_uf": "RN",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 86,
+   "vendidos": 14,
+   "preco": "10.00",
+   "arrecadacao": "140.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA MEIA - MEIA",
+   "disponivel": 100,
+   "devolvidos": 39,
+   "vendidos": 61,
+   "preco": "5.00",
+   "arrecadacao": "305.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 200,
+  "devolvidos": 125,
+  "vendidos": 75
+ },
+ "receita_bruta": "445.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "9800.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.40"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "22.25"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "22.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, FISCAIS E DELEGADO",
+   "valor": "651.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, FISCAIS E DELEGADO",
+   "valor": "1980.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "3765.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1275.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "9802.40",
+  "B2": "44.50",
+  "B3": "7721.00"
+ },
+ "total_despesas": "17567.90",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-17122.90",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "358.05"
+  }
+ ],
+ "total_descontos": "358.05",
+ "divisao": [
+  {
+   "clube": "UNIÃO - RN",
+   "cnpj": "08.693.665/0001-30",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-17122.90"
+  },
+  {
+   "clube": "BOTAFOGO - PB",
+   "cnpj": "08.951.311/0001-48",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "13/05/2024 15:38:38",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,119 @@
+{
+ "arquivo": "826390_gremio-x-avai-kindermann_166101654b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "15557",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "GRÊMIO - RS X AVAÍ-KINDERMANN - SC",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "AVAÍ-KINDERMANN - SC",
+ "data": "2024-04-27",
+ "horario": "11:00",
+ "rodada": "7",
+ "num_jogo": "54",
+ "estadio": "ESTÁDIO DO VALE",
+ "cidade": "NOVO HAMBURGO",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 189,
+   "devolvidos": 0,
+   "vendidos": 189,
+   "preco": "5.00",
+   "arrecadacao": "945.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 189,
+  "devolvidos": 0,
+  "vendidos": 189
+ },
+ "receita_bruta": "945.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.05"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "47.25"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "47.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "882.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "174.78"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4410.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3482.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.05",
+  "B2": "94.50",
+  "B3": "8949.38"
+ },
+ "total_despesas": "9049.93",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8104.93",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "243.10"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "306.30"
+  }
+ ],
+ "total_descontos": "549.40",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8104.93"
+  },
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2024 17:52:20",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,118 @@
+{
+ "arquivo": "826176_flamengo-rj-x-cefama_56101648b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "08",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO SUB 20 - 2024",
+ "jogo": "CR FLAMENGO X CEFAMA - MA",
+ "mandante": "CR FLAMENGO",
+ "visitante": "CEFAMA - MA",
+ "data": "2024-03-27",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "GAVEA",
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "4193.60"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "838.72"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DESPESA OPERACIONAL",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DELEGADO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DELEGADO",
+   "valor": "80.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,032)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "5812.32"
+ },
+ "total_despesas": "5812.32",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5812.32",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "S/ ARBITRAGEM",
+   "valor": "300.30"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "PERACIONAL",
+   "valor": "27.50"
+  }
+ ],
+ "total_descontos": "31.80",
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-5812.32"
+ },
+ "avisos": [
+  "OCR: itens de RETENÇÕES lidos de bloco sem grade (faixa y=2190-2407): conferir",
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "descontos: soma 327.80 != total 31.80"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "arquivo": "833429_pantanal-x-cresspom_20510163b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MS",
+ "federacao": "FEDERACAO DE FUTEBOL DO MATO GROSSO DO SUL",
+ "numero": "19222",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PANTANAL SAF - MS X CRESSPOM - DF",
+ "mandante": "PANTANAL SAF - MS",
+ "visitante": "CRESSPOM - DF",
+ "data": "2026-03-22",
+ "horario": "17:00",
+ "rodada": "1",
+ "num_jogo": "3",
+ "estadio": "JACQUES DA LUZ",
+ "cidade": "CAMPO GRANDE",
+ "estadio_uf": "MS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS ESTÁDIO",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1820.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1660.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO / LOCUÇÃO / FOTO / FILMAGEM",
+   "valor": "400.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4430.00"
+ },
+ "total_despesas": "4430.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4430.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "PANTANAL SAF - MS",
+   "cnpj": "57.823.430/0001-20",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4430.00"
+  },
+  {
+   "clube": "CRESSPOM - DF",
+   "cnpj": "00.097.386/0001-00",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/03/2026 16:25:28",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

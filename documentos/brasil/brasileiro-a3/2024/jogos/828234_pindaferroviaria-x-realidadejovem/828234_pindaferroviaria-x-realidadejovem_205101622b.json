@@ -1,0 +1,99 @@
+{
+ "arquivo": "828234_pindaferroviaria-x-realidadejovem_205101622b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "22/2024",
+ "competicao": "BRASILEIRO FEMININO A-3 - Amador",
+ "jogo": "Pinda Ferroviária SC x Realidade Jovem",
+ "mandante": "Pinda Ferroviária SC",
+ "visitante": "Realidade Jovem",
+ "data": "2024-04-28",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Antonio Pinheiro Junior",
+ "cidade": "",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "807.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4160.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Prestadores de Serviços",
+   "valor": "11275.25"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "807.72",
+  "B3": "15436.10"
+ },
+ "total_despesas": "16243.82",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16243.82",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "444.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Pinda Ferroviária SC",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-16243.82",
+   "desconto": "0.00",
+   "liquido": "-16243.82"
+  },
+  {
+   "clube": "Realidade Jovem",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/04/2024 15:27",
+ "extras": {
+  "codigo_bf": "013564",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

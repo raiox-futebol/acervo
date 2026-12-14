@@ -1,0 +1,149 @@
+{
+ "arquivo": "811526_vitoria-ba-x-minasbrasilia_167101674b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "5763",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "VITÓRIA - BA X MINAS ICESP - DF",
+ "mandante": "VITÓRIA - BA",
+ "visitante": "MINAS ICESP - DF",
+ "data": "2018-07-08",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "74",
+ "estadio": "MANOEL BARRADAS",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - PROMOCIONAL ESPECIAL - INTEIRA",
+   "disponivel": 1697,
+   "devolvidos": 0,
+   "vendidos": 1697,
+   "preco": "1.00",
+   "arrecadacao": "1697.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1697,
+  "devolvidos": 0,
+  "vendidos": 1697
+ },
+ "receita_bruta": "1697.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "169.70"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "84.85"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "42.43"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "84.85"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "84.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "669.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3347.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "189.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "263.88"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "928.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "254.55",
+  "B2": "212.13",
+  "B3": "5557.58"
+ },
+ "total_despesas": "6024.26",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4327.26",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "88.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "52.10"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "40.00"
+  }
+ ],
+ "total_descontos": "180.10",
+ "divisao": [
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4327.26"
+  },
+  {
+   "clube": "MINAS ICESP - DF",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/07/2018 11:30:48",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

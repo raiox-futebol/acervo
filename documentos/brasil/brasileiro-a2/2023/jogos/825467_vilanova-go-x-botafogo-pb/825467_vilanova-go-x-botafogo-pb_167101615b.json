@@ -1,0 +1,145 @@
+{
+ "arquivo": "825467_vilanova-go-x-botafogo-pb_167101615b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "14140",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "VILA NOVA - GO X BOTAFOGO - PB",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "BOTAFOGO - PB",
+ "data": "2023-04-22",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "15",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - SETOR B - INTEIRA",
+   "disponivel": 47,
+   "devolvidos": 0,
+   "vendidos": 47,
+   "preco": "20.00",
+   "arrecadacao": "940.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - SETOR B - MEIA",
+   "disponivel": 158,
+   "devolvidos": 0,
+   "vendidos": 158,
+   "preco": "10.00",
+   "arrecadacao": "1580.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 19,
+   "devolvidos": 0,
+   "vendidos": 19,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 224,
+  "devolvidos": 0,
+  "vendidos": 224
+ },
+ "receita_bruta": "2520.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "8.96"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "126.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "126.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS DE TAXA DE ARBITRAGENS, ASSISTENTES, QUARTO ARBITRO E ANALISTA CAMPO",
+   "valor": "284.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE TAXAS E DIÁRIAS ARBITRAGENS, ASSISTENTES E QUARTO ÁRBITRO.",
+   "valor": "222.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO NOTAS FISCAIS Nº 163, 226 E 29839",
+   "valor": "3471.77"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS E TRANSPORTE ARBITRAGENS, ASSISTENTES E QUARTO ÁRBITRO.",
+   "valor": "1112.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL BILHETEIRO, PORTEIRO E OPERADOR DE CATRACA) NOTA FS",
+   "valor": "2628.87"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FS",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ARBITRAGENS, ASSISTENTES, QUARTO ARBITRO E ANALISTA CAMPO",
+   "valor": "1420.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8.96",
+  "B2": "252.00",
+  "B3": "9739.04"
+ },
+ "total_despesas": "10000.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7480.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "49.72"
+  }
+ ],
+ "total_descontos": "49.72",
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7480.00"
+  },
+  {
+   "clube": "BOTAFOGO - PB",
+   "cnpj": "08.951.311/0001-48",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/04/2023 11:42:26",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

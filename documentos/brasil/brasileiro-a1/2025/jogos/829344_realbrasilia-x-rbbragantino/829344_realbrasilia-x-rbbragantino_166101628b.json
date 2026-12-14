@@ -1,0 +1,139 @@
+{
+ "arquivo": "829344_realbrasilia-x-rbbragantino_166101628b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": null,
+ "numero": "17289",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "REAL BRASÍLIA - DF X RED BULL BRAGANTINO - SP",
+ "mandante": "REAL BRASÍLIA - DF",
+ "visitante": "RED BULL BRAGANTINO - SP",
+ "data": "2025-04-13",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "28",
+ "estadio": "DEFELÊ",
+ "cidade": "BRASILIA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "INTEIRA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 15,
+   "devolvidos": 0,
+   "vendidos": 15,
+   "preco": "20.00",
+   "arrecadacao": "300.00"
+  },
+  {
+   "localizacao": "MEIA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 39,
+   "devolvidos": 0,
+   "vendidos": 39,
+   "preco": "10.00",
+   "arrecadacao": "390.00"
+  },
+  {
+   "localizacao": "MEIA ARQUIBANCADA - INGRESSO PROMOCIONAL - MEIA",
+   "disponivel": 73,
+   "devolvidos": 0,
+   "vendidos": 73,
+   "preco": "10.00",
+   "arrecadacao": "730.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 127,
+  "devolvidos": 0,
+  "vendidos": 127
+ },
+ "receita_bruta": "1420.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.06"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "71.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "71.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "356.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1780.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM ARBITRAGEM SEM IMPOSTO",
+   "valor": "1050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2866.30"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1004.06",
+  "B2": "142.00",
+  "B3": "7372.30"
+ },
+ "total_despesas": "8518.36",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7098.36",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "REAL BRASÍLIA - DF",
+   "cnpj": "00.069.949/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7098.36"
+  },
+  {
+   "clube": "RED BULL BRAGANTINO - SP",
+   "cnpj": "51.315.976/0001-94",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "14/04/2025 14:28:05",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

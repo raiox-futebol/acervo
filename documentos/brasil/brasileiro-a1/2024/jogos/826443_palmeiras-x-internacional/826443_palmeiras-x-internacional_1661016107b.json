@@ -1,0 +1,233 @@
+{
+ "arquivo": "826443_palmeiras-x-internacional_1661016107b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "107/2024",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x Internacional (RS)",
+ "mandante": "Palmeiras",
+ "visitante": "Internacional (RS)",
+ "data": "2024-08-18",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Jayme Pinheiro de Ulhoa Cintra",
+ "cidade": "Jundiaí",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA VISITANTE - Inteira",
+   "disponivel": 17,
+   "devolvidos": 0,
+   "vendidos": 17,
+   "preco": "20.00",
+   "arrecadacao": "340.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA VISITANTE - Meia",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "10.00",
+   "arrecadacao": "70.00"
+  },
+  {
+   "localizacao": "CADEIRA - Inteira",
+   "disponivel": 46,
+   "devolvidos": 0,
+   "vendidos": 46,
+   "preco": "30.00",
+   "arrecadacao": "1380.00"
+  },
+  {
+   "localizacao": "CADEIRA - Meia",
+   "disponivel": 82,
+   "devolvidos": 0,
+   "vendidos": 82,
+   "preco": "15.00",
+   "arrecadacao": "1230.00"
+  },
+  {
+   "localizacao": "CADEIRA - VENDA PROIBIDA",
+   "disponivel": 180,
+   "devolvidos": 0,
+   "vendidos": 180,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 332,
+  "devolvidos": 0,
+  "vendidos": 332
+ },
+ "receita_bruta": "3020.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "10.62"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1153.96"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "345.72"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "151.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1530.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3021.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "1370.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5769.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "789.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Bilheteiros",
+   "valor": "1749.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "490.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "773.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "1080.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "2400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gerente de Operações",
+   "valor": "814.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "2994.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "2444.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL - ARENA",
+   "valor": "2810.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "1728.58"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1925.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "700.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "10.62",
+  "B2": "1650.68",
+  "B3": "32388.18"
+ },
+ "total_despesas": "34049.48",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-31029.48",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "634.68"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-31029.48",
+   "desconto": "0.00",
+   "liquido": "-31029.48"
+  },
+  {
+   "clube": "Internacional (RS)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/08/2024 14:18",
+ "extras": {
+  "codigo_bf": "017385"
+ },
+ "avisos": [],
+ "conferencia": []
+}

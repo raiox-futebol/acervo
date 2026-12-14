@@ -1,0 +1,118 @@
+{
+ "arquivo": "834641_juventude-se-x-r4_2051016112b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SE",
+ "federacao": "FEDERACAO SERGIPANA DE FUTEBOL",
+ "numero": "20380",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "JUVENTUDE - SE X R4 - CE",
+ "mandante": "JUVENTUDE - SE",
+ "visitante": "R4 - CE",
+ "data": "2026-05-30",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "112",
+ "estadio": "BATISTÃO",
+ "cidade": "ARACAJU",
+ "estadio_uf": "SE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "313.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "2480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1566.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "8986.16"
+ },
+ "total_despesas": "8986.16",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8986.16",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "23.10"
+  }
+ ],
+ "total_descontos": "23.10",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - SE",
+   "cnpj": "04.663.729/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8986.16"
+  },
+  {
+   "clube": "R4 - CE",
+   "cnpj": "49.465.464/0001-62",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/06/2026 16:20:10",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

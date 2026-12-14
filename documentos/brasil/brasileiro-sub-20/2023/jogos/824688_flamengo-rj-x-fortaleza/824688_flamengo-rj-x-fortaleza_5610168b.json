@@ -1,0 +1,108 @@
+{
+ "arquivo": "824688_flamengo-rj-x-fortaleza_5610168b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "01",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO SUB 20 - 2023",
+ "jogo": "o CR FLAMENGO X FORTALEZA EC",
+ "mandante": "o CR FLAMENGO",
+ "visitante": "FORTALEZA EC",
+ "data": "2023-03-14",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "GÁVEA",
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "2963.80"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS: 20% S/ ARBITRAGEM",
+   "valor": "592.76"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPE ESA OPERACIONAL",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DESPESA OPERACIONAL",
+   "valor": "40.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,032)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "4216.56"
+ },
+ "total_despesas": "4216.56",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4216.56",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "30.80"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ OPERACIONAL",
+   "valor": "22.00"
+  }
+ ],
+ "total_descontos": "91.30",
+ "divisao": [
+  {
+   "clube": "iai",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "4216.56",
+   "desconto": null,
+   "liquido": "-4216.56"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "4216.56"
+ },
+ "avisos": [
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 3796.56 != total 4216.56",
+  "despesas: soma 3796.56 != total 4216.56",
+  "descontos: soma 52.80 != total 91.30"
+ ]
+}

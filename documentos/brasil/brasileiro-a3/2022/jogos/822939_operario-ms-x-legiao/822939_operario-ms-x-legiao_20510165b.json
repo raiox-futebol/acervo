@@ -1,0 +1,114 @@
+{
+ "arquivo": "822939_operario-ms-x-legiao_20510165b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MS",
+ "federacao": "FEDERACAO DE FUTEBOL DO MATO GROSSO DO SUL",
+ "numero": "13250",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "OPERÁRIO - MS X LEGIÃO FUTEBOL CLUBE - DF",
+ "mandante": "OPERÁRIO - MS",
+ "visitante": "LEGIÃO FUTEBOL CLUBE - DF",
+ "data": "2022-06-12",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "5",
+ "estadio": "JACQUES DA LUZ",
+ "cidade": "CAMPO GRANDE",
+ "estadio_uf": "MS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - PROMOCIONAL - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "1.00",
+   "arrecadacao": "100.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 22,
+   "devolvidos": 0,
+   "vendidos": 22,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 122,
+  "devolvidos": 0,
+  "vendidos": 122
+ },
+ "receita_bruta": "100.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.88"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "206.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1030.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GANDULAS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MAQUEIROS",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "320.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "980.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.88",
+  "B3": "2836.00"
+ },
+ "total_despesas": "2840.88",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2740.88",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "OPERÁRIO - MS",
+   "cnpj": "03.124.229/0001-26",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2740.88"
+  },
+  {
+   "clube": "LEGIÃO FUTEBOL CLUBE - DF",
+   "cnpj": "04.750.780/0001-48",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/06/2022 16:46:52",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

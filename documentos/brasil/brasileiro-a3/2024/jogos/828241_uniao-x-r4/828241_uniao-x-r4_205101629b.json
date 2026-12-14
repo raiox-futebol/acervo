@@ -1,0 +1,132 @@
+{
+ "arquivo": "828241_uniao-x-r4_205101629b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RN",
+ "federacao": "FEDERACAO NORTE-RIOGRANDENSE DE FUTEBOL",
+ "numero": "15545",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "UNIÃO - RN X R4 - CE",
+ "mandante": "UNIÃO - RN",
+ "visitante": "R4 - CE",
+ "data": "2024-04-28",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "29",
+ "estadio": "FRASQUEIRÃO",
+ "cidade": "NATAL",
+ "estadio_uf": "RN",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 83,
+   "vendidos": 17,
+   "preco": "10.00",
+   "arrecadacao": "170.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA MEIA - MEIA",
+   "disponivel": 100,
+   "devolvidos": 39,
+   "vendidos": 61,
+   "preco": "5.00",
+   "arrecadacao": "305.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 200,
+  "devolvidos": 122,
+  "vendidos": 78
+ },
+ "receita_bruta": "475.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "9800.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "23.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "23.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, FISCAIS E DELEGADO",
+   "valor": "651.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, FISCAIS E DELEGADO",
+   "valor": "1980.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "3765.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1275.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "9802.50",
+  "B2": "47.50",
+  "B3": "7721.00"
+ },
+ "total_despesas": "17571.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-17096.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "337.15"
+  }
+ ],
+ "total_descontos": "337.15",
+ "divisao": [
+  {
+   "clube": "UNIÃO - RN",
+   "cnpj": "08.693.665/0001-30",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-17096.00"
+  },
+  {
+   "clube": "R4 - CE",
+   "cnpj": "49.465.464/0001-62",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2024 18:18:27",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

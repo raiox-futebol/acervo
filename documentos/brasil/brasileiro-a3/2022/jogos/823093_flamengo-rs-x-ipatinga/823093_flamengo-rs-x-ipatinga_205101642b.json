@@ -1,0 +1,162 @@
+{
+ "arquivo": "823093_flamengo-rs-x-ipatinga_205101642b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "13393",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "EC FLAMENGO DE SÃO PEDRO - RS X IPATINGA - MG",
+ "mandante": "EC FLAMENGO DE SÃO PEDRO - RS",
+ "visitante": "IPATINGA - MG",
+ "data": "2022-07-10",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "42",
+ "estadio": "CT FUTEBOL COM VIDA",
+ "cidade": "TRES PASSOS",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - INFERIOR - INTEIRA",
+   "disponivel": 250,
+   "devolvidos": 0,
+   "vendidos": 250,
+   "preco": "20.00",
+   "arrecadacao": "5000.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - SUPERIOR - INTEIRA",
+   "disponivel": 250,
+   "devolvidos": 0,
+   "vendidos": 250,
+   "preco": "20.00",
+   "arrecadacao": "5000.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 500,
+  "devolvidos": 0,
+  "vendidos": 500
+ },
+ "receita_bruta": "10000.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "20.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "548.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "36.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "1455.83"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2740.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE ORIENTADORES",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MATERIAL IMPRESSO",
+   "valor": "280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "1150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO / LOCUÇÃO / FOTO / FILMAGEM",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE [FEDERAÇÃO]",
+   "valor": "180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "6737.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "920.00",
+  "B2": "1000.00",
+  "B3": "14026.83"
+ },
+ "total_despesas": "15946.83",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5946.83",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "306.90"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "17.40"
+  }
+ ],
+ "total_descontos": "324.30",
+ "divisao": [
+  {
+   "clube": "EC FLAMENGO DE SÃO PEDRO - RS",
+   "cnpj": "12.126.874/0001-79",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5946.83"
+  },
+  {
+   "clube": "IPATINGA - MG",
+   "cnpj": "21.028.469/0001-09",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/07/2022 16:27:54",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,103 @@
+{
+ "arquivo": "815007_nautico-x-sport_167101627b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "10459",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "NÁUTICO - PE X SPORT - PE",
+ "mandante": "NÁUTICO - PE",
+ "visitante": "SPORT - PE",
+ "data": "2020-10-26",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "27",
+ "estadio": "AFLITOS",
+ "cidade": "RECIFE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "SETOR HEXA ARQUIBANCADA - CREDENCIAMENTO - INTEIRA",
+   "disponivel": 80,
+   "devolvidos": 0,
+   "vendidos": 80,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 80,
+  "devolvidos": 0,
+  "vendidos": 80
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "TAXA FPF",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "219.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "153.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1096.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "769.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.20",
+  "B2": "0.00",
+  "B3": "2238.00"
+ },
+ "total_despesas": "2241.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2241.20",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "NÁUTICO - PE",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2241.20"
+  },
+  {
+   "clube": "SPORT - PE",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/10/2020 14:24:56",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

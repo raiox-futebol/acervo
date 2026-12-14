@@ -1,0 +1,124 @@
+{
+ "arquivo": "833519_uniao-x-r4_205101693b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RN",
+ "federacao": "FEDERACAO NORTE-RIOGRANDENSE DE FUTEBOL",
+ "numero": "19861",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "UNIÃO - RN X R4 - CE",
+ "mandante": "UNIÃO - RN",
+ "visitante": "R4 - CE",
+ "data": "2026-05-02",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "93",
+ "estadio": "ARENA DAS DUNAS",
+ "cidade": "NATAL",
+ "estadio_uf": "RN",
+ "receitas": [
+  {
+   "localizacao": "ANEL - ACESSO SUDOESTE - MEIA",
+   "disponivel": 217,
+   "devolvidos": 0,
+   "vendidos": 217,
+   "preco": "3.00",
+   "arrecadacao": "651.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 217,
+  "devolvidos": 0,
+  "vendidos": 217
+ },
+ "receita_bruta": "651.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.94"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "32.55"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "32.55"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, FISCAIS E DELEGADO",
+   "valor": "581.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, FISCAIS E DELEGADO",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS ESTÁDIO",
+   "valor": "6634.56"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INGRESSO PROMOCIONAL",
+   "valor": "651.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1425.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.94",
+  "B2": "65.10",
+  "B3": "11611.56"
+ },
+ "total_despesas": "11683.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11032.60",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "319.55"
+  }
+ ],
+ "total_descontos": "319.55",
+ "divisao": [
+  {
+   "clube": "UNIÃO - RN",
+   "cnpj": "08.693.665/0001-30",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11032.60"
+  },
+  {
+   "clube": "R4 - CE",
+   "cnpj": "49.465.464/0001-62",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/05/2026 14:09:26",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,103 @@
+{
+ "arquivo": "834884_juventude-se-x-prosperidade_2051016120b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SE",
+ "federacao": "FEDERACAO SERGIPANA DE FUTEBOL",
+ "numero": "21103",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "JUVENTUDE - SE X PROSPERIDADE F. C. - ES",
+ "mandante": "JUVENTUDE - SE",
+ "visitante": "PROSPERIDADE F. C. - ES",
+ "data": "2026-08-08",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "120",
+ "estadio": "BATISTÃO",
+ "cidade": "ARACAJU",
+ "estadio_uf": "SE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "288.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "331.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1440.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "5470.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1655.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "9334.96"
+ },
+ "total_despesas": "9334.96",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9334.96",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "16.50"
+  }
+ ],
+ "total_descontos": "16.50",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - SE",
+   "cnpj": "04.663.729/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9334.96"
+  },
+  {
+   "clube": "PROSPERIDADE F. C. - ES",
+   "cnpj": "46.840.669/0001-92",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/09/2026 15:54:19",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

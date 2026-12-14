@@ -1,0 +1,218 @@
+{
+ "arquivo": "823635_santos-x-ferroviaria_166101620b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "20/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Santos x Ferroviária",
+ "mandante": "Santos",
+ "visitante": "Ferroviária",
+ "data": "2023-03-12",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Urbano Caldeira",
+ "cidade": "Santos",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA COSMO DAMIÃO - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 34,
+   "devolvidos": 0,
+   "vendidos": 34,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA JOSÉ DE ALENCAR - P 24 - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 13,
+   "devolvidos": 0,
+   "vendidos": 13,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA CATIVA DOM PEDRO - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 284,
+   "devolvidos": 0,
+   "vendidos": 284,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA CATIVA ESPECIAL - PRINCESA ISABEL - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 1306,
+   "devolvidos": 0,
+   "vendidos": 1306,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA COBERTA DOM PEDRO - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 151,
+   "devolvidos": 0,
+   "vendidos": 151,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CADEIRA FAMÍLIA ATLETA - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 108,
+   "devolvidos": 0,
+   "vendidos": 108,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE DIRETORIA VISITANTE - P23 - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 5,
+   "devolvidos": 0,
+   "vendidos": 5,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE ESPECIAL P.C.R. - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 3,
+   "devolvidos": 0,
+   "vendidos": 3,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE INFERIOR DEFENSORES - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 62,
+   "devolvidos": 0,
+   "vendidos": 62,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CAMAROTE PRESIDÊNCIA SANTOS FC - P16 - Área Restrita - VENDA PROIBIDA",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1972,
+  "devolvidos": 0,
+  "vendidos": 1972
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "78.88"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1047.61"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3735.29"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "575.05"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5238.05"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "1062.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "759.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Prestadores de Serviços",
+   "valor": "7580.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "7610.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "78.88",
+  "B2": "1047.61",
+  "B3": "30260.59"
+ },
+ "total_despesas": "31387.08",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-31387.08",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "338.15"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-31387.08",
+   "desconto": "0.00",
+   "liquido": "-31387.08"
+  },
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/10/2023 12:28",
+ "extras": {
+  "codigo_bf": "005940"
+ },
+ "avisos": [],
+ "conferencia": []
+}

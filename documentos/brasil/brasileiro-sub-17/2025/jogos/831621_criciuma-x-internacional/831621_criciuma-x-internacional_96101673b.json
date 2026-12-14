@@ -1,0 +1,87 @@
+{
+ "arquivo": "831621_criciuma-x-internacional_96101673b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "18448",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "CRICIÚMA - SC X INTERNACIONAL - RS",
+ "mandante": "CRICIÚMA - SC",
+ "visitante": "INTERNACIONAL - RS",
+ "data": "2025-07-26",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "73",
+ "estadio": "ESTÁDIO DA MONTANHA",
+ "cidade": "NOVA VENEZA",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 128,
+   "devolvidos": 0,
+   "vendidos": 128,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 128,
+  "devolvidos": 0,
+  "vendidos": 128
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.10",
+  "B3": "1200.00"
+ },
+ "total_despesas": "1204.10",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1204.10",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "141.90"
+  }
+ ],
+ "total_descontos": "141.90",
+ "divisao": [
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1204.10"
+  },
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": "92.894.500/0001-32",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/07/2025 14:38:22",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

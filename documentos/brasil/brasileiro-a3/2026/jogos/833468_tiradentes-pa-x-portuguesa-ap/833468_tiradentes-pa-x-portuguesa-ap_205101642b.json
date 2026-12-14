@@ -1,0 +1,93 @@
+{
+ "arquivo": "833468_tiradentes-pa-x-portuguesa-ap_205101642b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "19388",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "TIRADENTES - PA X PORTUGUESA - AP",
+ "mandante": "TIRADENTES - PA",
+ "visitante": "PORTUGUESA - AP",
+ "data": "2026-04-04",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "42",
+ "estadio": "ESTÁDIO MUNICIPAL DE AUGUSTO CORRÊA - ESTRELÃO",
+ "cidade": "AUGUSTO CORREA",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "224.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "2150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "VAR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "VAR",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "2374.12"
+ },
+ "total_despesas": "2374.12",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2374.12",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "123.25"
+  }
+ ],
+ "total_descontos": "123.25",
+ "divisao": [
+  {
+   "clube": "TIRADENTES - PA",
+   "cnpj": "05.078.712/0001-47",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2374.12"
+  },
+  {
+   "clube": "PORTUGUESA - AP",
+   "cnpj": "21.498.518/0001-77",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/04/2026 14:57:13",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

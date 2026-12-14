@@ -1,0 +1,118 @@
+{
+ "arquivo": "822479_flamengo-rj-x-cruzeiro-mg_166101645b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "03",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A1 2022",
+ "jogo": "CR FLAMENGO X CRUZEIRO SAF",
+ "mandante": "CR FLAMENGO",
+ "visitante": "CRUZEIRO SAF",
+ "data": "2022-04-18",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "LUSO BRASILEIRO",
+ "cidade": "Rio de Janeiro",
+ "estadio_uf": "RJ",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "3064.20"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "612.84"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DESPESA OPERACIONAL",
+   "valor": "40.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DELEGADO",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DELEGADO",
+   "valor": "70.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING o",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,05) \"",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "4337.04"
+ },
+ "total_despesas": "4337.04",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4337.04",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "ÍINSS 11% S/ ARBITRAGEM",
+   "valor": "213.95"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "AJIRRFS/ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "-274.45",
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-4337.04"
+ },
+ "avisos": [
+  "OCR: itens de RETENÇÕES lidos de bloco sem grade (faixa y=2195-2416): conferir",
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "descontos: soma 213.95 != total -274.45"
+ ]
+}

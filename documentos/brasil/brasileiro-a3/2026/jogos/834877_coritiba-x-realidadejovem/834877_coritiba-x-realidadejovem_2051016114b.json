@@ -1,0 +1,99 @@
+{
+ "arquivo": "834877_coritiba-x-realidadejovem_2051016114b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PR",
+ "federacao": "FEDERACAO PARANAENSE DE FUTEBOL",
+ "numero": "20840",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CORITIBA SAF - PR X REALIDADE JOVEM - SP",
+ "mandante": "CORITIBA SAF - PR",
+ "visitante": "REALIDADE JOVEM - SP",
+ "data": "2026-08-01",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "114",
+ "estadio": "CT BAYARD OSNA",
+ "cidade": "COLOMBO",
+ "estadio_uf": "PR",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D",
+   "valor": "340.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "850.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERAÇÃO ARBITRAGEM PJ",
+   "valor": "5770.60"
+  },
+  {
+   "grupo": "B4",
+   "descricao": "REEMBOLSO CBF",
+   "valor": "5770.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "7130.60",
+  "B4": "5770.60"
+ },
+ "total_despesas": "7130.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": "-7130.60",
+ "renda_liquida": "-12901.20",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "93.50"
+  }
+ ],
+ "total_descontos": "93.50",
+ "divisao": [
+  {
+   "clube": "CORITIBA SAF - PR",
+   "cnpj": "45.240.156/0001-88",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "5770.60",
+   "liquido": "-12901.20"
+  },
+  {
+   "clube": "REALIDADE JOVEM - SP",
+   "cnpj": "21.655.809/0001-21",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/08/2026 16:54:00",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

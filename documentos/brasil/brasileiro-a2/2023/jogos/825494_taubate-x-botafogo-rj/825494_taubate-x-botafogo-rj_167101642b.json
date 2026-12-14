@@ -1,0 +1,151 @@
+{
+ "arquivo": "825494_taubate-x-botafogo-rj_167101642b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "42/2023",
+ "competicao": "BRASILEIRO FEMININO A-2 - Amador",
+ "jogo": "Taubaté Futebol Feminino x SAF Botafogo (RJ)",
+ "mandante": "Taubaté Futebol Feminino",
+ "visitante": "SAF Botafogo (RJ)",
+ "data": "2023-05-20",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Joaquim de Morais Filho",
+ "cidade": "Taubaté",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA GERAL - Promocional - Venda Proibida",
+   "disponivel": 80,
+   "devolvidos": 0,
+   "vendidos": 80,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 80,
+  "devolvidos": 0,
+  "vendidos": 80
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "5000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "2.56"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "761.11"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "214.17"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "3805.53"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "1019.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "856.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Transporte - Pessoal à Serviço",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5002.56",
+  "B2": "761.11",
+  "B3": "7895.70"
+ },
+ "total_despesas": "13659.37",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13659.37",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "418.60"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Taubaté Futebol Feminino",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-13659.37",
+   "desconto": "0.00",
+   "liquido": "-13659.37"
+  },
+  {
+   "clube": "SAF Botafogo (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/09/2023 11:30",
+ "extras": {
+  "codigo_bf": "007522"
+ },
+ "avisos": [],
+ "conferencia": []
+}

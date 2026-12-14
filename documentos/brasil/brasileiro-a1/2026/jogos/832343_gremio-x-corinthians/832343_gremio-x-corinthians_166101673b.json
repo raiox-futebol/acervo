@@ -1,0 +1,169 @@
+{
+ "arquivo": "832343_gremio-x-corinthians_166101673b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "19826",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "GRÊMIO - RS X CORINTHIANS - SP",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "CORINTHIANS - SP",
+ "data": "2026-05-01",
+ "horario": "17:30",
+ "rodada": "9",
+ "num_jogo": "73",
+ "estadio": "FRANCISCO NOVELLETTO",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 45,
+   "devolvidos": 0,
+   "vendidos": 45,
+   "preco": "20.00",
+   "arrecadacao": "900.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 48,
+   "devolvidos": 0,
+   "vendidos": 48,
+   "preco": "10.00",
+   "arrecadacao": "480.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA ADV - INTEIRA",
+   "disponivel": 10,
+   "devolvidos": 0,
+   "vendidos": 10,
+   "preco": "20.00",
+   "arrecadacao": "200.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA ADV - MEIA",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "10.00",
+   "arrecadacao": "70.00"
+  },
+  {
+   "localizacao": "SÓCIO - SÓCIOS - INTEIRA",
+   "disponivel": 119,
+   "devolvidos": 0,
+   "vendidos": 119,
+   "preco": "10.00",
+   "arrecadacao": "1190.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 65,
+   "devolvidos": 0,
+   "vendidos": 65,
+   "preco": "10.00",
+   "arrecadacao": "650.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 294,
+  "devolvidos": 0,
+  "vendidos": 294
+ },
+ "receita_bruta": "3490.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "6000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "9.41"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "174.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "174.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "940.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "8323.66"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "625.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ILUMINAÇÃO",
+   "valor": "104.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "4634.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6009.41",
+  "B2": "349.00",
+  "B3": "19327.76"
+ },
+ "total_despesas": "25686.17",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-22196.17",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "517.00"
+  }
+ ],
+ "total_descontos": "517.00",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-22196.17"
+  },
+  {
+   "clube": "CORINTHIANS - SP",
+   "cnpj": "61.902.722/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/05/2026 16:04:00",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

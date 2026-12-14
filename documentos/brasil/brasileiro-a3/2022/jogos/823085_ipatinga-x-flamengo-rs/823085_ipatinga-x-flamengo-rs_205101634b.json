@@ -1,0 +1,112 @@
+{
+ "arquivo": "823085_ipatinga-x-flamengo-rs_205101634b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "13343",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "IPATINGA - MG X EC FLAMENGO DE SÃO PEDRO - RS",
+ "mandante": "IPATINGA - MG",
+ "visitante": "EC FLAMENGO DE SÃO PEDRO - RS",
+ "data": "2022-07-02",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "34",
+ "estadio": "LAMEGÃO",
+ "cidade": "IPATINGA",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 120,
+   "devolvidos": 8,
+   "vendidos": 112,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 120,
+  "devolvidos": 8,
+  "vendidos": 112
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.48"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "677.02"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - SOBRE ARBITRAGEM PRELIMINAR",
+   "valor": "478.88"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM PRELIMINAR",
+   "valor": "2394.38"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "3385.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "671.22"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.48",
+  "B3": "7606.62"
+ },
+ "total_despesas": "7611.10",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7611.10",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "189.58"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "372.37"
+  }
+ ],
+ "total_descontos": "561.95",
+ "divisao": [
+  {
+   "clube": "IPATINGA - MG",
+   "cnpj": "21.028.469/0001-09",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7611.10"
+  },
+  {
+   "clube": "EC FLAMENGO DE SÃO PEDRO - RS",
+   "cnpj": "12.126.874/0001-79",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/07/2022 15:22:45",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

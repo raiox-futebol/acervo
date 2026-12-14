@@ -1,0 +1,139 @@
+{
+ "arquivo": "827918_bahia-x-minasbrasilia_16710164b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "15450",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "BAHIA - BA X MINAS BRASILIA - DF",
+ "mandante": "BAHIA - BA",
+ "visitante": "MINAS BRASILIA - DF",
+ "data": "2024-04-14",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "4",
+ "estadio": "PITUAÇU",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "NORTE ARQUIBANCADA - ARQUIBANCADA PROMOCIONAL - INTEIRA",
+   "disponivel": 132,
+   "devolvidos": 0,
+   "vendidos": 132,
+   "preco": "1.00",
+   "arrecadacao": "132.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 132,
+  "devolvidos": 0,
+  "vendidos": 132
+ },
+ "receita_bruta": "132.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.22"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "3.30"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "6.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "2% - ISS SOBRE A REMUNERAÇÃO SERVIÇO ANTI DOPING",
+   "valor": "234.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "693.77"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "772.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3468.88"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "528.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2640.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.22",
+  "B2": "9.90",
+  "B3": "8337.77"
+ },
+ "total_despesas": "8351.89",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8219.89",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "316.32"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "290.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "59.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "132.00"
+  }
+ ],
+ "total_descontos": "797.92",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8219.89"
+  },
+  {
+   "clube": "MINAS BRASILIA - DF",
+   "cnpj": "00.039.248/0001-66",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/04/2024 17:03:20",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

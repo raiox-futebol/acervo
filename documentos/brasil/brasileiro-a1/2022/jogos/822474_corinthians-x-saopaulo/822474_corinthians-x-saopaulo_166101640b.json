@@ -1,0 +1,195 @@
+{
+ "arquivo": "822474_corinthians-x-saopaulo_166101640b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "40/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Corinthians x São Paulo",
+ "mandante": "Corinthians",
+ "visitante": "São Paulo",
+ "data": "2022-04-03",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Alfredo Schuring",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Setor Norte - Inteira",
+   "disponivel": 0,
+   "devolvidos": 0,
+   "vendidos": 0,
+   "preco": "30.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Setor Norte - Meia",
+   "disponivel": 0,
+   "devolvidos": 0,
+   "vendidos": 0,
+   "preco": "15.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Setor Norte - Fiel Torcedor",
+   "disponivel": 1268,
+   "devolvidos": 0,
+   "vendidos": 1268,
+   "preco": "0.00",
+   "arrecadacao": "18030.00"
+  },
+  {
+   "localizacao": "Setor Norte - Meia",
+   "disponivel": 37,
+   "devolvidos": 0,
+   "vendidos": 37,
+   "preco": "15.00",
+   "arrecadacao": "555.00"
+  },
+  {
+   "localizacao": "Setor Norte - Inteira",
+   "disponivel": 566,
+   "devolvidos": 0,
+   "vendidos": 566,
+   "preco": "30.00",
+   "arrecadacao": "16980.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1871,
+  "devolvidos": 0,
+  "vendidos": 1871
+ },
+ "receita_bruta": "35565.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO PÚBLICO PAGANTE - CBF",
+   "valor": "74.84"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "963.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "1935.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "4816.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO/BOMBEIRO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLADORES DE ACESSO",
+   "valor": "5500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO",
+   "valor": "639.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "409.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GANDULAS E MAQUEIROS",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA, HIGIENIZAÇÃO E SANITIZAÇÃO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2240.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO",
+   "valor": "200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "74.84",
+  "B2": "963.36",
+  "B3": "18810.20"
+ },
+ "total_despesas": "19848.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "15716.60",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS - QUADRO MOVEL FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "492.61"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "15716.60",
+   "desconto": "16.60",
+   "liquido": "15700.00"
+  },
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "05/04/2022 15:45",
+ "extras": {
+  "codigo_bf": "000471"
+ },
+ "avisos": [],
+ "conferencia": [
+  "receita \"Setor Norte - Fiel Torcedor\": 1268 x 0.00 != 18030.00"
+ ]
+}

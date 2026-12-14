@@ -1,0 +1,88 @@
+{
+ "arquivo": "813476_gremio-x-portuguesa-sp_167101683b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "8118",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "GRÊMIO - RS X PORTUGUESA - SP",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "PORTUGUESA - SP",
+ "data": "2019-05-08",
+ "horario": "17:00",
+ "rodada": "5",
+ "num_jogo": "83",
+ "estadio": "VIEIRÃO",
+ "cidade": "GRAVATAI",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "269.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "1345.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "954.30"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "2568.30"
+ },
+ "total_despesas": "2568.30",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2568.30",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "119.36"
+  }
+ ],
+ "total_descontos": "119.36",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2568.30"
+  },
+  {
+   "clube": "PORTUGUESA - SP",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/05/2019 16:52:27",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

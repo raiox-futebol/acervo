@@ -1,0 +1,232 @@
+{
+ "arquivo": "835264_bahia-x-palmeiras_1661016156b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "21032",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "BAHIA - BA X PALMEIRAS - SP",
+ "mandante": "BAHIA - BA",
+ "visitante": "PALMEIRAS - SP",
+ "data": "2026-08-31",
+ "horario": "21:30",
+ "rodada": "1",
+ "num_jogo": "156",
+ "estadio": "ARENA FONTE NOVA",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "CORPORATIVO CADEIRA - - INTEIRA",
+   "disponivel": 96,
+   "devolvidos": 0,
+   "vendidos": 96,
+   "preco": "1.00",
+   "arrecadacao": "96.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - ESPECIAL INFERIOR - INTEIRA",
+   "disponivel": 173,
+   "devolvidos": 0,
+   "vendidos": 173,
+   "preco": "20.00",
+   "arrecadacao": "3460.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - ESPECIAL INFERIOR - MEIA",
+   "disponivel": 28,
+   "devolvidos": 0,
+   "vendidos": 28,
+   "preco": "10.00",
+   "arrecadacao": "280.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - ESPECIAL INFERIOR SÓCIO - INTEIRA",
+   "disponivel": 12,
+   "devolvidos": 0,
+   "vendidos": 12,
+   "preco": "5.00",
+   "arrecadacao": "60.00"
+  },
+  {
+   "localizacao": "SÓCIO CADEIRA - SÓCIO ESQUADRÃO - INTEIRA",
+   "disponivel": 469,
+   "devolvidos": 0,
+   "vendidos": 469,
+   "preco": "20.00",
+   "arrecadacao": "9380.00"
+  },
+  {
+   "localizacao": "VISITANTE CADEIRA - INFERIOR - INTEIRA",
+   "disponivel": 28,
+   "devolvidos": 0,
+   "vendidos": 28,
+   "preco": "20.00",
+   "arrecadacao": "560.00"
+  },
+  {
+   "localizacao": "VISITANTE CADEIRA - INFERIOR - MEIA",
+   "disponivel": 5,
+   "devolvidos": 0,
+   "vendidos": 5,
+   "preco": "10.00",
+   "arrecadacao": "50.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 811,
+  "devolvidos": 0,
+  "vendidos": 811
+ },
+ "receita_bruta": "13886.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "25.95"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "347.15"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "694.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DESIGNAÇÃO OFICIAL DA CBF/FBF (COORDENADORES E SUPERVISORES",
+   "valor": "410.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "1130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM VAR, AVAR, SUPERVISOR VAR E QUALITY MANAGER",
+   "valor": "2190.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "13025.68"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESIGNAÇÃO OFICIAL DA CBF (COORDENADORES E SUPERVISORES)",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA COM DESIGNAÇÃO OFICIAL DA CBF (COORDENADORES E SUPERVISORES)",
+   "valor": "328.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM LOGISTICAS DE ABITRAGEM",
+   "valor": "12950.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "1134.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS ESTÁDIO",
+   "valor": "44794.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% S/ARBITRAGEM VAR, AVAR, SUPERVISOR VAR E QUALITY MANAGER",
+   "valor": "438.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "2288.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "11066.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "5650.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "25.95",
+  "B2": "1041.45",
+  "B3": "97455.79"
+ },
+ "total_despesas": "98523.19",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-84637.19",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "240.90"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A REMUNERAÇÃO DO(S) DESIGNADOS DA CBF/FBF",
+   "valor": "225.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "621.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "109.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A REMUNERAÇÃO DO(S) DESIGNADOS DA CBF/FBF",
+   "valor": "102.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "282.50"
+  }
+ ],
+ "total_descontos": "1582.40",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-84637.19"
+  },
+  {
+   "clube": "PALMEIRAS - SP",
+   "cnpj": "61.750.345/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/09/2026 14:44:58",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

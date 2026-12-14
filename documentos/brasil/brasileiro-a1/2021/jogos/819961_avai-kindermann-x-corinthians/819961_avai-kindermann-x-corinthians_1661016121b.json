@@ -1,0 +1,104 @@
+{
+ "arquivo": "819961_avai-kindermann-x-corinthians_1661016121b.pdf",
+ "layout": "bordero_eletronico",
+ "uf": "SC",
+ "federacao": "FEDERAÇÃO CATARINENSE DE FUTEBOL",
+ "numero": "12.521",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A1",
+ "jogo": "KINDERMANN/AVAÍ x S.C. CORINTHIANS",
+ "mandante": "KINDERMANN/AVAÍ",
+ "visitante": "S.C. CORINTHIANS",
+ "data": "2021-08-15",
+ "horario": "20:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [
+  {
+   "localizacao": "NAO PAGANTES/OPERACIONAL/QUADR",
+   "disponivel": 0,
+   "devolvidos": 0,
+   "vendidos": 36,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 36
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO DO PUBLICO PAGANTE NAC/INT",
+   "valor": "1.44"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% QUADRO ARBITRAGEM E FEDERAÇÃO",
+   "valor": "499.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL",
+   "valor": "2495.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E DIÁRIA",
+   "valor": "2535.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.44",
+  "B2": "0.00",
+  "B3": "6429.00"
+ },
+ "total_despesas": "6430.44",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6430.44",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração do Quadro Móvel Federação",
+   "valor": "38.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração do Quadro Móvel Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração da Arbitragem e Auxiliares da Arbitragem",
+   "valor": "235.95"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração da mão de obra do Exame Anti-Doping",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "n_documento": "16"
+ },
+ "avisos": [],
+ "conferencia": []
+}

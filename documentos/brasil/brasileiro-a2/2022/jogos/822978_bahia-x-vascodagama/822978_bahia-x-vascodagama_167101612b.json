@@ -1,0 +1,139 @@
+{
+ "arquivo": "822978_bahia-x-vascodagama_167101612b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "13217",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "BAHIA - BA X VASCO DA GAMA - RJ",
+ "mandante": "BAHIA - BA",
+ "visitante": "VASCO DA GAMA - RJ",
+ "data": "2022-06-19",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "12",
+ "estadio": "CT EVARISTO DE MACEDO",
+ "cidade": "CAMACARI",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "AVULSO ARQUIBANCADA - ARQUIBANCA - MEIA",
+   "disponivel": 38,
+   "devolvidos": 0,
+   "vendidos": 38,
+   "preco": "1.00",
+   "arrecadacao": "38.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 38,
+  "devolvidos": 0,
+  "vendidos": 38
+ },
+ "receita_bruta": "38.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.52"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "1.90"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "1.90"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "1.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "736.83"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "138.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3684.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "630.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "317.64"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "690.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.52",
+  "B2": "5.70",
+  "B3": "6197.03"
+ },
+ "total_despesas": "6204.25",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6166.25",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "75.90"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "59.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "34.50"
+  }
+ ],
+ "total_descontos": "169.40",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "15.193.923/0001-84",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6166.25"
+  },
+  {
+   "clube": "VASCO DA GAMA - RJ",
+   "cnpj": "33.617.465/0001-45",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/06/2022 15:13:01",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,159 @@
+{
+ "arquivo": "831571_flamengo-rj-x-palmeiras_1661016124b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "15",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A1 2025",
+ "jogo": "CR FLAMENGO X SE PALMEIRAS",
+ "mandante": "CR FLAMENGO",
+ "visitante": "SE PALMEIRAS",
+ "data": "2025-08-10",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Raulino de Oliveira",
+ "cidade": "Volta Redonda",
+ "estadio_uf": "RJ",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA",
+   "disponivel": 900,
+   "devolvidos": 644,
+   "vendidos": 256,
+   "preco": "10.00",
+   "arrecadacao": "2560.00"
+  },
+  {
+   "localizacao": "GRATUIDADES POR FORÇA DE LEI",
+   "disponivel": 99,
+   "devolvidos": 0,
+   "vendidos": 99,
+   "preco": null,
+   "arrecadacao": null
+  }
+ ],
+ "total_publico": {
+  "disponivel": 999,
+  "devolvidos": 644,
+  "vendidos": 355
+ },
+ "receita_bruta": "2560.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "128.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "128.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "11624.46"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "706.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DIÁRIA E REEMBOLSO PASSAGEM ARBITRAGEM",
+   "valor": "7023.50"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL E DELEGADO",
+   "valor": "3080.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "2001.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,032)",
+   "valor": "11.36"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CREDENCIAMENTO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SUPERVISÃO DE PROTOCOLO CBF",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ SUPERVISÃO DE PROTOCOLO CBF",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "26202.32"
+ },
+ "total_despesas": "26202.32",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-23642.32",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "388.30"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ SUPERVISÃO DE PROTOCOLO CBF",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ SUPERVISÃO DE PROTOCOLO CBF",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "388.30",
+ "divisao": [
+  {
+   "clube": "CR FLAMENGO",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-23642.32",
+   "desconto": null,
+   "liquido": "-23642.32"
+  }
+ ],
+ "emissao": null,
+ "extras": {},
+ "avisos": [
+  "OCR: somas não fecham e 0 leituras ambíguas (1 combinações): revisar"
+ ],
+ "conferencia": [
+  "receita \"GRATUIDADES POR FORÇA DE LEI\": sem arrecadação"
+ ]
+}

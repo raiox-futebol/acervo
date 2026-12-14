@@ -1,0 +1,222 @@
+{
+ "arquivo": "832410_bahia-x-corinthians_1661016140b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "20914",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "BAHIA - BA X CORINTHIANS - SP",
+ "mandante": "BAHIA - BA",
+ "visitante": "CORINTHIANS - SP",
+ "data": "2026-08-15",
+ "horario": "17:30",
+ "rodada": "16",
+ "num_jogo": "140",
+ "estadio": "ARENA FONTE NOVA",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "CORPORATIVO CADEIRA - - INTEIRA",
+   "disponivel": 167,
+   "devolvidos": 0,
+   "vendidos": 167,
+   "preco": "1.00",
+   "arrecadacao": "167.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - ESPECIAL INFERIOR - INTEIRA",
+   "disponivel": 585,
+   "devolvidos": 0,
+   "vendidos": 585,
+   "preco": "20.00",
+   "arrecadacao": "11700.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - ESPECIAL INFERIOR - MEIA",
+   "disponivel": 142,
+   "devolvidos": 0,
+   "vendidos": 142,
+   "preco": "10.00",
+   "arrecadacao": "1420.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - ESPECIAL INFERIOR SÓCIO - INTEIRA",
+   "disponivel": 83,
+   "devolvidos": 0,
+   "vendidos": 83,
+   "preco": "5.00",
+   "arrecadacao": "415.00"
+  },
+  {
+   "localizacao": "SÓCIO CADEIRA - SÓCIO ESQUADRÃO - INTEIRA",
+   "disponivel": 1248,
+   "devolvidos": 0,
+   "vendidos": 1248,
+   "preco": "20.00",
+   "arrecadacao": "24960.00"
+  },
+  {
+   "localizacao": "VISITANTE CADEIRA - INFERIOR - INTEIRA",
+   "disponivel": 144,
+   "devolvidos": 0,
+   "vendidos": 144,
+   "preco": "20.00",
+   "arrecadacao": "2880.00"
+  },
+  {
+   "localizacao": "VISITANTE CADEIRA - INFERIOR - MEIA",
+   "disponivel": 31,
+   "devolvidos": 0,
+   "vendidos": 31,
+   "preco": "10.00",
+   "arrecadacao": "310.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2400,
+  "devolvidos": 0,
+  "vendidos": 2400
+ },
+ "receita_bruta": "41852.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "76.80"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "1046.30"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "2092.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ABCD",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ARFOC",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "186.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "1050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "930.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "14638.78"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM LOGISTICAS DE ABITRAGEM",
+   "valor": "7128.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM MÃO DE OBRA DO EXAME ANTIDOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "1070.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "50545.96"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "4238.95"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "11066.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "5250.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "76.80",
+  "B2": "3138.90",
+  "B3": "96104.09"
+ },
+ "total_despesas": "99319.79",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-57467.79",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "29.70"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "577.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "46.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "262.50"
+  }
+ ],
+ "total_descontos": "916.20",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-57467.79"
+  },
+  {
+   "clube": "CORINTHIANS - SP",
+   "cnpj": "61.902.722/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/08/2026 11:07:54",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,107 @@
+{
+ "arquivo": "813860_chapecoense-x-instituto3b_167101696b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "8209",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "CHAPECOENSE - SC X 3B SPORT - AM",
+ "mandante": "CHAPECOENSE - SC",
+ "visitante": "3B SPORT - AM",
+ "data": "2019-05-17",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "96",
+ "estadio": "JOSUÉ ANNONI",
+ "cidade": "XANXERE",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 138,
+   "devolvidos": 0,
+   "vendidos": 138,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 138,
+  "devolvidos": 0,
+  "vendidos": 138
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "267.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1335.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "1840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2540.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.90",
+  "B3": "5982.00"
+ },
+ "total_despesas": "5988.90",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5988.90",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "105.05"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "27.50"
+  }
+ ],
+ "total_descontos": "132.55",
+ "divisao": [
+  {
+   "clube": "CHAPECOENSE - SC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5988.90"
+  },
+  {
+   "clube": "3B SPORT - AM",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/05/2019 15:03:25",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

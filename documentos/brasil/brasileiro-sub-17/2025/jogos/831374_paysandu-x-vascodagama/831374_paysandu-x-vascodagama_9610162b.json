@@ -1,0 +1,103 @@
+{
+ "arquivo": "831374_paysandu-x-vascodagama_9610162b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "18037",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "PAYSANDU - PA X VASCO DA GAMA S.A.F. - RJ",
+ "mandante": "PAYSANDU - PA",
+ "visitante": "VASCO DA GAMA S.A.F. - RJ",
+ "data": "2025-06-15",
+ "horario": "15:30",
+ "rodada": "1",
+ "num_jogo": "2",
+ "estadio": "CURUZU",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "138.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE",
+   "valor": "419.35"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "690.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA E BOMBEIRO CIVIL",
+   "valor": "672.70"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "3620.05"
+ },
+ "total_despesas": "3620.05",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3620.05",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "75.90"
+  }
+ ],
+ "total_descontos": "75.90",
+ "divisao": [
+  {
+   "clube": "PAYSANDU - PA",
+   "cnpj": "04.982.484/0001-72",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3620.05"
+  },
+  {
+   "clube": "VASCO DA GAMA S.A.F. - RJ",
+   "cnpj": "47.589.413/0001-17",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/06/2025 09:54:16",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

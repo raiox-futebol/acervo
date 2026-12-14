@@ -1,0 +1,87 @@
+{
+ "arquivo": "831395_avai-kindermann-x-taubate_96101623b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "18101",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "AVAÍ-KINDERMANN - SC X ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+ "mandante": "AVAÍ-KINDERMANN - SC",
+ "visitante": "ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+ "data": "2025-06-21",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "23",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 28,
+   "devolvidos": 0,
+   "vendidos": 28,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 28,
+  "devolvidos": 0,
+  "vendidos": 28
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "720.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.90",
+  "B3": "720.00"
+ },
+ "total_despesas": "720.90",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-720.90",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "141.90"
+  }
+ ],
+ "total_descontos": "141.90",
+ "divisao": [
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-720.90"
+  },
+  {
+   "clube": "ASSOCIAÇÃO DESPORTIVA TAUBATÉ - SP",
+   "cnpj": "23.487.581/0001-33",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/06/2025 13:58:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,103 @@
+{
+ "arquivo": "828237_atletico-ac-x-gazinportovelho_205101625b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AC",
+ "federacao": "FEDERACAO DE FUTEBOL DO ACRE",
+ "numero": "15564",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ATLÉTICO - AC X PORTO VELHO - RO",
+ "mandante": "ATLÉTICO - AC",
+ "visitante": "PORTO VELHO - RO",
+ "data": "2024-04-29",
+ "horario": "19:00",
+ "rodada": "2",
+ "num_jogo": "25",
+ "estadio": "FLORESTÃO",
+ "cidade": "RIO BRANCO",
+ "estadio_uf": "AC",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "659.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "138.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3295.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO",
+   "valor": "2100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "690.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "6882.00"
+ },
+ "total_despesas": "6882.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6882.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "97.90"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "75.90"
+  }
+ ],
+ "total_descontos": "173.80",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO - AC",
+   "cnpj": "04.044.236/0001-80",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6882.00"
+  },
+  {
+   "clube": "PORTO VELHO - RO",
+   "cnpj": "30.636.194/0001-87",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2024 20:03:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

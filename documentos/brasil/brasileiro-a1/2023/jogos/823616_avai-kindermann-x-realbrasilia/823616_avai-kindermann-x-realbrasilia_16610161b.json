@@ -1,0 +1,111 @@
+{
+ "arquivo": "823616_avai-kindermann-x-realbrasilia_16610161b.pdf",
+ "layout": "bordero_eletronico",
+ "uf": "SC",
+ "federacao": "FEDERAÇÃO CATARINENSE DE FUTEBOL",
+ "numero": "21.376",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A1",
+ "jogo": "KINDERMANN/AVAÍ x REAL BRASÍLIA",
+ "mandante": "KINDERMANN/AVAÍ",
+ "visitante": "REAL BRASÍLIA",
+ "data": "2023-02-26",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [
+  {
+   "localizacao": "NAO PAGANTES/OPERACIONAL/QUADRO MÓVEL",
+   "disponivel": 25,
+   "devolvidos": 0,
+   "vendidos": 25,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 25,
+  "devolvidos": 0,
+  "vendidos": 25
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO DO PUBLICO PAGANTE NAC/INT",
+   "valor": "1.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% QUADRO ARBITRAGEM E FEDERAÇÃO",
+   "valor": "530.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E DIARIA DA ARBITRAGEM E FISCAIS",
+   "valor": "4016.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERACAO DO QUADRO MOVEL FCF - JURIDICA",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERACAO DA ARBITRAGEM, AUXILIARES, ASSESSORIA - JURIDICA",
+   "valor": "690.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.00",
+  "B2": "0.00",
+  "B3": "8886.80"
+ },
+ "total_despesas": "8887.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8887.80",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração do Quadro Móvel Federação",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração do Quadro Móvel Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração da Arbitragem e Auxiliares da Arbitragem",
+   "valor": "151.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração da mão de obra do Exame Anti-Doping",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "jogo_prefixo": "1",
+  "cnpj_mandante": "01.661.916/0001-55",
+  "observacao": "ESTE BORDERO POSSUI PROFISSIONAIS ISENTOS"
+ },
+ "avisos": [],
+ "conferencia": []
+}

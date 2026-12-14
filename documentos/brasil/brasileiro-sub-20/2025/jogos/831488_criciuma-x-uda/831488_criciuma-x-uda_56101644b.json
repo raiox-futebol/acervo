@@ -1,0 +1,87 @@
+{
+ "arquivo": "831488_criciuma-x-uda_56101644b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "18261",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "CRICIÚMA - SC X UDA - AL",
+ "mandante": "CRICIÚMA - SC",
+ "visitante": "UDA - AL",
+ "data": "2025-07-10",
+ "horario": "15:30",
+ "rodada": "4",
+ "num_jogo": "44",
+ "estadio": "CT DO CRICIÚMA 1",
+ "cidade": "CRICIUMA",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 25,
+   "devolvidos": 0,
+   "vendidos": 25,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 25,
+  "devolvidos": 0,
+  "vendidos": 25
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.80",
+  "B3": "1200.00"
+ },
+ "total_despesas": "1200.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1200.80",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "141.90"
+  }
+ ],
+ "total_descontos": "141.90",
+ "divisao": [
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1200.80"
+  },
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/07/2025 15:17:25",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

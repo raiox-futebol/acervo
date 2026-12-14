@@ -1,0 +1,813 @@
+{
+ "arquivo": "819496_assermurb-x-oratorio_167101639se.pdf",
+ "campeonato": "Brasileiro Feminino - A2/2021",
+ "rodada": "3",
+ "num_jogo": 39,
+ "data": "2021-05-29",
+ "horario": "19:00",
+ "estadio": "Antonio Aquino Lopes",
+ "cidade": "Rio Branco",
+ "mandante": {
+  "clube": {
+   "nome": "Assermurb",
+   "uf": "AC"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Aline",
+    "nome": "Aline Almeida Cardoso",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "554533",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Milena",
+    "nome": "Milena Gabrielly Sil ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "591293",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Cassandra",
+    "nome": "Cassandra Araujo Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "459677",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "RAFAELA",
+    "nome": "Rafaela Cunha Abreu",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "614457",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Mari",
+    "nome": "Mariceza Ferreira Lopes",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "403039",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Rayane",
+    "nome": "Rayane Diniz Ramos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "652167",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Neide",
+    "nome": "Francerneide Santos Rêgo",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "403040",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "KATRINA",
+    "nome": "Katrina Maria dos Sa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "644185",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "IZA",
+    "nome": "Iza Epifania Pimente ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "709318",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Maricélia",
+    "nome": "Maricélia de Mesquit ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "652172",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "DESSA",
+    "nome": "Andressa Carvalho Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "705550",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Ana Paula",
+    "nome": "Ana Paula Costa de Vrito",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "403035",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Jaqueline",
+    "nome": "Jaqueline Brigido Ro ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "389785",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Raiane",
+    "nome": "Raiane Lourensone do ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "389786",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Jessica",
+    "nome": "Jessica Milome de Ma ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "333140",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "NICOLE",
+    "nome": "Nicole Letícia Lipke ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "709551",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Cristiane",
+    "nome": "Cristiane Sayara de ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "522038",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "LOHANNA",
+    "nome": "Lohanna Vale da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "709541",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "IRIS",
+    "nome": "Iris Cristna Souza Araujo",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "709558",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "TEREZINHA",
+    "nome": "Terezinha de Jesus d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "696023",
+    "nome_truncado": true
+   },
+   {
+    "numero": 24,
+    "apelido": "LAIRISSA",
+    "nome": "Larissa Silva Pinto",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "709543",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Roseli Costa"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Luciyldo De Oliveira Chaves"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Gabriele Wilhelm Kraemer"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Maycon Francisco Lima Dos Santos"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Renata Rosane Da Silva Meira"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Oratório",
+   "uf": "AP"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "RAILANA",
+    "nome": "Railana Ramos de Almeida",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "689510",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Leandra",
+    "nome": "Leandra Ferreira Gomes",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "613861",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Mayara",
+    "nome": "Mayara Cristina dos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "459597",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "MICHELE",
+    "nome": "Michele da Conceicao ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "613817",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Gê",
+    "nome": "Gessica Moraes Marques",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "613406",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "maiza",
+    "nome": "Maiza Flexa Teixeira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "652089",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Luana",
+    "nome": "Luana Silva Pereira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "459596",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Loirinha",
+    "nome": "Keila Thais Soares d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "612835",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "LIVIA",
+    "nome": "Livia Figueira Tavares",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "704464",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Clarissa",
+    "nome": "Clarissa Oliveira de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "652385",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "Julle",
+    "nome": "Julle Soares da Costa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304987",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "EDIMARA",
+    "nome": "Edimara Correa Lima",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "689722",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Emy",
+    "nome": "Emy Tayna Fontes Tavares",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "459601",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "LAURA",
+    "nome": "Laura Paula Souza do ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "690281",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "RUANY",
+    "nome": "Adely Ruany Monteiro ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "689511",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "NAUDIMA",
+    "nome": "Naudima Duarte da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "703917",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Rita",
+    "nome": "Rita Karollayne Pant ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "557094",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "ADLYNE",
+    "nome": "Adlyne Rayssa da Cos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "703842",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "LORA",
+    "nome": "Raissa Sabrina Cabra ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "690525",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Aluizo Roberto Cavalcante Da Silva"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Gabriele Wilhelm Kraemer"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Ubilles Barbosa Vinhas"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Sonia Lucia Farias Soares"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Jose Felipe De Almeida Gomes"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Jackson Rodrigues da Silva",
+   "categoria": "CD",
+   "uf": "AC"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Fábio Nascimento da Silva",
+   "categoria": "CD",
+   "uf": "AC"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Rener Santos de Carvalho",
+   "categoria": "AB",
+   "uf": "AC"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Fabio Santos de Santana",
+   "categoria": "CD",
+   "uf": "AC"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Gilsomar Lopes da Silva",
+   "categoria": "CBF",
+   "uf": "AC"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "18:50",
+   "2T": "19:57"
+  },
+  "entrada_visitante": {
+   "1T": "18:50",
+   "2T": "19:57"
+  },
+  "inicio": {
+   "1T": "19:00",
+   "2T": "20:03"
+  },
+  "termino": {
+   "1T": "19:48",
+   "2T": "20:54"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "3 min",
+   "2T": "6 min"
+  },
+  "placar_1t": [
+   0,
+   1
+  ],
+  "placar_final": [
+   2,
+   2
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "29:00",
+    "periodo": "1T",
+    "minuto": 29,
+    "acrescimo": null
+   },
+   "numero": 11,
+   "tipo": "NR",
+   "jogadora": "Livia Figueira Tavares",
+   "equipe": "Oratório/AP"
+  },
+  {
+   "momento": {
+    "tempo": "03:00",
+    "periodo": "2T",
+    "minuto": 3,
+    "acrescimo": null
+   },
+   "numero": 4,
+   "tipo": "NR",
+   "jogadora": "Rafaela Cunha Abreu",
+   "equipe": "Assermurb/AC"
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "numero": 11,
+   "tipo": "NR",
+   "jogadora": "Livia Figueira Tavares",
+   "equipe": "Oratório/AP"
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "2T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "numero": 14,
+   "tipo": "PN",
+   "jogadora": "Raiane Lourensone do Nascimento",
+   "equipe": "Assermurb/AC"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "1T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 11,
+   "pessoa": "Andressa Carvalho Lima",
+   "equipe": "Assermurb/AC",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Calçar a jogadora adversária de maneira temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "43:00",
+    "periodo": "2T",
+    "minuto": 43,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Mariceza Ferreira Lopes",
+   "equipe": "Assermurb/AC",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Calçar a jogadora adversária de maneira temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+01:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "cor": "amarelo",
+   "numero": 4,
+   "pessoa": "Rafaela Cunha Abreu",
+   "equipe": "Assermurb/AC",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Desaprovar de maneira persistente das decisões da equipe de arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "07:00",
+    "periodo": "1T",
+    "minuto": 7,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 10,
+   "pessoa": "Keila Thais Soares da Cunha",
+   "equipe": "Oratório/AP",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Calçar a jogadora adversária de maneira temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "1T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 8,
+   "pessoa": "Luana Silva Pereira",
+   "equipe": "Oratório/AP",
+   "motivo": "A2.1. Reclamar / protestar (verbalmente ou por gestos) ostensiva e ofensivamente contra decisão da arbitragem. - Reclamar de maneira persistente com gestos e palavras das decisões da equipe de arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "2T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 15,
+   "pessoa": "Clarissa Oliveira de Freitas",
+   "equipe": "Oratório/AP",
+   "motivo": "A1.7. Tentar enganar o árbitro simulando uma lesão ou fingindo ter sofrido uma falta (simulação) - Tentar enganar o árbitro simulando uma lesão para retardar o jogo.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "2T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 21,
+   "pessoa": "Julle Soares da Costa",
+   "equipe": "Oratório/AP",
+   "motivo": "A2.1. Reclamar / protestar (verbalmente ou por gestos) ostensiva e ofensivamente contra decisão da arbitragem. - Reclamar, protestar com gestos e palavras das decisões do árbitro, já estando no banco de reservas.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "2T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "cor": "vermelho",
+   "numero": 15,
+   "pessoa": "Clarissa Oliveira de Freitas",
+   "equipe": "Oratório/AP",
+   "motivo": "V2.8. Outro motivo (detalhar no campo expulsões) - Por conduta antidesportiva, aplaudir o árbitro após receber o segundo cartão amarelo.",
+   "tipo_vermelho": "2º Cartão Amarelo",
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Assermurb/AC",
+   "entrou_numero": 14,
+   "entrou": "Raiane Lourensone do Nascime...",
+   "saiu_numero": 2,
+   "saiu": "Milena Gabrielly Silva da Co..."
+  },
+  {
+   "momento": {
+    "tempo": "11:00",
+    "periodo": "2T",
+    "minuto": 11,
+    "acrescimo": null
+   },
+   "equipe": "Oratório/AP",
+   "entrou_numero": 14,
+   "entrou": "Adely Ruany Monteiro de Carv...",
+   "saiu_numero": 6,
+   "saiu": "Gessica Moraes Marques"
+  },
+  {
+   "momento": {
+    "tempo": "11:00",
+    "periodo": "2T",
+    "minuto": 11,
+    "acrescimo": null
+   },
+   "equipe": "Oratório/AP",
+   "entrou_numero": 13,
+   "entrou": "Laura Paula Souza dos Santos",
+   "saiu_numero": 21,
+   "saiu": "Julle Soares da Costa"
+  },
+  {
+   "momento": {
+    "tempo": "29:00",
+    "periodo": "2T",
+    "minuto": 29,
+    "acrescimo": null
+   },
+   "equipe": "Assermurb/AC",
+   "entrou_numero": 18,
+   "entrou": "Lohanna Vale da Silva",
+   "saiu_numero": 11,
+   "saiu": "Andressa Carvalho Lima"
+  },
+  {
+   "momento": {
+    "tempo": "29:00",
+    "periodo": "2T",
+    "minuto": 29,
+    "acrescimo": null
+   },
+   "equipe": "Assermurb/AC",
+   "entrou_numero": 13,
+   "entrou": "Jaqueline Brigido Rodrigues",
+   "saiu_numero": 9,
+   "saiu": "Iza Epifania Pimentel Dantas"
+  },
+  {
+   "momento": {
+    "tempo": "44:00",
+    "periodo": "2T",
+    "minuto": 44,
+    "acrescimo": null
+   },
+   "equipe": "Assermurb/AC",
+   "entrou_numero": 16,
+   "entrou": "Nicole Letícia Lipke Braga",
+   "saiu_numero": 8,
+   "saiu": "Katrina Maria dos Santos Amo..."
+  },
+  {
+   "momento": {
+    "tempo": "44:00",
+    "periodo": "2T",
+    "minuto": 44,
+    "acrescimo": null
+   },
+   "equipe": "Oratório/AP",
+   "entrou_numero": 9,
+   "entrou": "Emy Tayna Fontes Tavares",
+   "saiu_numero": 7,
+   "saiu": "Maiza Flexa Teixeira"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal",
+ "motivo_atraso_acrescimos": "Os acréscimos se deram em virtude das substituições, atendimentos as jogadoras supostamente lesionadas, entrada da maca.observação: foi seguido o\nprotocolo do novo covid-19, sendo respeitado 1 (um) minuto de silêncio em prol das vitimas desta pandemia.",
+ "observacoes_eventuais": "Nada houve de anormal",
+ "relatorio_assistente": "Nada a relatar.",
+ "publicacao": "29/05/2021 23:09",
+ "emissao": "29/05/2021 23:09",
+ "avisos": []
+}

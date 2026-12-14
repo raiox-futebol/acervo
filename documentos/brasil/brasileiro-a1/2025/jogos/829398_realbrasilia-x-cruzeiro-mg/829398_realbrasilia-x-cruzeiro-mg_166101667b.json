@@ -1,0 +1,134 @@
+{
+ "arquivo": "829398_realbrasilia-x-cruzeiro-mg_166101667b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": null,
+ "numero": "17582",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "REAL BRASÍLIA - DF X CRUZEIRO SAF - MG",
+ "mandante": "REAL BRASÍLIA - DF",
+ "visitante": "CRUZEIRO SAF - MG",
+ "data": "2025-05-05",
+ "horario": "15:00",
+ "rodada": "9",
+ "num_jogo": "67",
+ "estadio": "DEFELÊ",
+ "cidade": "BRASILIA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "INTEIRA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 8,
+   "devolvidos": 0,
+   "vendidos": 8,
+   "preco": "20.00",
+   "arrecadacao": "160.00"
+  },
+  {
+   "localizacao": "MEIA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 34,
+   "devolvidos": 0,
+   "vendidos": 34,
+   "preco": "10.00",
+   "arrecadacao": "340.00"
+  },
+  {
+   "localizacao": "MEIA ARQUIBANCADA - INGRESSO PROMOCIONAL - MEIA",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "10.00",
+   "arrecadacao": "200.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 62,
+  "devolvidos": 0,
+  "vendidos": 62
+ },
+ "receita_bruta": "700.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.98"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "35.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "35.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "566.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2830.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2338.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1001.98",
+  "B2": "70.00",
+  "B3": "7054.00"
+ },
+ "total_despesas": "8125.98",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7425.98",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "REAL BRASÍLIA - DF",
+   "cnpj": "00.069.949/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7425.98"
+  },
+  {
+   "clube": "CRUZEIRO SAF - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/05/2025 13:58:36",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

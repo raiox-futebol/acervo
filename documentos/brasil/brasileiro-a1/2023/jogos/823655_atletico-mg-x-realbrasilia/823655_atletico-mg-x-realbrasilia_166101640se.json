@@ -1,0 +1,830 @@
+{
+ "arquivo": "823655_atletico-mg-x-realbrasilia_166101640se.pdf",
+ "campeonato": "Brasileiro Feminino - A1/2023",
+ "rodada": "5",
+ "num_jogo": 40,
+ "data": "2023-03-26",
+ "horario": "15:00",
+ "estadio": "Estádio Vera Cruz",
+ "cidade": "Betim",
+ "mandante": {
+  "clube": {
+   "nome": "Atlético Mineiro",
+   "uf": "MG"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Raissa",
+    "nome": "Raissa Tayna Vieira ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "373521",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Bruna",
+    "nome": "Bruna Cotrim Martins",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "438445",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Katielle",
+    "nome": "Katielle Cauana Ribe ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "455458",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Day",
+    "nome": "Dayana Lisset Rodrig ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "648267",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Ludmila",
+    "nome": "Ludmila Barbosa da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304856",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Luciana",
+    "nome": "Luciana Daniela Gome ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "751328",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Soraya",
+    "nome": "Soraya Franca de Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "515699",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Barbara Sa ...",
+    "nome": "Barbara Santos de Melo",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "519084",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Jorelyn",
+    "nome": "Jorelyn Daniela Cara ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "794050",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Ingrid",
+    "nome": "Ingrid Jobana Guerra ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "794041",
+    "nome_truncado": true
+   },
+   {
+    "numero": 99,
+    "apelido": "Neném",
+    "nome": "Dioneide Landres da ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304910",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Nicole",
+    "nome": "Nicole Ramos",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "555419",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Leidi",
+    "nome": "Leidiane Machado Cardoso",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "362871",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Ana Carolina",
+    "nome": "Ana Carolina Arcanjo ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "422784",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Karol",
+    "nome": "Karol Stefani Bermud ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "750607",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Rafaela",
+    "nome": "Rafaela Barros da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "385248",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Iara",
+    "nome": "Iara Alves de Araujo",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "582328",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Luana",
+    "nome": "Luana Ienes Spindler",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "305169",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Layza Soares",
+    "nome": "Layza Soares Alves C ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "670774",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Gabi",
+    "nome": "Gabriela Regina Arca ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304861",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "Emily",
+    "nome": "Emily Assis de Carvalho",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "640098",
+    "nome_truncado": false
+   },
+   {
+    "numero": 23,
+    "apelido": "Luana",
+    "nome": "Luana Rodrigues de Souza",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "522181",
+    "nome_truncado": false
+   },
+   {
+    "numero": 77,
+    "apelido": "Jayane",
+    "nome": "Jayanne Queiroz Cava ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "350547",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Lindsay Camila Teles De Carvalho"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Vantressa Afonso Ferreira"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Andrezza De Oliveira Mendes"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Ricardo Xavier Da Cruz"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Matheus Scarlatelli Medeiros"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Gabriela Breder De Barros Bueno"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Real Brasília",
+   "uf": "DF"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Ana Lucia",
+    "nome": "Ana Lucia Nascimento ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "321787",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Lay",
+    "nome": "Laine Gonçalves dos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "358375",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Isabela",
+    "nome": "Isabela Aparecida de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "321671",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Gabrielly",
+    "nome": "Gabrielly Salgado Soares",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "394077",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Juliana",
+    "nome": "Juliana Lima de Arau ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "438036",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Carol",
+    "nome": "Caroline dos Santos Gomes",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "556163",
+    "nome_truncado": false
+   },
+   {
+    "numero": 30,
+    "apelido": "Petra",
+    "nome": "Petra Del Carmen Cab ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "694693",
+    "nome_truncado": true
+   },
+   {
+    "numero": 70,
+    "apelido": "DURANGO",
+    "nome": "Lorena Bedoya Durango",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "794115",
+    "nome_truncado": false
+   },
+   {
+    "numero": 90,
+    "apelido": "Nene",
+    "nome": "Adriane dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191225",
+    "nome_truncado": false
+   },
+   {
+    "numero": 95,
+    "apelido": "Karla",
+    "nome": "Karla Karolina Alves ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "448634",
+    "nome_truncado": true
+   },
+   {
+    "numero": 99,
+    "apelido": "Damiana",
+    "nome": "Damiana Daniele Silv ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "584341",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "Keikei",
+    "nome": "Keissyane Lima dos Santos",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "363997",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Luciana",
+    "nome": "Luciana Leite Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "334118",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Julia",
+    "nome": "Julia Cipriani",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "567209",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Sabrina",
+    "nome": "Sabrina dos Santos A ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "334482",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Maiara",
+    "nome": "Maiara dos Santos Gu ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "650070",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Raiza",
+    "nome": "Raiza Santos da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "422677",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Thais",
+    "nome": "Thais de Oliveira Lemos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "431235",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Tais",
+    "nome": "Tais Menezes de Lima",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "577451",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Natasha",
+    "nome": "Natasha Sofia Rosas Lopez",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "648260",
+    "nome_truncado": false
+   },
+   {
+    "numero": 71,
+    "apelido": "LADY ANDRADE",
+    "nome": "Lady Patricia Andrad ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "794111",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Médico",
+    "nome": "RAFAEL DE ARAUJO PORTO"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Bruno Henrique Silva Zica"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Pedro Hugo Barros"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Filipe Matheus Dos Santos Moraes"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Marcos Antonio Martins"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Andreza Helena de Siqueira",
+   "categoria": "FIFA",
+   "uf": "MG"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Fernanda Nândrea Gomes Antunes",
+   "categoria": "FIFA",
+   "uf": "MG"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Helen Aparecida Goncalves Silva Araujo",
+   "categoria": "AB",
+   "uf": "MG"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Daniel da Cunha Oliveira Filho",
+   "categoria": "BAS",
+   "uf": "MG"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Joel Tolentino Damata Junior",
+   "categoria": "CBF",
+   "uf": "MG"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:03"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:03"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:05"
+  },
+  "termino": {
+   "1T": "15:50",
+   "2T": "16:56"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "5 min",
+   "2T": "06 min"
+  },
+  "placar_1t": [
+   1,
+   0
+  ],
+  "placar_final": [
+   1,
+   0
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "1T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Ludmila Barbosa da Silva",
+   "equipe": "Atlético Mineiro/MG"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 9,
+   "pessoa": "Ludmila Barbosa da Silva",
+   "equipe": "Atlético Mineiro/MG",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por cometer uma falta tática para impedir um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "1T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 16,
+   "pessoa": "Jorelyn Daniela Carabali Martinez",
+   "equipe": "Atlético Mineiro/MG",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Cometer uma falta tática para impedir um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+04:00",
+    "periodo": "1T",
+    "minuto": null,
+    "acrescimo": 4
+   },
+   "cor": "amarelo",
+   "numero": 3,
+   "pessoa": "Bruna Cotrim Martins",
+   "equipe": "Atlético Mineiro/MG",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar o seu adversário de forma temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "25:00",
+    "periodo": "1T",
+    "minuto": 25,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 30,
+   "pessoa": "Petra Del Carmen Cabrera Diaz",
+   "equipe": "Real Brasília/DF",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por cometer uma falta tática para impedir um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "42:00",
+    "periodo": "2T",
+    "minuto": 42,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": null,
+   "pessoa": "Pedro Hugo Barros",
+   "equipe": "Real Brasília/DF",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Por desaprovar com palavras as decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": "PF"
+  },
+  {
+   "momento": {
+    "tempo": "43:00",
+    "periodo": "1T",
+    "minuto": 43,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 70,
+   "pessoa": "Lorena Bedoya Durango",
+   "equipe": "Real Brasília/DF",
+   "motivo": "A1.4. Segurar um adversário por motivo tático para afastá-lo da bola - Por segurar a sua adversária por motivo tático para afastá-la da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Real Brasília/DF",
+   "entrou_numero": 7,
+   "entrou": "Sabrina dos Santos Aurelio P...",
+   "saiu_numero": 2,
+   "saiu": "Laine Gonçalves dos Santos"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Real Brasília/DF",
+   "entrou_numero": 20,
+   "entrou": "Natasha Sofia Rosas Lopez",
+   "saiu_numero": 95,
+   "saiu": "Karla Karolina Alves Machado"
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "1T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "equipe": "Atlético Mineiro/MG",
+   "entrou_numero": 5,
+   "entrou": "Karol Stefani Bermudez da Co...",
+   "saiu_numero": 10,
+   "saiu": "Luciana Daniela Gomez Montans"
+  },
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "2T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "equipe": "Atlético Mineiro/MG",
+   "entrou_numero": 20,
+   "entrou": "Gabriela Regina Arcanjo Lima",
+   "saiu_numero": 16,
+   "saiu": "Jorelyn Daniela Carabali Mar..."
+  },
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "2T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "equipe": "Atlético Mineiro/MG",
+   "entrou_numero": 2,
+   "entrou": "Leidiane Machado Cardoso",
+   "saiu_numero": 6,
+   "saiu": "Katielle Cauana Ribeiro Agui..."
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "2T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "equipe": "Real Brasília/DF",
+   "entrou_numero": 6,
+   "entrou": "Julia Cipriani",
+   "saiu_numero": 16,
+   "saiu": "Caroline dos Santos Gomes"
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "2T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "equipe": "Real Brasília/DF",
+   "entrou_numero": 18,
+   "entrou": "Tais Menezes de Lima",
+   "saiu_numero": 14,
+   "saiu": "Juliana Lima de Araujo de Ol..."
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "equipe": "Atlético Mineiro/MG",
+   "entrou_numero": 21,
+   "entrou": "Emily Assis de Carvalho",
+   "saiu_numero": 9,
+   "saiu": "Ludmila Barbosa da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "equipe": "Atlético Mineiro/MG",
+   "entrou_numero": 15,
+   "entrou": "Iara Alves de Araujo",
+   "saiu_numero": 99,
+   "saiu": "Dioneide Landres da Penha Sa..."
+  },
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "2T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "equipe": "Real Brasília/DF",
+   "entrou_numero": 8,
+   "entrou": "Maiara dos Santos Guimarães",
+   "saiu_numero": 10,
+   "saiu": "Gabrielly Salgado Soares"
+  }
+ ],
+ "ocorrencias": "Foi respeitado 1 minuto de silêncio, em homenagem póstuma a senhora raimunda carvalho, ''raimundinha'', tia da atleta de número 21, emily\nassis carvalho, da equipe clube atlético mineiro.",
+ "motivo_atraso_acrescimos": "Não houve atrasos. acréscimos devido retirada de atletas supostamente lesionados do campo de jogo, parada para resfriamento, reposições de bolas e\nsubstituições.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nada houve de anormal.",
+ "publicacao": "26/03/2023 18:43",
+ "emissao": "26/03/2023 18:43",
+ "avisos": []
+}

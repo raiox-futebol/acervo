@@ -1,0 +1,124 @@
+{
+ "arquivo": "833455_uniao-x-ipojuca_205101629b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RN",
+ "federacao": "FEDERACAO NORTE-RIOGRANDENSE DE FUTEBOL",
+ "numero": "19296",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "UNIÃO - RN X IPOJUCA - PE",
+ "mandante": "UNIÃO - RN",
+ "visitante": "IPOJUCA - PE",
+ "data": "2026-03-28",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "29",
+ "estadio": "ARENA DAS DUNAS",
+ "cidade": "NATAL",
+ "estadio_uf": "RN",
+ "receitas": [
+  {
+   "localizacao": "ANEL - INGRESSO CORTESIA NOROESTE - MEIA",
+   "disponivel": 139,
+   "devolvidos": 0,
+   "vendidos": 139,
+   "preco": "3.00",
+   "arrecadacao": "417.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 139,
+  "devolvidos": 0,
+  "vendidos": 139
+ },
+ "receita_bruta": "417.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.45"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "20.85"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "20.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, FISCAIS E DELEGADO",
+   "valor": "581.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, FISCAIS E DELEGADO",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS ESTÁDIO",
+   "valor": "5976.65"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INGRESSO PROMOCIONAL",
+   "valor": "417.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1425.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.45",
+  "B2": "41.70",
+  "B3": "10719.65"
+ },
+ "total_despesas": "10765.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10348.80",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "319.55"
+  }
+ ],
+ "total_descontos": "319.55",
+ "divisao": [
+  {
+   "clube": "UNIÃO - RN",
+   "cnpj": "08.693.665/0001-30",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-10348.80"
+  },
+  {
+   "clube": "IPOJUCA - PE",
+   "cnpj": "08.952.505/0001-68",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/03/2026 13:24:23",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

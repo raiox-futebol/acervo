@@ -1,0 +1,103 @@
+{
+ "arquivo": "815060_uda-x-nautico_167101680b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "10723",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "UDA - AL X NÁUTICO - PE",
+ "mandante": "UDA - AL",
+ "visitante": "NÁUTICO - PE",
+ "data": "2020-11-13",
+ "horario": "16:00",
+ "rodada": "5",
+ "num_jogo": "80",
+ "estadio": "JOSÉ GOMES DA COSTA",
+ "cidade": "MURICI",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "2500.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "388.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1940.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA ADMINISTRATIVA",
+   "valor": "465.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "140.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2500.00",
+  "B3": "4433.00"
+ },
+ "total_despesas": "6933.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6933.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "86.90"
+  }
+ ],
+ "total_descontos": "86.90",
+ "divisao": [
+  {
+   "clube": "UDA - AL",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6933.00"
+  },
+  {
+   "clube": "NÁUTICO - PE",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/11/2020 15:02:03",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

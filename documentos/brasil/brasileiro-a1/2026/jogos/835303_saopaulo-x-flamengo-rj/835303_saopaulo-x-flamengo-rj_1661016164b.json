@@ -1,0 +1,146 @@
+{
+ "arquivo": "835303_saopaulo-x-flamengo-rj_1661016164b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "164/2026",
+ "competicao": "Brasileiro Feminino A-1 - Amador",
+ "jogo": "São Paulo x Flamengo (RJ)",
+ "mandante": "São Paulo",
+ "visitante": "Flamengo (RJ)",
+ "data": "2026-09-19",
+ "horario": "16:30",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Brinco de Ouro da Princesa",
+ "cidade": "Campinas",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CABECEIRA PRINCIPAL - SUL - VENDA PROIBIDA",
+   "disponivel": 3164,
+   "devolvidos": 0,
+   "vendidos": 3164,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 3164,
+  "devolvidos": 0,
+  "vendidos": 3164
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "55000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "101.25"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "962.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "8400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "31059.44"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "947.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "2097.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "7000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OFICIAIS CBF (SUPERVISOR E COORDENADOR)",
+   "valor": "1800.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "55101.25",
+  "B2": "962.00",
+  "B3": "51905.04"
+ },
+ "total_despesas": "107968.29",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-107968.29",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "529.10"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-107968.29",
+   "desconto": "0.00",
+   "liquido": "-107968.29"
+  },
+  {
+   "clube": "Flamengo (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/09/2026 16:05",
+ "extras": {
+  "codigo_bf": "035996"
+ },
+ "avisos": [],
+ "conferencia": []
+}

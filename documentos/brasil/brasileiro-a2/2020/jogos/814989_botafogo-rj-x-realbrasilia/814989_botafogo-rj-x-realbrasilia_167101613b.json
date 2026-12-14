@@ -1,0 +1,142 @@
+{
+ "arquivo": "814989_botafogo-rj-x-realbrasilia_167101613b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "03",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A2 - 2020",
+ "jogo": null,
+ "mandante": null,
+ "visitante": null,
+ "data": "2020-03-15",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "CEFAT - NITERÓI",
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "1680.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% St ARBITRAGEM",
+   "valor": "336.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "REEMBOLSO PASSAGEM ARBITRAGEM",
+   "valor": "432.50"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DESPESA OPERACIONAL.",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DELEGADO",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,04)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "PERSRREM",
+   "valor": null
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "2808.50"
+ },
+ "total_despesas": "2808.50",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2808.50",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "122.10"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ DELEGADO",
+   "valor": "33.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "155.10",
+ "divisao": [
+  {
+   "clube": "BOTAFOGO FR",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-2808.50",
+   "desconto": null,
+   "liquido": "-2808.50"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-2808.50"
+ },
+ "avisos": [
+  "OCR: somas não fecham e 0 leituras ambíguas (1 combinações): revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 2508.50 != total 2808.50",
+  "despesas: soma 2508.50 != total 2808.50"
+ ]
+}

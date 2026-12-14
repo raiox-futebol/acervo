@@ -1,0 +1,127 @@
+{
+ "arquivo": "813474_botafogo-pb-x-cruzeiro-rn_167101681b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PB",
+ "federacao": "FEDERACAO PARAIBANA DE FUTEBOL",
+ "numero": "8097",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "BOTAFOGO - PB X CRUZEIRO FUTEBOL CLUBE - RN",
+ "mandante": "BOTAFOGO - PB",
+ "visitante": "CRUZEIRO FUTEBOL CLUBE - RN",
+ "data": "2019-05-08",
+ "horario": "17:00",
+ "rodada": "5",
+ "num_jogo": "81",
+ "estadio": "ALMEIDÃO",
+ "cidade": "JOAO PESSOA",
+ "estadio_uf": "PB",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 177,
+   "devolvidos": 0,
+   "vendidos": 177,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 177,
+  "devolvidos": 0,
+  "vendidos": 177
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "8.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "217.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO EQUIPE DE APOIO.",
+   "valor": "130.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADAS DE APOIO",
+   "valor": "79.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "429.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1085.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "2540.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE APOIO DA FEDERAÇÃO",
+   "valor": "650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE [FEDERAÇÃO]",
+   "valor": "395.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2145.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8.85",
+  "B3": "7670.48"
+ },
+ "total_despesas": "7679.33",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7679.33",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "49.50"
+  }
+ ],
+ "total_descontos": "49.50",
+ "divisao": [
+  {
+   "clube": "BOTAFOGO - PB",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7679.33"
+  },
+  {
+   "clube": "CRUZEIRO FUTEBOL CLUBE - RN",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/05/2019 12:10:08",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

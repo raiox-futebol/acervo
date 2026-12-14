@@ -1,0 +1,117 @@
+{
+ "arquivo": "815033_napoli-x-chapecoense_167101653b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "10574",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ASSOCIAÇÃO NAPOLI CACADORENSE - SC X CHAPECOENSE - SC",
+ "mandante": "ASSOCIAÇÃO NAPOLI CACADORENSE - SC",
+ "visitante": "CHAPECOENSE - SC",
+ "data": "2020-10-30",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "53",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 20,
+  "devolvidos": 0,
+  "vendidos": 20
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "270.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "1100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "760.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE [FEDERAÇÃO]",
+   "valor": "280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1960.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.80",
+  "B3": "4620.00"
+ },
+ "total_despesas": "4620.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4620.80",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "121.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "27.50"
+  }
+ ],
+ "total_descontos": "148.50",
+ "divisao": [
+  {
+   "clube": "ASSOCIAÇÃO NAPOLI CACADORENSE - SC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4620.80"
+  },
+  {
+   "clube": "CHAPECOENSE - SC",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "05/11/2020 14:46:10",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

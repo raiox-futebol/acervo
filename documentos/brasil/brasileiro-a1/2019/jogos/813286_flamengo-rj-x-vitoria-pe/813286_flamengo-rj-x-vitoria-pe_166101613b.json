@@ -1,0 +1,101 @@
+{
+ "arquivo": "813286_flamengo-rj-x-vitoria-pe_166101613b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "01",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A1 2019",
+ "jogo": "CR FLAMENGO X VITÓRIA - PE",
+ "mandante": "CR FLAMENGO",
+ "visitante": "VITÓRIA - PE",
+ "data": "2019-03-23",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "DE LOS LÁRIOS",
+ "cidade": "DCE rs",
+ "estadio_uf": "RJ",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DELEGADO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DELEGADO",
+   "valor": "80.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,05)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "3681.41"
+ },
+ "total_despesas": "3681.41",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3681.41",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "ARBITRAGEM",
+   "valor": "220.66"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "EM L",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "253.66",
+ "divisao": [
+  {
+   "clube": "CR FLAMENGO",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-3681.41",
+   "desconto": null,
+   "liquido": "-3681.41"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-3681.41"
+ },
+ "avisos": [
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=1720-1832): conferir",
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=1946-2050): conferir",
+  "OCR: itens de RETENÇÕES lidos de bloco sem grade (faixa y=2123-2338): conferir",
+  "OCR: somas não fecham e 0 leituras ambíguas (1 combinações): revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 480.00 != total 3681.41",
+  "despesas: soma 480.00 != total 3681.41",
+  "descontos: soma 220.66 != total 253.66"
+ ]
+}

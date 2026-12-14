@@ -1,0 +1,140 @@
+{
+ "arquivo": "825621_guaranidejuazeiro-x-nautico_205101613b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "14141",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "GUARANI DE JUAZEIRO - CE X NÁUTICO - PE",
+ "mandante": "GUARANI DE JUAZEIRO - CE",
+ "visitante": "NÁUTICO - PE",
+ "data": "2023-04-22",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "13",
+ "estadio": "INALDÃO",
+ "cidade": "BARBALHA",
+ "estadio_uf": "CE",
+ "receitas": [
+  {
+   "localizacao": "CORTESIAS DIVERSOS - ARQUIBANCADA - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 40,
+   "vendidos": 10,
+   "preco": "1.00",
+   "arrecadacao": "10.00"
+  },
+  {
+   "localizacao": "INTEIRA GERAL - ARQUIBANCADA - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 43,
+   "vendidos": 7,
+   "preco": "20.00",
+   "arrecadacao": "140.00"
+  },
+  {
+   "localizacao": "MEIA GERAL - ARQUIBANCADA - MEIA",
+   "disponivel": 200,
+   "devolvidos": 189,
+   "vendidos": 11,
+   "preco": "10.00",
+   "arrecadacao": "110.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 300,
+  "devolvidos": 272,
+  "vendidos": 28
+ },
+ "receita_bruta": "260.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.12"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "13.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "13.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "284.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EMISSÃO E VENDAS DE INGRESSOS",
+   "valor": "105.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "780.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "1320.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "6420.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.12",
+  "B2": "26.00",
+  "B3": "10329.00"
+ },
+ "total_despesas": "10356.12",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10096.12",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "84.70"
+  }
+ ],
+ "total_descontos": "84.70",
+ "divisao": [
+  {
+   "clube": "GUARANI DE JUAZEIRO - CE",
+   "cnpj": "07.452.006/0001-49",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-10096.12"
+  },
+  {
+   "clube": "NÁUTICO - PE",
+   "cnpj": "08.145.021/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/04/2023 16:07:10",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

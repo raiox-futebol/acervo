@@ -1,0 +1,154 @@
+{
+ "arquivo": "834630_sampaiocorrea-x-tiradentes-pa_2051016101b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MA",
+ "federacao": "FEDERACAO MARANHENSE DE FUTEBOL",
+ "numero": "20102",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "SAMPAIO CORRÊA - MA X TIRADENTES - PA",
+ "mandante": "SAMPAIO CORRÊA - MA",
+ "visitante": "TIRADENTES - PA",
+ "data": "2026-05-16",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "101",
+ "estadio": "CASTELÃO",
+ "cidade": "SAO LUIS",
+ "estadio_uf": "MA",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 38,
+   "devolvidos": 0,
+   "vendidos": 38,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 38,
+  "devolvidos": 0,
+  "vendidos": 38
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.22"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "7.5% FEDERAÇÃO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS - 5% SOBRE A RENDA BRUTA",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "906.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "510.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2729.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.22",
+  "B2": "0.00",
+  "B3": "8621.00"
+ },
+ "total_despesas": "8622.22",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8622.22",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "56.10"
+  }
+ ],
+ "total_descontos": "56.10",
+ "divisao": [
+  {
+   "clube": "SAMPAIO CORRÊA - MA",
+   "cnpj": "06.048.870/0001-17",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8622.22"
+  },
+  {
+   "clube": "TIRADENTES - PA",
+   "cnpj": "05.078.712/0001-47",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/10/2026 15:39:25",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

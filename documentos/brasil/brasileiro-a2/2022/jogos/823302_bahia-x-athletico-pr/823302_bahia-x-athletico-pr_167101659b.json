@@ -1,0 +1,139 @@
+{
+ "arquivo": "823302_bahia-x-athletico-pr_167101659b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "13684",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "BAHIA - BA X ATHLETICO PARANAENSE - PR",
+ "mandante": "BAHIA - BA",
+ "visitante": "ATHLETICO PARANAENSE - PR",
+ "data": "2022-08-27",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "59",
+ "estadio": "CT EVARISTO DE MACEDO",
+ "cidade": "CAMACARI",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 59,
+   "devolvidos": 0,
+   "vendidos": 59,
+   "preco": "1.00",
+   "arrecadacao": "59.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 59,
+  "devolvidos": 0,
+  "vendidos": 59
+ },
+ "receita_bruta": "59.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.36"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "2.95"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "2.95"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "2.95"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "657.29"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "210.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3286.44"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "898.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "397.05"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1050.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.36",
+  "B2": "8.85",
+  "B3": "6498.78"
+ },
+ "total_despesas": "6509.99",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6450.99",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "115.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "59.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "52.50"
+  }
+ ],
+ "total_descontos": "227.00",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "15.193.923/0001-84",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6450.99"
+  },
+  {
+   "clube": "ATHLETICO PARANAENSE - PR",
+   "cnpj": "76.710.649/0001-68",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/08/2022 15:17:35",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

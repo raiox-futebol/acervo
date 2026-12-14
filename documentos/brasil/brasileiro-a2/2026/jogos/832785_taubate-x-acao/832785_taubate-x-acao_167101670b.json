@@ -1,0 +1,156 @@
+{
+ "arquivo": "832785_taubate-x-acao_167101670b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "70/2026",
+ "competicao": "Brasileiro Feminino A-2 - Amador",
+ "jogo": "Taubaté Futebol Feminino x Ação",
+ "mandante": "Taubaté Futebol Feminino",
+ "visitante": "Ação",
+ "data": "2026-05-17",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Joaquim de Morais Filho",
+ "cidade": "Taubaté",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA GERAL - Promocional - Venda Proibida",
+   "disponivel": 150,
+   "devolvidos": 0,
+   "vendidos": 150,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 150,
+  "devolvidos": 0,
+  "vendidos": 150
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "4.80"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "193.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "6000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5532.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "1157.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "987.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "640.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Transporte - Pessoal à Serviço",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.80",
+  "B2": "193.84",
+  "B3": "17516.40"
+ },
+ "total_despesas": "17715.04",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-17715.04",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Taubaté Futebol Feminino",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-17715.04",
+   "desconto": "0.00",
+   "liquido": "-17715.04"
+  },
+  {
+   "clube": "Ação",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/05/2026 11:47",
+ "extras": {
+  "codigo_bf": "030880"
+ },
+ "avisos": [],
+ "conferencia": []
+}

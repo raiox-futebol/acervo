@@ -1,0 +1,101 @@
+{
+ "arquivo": "834415_sport-x-saopaulo_96101643b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "20566",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "SPORT RECIFE - PE X SÃO PAULO - SP",
+ "mandante": "SPORT RECIFE - PE",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2026-06-20",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "43",
+ "estadio": "JOSÉ DIONÍSIO DO CARMO",
+ "cidade": "GOIANA",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 33,
+   "devolvidos": 0,
+   "vendidos": 33,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 33,
+  "devolvidos": 0,
+  "vendidos": 33
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.06"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "302.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1510.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "4418.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2580.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3389.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.06",
+  "B3": "12199.60"
+ },
+ "total_despesas": "12200.66",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12200.66",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "SPORT RECIFE - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12200.66"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": "60.517.984/0001-04",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/06/2026 08:18:33",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

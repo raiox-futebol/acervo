@@ -1,0 +1,140 @@
+{
+ "arquivo": "832775_itabirito-x-docemel_167101660b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "20009",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ITABIRITO SAF - MG X DOCE MEL - BA",
+ "mandante": "ITABIRITO SAF - MG",
+ "visitante": "DOCE MEL - BA",
+ "data": "2026-05-10",
+ "horario": "15:00",
+ "rodada": "8",
+ "num_jogo": "60",
+ "estadio": "CAMPO USINA ESPERANÇA",
+ "cidade": "ITABIRITO",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 236,
+   "devolvidos": 232,
+   "vendidos": 4,
+   "preco": "40.00",
+   "arrecadacao": "160.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 158,
+   "devolvidos": 156,
+   "vendidos": 2,
+   "preco": "20.00",
+   "arrecadacao": "40.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA CORTESIA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 0,
+   "vendidos": 200,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 594,
+  "devolvidos": 388,
+  "vendidos": 206
+ },
+ "receita_bruta": "200.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.59"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - FEDERAÇÃO LOCAL",
+   "valor": "8.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "1% - LIGA LOCAL",
+   "valor": "2.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "630.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "541.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3150.59"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2708.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "412.01"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.59",
+  "B2": "8.00",
+  "B3": "7444.32"
+ },
+ "total_despesas": "7458.91",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7258.91",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "346.56"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "223.41"
+  }
+ ],
+ "total_descontos": "569.97",
+ "divisao": [
+  {
+   "clube": "ITABIRITO SAF - MG",
+   "cnpj": "46.474.560/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7258.91"
+  },
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/05/2026 17:49:21",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

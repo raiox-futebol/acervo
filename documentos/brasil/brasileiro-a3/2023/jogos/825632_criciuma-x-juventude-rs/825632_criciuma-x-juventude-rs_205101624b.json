@@ -1,0 +1,106 @@
+{
+ "arquivo": "825632_criciuma-x-juventude-rs_205101624b.pdf",
+ "layout": "bordero_eletronico",
+ "uf": "SC",
+ "federacao": "FEDERAÇÃO CATARINENSE DE FUTEBOL",
+ "numero": "22.411",
+ "competicao": "CAMPEONATO BRASILEIRO FEMINIO SÉRIE A3",
+ "jogo": "CRICIÚMA x JUVENTUDE",
+ "mandante": "CRICIÚMA",
+ "visitante": "JUVENTUDE",
+ "data": "2023-04-30",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [
+  {
+   "localizacao": "NAO PAGANTES",
+   "disponivel": 528,
+   "devolvidos": 0,
+   "vendidos": 528,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 528,
+  "devolvidos": 0,
+  "vendidos": 528
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO DO PUBLICO PAGANTE NAC/INT",
+   "valor": "21.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% QUADRO ARBITRAGEM E FEDERAÇÃO",
+   "valor": "256.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E DIARIA DA ARBITRAGEM E FISCAIS",
+   "valor": "2268.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "1280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERACAO DA ARBITRAGEM, AUXILIARES, ASSESSORIA - JURIDICA",
+   "valor": "550.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "21.12",
+  "B2": "0.00",
+  "B3": "4354.40"
+ },
+ "total_despesas": "4375.52",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4375.52",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração do Quadro Móvel Federação",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração do Quadro Móvel Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração da Arbitragem e Auxiliares da Arbitragem",
+   "valor": "140.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração da mão de obra do Exame Anti-Doping",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "jogo_prefixo": "1",
+  "cnpj_mandante": "83.663.781/0001-21",
+  "observacao": "ESTE BORDERO POSSUI PROFISSIONAIS ISENTOS"
+ },
+ "avisos": [],
+ "conferencia": []
+}

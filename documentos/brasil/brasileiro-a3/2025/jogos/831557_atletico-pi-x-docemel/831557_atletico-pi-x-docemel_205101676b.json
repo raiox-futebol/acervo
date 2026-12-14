@@ -1,0 +1,113 @@
+{
+ "arquivo": "831557_atletico-pi-x-docemel_205101676b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "18223",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "C.A.P. - PI X DOCE MEL - BA",
+ "mandante": "C.A.P. - PI",
+ "visitante": "DOCE MEL - BA",
+ "data": "2025-07-06",
+ "horario": "18:15",
+ "rodada": "2",
+ "num_jogo": "76",
+ "estadio": "ALBERTÃO",
+ "cidade": "TERESINA",
+ "estadio_uf": "PI",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - CABINE - INTEIRA",
+   "disponivel": 1000,
+   "devolvidos": 0,
+   "vendidos": 1000,
+   "preco": "1.00",
+   "arrecadacao": "1000.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1000,
+  "devolvidos": 0,
+  "vendidos": 1000
+ },
+ "receita_bruta": "1000.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "32.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "FUNDESPI",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "710.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "32.00",
+  "B2": "50.00",
+  "B3": "3110.00"
+ },
+ "total_despesas": "3192.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2192.00",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "C.A.P. - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2192.00"
+  },
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/07/2025 08:30:46",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

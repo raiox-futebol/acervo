@@ -1,0 +1,134 @@
+{
+ "arquivo": "822446_avai-kindermann-x-cruzeiro-mg_166101612b.pdf",
+ "layout": "bordero_eletronico",
+ "uf": "SC",
+ "federacao": "FEDERAÇÃO CATARINENSE DE FUTEBOL",
+ "numero": "15.319",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A1",
+ "jogo": "KINDERMANN/AVAÍ x CRUZEIRO E. C.",
+ "mandante": "KINDERMANN/AVAÍ",
+ "visitante": "CRUZEIRO E. C.",
+ "data": "2022-03-13",
+ "horario": "13:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA",
+   "disponivel": 106,
+   "devolvidos": 0,
+   "vendidos": 106,
+   "preco": "10.00",
+   "arrecadacao": "1060.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - MEIA",
+   "disponivel": 33,
+   "devolvidos": 0,
+   "vendidos": 33,
+   "preco": "5.00",
+   "arrecadacao": "165.00"
+  },
+  {
+   "localizacao": "MENORES",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "NAO PAGANTES",
+   "disponivel": 65,
+   "devolvidos": 0,
+   "vendidos": 65,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 224,
+  "devolvidos": 0,
+  "vendidos": 224
+ },
+ "receita_bruta": "1225.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO DO PUBLICO PAGANTE NAC/INT",
+   "valor": "8.96"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS 5% SOBRE RECEITA BRUTA",
+   "valor": "61.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS 20% QUADRO ARBITRAGEM E FEDERAÇÃO",
+   "valor": "499.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL",
+   "valor": "2495.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E DIÁRIA",
+   "valor": "3160.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8.96",
+  "B2": "61.25",
+  "B3": "7154.00"
+ },
+ "total_despesas": "7224.21",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5999.21",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração do Quadro Móvel Federação",
+   "valor": "38.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração do Quadro Móvel Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração da Arbitragem e Auxiliares da Arbitragem",
+   "valor": "235.95"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração da mão de obra do Exame Anti-Doping",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "jogo_prefixo": "1",
+  "cnpj_mandante": "01.661.916/0001-55"
+ },
+ "avisos": [],
+ "conferencia": []
+}

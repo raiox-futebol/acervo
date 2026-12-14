@@ -1,0 +1,134 @@
+{
+ "arquivo": "819487_rbbragantino-x-sport_167101630b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "30/2021",
+ "competicao": "BRASILEIRO FEMININO A-2 - Amador",
+ "jogo": "Red Bull Bragantino x Sport Recife (PE)",
+ "mandante": "Red Bull Bragantino",
+ "visitante": "Sport Recife (PE)",
+ "data": "2021-05-23",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "CT Red Bull Brasil",
+ "cidade": "Jarinu",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "639.34"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "371.66"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "3100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "3196.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - DIARIA/TRANSPORTE",
+   "valor": "186.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO/BOMBEIRO",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, ARRECADADOR E SUPERVISOR",
+   "valor": "700.96"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "477.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E HIGIENIZAÇÃO",
+   "valor": "992.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PACAEMBU-QUADRO MÓVEL",
+   "valor": "480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PRESTADORES DE SERVICOS",
+   "valor": "4548.85"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "639.34",
+  "B3": "14403.59"
+ },
+ "total_despesas": "15042.93",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-15042.93",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "157.31"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Red Bull Bragantino",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-15042.93",
+   "desconto": null,
+   "liquido": "-15042.93"
+  },
+  {
+   "clube": "Sport Recife (PE)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/05/2021 17:56",
+ "extras": {
+  "codigo_bf": "000435",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,132 @@
+{
+ "arquivo": "819510_vascodagama-x-chapecoense_167101653b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "04",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A2 2021",
+ "jogo": "CR VASCO DA GAMA X CHAPECOENSE SC",
+ "mandante": "CR VASCO DA GAMA",
+ "visitante": "CHAPECOENSE SC",
+ "data": "2021-05-30",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "NIVALDO PEREIRA",
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM o",
+   "valor": "2152.60"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "430.52"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL E",
+   "valor": "150.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DESPESA OPERACIONAL",
+   "valor": "30.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DELEGADO o",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,05)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TESTES COVID",
+   "valor": "120.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "3303.12"
+ },
+ "total_despesas": "3303.12",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3303.12",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "96.80"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ OPERACIONAL",
+   "valor": "16.50"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ DELEGADO",
+   "valor": "38.50"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "151.80",
+ "divisao": [
+  {
+   "clube": "CR VASCO DA GAMA",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-3303.12",
+   "desconto": null,
+   "liquido": "-3303.12"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-3303.12"
+ },
+ "avisos": [
+  "OCR: somas não fecham e 0 leituras ambíguas (1 combinações): revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 3233.12 != total 3303.12",
+  "despesas: soma 3233.12 != total 3303.12"
+ ]
+}

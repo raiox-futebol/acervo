@@ -1,0 +1,114 @@
+{
+ "arquivo": "834640_uniao-x-prosperidade_2051016111b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RN",
+ "federacao": "FEDERACAO NORTE-RIOGRANDENSE DE FUTEBOL",
+ "numero": "20369",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "UNIÃO - RN X PROSPERIDADE F. C. - ES",
+ "mandante": "UNIÃO - RN",
+ "visitante": "PROSPERIDADE F. C. - ES",
+ "data": "2026-05-31",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "111",
+ "estadio": "NINHO DAS ÁGUIAS",
+ "cidade": "PARNAMIRIM",
+ "estadio_uf": "RN",
+ "receitas": [
+  {
+   "localizacao": "SETOR 1 ARQUIBANCADA - CONVIDADOS/PROMOCIONAIS - MEIA",
+   "disponivel": 36,
+   "devolvidos": 0,
+   "vendidos": 36,
+   "preco": "5.00",
+   "arrecadacao": "180.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 36,
+  "devolvidos": 0,
+  "vendidos": 36
+ },
+ "receita_bruta": "180.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.15"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "9.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, FISCAIS E DELEGADO",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, FISCAIS E DELEGADO",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INGRESSO PROMOCIONAL",
+   "valor": "180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1437.02"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.15",
+  "B2": "9.00",
+  "B3": "4233.02"
+ },
+ "total_despesas": "4243.17",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4063.17",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "162.80"
+  }
+ ],
+ "total_descontos": "162.80",
+ "divisao": [
+  {
+   "clube": "UNIÃO - RN",
+   "cnpj": "08.693.665/0001-30",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4063.17"
+  },
+  {
+   "clube": "PROSPERIDADE F. C. - ES",
+   "cnpj": "46.840.669/0001-92",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/06/2026 13:59:57",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

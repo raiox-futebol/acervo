@@ -1,0 +1,88 @@
+{
+ "arquivo": "814299_gremio-x-cruzeiro-mg_1671016116b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "8917",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "GRÊMIO - RS X CRUZEIRO - MG",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "CRUZEIRO - MG",
+ "data": "2019-07-28",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "116",
+ "estadio": "VIEIRÃO",
+ "cidade": "GRAVATAI",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "290.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "1450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1215.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "2955.20"
+ },
+ "total_despesas": "2955.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2955.20",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "97.35"
+  }
+ ],
+ "total_descontos": "97.35",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2955.20"
+  },
+  {
+   "clube": "CRUZEIRO - MG",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/07/2019 17:48:06",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

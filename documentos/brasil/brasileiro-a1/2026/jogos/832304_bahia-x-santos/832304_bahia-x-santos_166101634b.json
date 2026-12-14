@@ -1,0 +1,181 @@
+{
+ "arquivo": "832304_bahia-x-santos_166101634b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "19220",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "BAHIA - BA X SANTOS FC - SP",
+ "mandante": "BAHIA - BA",
+ "visitante": "SANTOS FC - SP",
+ "data": "2026-03-21",
+ "horario": "16:00",
+ "rodada": "4",
+ "num_jogo": "34",
+ "estadio": "PITUAÇU",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "LESTE ARQUIBANCADA - VISITANTE - INTEIRA",
+   "disponivel": 8,
+   "devolvidos": 0,
+   "vendidos": 8,
+   "preco": "20.00",
+   "arrecadacao": "160.00"
+  },
+  {
+   "localizacao": "LESTE ARQUIBANCADA - VISITANTE - MEIA",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "10.00",
+   "arrecadacao": "60.00"
+  },
+  {
+   "localizacao": "OESTE ARQUIBANCADA - AQUIBANCADA - INTEIRA",
+   "disponivel": 60,
+   "devolvidos": 0,
+   "vendidos": 60,
+   "preco": "20.00",
+   "arrecadacao": "1200.00"
+  },
+  {
+   "localizacao": "OESTE ARQUIBANCADA - AQUIBANCADA - MEIA",
+   "disponivel": 14,
+   "devolvidos": 0,
+   "vendidos": 14,
+   "preco": "10.00",
+   "arrecadacao": "140.00"
+  },
+  {
+   "localizacao": "SÓCIO ESQUADÃO SOCIAIS - SOCIO ESQUADRÃO - MEIA",
+   "disponivel": 112,
+   "devolvidos": 0,
+   "vendidos": 112,
+   "preco": "10.00",
+   "arrecadacao": "1120.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 200,
+  "devolvidos": 0,
+  "vendidos": 200
+ },
+ "receita_bruta": "2680.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.40"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "67.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "134.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ABCD",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ARFOC",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DE OUTROS DELEGADOS",
+   "valor": "1689.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "740.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "8447.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "942.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "385.68"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "3700.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.40",
+  "B2": "201.00",
+  "B3": "15904.80"
+ },
+ "total_despesas": "16112.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13432.20",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "79.02"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "407.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "148.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "185.00"
+  }
+ ],
+ "total_descontos": "819.02",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13432.20"
+  },
+  {
+   "clube": "SANTOS FC - SP",
+   "cnpj": "58.196.684/0001-29",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/03/2026 14:58:26",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

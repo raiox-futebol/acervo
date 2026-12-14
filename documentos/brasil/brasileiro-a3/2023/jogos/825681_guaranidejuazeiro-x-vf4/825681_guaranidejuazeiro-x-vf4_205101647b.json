@@ -1,0 +1,134 @@
+{
+ "arquivo": "825681_guaranidejuazeiro-x-vf4_205101647b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "14311",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "GUARANI DE JUAZEIRO - CE X VF4 - PB",
+ "mandante": "GUARANI DE JUAZEIRO - CE",
+ "visitante": "VF4 - PB",
+ "data": "2023-05-14",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "47",
+ "estadio": "INALDÃO",
+ "cidade": "BARBALHA",
+ "estadio_uf": "CE",
+ "receitas": [
+  {
+   "localizacao": "CORTESIAS DIVERSOS - ARQUIBANCADA - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "1.00",
+   "arrecadacao": "50.00"
+  },
+  {
+   "localizacao": "INTEIRA GERAL - ARQUIBANCADA - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 22,
+   "vendidos": 28,
+   "preco": "20.00",
+   "arrecadacao": "560.00"
+  },
+  {
+   "localizacao": "MEIA GERAL - ARQUIBANCADA - MEIA",
+   "disponivel": 250,
+   "devolvidos": 248,
+   "vendidos": 2,
+   "preco": "10.00",
+   "arrecadacao": "20.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 350,
+  "devolvidos": 270,
+  "vendidos": 80
+ },
+ "receita_bruta": "630.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "31.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "31.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "256.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1280.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "105.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "FCF (COORD. DE CAMPO, COORD. IMPRENSA E SUPERVISOR)",
+   "valor": "540.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "6686.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.20",
+  "B2": "63.00",
+  "B3": "9767.40"
+ },
+ "total_despesas": "9833.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9203.60",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "GUARANI DE JUAZEIRO - CE",
+   "cnpj": "07.452.006/0001-49",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9203.60"
+  },
+  {
+   "clube": "VF4 - PB",
+   "cnpj": "29.753.151/0001-00",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/10/2023 18:35:28",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,242 @@
+{
+ "arquivo": "822481_corinthians-x-realbrasilia_166101647b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "47/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Corinthians x Real Brasília (DF)",
+ "mandante": "Corinthians",
+ "visitante": "Real Brasília (DF)",
+ "data": "2022-04-17",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Alfredo Schuring",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Setor Leste - Visitante",
+   "disponivel": 0,
+   "devolvidos": 0,
+   "vendidos": 0,
+   "preco": "30.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Setor Leste - Visitante -meia",
+   "disponivel": 0,
+   "devolvidos": 0,
+   "vendidos": 0,
+   "preco": "15.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Setor Leste - Visitante",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "30.00",
+   "arrecadacao": "600.00"
+  },
+  {
+   "localizacao": "Setor Norte - Inteira",
+   "disponivel": 0,
+   "devolvidos": 0,
+   "vendidos": 0,
+   "preco": "30.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Setor Norte - Meia",
+   "disponivel": 0,
+   "devolvidos": 0,
+   "vendidos": 0,
+   "preco": "15.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Setor Norte - Cabines - Fiel Torcedor",
+   "disponivel": 70,
+   "devolvidos": 0,
+   "vendidos": 70,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "Setor Norte - Meia",
+   "disponivel": 24,
+   "devolvidos": 0,
+   "vendidos": 24,
+   "preco": "15.00",
+   "arrecadacao": "360.00"
+  },
+  {
+   "localizacao": "Setor Norte - Inteira",
+   "disponivel": 319,
+   "devolvidos": 0,
+   "vendidos": 319,
+   "preco": "30.00",
+   "arrecadacao": "9570.00"
+  },
+  {
+   "localizacao": "Setor Norte - Fiel Torcedor",
+   "disponivel": 700,
+   "devolvidos": 0,
+   "vendidos": 700,
+   "preco": "0.00",
+   "arrecadacao": "14247.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1133,
+  "devolvidos": 0,
+  "vendidos": 1133
+ },
+ "receita_bruta": "24777.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO PÚBLICO PAGANTE - CBF",
+   "valor": "45.32"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "754.47"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "1835.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "3772.34"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - DIARIA/TRANSPORTE",
+   "valor": "491.32"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO/BOMBEIRO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLADORES DE ACESSO",
+   "valor": "5500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO",
+   "valor": "639.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "409.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GANDULAS E MAQUEIROS",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA, HIGIENIZAÇÃO E SANITIZAÇÃO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ORIENTADORES",
+   "valor": "1485.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "2240.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO",
+   "valor": "200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "45.32",
+  "B2": "754.47",
+  "B3": "19892.06"
+ },
+ "total_despesas": "20691.85",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "4085.15",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS - QUADRO MOVEL FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "374.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "4085.15",
+   "desconto": "682.24",
+   "liquido": "3402.91"
+  },
+  {
+   "clube": "Real Brasília (DF)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/04/2022 17:14",
+ "extras": {
+  "codigo_bf": "000695"
+ },
+ "avisos": [],
+ "conferencia": [
+  "receita \"Setor Norte - Fiel Torcedor\": 700 x 0.00 != 14247.00"
+ ]
+}

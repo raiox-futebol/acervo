@@ -1,0 +1,103 @@
+{
+ "arquivo": "834382_remo-x-avai-kindermann_96101610b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "20359",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "REMO - PA X AVAÍ-KINDERMANN - SC",
+ "mandante": "REMO - PA",
+ "visitante": "AVAÍ-KINDERMANN - SC",
+ "data": "2026-05-30",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "10",
+ "estadio": "MODELÃO",
+ "cidade": "CASTANHAL",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "144.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA DO QUADRO MÓVEL TERCEIROS",
+   "valor": "240.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "720.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DO QUADRO MÓVEL DE TERCEIROS",
+   "valor": "140.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "VAR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "VAR",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "1244.00"
+ },
+ "total_despesas": "1244.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1244.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "79.20"
+  }
+ ],
+ "total_descontos": "79.20",
+ "divisao": [
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1244.00"
+  },
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/06/2026 09:46:14",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

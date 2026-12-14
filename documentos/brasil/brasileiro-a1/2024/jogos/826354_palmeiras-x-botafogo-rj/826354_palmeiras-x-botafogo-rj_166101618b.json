@@ -1,0 +1,244 @@
+{
+ "arquivo": "826354_palmeiras-x-botafogo-rj_166101618b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "18/2024",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x SAF Botafogo (RJ)",
+ "mandante": "Palmeiras",
+ "visitante": "SAF Botafogo (RJ)",
+ "data": "2024-03-24",
+ "horario": "10:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Jayme Pinheiro de Ulhoa Cintra",
+ "cidade": "Jundiaí",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - Inteira",
+   "disponivel": 29,
+   "devolvidos": 0,
+   "vendidos": 29,
+   "preco": "20.00",
+   "arrecadacao": "580.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - Meia",
+   "disponivel": 12,
+   "devolvidos": 0,
+   "vendidos": 12,
+   "preco": "10.00",
+   "arrecadacao": "120.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA VISITANTE - Inteira",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "20.00",
+   "arrecadacao": "140.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA VISITANTE - Meia",
+   "disponivel": 8,
+   "devolvidos": 0,
+   "vendidos": 8,
+   "preco": "10.00",
+   "arrecadacao": "80.00"
+  },
+  {
+   "localizacao": "CADEIRA - Inteira",
+   "disponivel": 118,
+   "devolvidos": 0,
+   "vendidos": 118,
+   "preco": "30.00",
+   "arrecadacao": "3540.00"
+  },
+  {
+   "localizacao": "CADEIRA - Meia",
+   "disponivel": 99,
+   "devolvidos": 0,
+   "vendidos": 99,
+   "preco": "15.00",
+   "arrecadacao": "1485.00"
+  },
+  {
+   "localizacao": "CADEIRA - VENDA PROIBIDA",
+   "disponivel": 204,
+   "devolvidos": 0,
+   "vendidos": 204,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 477,
+  "devolvidos": 0,
+  "vendidos": 477
+ },
+ "receita_bruta": "5945.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "15.26"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1190.16"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "345.72"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "297.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1763.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3021.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "1105.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5950.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "789.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Banheiros Químicos",
+   "valor": "850.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Bilheteiros",
+   "valor": "1919.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "834.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "773.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "4950.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "4183.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "2644.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Pacaembu - Quadro Móvel",
+   "valor": "3440.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "1728.58"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "15.26",
+  "B2": "1833.13",
+  "B3": "36451.38"
+ },
+ "total_despesas": "38299.77",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-32354.77",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "654.58"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-32354.77",
+   "desconto": "0.00",
+   "liquido": "-32354.77"
+  },
+  {
+   "clube": "SAF Botafogo (RJ)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/03/2024 17:06",
+ "extras": {
+  "codigo_bf": "012821"
+ },
+ "avisos": [],
+ "conferencia": []
+}

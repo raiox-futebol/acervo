@@ -1,0 +1,126 @@
+{
+ "arquivo": "833500_portuguesa-ap-x-saoraimundo-rr_205101674b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AP",
+ "federacao": "FEDERACAO AMAPAENSE DE FUTEBOL",
+ "numero": "19736",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PORTUGUESA - AP X SÃO RAIMUNDO - RR",
+ "mandante": "PORTUGUESA - AP",
+ "visitante": "SÃO RAIMUNDO - RR",
+ "data": "2026-04-26",
+ "horario": "20:00",
+ "rodada": "5",
+ "num_jogo": "74",
+ "estadio": "AUGUSTO ANTUNES",
+ "cidade": "SANTANA",
+ "estadio_uf": "AP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA INTEIRA CADEIRA - INTEIRA - INTEIRA",
+   "disponivel": 300,
+   "devolvidos": 298,
+   "vendidos": 2,
+   "preco": "10.00",
+   "arrecadacao": "20.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA MEIA CADEIRA - MEIA ENTRADA - MEIA",
+   "disponivel": 100,
+   "devolvidos": 97,
+   "vendidos": 3,
+   "preco": "5.00",
+   "arrecadacao": "15.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 400,
+  "devolvidos": 395,
+  "vendidos": 5
+ },
+ "receita_bruta": "35.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.16"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "1.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "617.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3085.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "980.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.16",
+  "B2": "1.75",
+  "B3": "5082.48"
+ },
+ "total_despesas": "5084.39",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5049.39",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "PORTUGUESA - AP",
+   "cnpj": "21.498.518/0001-77",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5049.39"
+  },
+  {
+   "clube": "SÃO RAIMUNDO - RR",
+   "cnpj": "00.510.809/0001-63",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/04/2026 16:28:05",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

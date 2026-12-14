@@ -1,0 +1,103 @@
+{
+ "arquivo": "834634_penarol-x-pantanal_2051016105b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AM",
+ "federacao": "FEDERACAO AMAZONENSE DE FUTEBOL",
+ "numero": "20456",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PENAROL - AM X PANTANAL SAF - MS",
+ "mandante": "PENAROL - AM",
+ "visitante": "PANTANAL SAF - MS",
+ "data": "2026-05-31",
+ "horario": "16:00",
+ "rodada": "2",
+ "num_jogo": "105",
+ "estadio": "FLORO",
+ "cidade": "ITACOATIARA",
+ "estadio_uf": "AM",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 175,
+   "devolvidos": 0,
+   "vendidos": 175,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 175,
+  "devolvidos": 0,
+  "vendidos": 175
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "1520.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.60",
+  "B2": "0.00",
+  "B3": "1520.00"
+ },
+ "total_despesas": "1525.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1525.60",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "PENAROL - AM",
+   "cnpj": "04.677.449/0001-40",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1525.60"
+  },
+  {
+   "clube": "PANTANAL SAF - MS",
+   "cnpj": "57.823.430/0001-20",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/11/2026 18:13:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

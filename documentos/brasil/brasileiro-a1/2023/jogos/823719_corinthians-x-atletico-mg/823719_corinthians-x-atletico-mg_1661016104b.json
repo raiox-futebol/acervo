@@ -1,0 +1,212 @@
+{
+ "arquivo": "823719_corinthians-x-atletico-mg_1661016104b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "104/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Corinthians x Atlético Mineiro (MG)",
+ "mandante": "Corinthians",
+ "visitante": "Atlético Mineiro (MG)",
+ "data": "2023-05-28",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Estádio 1º de Maio",
+ "cidade": "Bernardo do Campo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CAMAROTES / CABINES - Fiel Torcedor",
+   "disponivel": 106,
+   "devolvidos": 0,
+   "vendidos": 106,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR LESTE - Inteira",
+   "disponivel": 208,
+   "devolvidos": 0,
+   "vendidos": 208,
+   "preco": "20.00",
+   "arrecadacao": "4160.00"
+  },
+  {
+   "localizacao": "SETOR LESTE - Meia",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "10.00",
+   "arrecadacao": "40.00"
+  },
+  {
+   "localizacao": "SETOR LESTE - Fiel Torcedor",
+   "disponivel": 697,
+   "devolvidos": 0,
+   "vendidos": 697,
+   "preco": "0.00",
+   "arrecadacao": "4959.00"
+  },
+  {
+   "localizacao": "SETOR OESTE - Fiel Torcedor",
+   "disponivel": 121,
+   "devolvidos": 0,
+   "vendidos": 121,
+   "preco": "0.00",
+   "arrecadacao": "1712.00"
+  },
+  {
+   "localizacao": "SETOR OESTE CADEIRA - Fiel Torcedor",
+   "disponivel": 310,
+   "devolvidos": 0,
+   "vendidos": 310,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR SUL - VISITANTE - VENDA PROIBIDA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1476,
+  "devolvidos": 0,
+  "vendidos": 1476
+ },
+ "receita_bruta": "10871.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "47.23"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "993.02"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "543.55"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3392.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2255.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "768.88"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4965.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "708.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1292.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "2250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "3140.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "480.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "47.23",
+  "B2": "1536.57",
+  "B3": "19671.50"
+ },
+ "total_despesas": "21255.30",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10384.30",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "468.39"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-10384.30",
+   "desconto": "25800.92",
+   "liquido": "-36185.22"
+  },
+  {
+   "clube": "Atlético Mineiro (MG)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/05/2023 14:52",
+ "extras": {
+  "codigo_bf": "007906"
+ },
+ "avisos": [],
+ "conferencia": [
+  "receita \"SETOR LESTE - Fiel Torcedor\": 697 x 0.00 != 4959.00",
+  "receita \"SETOR OESTE - Fiel Torcedor\": 121 x 0.00 != 1712.00"
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "arquivo": "815015_brasildefarroupilha-x-napoli_167101635b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "10485",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "BRASIL DE FARROUPILHA - RS X ASSOCIAÇÃO NAPOLI CACADORENSE - SC",
+ "mandante": "BRASIL DE FARROUPILHA - RS",
+ "visitante": "ASSOCIAÇÃO NAPOLI CACADORENSE - SC",
+ "data": "2020-10-25",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "35",
+ "estadio": "CASTANHEIRAS",
+ "cidade": "FARROUPILHA",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "276.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "1380.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "380.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1982.70"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4018.70"
+ },
+ "total_despesas": "4018.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4018.70",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "95.70"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "202.12"
+  }
+ ],
+ "total_descontos": "297.82",
+ "divisao": [
+  {
+   "clube": "BRASIL DE FARROUPILHA - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4018.70"
+  },
+  {
+   "clube": "ASSOCIAÇÃO NAPOLI CACADORENSE - SC",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/10/2020 13:57:29",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,89 @@
+{
+ "arquivo": "834443_centroolimpico-x-santoandre_96101671b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "71/2026",
+ "competicao": "Brasileiro Feminino Sub17 - Amador",
+ "jogo": "AD Centro Olimpico x Santo André",
+ "mandante": "AD Centro Olimpico",
+ "visitante": "Santo André",
+ "data": "2026-07-04",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "CERET",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "34.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5268.72"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "34.00",
+  "B3": "5268.72"
+ },
+ "total_despesas": "5302.72",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5302.72",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "18.70"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "AD Centro Olimpico",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-5302.72",
+   "desconto": "0.00",
+   "liquido": "-5302.72"
+  },
+  {
+   "clube": "Santo André",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/07/2026 17:17",
+ "extras": {
+  "codigo_bf": "033158",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

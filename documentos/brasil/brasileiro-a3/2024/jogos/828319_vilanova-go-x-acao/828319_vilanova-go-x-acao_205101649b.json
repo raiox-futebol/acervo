@@ -1,0 +1,144 @@
+{
+ "arquivo": "828319_vilanova-go-x-acao_205101649b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "15742",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "VILA NOVA - GO X AÇÃO - MT",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "AÇÃO - MT",
+ "data": "2024-05-18",
+ "horario": "15:30",
+ "rodada": "1",
+ "num_jogo": "49",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - SETOR A - INTEIRA",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "20.00",
+   "arrecadacao": "400.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - SETOR A - MEIA",
+   "disponivel": 56,
+   "devolvidos": 0,
+   "vendidos": 56,
+   "preco": "10.00",
+   "arrecadacao": "560.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 33,
+   "devolvidos": 0,
+   "vendidos": 33,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 109,
+  "devolvidos": 0,
+  "vendidos": 109
+ },
+ "receita_bruta": "960.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.49"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "48.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "48.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS - SOBRE A REMUNERAÇÃO ARBITRAGEM, ASSISTENTES E QUARTO ARBITRO",
+   "valor": "268.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS DIÁRIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR E QUALITY MANAGER SEM COMPROVANTE",
+   "valor": "342.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIARIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR E QUALITY MANAGER COM COMPROVANTE",
+   "valor": "531.66"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIARIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR E QUALITY MANAGER SEM COMPROVANTE",
+   "valor": "1713.74"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MOVÉL [FGF]",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FISCAL",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ARBITRAGEM, ASSISTENTES E QUARTO ARBITRO",
+   "valor": "1340.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.49",
+  "B2": "96.00",
+  "B3": "4856.15"
+ },
+ "total_despesas": "4955.64",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3995.64",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3995.64"
+  },
+  {
+   "clube": "AÇÃO - MT",
+   "cnpj": "08.614.084/0001-65",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/05/2024 16:49:37",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

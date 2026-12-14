@@ -1,0 +1,189 @@
+{
+ "arquivo": "835263_cruzeiro-mg-x-corinthians_1661016155b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "21040",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO - MG X CORINTHIANS - SP",
+ "mandante": "CRUZEIRO - MG",
+ "visitante": "CORINTHIANS - SP",
+ "data": "2026-08-31",
+ "horario": "19:15",
+ "rodada": "1",
+ "num_jogo": "155",
+ "estadio": "INDEPENDÊNCIA",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "SETOR ASSENTO - CADEIRA ISMENIA VISITANTE - INTEIRA",
+   "disponivel": 67,
+   "devolvidos": 0,
+   "vendidos": 67,
+   "preco": "30.00",
+   "arrecadacao": "2010.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - CADEIRA ISMENIA VISITANTE - INTEIRA",
+   "disponivel": 122,
+   "devolvidos": 0,
+   "vendidos": 122,
+   "preco": "15.00",
+   "arrecadacao": "1830.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - ESPECIAL PITANGUI/MINAS/ISMENIA - INTEIRA",
+   "disponivel": 254,
+   "devolvidos": 0,
+   "vendidos": 254,
+   "preco": "20.00",
+   "arrecadacao": "5080.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - VIP ESPEICAIL MINAS/PITANGUI/ISMENIA - INTEIRA",
+   "disponivel": 295,
+   "devolvidos": 0,
+   "vendidos": 295,
+   "preco": "30.00",
+   "arrecadacao": "8850.00"
+  },
+  {
+   "localizacao": "SETOR ASSENTO - VIP ESPEICAIL MINAS/PITANGUI/ISMENIA - MEIA",
+   "disponivel": 125,
+   "devolvidos": 0,
+   "vendidos": 125,
+   "preco": "15.00",
+   "arrecadacao": "1875.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 1425,
+   "devolvidos": 0,
+   "vendidos": 1425,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2288,
+  "devolvidos": 0,
+  "vendidos": 2288
+ },
+ "receita_bruta": "19645.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "73.22"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "3% - ISS [RENDA BRUTA] CLUBE",
+   "valor": "589.35"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "982.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1437.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "752.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "6159.22"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "7188.58"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "3760.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SUPERVISOR DE PROTOCOLO [CBF]",
+   "valor": "1800.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "73.22",
+  "B2": "1571.60",
+  "B3": "21097.52"
+ },
+ "total_despesas": "22742.34",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3097.34",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "483.62"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "356.95"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "180.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "115.03"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "119.04"
+  }
+ ],
+ "total_descontos": "1255.14",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3097.34"
+  },
+  {
+   "clube": "CORINTHIANS - SP",
+   "cnpj": "61.902.722/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/09/2026 17:32:33",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

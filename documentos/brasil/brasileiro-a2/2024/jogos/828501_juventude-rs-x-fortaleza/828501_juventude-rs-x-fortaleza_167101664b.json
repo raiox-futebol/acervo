@@ -1,0 +1,119 @@
+{
+ "arquivo": "828501_juventude-rs-x-fortaleza_167101664b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "16291",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "JUVENTUDE - RS X FORTALEZA - CE",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "FORTALEZA - CE",
+ "data": "2024-07-09",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "64",
+ "estadio": "ALFREDO JACONI",
+ "cidade": "CAXIAS DO SUL",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "DESCOBERTA ARQUIBANCADA - - INTEIRA",
+   "disponivel": 735,
+   "devolvidos": 0,
+   "vendidos": 735,
+   "preco": "5.00",
+   "arrecadacao": "3675.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 735,
+  "devolvidos": 0,
+  "vendidos": 735
+ },
+ "receita_bruta": "3675.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "23.52"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "183.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "183.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "584.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "53.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2920.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "9460.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "6637.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "23.52",
+  "B2": "367.50",
+  "B3": "19655.30"
+ },
+ "total_despesas": "20046.32",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-16371.32",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "313.22"
+  }
+ ],
+ "total_descontos": "313.22",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-16371.32"
+  },
+  {
+   "clube": "FORTALEZA - CE",
+   "cnpj": "07.319.551/0001-61",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/07/2024 14:59:41",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

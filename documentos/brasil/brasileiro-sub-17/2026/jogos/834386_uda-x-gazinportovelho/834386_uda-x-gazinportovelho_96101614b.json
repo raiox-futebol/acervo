@@ -1,0 +1,87 @@
+{
+ "arquivo": "834386_uda-x-gazinportovelho_96101614b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "20485",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "UDA - AL X GAZIN PORTO VELHO - RO",
+ "mandante": "UDA - AL",
+ "visitante": "GAZIN PORTO VELHO - RO",
+ "data": "2026-06-06",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "14",
+ "estadio": "FERREIRÃO",
+ "cidade": "SÃO MIGUEL DE CAMPOS",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "544.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2720.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1068.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4532.20"
+ },
+ "total_despesas": "4532.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4532.20",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4532.20"
+  },
+  {
+   "clube": "GAZIN PORTO VELHO - RO",
+   "cnpj": "30.636.194/0001-87",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/06/2026 16:12:44",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

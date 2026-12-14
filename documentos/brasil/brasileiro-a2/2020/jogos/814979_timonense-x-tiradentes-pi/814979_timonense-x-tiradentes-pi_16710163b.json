@@ -1,0 +1,113 @@
+{
+ "arquivo": "814979_timonense-x-tiradentes-pi_16710163b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MA",
+ "federacao": "FEDERACAO MARANHENSE DE FUTEBOL",
+ "numero": "9893",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "SOCIADADE ESPORTIVA JUVENTUDE TIMONENSE - MA X TIRADENTES - PI",
+ "mandante": "SOCIADADE ESPORTIVA JUVENTUDE TIMONENSE - MA",
+ "visitante": "TIRADENTES - PI",
+ "data": "2020-03-14",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "3",
+ "estadio": "CASTELÃO",
+ "cidade": "SAO LUIS",
+ "estadio_uf": "MA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ANALISTA DE CAMPO [CBF]",
+   "valor": "230.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "6829.65"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTROS DELEGADOS",
+   "valor": "230.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "826.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "9716.25"
+ },
+ "total_despesas": "9716.25",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9716.25",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "81.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "50.00"
+  }
+ ],
+ "total_descontos": "131.40",
+ "divisao": [
+  {
+   "clube": "SOCIADADE ESPORTIVA JUVENTUDE TIMONENSE - MA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9716.25"
+  },
+  {
+   "clube": "TIRADENTES - PI",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/03/2020 13:44:19",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

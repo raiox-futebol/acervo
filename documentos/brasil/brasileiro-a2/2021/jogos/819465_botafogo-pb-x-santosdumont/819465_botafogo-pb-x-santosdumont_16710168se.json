@@ -1,0 +1,835 @@
+{
+ "arquivo": "819465_botafogo-pb-x-santosdumont_16710168se.pdf",
+ "campeonato": "Brasileiro Feminino - A2/2021",
+ "rodada": "1",
+ "num_jogo": 8,
+ "data": "2021-05-15",
+ "horario": "15:00",
+ "estadio": "José Américo de Almeida Filho",
+ "cidade": "Joao Pessoa",
+ "mandante": {
+  "clube": {
+   "nome": "Botafogo",
+   "uf": "PB"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Karoline",
+    "nome": "Karoline Rodrigues d ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "428997",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Emily",
+    "nome": "Emily Oliveira de Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "583774",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Cristiane",
+    "nome": "Cristiane Santana da ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "335062",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Zayra",
+    "nome": "Zayra Talitha dos Sa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540700",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Thalita",
+    "nome": "Thalita Ellen Silva ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "645486",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Erika",
+    "nome": "Erika Barbosa de Araujo",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "369969",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Raissa",
+    "nome": "Raissa Alexandre de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "633483",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Veronica",
+    "nome": "Maria Veronica de Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "362713",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Wili",
+    "nome": "Williane Almeida Diniz",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540687",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Regi",
+    "nome": "Regiane Santos Bezerra",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "334812",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "GABRIELLY",
+    "nome": "Gabrielly Carneiro d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "703539",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Brena",
+    "nome": "Brena Lorrana Silva ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "428533",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "KAITH",
+    "nome": "Kaith Louise da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "619752",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "DEBORAH",
+    "nome": "Deborah Suyane Vieir ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "608052",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Janicleide",
+    "nome": "Janicleide Silva dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304744",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Alexia",
+    "nome": "Alexia Priscilla do ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "564469",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "JOSI",
+    "nome": "Josilene de Jesus Matos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "612677",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Hanne",
+    "nome": "Hanne Astrid Kelly Bakke",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540688",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Rawena",
+    "nome": "Rawena Bastista Xavi ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540570",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "MARIA",
+    "nome": "Maria Gabriely de Ol ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "608546",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "Jéssika",
+    "nome": "Jéssika Souza Goveia",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "565148",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Gleide Maria Costa Do Nascimento"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Leonardo Jose Saraiva Espindola"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Clarissa Rios Simoni"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Luiz Carlos Da Silva"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Evandro Gomes Da Silva"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Santos Dumont",
+   "uf": "SE"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "ANNE",
+    "nome": "Jardeane da Silva Santos",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "642870",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Beatriz",
+    "nome": "Beatriz Lorenne Oliv ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "703478",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "MARIA",
+    "nome": "Maria Camila dos San ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "691330",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Leticia",
+    "nome": "Leticia Nataly dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "588833",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Rafaela",
+    "nome": "Rafaela dos Santos F ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "362742",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "ANA",
+    "nome": "Ana Carolina Rodrigu ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "690966",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Paloma",
+    "nome": "Paloma Vitória Lima Rosa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "586297",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Ana",
+    "nome": "Ana Kelly Dantas Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "690964",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Lua",
+    "nome": "Luamayra Goncalves Franca",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "554982",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "RIVANEIDE",
+    "nome": "Rivaneide Marcos de Jesus",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "589445",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "EDVANIA",
+    "nome": "Edvania Siqueira de Jesus",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "589500",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "CINTHIA",
+    "nome": "Cinthia Santos Barreto",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "715873",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Rayane",
+    "nome": "Rayane Santos Andrade",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "585904",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Maria Gabr ...",
+    "nome": "Maria Gabriela Danta ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672823",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "CLICIA",
+    "nome": "Clicia Viviane Moura ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "715817",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Cleomara",
+    "nome": "Cleomara Cardoso dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "305341",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "ISLAINE",
+    "nome": "Islaine Caroline Mou ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "703604",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "GOIABA",
+    "nome": "Larissa dos Santos G ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "627016",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "GLICIANE",
+    "nome": "Gliciane Silva Oliveira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "715936",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Médico",
+    "nome": "Alexandre Ferreira Tamiro"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Tarcia Tatiana Moura E Silva"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Fabio Derlan Lima Costa"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Jordano Bruno De Melo"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Afro Rocha de Carvalho Filho",
+   "categoria": "CD",
+   "uf": "PB"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Flavia Renally Costa Faustino da Silva",
+   "categoria": "FEM",
+   "uf": "PB"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Gleydson Francisco",
+   "categoria": "CD",
+   "uf": "PB"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Diego Roberto Souza de Melo",
+   "categoria": "CD",
+   "uf": "PB"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Adriana Basílio Soares Baracho",
+   "categoria": "CBF",
+   "uf": "PB"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:09"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:09"
+  },
+  "inicio": {
+   "1T": "15:05",
+   "2T": "16:10"
+  },
+  "termino": {
+   "1T": "15:54",
+   "2T": "17:00"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "3 min",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "3 min",
+   "inicio_1T": "5 min",
+   "inicio_2T": "1 min"
+  },
+  "acrescimo": {
+   "1T": "4 min",
+   "2T": "5 min"
+  },
+  "placar_1t": [
+   3,
+   1
+  ],
+  "placar_final": [
+   6,
+   1
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "05:00",
+    "periodo": "1T",
+    "minuto": 5,
+    "acrescimo": null
+   },
+   "numero": 11,
+   "tipo": "NR",
+   "jogadora": "Williane Almeida Diniz",
+   "equipe": "Botafogo/PB"
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "1T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Luamayra Goncalves Franca",
+   "equipe": "Santos Dumont/SE"
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "1T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "numero": 4,
+   "tipo": "NR",
+   "jogadora": "Zayra Talitha dos Santos Ferreira",
+   "equipe": "Botafogo/PB"
+  },
+  {
+   "momento": {
+    "tempo": "27:00",
+    "periodo": "1T",
+    "minuto": 27,
+    "acrescimo": null
+   },
+   "numero": 11,
+   "tipo": "NR",
+   "jogadora": "Williane Almeida Diniz",
+   "equipe": "Botafogo/PB"
+  },
+  {
+   "momento": {
+    "tempo": "14:00",
+    "periodo": "2T",
+    "minuto": 14,
+    "acrescimo": null
+   },
+   "numero": 7,
+   "tipo": "CT",
+   "jogadora": "Paloma Vitória Lima Rosa",
+   "equipe": "Santos Dumont/SE"
+  },
+  {
+   "momento": {
+    "tempo": "28:00",
+    "periodo": "2T",
+    "minuto": 28,
+    "acrescimo": null
+   },
+   "numero": 17,
+   "tipo": "NR",
+   "jogadora": "Josilene de Jesus Matos",
+   "equipe": "Botafogo/PB"
+  },
+  {
+   "momento": {
+    "tempo": "+3",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 3
+   },
+   "numero": 6,
+   "tipo": "NR",
+   "jogadora": "Erika Barbosa de Araujo",
+   "equipe": "Botafogo/PB"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "1T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 21,
+   "pessoa": "Gabrielly Carneiro da Silva",
+   "equipe": "Botafogo/PB",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada de forma temerária em sua adversaria na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+01:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "cor": "amarelo",
+   "numero": 2,
+   "pessoa": "Emily Oliveira de Lima",
+   "equipe": "Botafogo/PB",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada de forma temerária em sua adversaria na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "27:00",
+    "periodo": "2T",
+    "minuto": 27,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Rafaela dos Santos Ferreira",
+   "equipe": "Santos Dumont/SE",
+   "motivo": "A1.4. Segurar um adversário por motivo tático para afastá-lo da bola - Segurar o seu adversário pela a camisa para impedir um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Santos Dumont/SE",
+   "entrou_numero": 13,
+   "entrou": "Rayane Santos Andrade",
+   "saiu_numero": 8,
+   "saiu": "Ana Kelly Dantas Silva"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Santos Dumont/SE",
+   "entrou_numero": 18,
+   "entrou": "Larissa dos Santos Gonçalves",
+   "saiu_numero": 3,
+   "saiu": "Maria Camila dos Santos Andr..."
+  },
+  {
+   "momento": {
+    "tempo": "39:00",
+    "periodo": "1T",
+    "minuto": 39,
+    "acrescimo": null
+   },
+   "equipe": "Botafogo/PB",
+   "entrou_numero": 9,
+   "entrou": "Kaith Louise da Silva",
+   "saiu_numero": 21,
+   "saiu": "Gabrielly Carneiro da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "1T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "equipe": "Santos Dumont/SE",
+   "entrou_numero": 12,
+   "entrou": "Cinthia Santos Barreto",
+   "saiu_numero": 1,
+   "saiu": "Jardeane da Silva Santos"
+  },
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "2T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "equipe": "Botafogo/PB",
+   "entrou_numero": 15,
+   "entrou": "Alexia Priscilla do Nascimen...",
+   "saiu_numero": 7,
+   "saiu": "Raissa Alexandre de Freitas"
+  },
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "2T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "equipe": "Botafogo/PB",
+   "entrou_numero": 10,
+   "entrou": "Deborah Suyane Vieira Almeida",
+   "saiu_numero": 3,
+   "saiu": "Cristiane Santana da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "2T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "equipe": "Santos Dumont/SE",
+   "entrou_numero": 16,
+   "entrou": "Cleomara Cardoso dos Santos",
+   "saiu_numero": 7,
+   "saiu": "Paloma Vitória Lima Rosa"
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "2T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "equipe": "Santos Dumont/SE",
+   "entrou_numero": 17,
+   "entrou": "Islaine Caroline Moura Couto",
+   "saiu_numero": 18,
+   "saiu": "Larissa dos Santos Gonçalves"
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "equipe": "Botafogo/PB",
+   "entrou_numero": 19,
+   "entrou": "Rawena Bastista Xavier Camilo",
+   "saiu_numero": 8,
+   "saiu": "Maria Veronica de Lima"
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "equipe": "Botafogo/PB",
+   "entrou_numero": 17,
+   "entrou": "Josilene de Jesus Matos",
+   "saiu_numero": 11,
+   "saiu": "Williane Almeida Diniz"
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "equipe": "Botafogo/PB",
+   "entrou_numero": 18,
+   "entrou": "Hanne Astrid Kelly Bakke",
+   "saiu_numero": 20,
+   "saiu": "Regiane Santos Bezerra"
+  },
+  {
+   "momento": {
+    "tempo": "28:00",
+    "periodo": "2T",
+    "minuto": 28,
+    "acrescimo": null
+   },
+   "equipe": "Santos Dumont/SE",
+   "entrou_numero": 14,
+   "entrou": "Maria Gabriela Dantas de Mat...",
+   "saiu_numero": 2,
+   "saiu": "Beatriz Lorenne Oliveira Lima"
+  }
+ ],
+ "ocorrencias": "Informo que foi realizado 1 minuto de silencio em homenagem póstuma as vitimas da covid-19.",
+ "motivo_atraso_acrescimos": "Informo que houve 5 minutos de atraso para o inicio da partida devido a ausência do policiamento. informo também, que houve 1 minuto de atraso para o reinicio\ndo 2º tempo devido ambas as equipes retornarem ao campo de jogo com 3 minutos de atraso. acréscimos devido as paralisações para atendimento de atletas\nsupostamente lesionadas e substituições.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "",
+ "publicacao": "15/05/2021 18:05",
+ "emissao": "15/05/2021 18:05",
+ "avisos": []
+}

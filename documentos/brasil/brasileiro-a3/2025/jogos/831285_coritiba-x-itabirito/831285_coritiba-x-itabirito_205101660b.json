@@ -1,0 +1,124 @@
+{
+ "arquivo": "831285_coritiba-x-itabirito_205101660b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PR",
+ "federacao": "FEDERACAO PARANAENSE DE FUTEBOL",
+ "numero": "17822",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CORITIBA S.A.F. - PR X ITABIRITO SAF - MG",
+ "mandante": "CORITIBA S.A.F. - PR",
+ "visitante": "ITABIRITO SAF - MG",
+ "data": "2025-05-23",
+ "horario": "15:30",
+ "rodada": "2",
+ "num_jogo": "60",
+ "estadio": "CT BAYARD OSNA",
+ "cidade": "COLOMBO",
+ "estadio_uf": "PR",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "284.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM,AUXILIARES , 4°ARB .ANALISTA DE CAMPO, OUTROS",
+   "valor": "1420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D",
+   "valor": "364.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D [CBF]",
+   "valor": "7053.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "850.00"
+  },
+  {
+   "grupo": "B4",
+   "descricao": "REEMBOLSO CBF",
+   "valor": "10167.96"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "10141.30",
+  "B4": "10167.96"
+ },
+ "total_despesas": "10141.30",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": "-10141.30",
+ "renda_liquida": "-20309.26",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "156.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "93.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "61.01"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "53.40"
+  }
+ ],
+ "total_descontos": "364.11",
+ "divisao": [
+  {
+   "clube": "CORITIBA S.A.F. - PR",
+   "cnpj": "45.240.156/0001-88",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "10167.96",
+   "liquido": "-20309.26"
+  },
+  {
+   "clube": "ITABIRITO SAF - MG",
+   "cnpj": "46.474.560/0001-89",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/05/2025 15:09:25",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

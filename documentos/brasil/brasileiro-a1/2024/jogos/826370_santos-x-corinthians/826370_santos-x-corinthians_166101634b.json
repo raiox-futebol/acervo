@@ -1,0 +1,273 @@
+{
+ "arquivo": "826370_santos-x-corinthians_166101634b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "34/2024",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Santos x Corinthians",
+ "mandante": "Santos",
+ "visitante": "Corinthians",
+ "data": "2024-04-12",
+ "horario": "20:30",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Urbano Caldeira",
+ "cidade": "Santos",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA COSMO DAMIÃO - Inteira",
+   "disponivel": 80,
+   "devolvidos": 0,
+   "vendidos": 80,
+   "preco": "10.00",
+   "arrecadacao": "800.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA COSMO DAMIÃO - Meia",
+   "disponivel": 67,
+   "devolvidos": 0,
+   "vendidos": 67,
+   "preco": "5.00",
+   "arrecadacao": "335.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA COSMO DAMIÃO - Sócio",
+   "disponivel": 15,
+   "devolvidos": 0,
+   "vendidos": 15,
+   "preco": "5.00",
+   "arrecadacao": "75.00"
+  },
+  {
+   "localizacao": "CADEIRA CATIVA DOM PEDRO - Inteira",
+   "disponivel": 229,
+   "devolvidos": 0,
+   "vendidos": 229,
+   "preco": "10.00",
+   "arrecadacao": "2290.00"
+  },
+  {
+   "localizacao": "CADEIRA CATIVA DOM PEDRO - Meia",
+   "disponivel": 136,
+   "devolvidos": 0,
+   "vendidos": 136,
+   "preco": "5.00",
+   "arrecadacao": "680.00"
+  },
+  {
+   "localizacao": "CADEIRA CATIVA DOM PEDRO - Sócio",
+   "disponivel": 18,
+   "devolvidos": 0,
+   "vendidos": 18,
+   "preco": "5.00",
+   "arrecadacao": "90.00"
+  },
+  {
+   "localizacao": "CADEIRA CATIVA ESPECIAL - PRINCESA ISABEL - Smart Especial Cativa",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "5.00",
+   "arrecadacao": "5.00"
+  },
+  {
+   "localizacao": "CADEIRA COBERTA DOM PEDRO - Inteira",
+   "disponivel": 233,
+   "devolvidos": 0,
+   "vendidos": 233,
+   "preco": "10.00",
+   "arrecadacao": "2330.00"
+  },
+  {
+   "localizacao": "CADEIRA COBERTA DOM PEDRO - Meia",
+   "disponivel": 65,
+   "devolvidos": 0,
+   "vendidos": 65,
+   "preco": "5.00",
+   "arrecadacao": "325.00"
+  },
+  {
+   "localizacao": "CADEIRA COBERTA DOM PEDRO - Sócio",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "5.00",
+   "arrecadacao": "35.00"
+  },
+  {
+   "localizacao": "CADEIRA SOCIAL DOM PEDRO - Inteira",
+   "disponivel": 263,
+   "devolvidos": 0,
+   "vendidos": 263,
+   "preco": "10.00",
+   "arrecadacao": "2630.00"
+  },
+  {
+   "localizacao": "CADEIRA SOCIAL DOM PEDRO - Meia",
+   "disponivel": 182,
+   "devolvidos": 0,
+   "vendidos": 182,
+   "preco": "5.00",
+   "arrecadacao": "910.00"
+  },
+  {
+   "localizacao": "CADEIRA SOCIAL DOM PEDRO - Sócio",
+   "disponivel": 36,
+   "devolvidos": 0,
+   "vendidos": 36,
+   "preco": "5.00",
+   "arrecadacao": "180.00"
+  },
+  {
+   "localizacao": "CAMAROTE ESPECIAL P.C.R. - Inteira",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "10.00",
+   "arrecadacao": "10.00"
+  },
+  {
+   "localizacao": "CAMAROTE ESPECIAL P.C.R. - Meia",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "5.00",
+   "arrecadacao": "10.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1335,
+  "devolvidos": 0,
+  "vendidos": 1335
+ },
+ "receita_bruta": "10705.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "42.72"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "917.74"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "535.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3935.21"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2850.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "1696.01"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4588.69"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "735.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Emissão de Ingressos",
+   "valor": "259.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1032.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "9980.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "6820.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "7270.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "42.72",
+  "B2": "1452.99",
+  "B3": "39166.11"
+ },
+ "total_despesas": "40661.82",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-29956.82",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "477.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-29956.82",
+   "desconto": "0.00",
+   "liquido": "-29956.82"
+  },
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/04/2024 16:23",
+ "extras": {
+  "codigo_bf": "012970"
+ },
+ "avisos": [],
+ "conferencia": []
+}

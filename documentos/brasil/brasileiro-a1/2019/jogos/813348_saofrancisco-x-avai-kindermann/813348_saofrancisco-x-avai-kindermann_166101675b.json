@@ -1,0 +1,134 @@
+{
+ "arquivo": "813348_saofrancisco-x-avai-kindermann_166101675b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "8740",
+ "competicao": "BRASILEIRO FEMININO A-1 FEMININO",
+ "jogo": "SÃO FRANCISCO - BA X KINDERMANN - SC",
+ "mandante": "SÃO FRANCISCO - BA",
+ "visitante": "KINDERMANN - SC",
+ "data": "2019-07-10",
+ "horario": "15:00",
+ "rodada": "10",
+ "num_jogo": "75",
+ "estadio": "JUNQUEIRA AYRES",
+ "cidade": "SAO FRANCISCO DO CONDE",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - - MEIA",
+   "disponivel": 110,
+   "devolvidos": 0,
+   "vendidos": 110,
+   "preco": "1.00",
+   "arrecadacao": "110.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 110,
+  "devolvidos": 0,
+  "vendidos": 110
+ },
+ "receita_bruta": "110.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "5.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "5.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "5.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "657.34"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3286.69"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "206.19"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL + DESPESAS",
+   "valor": "1044.50"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.50",
+  "B2": "16.50",
+  "B3": "5294.72"
+ },
+ "total_despesas": "5316.72",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5206.72",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "55.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "98.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "25.00"
+  }
+ ],
+ "total_descontos": "178.50",
+ "divisao": [
+  {
+   "clube": "SÃO FRANCISCO - BA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5206.72"
+  },
+  {
+   "clube": "KINDERMANN - SC",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/07/2019 13:27:44",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

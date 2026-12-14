@@ -1,0 +1,131 @@
+{
+ "arquivo": "828491_ferroviaria-x-corinthians_96101623b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "23/2024",
+ "competicao": "BRASILEIRO FEMININO SUB 17 - Amador",
+ "jogo": "Ferroviária x Corinthians",
+ "mandante": "Ferroviária",
+ "visitante": "Corinthians",
+ "data": "2024-08-03",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Hudson Buck Ferreira",
+ "cidade": "Matão",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "SETOR 1 - VENDA PROIBIDA",
+   "disponivel": 102,
+   "devolvidos": 0,
+   "vendidos": 102,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 102,
+  "devolvidos": 0,
+  "vendidos": 102
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "3.26"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1215.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "171.78"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6079.22"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "1806.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "130.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.26",
+  "B2": "1215.84",
+  "B3": "9387.00"
+ },
+ "total_despesas": "10606.10",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10606.10",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "554.57"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-10606.10",
+   "desconto": "0.00",
+   "liquido": "-10606.10"
+  },
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "05/08/2024 11:31",
+ "extras": {
+  "codigo_bf": "016791"
+ },
+ "avisos": [],
+ "conferencia": []
+}

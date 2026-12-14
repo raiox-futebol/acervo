@@ -1,0 +1,88 @@
+{
+ "arquivo": "813288_internacional-x-saofrancisco_166101615b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "6906",
+ "competicao": "BRASILEIRO FEMININO A-1 FEMININO",
+ "jogo": "INTERNACIONAL - RS X SÃO FRANCISCO - BA",
+ "mandante": "INTERNACIONAL - RS",
+ "visitante": "SÃO FRANCISCO - BA",
+ "data": "2019-03-23",
+ "horario": "17:00",
+ "rodada": "2",
+ "num_jogo": "15",
+ "estadio": "BEIRA-RIO",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "473.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2366.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "978.50"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "3817.70"
+ },
+ "total_despesas": "3817.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3817.70",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "140.36"
+  }
+ ],
+ "total_descontos": "140.36",
+ "divisao": [
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3817.70"
+  },
+  {
+   "clube": "SÃO FRANCISCO - BA",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/03/2019 13:55:22",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,119 @@
+{
+ "arquivo": "833484_portuguesa-ap-x-tiradentes-pa_205101658b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AP",
+ "federacao": "FEDERACAO AMAPAENSE DE FUTEBOL",
+ "numero": "19597",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PORTUGUESA - AP X TIRADENTES - PA",
+ "mandante": "PORTUGUESA - AP",
+ "visitante": "TIRADENTES - PA",
+ "data": "2026-04-18",
+ "horario": "17:00",
+ "rodada": "4",
+ "num_jogo": "58",
+ "estadio": "AUGUSTO ANTUNES",
+ "cidade": "SANTANA",
+ "estadio_uf": "AP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA INTEIRA CADEIRA - INTEIRA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 182,
+   "vendidos": 18,
+   "preco": "10.00",
+   "arrecadacao": "180.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA MEIA CADEIRA - MEIA ENTRADA - MEIA",
+   "disponivel": 100,
+   "devolvidos": 96,
+   "vendidos": 4,
+   "preco": "5.00",
+   "arrecadacao": "20.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 300,
+  "devolvidos": 278,
+  "vendidos": 22
+ },
+ "receita_bruta": "200.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.70"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "581.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2905.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "980.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.70",
+  "B3": "4866.00"
+ },
+ "total_despesas": "4866.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4666.70",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "PORTUGUESA - AP",
+   "cnpj": "21.498.518/0001-77",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4666.70"
+  },
+  {
+   "clube": "TIRADENTES - PA",
+   "cnpj": "05.078.712/0001-47",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/04/2026 11:21:03",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

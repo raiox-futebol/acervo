@@ -1,0 +1,113 @@
+{
+ "arquivo": "830805_itacoatiara-x-rionegro_167101629b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AM",
+ "federacao": "FEDERACAO AMAZONENSE DE FUTEBOL",
+ "numero": "17684",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ITACOATIARA FUTEBOL CLUBE - AM X ATLETICO RIO NEGRO CLUBE - RR",
+ "mandante": "ITACOATIARA FUTEBOL CLUBE - AM",
+ "visitante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "data": "2025-05-18",
+ "horario": "16:00",
+ "rodada": "4",
+ "num_jogo": "29",
+ "estadio": "FLORO",
+ "cidade": "ITACOATIARA",
+ "estadio_uf": "AM",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 41,
+   "devolvidos": 0,
+   "vendidos": 41,
+   "preco": "10.00",
+   "arrecadacao": "410.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 41,
+  "devolvidos": 0,
+  "vendidos": 41
+ },
+ "receita_bruta": "410.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.31"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "4% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "20.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "20.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1284.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "6420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "1490.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.31",
+  "B2": "41.00",
+  "B3": "9194.00"
+ },
+ "total_despesas": "9236.31",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8826.31",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ITACOATIARA FUTEBOL CLUBE - AM",
+   "cnpj": "33.309.936/0001-58",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8826.31"
+  },
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/05/2025 17:38:54",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

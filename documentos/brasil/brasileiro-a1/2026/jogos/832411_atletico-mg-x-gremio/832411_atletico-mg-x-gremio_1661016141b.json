@@ -1,0 +1,196 @@
+{
+ "arquivo": "832411_atletico-mg-x-gremio_1661016141b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "20920",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "ATLÉTICO MINEIRO - MG X GRÊMIO - RS",
+ "mandante": "ATLÉTICO MINEIRO - MG",
+ "visitante": "GRÊMIO - RS",
+ "data": "2026-08-14",
+ "horario": "21:00",
+ "rodada": "16",
+ "num_jogo": "141",
+ "estadio": "ARENA MRV",
+ "cidade": "BELO HORIZONTE",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "BRAHMA CADEIRA - BRAHMA OESTE - INTEIRA",
+   "disponivel": 72,
+   "devolvidos": 0,
+   "vendidos": 72,
+   "preco": "10.00",
+   "arrecadacao": "720.00"
+  },
+  {
+   "localizacao": "BRAHMA CADEIRA - BRAHMA OESTE - MEIA",
+   "disponivel": 98,
+   "devolvidos": 0,
+   "vendidos": 98,
+   "preco": "5.00",
+   "arrecadacao": "490.00"
+  },
+  {
+   "localizacao": "CONVENIOS, AUTORIDADES E SERVIÇOS CADEIRA - CONVENIOS, AUTORIDADES E SERVIÇOS - INTEIRA",
+   "disponivel": 147,
+   "devolvidos": 0,
+   "vendidos": 147,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "INTER CADEIRA - INTER SUL/LESTE - VISITANTE - INTEIRA",
+   "disponivel": 26,
+   "devolvidos": 0,
+   "vendidos": 26,
+   "preco": "10.00",
+   "arrecadacao": "260.00"
+  },
+  {
+   "localizacao": "INTER CADEIRA - INTER SUL/LESTE - VISITANTE - MEIA",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "5.00",
+   "arrecadacao": "35.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 350,
+  "devolvidos": 0,
+  "vendidos": 350
+ },
+ "receita_bruta": "1505.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "11.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "3% - ISS [RENDA BRUTA] CLUBE",
+   "valor": "45.15"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "75.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "729.62"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "492.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "1031.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3648.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "1643.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "2196.99"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOCAÇÃO DE EQUIPAMENTOS",
+   "valor": "997.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2460.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "24838.18"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1106.92"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "11.20",
+  "B2": "120.40",
+  "B3": "41194.09"
+ },
+ "total_despesas": "41325.69",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-39820.69",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "401.29"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "235.95"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "108.00"
+  }
+ ],
+ "total_descontos": "745.24",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO MINEIRO - MG",
+   "cnpj": "52.177.416/0001-83",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-39820.69"
+  },
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/08/2026 14:57:50",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

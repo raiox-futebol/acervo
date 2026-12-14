@@ -1,0 +1,166 @@
+{
+ "arquivo": "830823_mixto-mt-x-vitoria-ba_167101647b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MT",
+ "federacao": "FEDERACAO MATOGROSSENSE DE FUTEBOL",
+ "numero": "17919",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "MIXTO - MT X VITÓRIA - BA",
+ "mandante": "MIXTO - MT",
+ "visitante": "VITÓRIA - BA",
+ "data": "2025-06-07",
+ "horario": "18:00",
+ "rodada": "6",
+ "num_jogo": "47",
+ "estadio": "DUTRINHA",
+ "cidade": "CUIABA",
+ "estadio_uf": "MT",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - \"PORTÕES A E B\" - INTEIRA",
+   "disponivel": 312,
+   "devolvidos": 283,
+   "vendidos": 29,
+   "preco": "20.00",
+   "arrecadacao": "580.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - \"PORTÕES A E B\" - MEIA",
+   "disponivel": 216,
+   "devolvidos": 160,
+   "vendidos": 56,
+   "preco": "10.00",
+   "arrecadacao": "560.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - CORTESIAS - INTEIRA",
+   "disponivel": 80,
+   "devolvidos": 0,
+   "vendidos": 80,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - GRATUIDADE - PARA CRIANÇAS DE ATÉ 12 ANOS - INTEIRA",
+   "disponivel": 56,
+   "devolvidos": 47,
+   "vendidos": 9,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - GRATUIDADE PCD E IDOSOS - INTEIRA",
+   "disponivel": 56,
+   "devolvidos": 4,
+   "vendidos": 52,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 720,
+  "devolvidos": 494,
+  "vendidos": 226
+ },
+ "receita_bruta": "1140.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO OPERACIONAL [FEDERAÇÃO]",
+   "valor": "11.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "7.23"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "57.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "57.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "314.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "146.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "270.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1570.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "210.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, FINANCEIRO E SUPERVISOR",
+   "valor": "730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1350.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "18.23",
+  "B2": "114.00",
+  "B3": "4590.00"
+ },
+ "total_despesas": "4722.23",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3582.23",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "321.20"
+  }
+ ],
+ "total_descontos": "321.20",
+ "divisao": [
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3582.23"
+  },
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": "15.217.003/0001-59",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/06/2025 18:02:02",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

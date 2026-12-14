@@ -1,0 +1,83 @@
+{
+ "arquivo": "831492_remo-x-america-mg_56101648b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "18285",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "REMO - PA X AMERICA SAF - MG",
+ "mandante": "REMO - PA",
+ "visitante": "AMERICA SAF - MG",
+ "data": "2025-07-10",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "48",
+ "estadio": "COMPLEXO ESPORTIVO - CASTANHAL",
+ "cidade": "CASTANHAL",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "228.24"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "1241.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "1469.44"
+ },
+ "total_despesas": "1469.44",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1469.44",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "125.53"
+  }
+ ],
+ "total_descontos": "125.53",
+ "divisao": [
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1469.44"
+  },
+  {
+   "clube": "AMERICA SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "14/07/2025 13:58:04",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,128 @@
+{
+ "arquivo": "833469_remo-x-paraiso_205101643b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "19425",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "REMO - PA X PARAÍSO ESPORTE CLUBE - TO",
+ "mandante": "REMO - PA",
+ "visitante": "PARAÍSO ESPORTE CLUBE - TO",
+ "data": "2026-04-04",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "43",
+ "estadio": "MODELÃO",
+ "cidade": "CASTANHAL",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "250.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA DO QUADRO MÓVEL TERCEIROS",
+   "valor": "121.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE",
+   "valor": "1050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "990.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA",
+   "valor": "6000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DO QUADRO MÓVEL DE TERCEIROS",
+   "valor": "140.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "VAR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "VAR",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "9631.50"
+ },
+ "total_despesas": "9631.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9631.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "99.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "137.64"
+  }
+ ],
+ "total_descontos": "236.64",
+ "divisao": [
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9631.50"
+  },
+  {
+   "clube": "PARAÍSO ESPORTE CLUBE - TO",
+   "cnpj": "08.513.075/0001-88",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/04/2026 09:20:20",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

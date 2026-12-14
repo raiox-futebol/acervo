@@ -1,0 +1,102 @@
+{
+ "arquivo": "817334_napoli-x-flamengo-rj_166101612b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "11306",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "ASSOCIAÇÃO NAPOLI CACADORENSE - SC X FLAMENGO - RJ",
+ "mandante": "ASSOCIAÇÃO NAPOLI CACADORENSE - SC",
+ "visitante": "FLAMENGO - RJ",
+ "data": "2021-04-22",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "12",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 20,
+  "devolvidos": 0,
+  "vendidos": 20
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "499.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "2495.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2390.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.80",
+  "B3": "6134.00"
+ },
+ "total_despesas": "6134.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6134.80",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "274.45"
+  }
+ ],
+ "total_descontos": "274.45",
+ "divisao": [
+  {
+   "clube": "ASSOCIAÇÃO NAPOLI CACADORENSE - SC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6134.80"
+  },
+  {
+   "clube": "FLAMENGO - RJ",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "14/05/2021 17:24:40",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

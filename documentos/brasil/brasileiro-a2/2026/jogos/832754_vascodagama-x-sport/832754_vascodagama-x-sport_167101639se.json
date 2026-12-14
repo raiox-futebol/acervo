@@ -1,0 +1,832 @@
+{
+ "arquivo": "832754_vascodagama-x-sport_167101639se.pdf",
+ "campeonato": "Brasileiro Feminino - A2/2026",
+ "rodada": "5",
+ "num_jogo": 39,
+ "data": "2026-04-18",
+ "horario": "15:00",
+ "estadio": "Nivaldo Pereira",
+ "cidade": "Nova Iguacu",
+ "mandante": {
+  "clube": {
+   "nome": "Vasco da Gama Saf",
+   "uf": "RJ"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Renata",
+    "nome": "Renata Gabriele Rodrigues",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "526001",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Vil",
+    "nome": "Vilmara Braga da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "429766",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Jullyana",
+    "nome": "Jullyana Morais da Rocha",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "326405",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "LOURDES",
+    "nome": "Lourdes Adriana Gonz ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "794242",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Larissa",
+    "nome": "Larissa Ramos Pereira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "645368",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Nathalia",
+    "nome": "Nathalia Leticia Sil ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "544464",
+    "nome_truncado": true
+   },
+   {
+    "numero": 24,
+    "apelido": "Liz",
+    "nome": "Liz Natalia Barreto",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "943857",
+    "nome_truncado": false
+   },
+   {
+    "numero": 25,
+    "apelido": "Rayane",
+    "nome": "Rayane Raquel Rodrig ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "558552",
+    "nome_truncado": true
+   },
+   {
+    "numero": 41,
+    "apelido": "Vick",
+    "nome": "Ana Vitoria Silva Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749293",
+    "nome_truncado": false
+   },
+   {
+    "numero": 60,
+    "apelido": "Layza",
+    "nome": "Layza Alves Narcizo Brum",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "708355",
+    "nome_truncado": false
+   },
+   {
+    "numero": 77,
+    "apelido": "Nay",
+    "nome": "Nayara Virginia de Couto",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "588146",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "MARIA",
+    "nome": "Maria Alyce da Silva ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "745069",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Mayara Chr ...",
+    "nome": "Mayara Christina Cos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "650863",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Loira",
+    "nome": "Emilly dos Santos Souza",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "586466",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "CAROLINE",
+    "nome": "Caroline Alves Rodri ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "640053",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Juliana",
+    "nome": "Juliana Santos Cardoso",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "333489",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Tefa",
+    "nome": "Esterfany Maria dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "650440",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "Manu",
+    "nome": "Emanuelly Leal Palhares",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "840294",
+    "nome_truncado": false
+   },
+   {
+    "numero": 26,
+    "apelido": "Helo",
+    "nome": "Heloisa Fantinel Kuhn",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746167",
+    "nome_truncado": false
+   },
+   {
+    "numero": 29,
+    "apelido": "Silmara",
+    "nome": "Silmara Favacho Modesto",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "767921",
+    "nome_truncado": false
+   },
+   {
+    "numero": 32,
+    "apelido": "Myla",
+    "nome": "Myla da Silva Sobrei ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "675046",
+    "nome_truncado": true
+   },
+   {
+    "numero": 33,
+    "apelido": "MARIA PECK",
+    "nome": "Maria Luiza Peck da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "636864",
+    "nome_truncado": false
+   },
+   {
+    "numero": 94,
+    "apelido": "THIFANY",
+    "nome": "Thifany Beatriz Sanc ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "639654",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Rubens De Oliveira Franco"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Kelly Cristina Pereira Da Silva"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Matheus Giancristoforo Campos"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Raphael Carneiro Andrade"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Victor Oliveira Do Amaral"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Laura Rocha Maciel"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Sport Recife",
+   "uf": "PE"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Nanda",
+    "nome": "Fernanda Santos Freitas",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "631600",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Evelin",
+    "nome": "Evelin Salustiano da ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "651568",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Debora",
+    "nome": "Debora Francisca Xavier",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "621019",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Esther",
+    "nome": "Esther de Menezes Sa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "721658",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Juju",
+    "nome": "Jucelia da Silva Freitas",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "430892",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "LARISSA",
+    "nome": "Larissa da Silva Ramos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "742419",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Lamis",
+    "nome": "Lamis Oliveira Bueno",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "735453",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Lêlê",
+    "nome": "Leticia Melo Andrade ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "789609",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "JANAINA",
+    "nome": "Janaina Cristina Soa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "600481",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "ANDREZINHA",
+    "nome": "Andreza Pereira Frei ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "563791",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Cabral",
+    "nome": "Isabella Cabral Santana",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "706966",
+    "nome_truncado": false
+   },
+   {
+    "numero": 1,
+    "apelido": "LAISLA",
+    "nome": "Laisla Maira Martins ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "678460",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Mirelly",
+    "nome": "Mirelly Vitoria Cade ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "708356",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Isabelly",
+    "nome": "Isabelly Gabriele Ma ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "793551",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Alessandra ...",
+    "nome": "Alessandra Silva dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "516479",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Ingrid",
+    "nome": "Ingrid Rafaella Pere ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "557134",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Esther",
+    "nome": "Esther Affonso de Jesus",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "913003",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Nanda",
+    "nome": "Fernanda Féu",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "779828",
+    "nome_truncado": false
+   },
+   {
+    "numero": 22,
+    "apelido": "SARA",
+    "nome": "Sara Stephane Silva ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "741777",
+    "nome_truncado": true
+   },
+   {
+    "numero": 24,
+    "apelido": "JANAINA",
+    "nome": "Janaina Mickaely Lop ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "701636",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Macarena Deichler Celedon"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Mónica Patricia Ledezma Salse"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "LEONARDO DE CARVALHO BARACHO"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Luiz Felipe Laranjeira Cavalcanti"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Vanessa Carolina Das Chagas Barreto"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Glizia Rodrigues De Souza"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Sabrina da Silva Gomes Elino",
+   "categoria": "FEM",
+   "uf": "RJ"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Karolaynne da Conceicao Martins Garcia",
+   "categoria": "FEM",
+   "uf": "RJ"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Gabrielle da Silva Felizardo",
+   "categoria": "FEM",
+   "uf": "RJ"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Thiago da Silva Ludugerio",
+   "categoria": "BAS",
+   "uf": "RJ"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:04"
+  },
+  "termino": {
+   "1T": "15:49",
+   "2T": "16:55"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "04 min",
+   "2T": "06 min"
+  },
+  "placar_1t": [
+   2,
+   0
+  ],
+  "placar_final": [
+   2,
+   0
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "1T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "numero": 60,
+   "tipo": "NR",
+   "jogadora": "Layza Alves Narcizo Brum",
+   "equipe": "Vasco da Gama Saf/RJ"
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "1T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "numero": 77,
+   "tipo": "NR",
+   "jogadora": "Nayara Virginia de Couto",
+   "equipe": "Vasco da Gama Saf/RJ"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "08:00",
+    "periodo": "1T",
+    "minuto": 8,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 8,
+   "pessoa": "Lamis Oliveira Bueno",
+   "equipe": "Sport Recife/PE",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Dar um calço atingindo um adversário de forma temerária durante uma disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "39:00",
+    "periodo": "1T",
+    "minuto": 39,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": null,
+   "pessoa": "Rubens de Oliveira Franco",
+   "equipe": "Vasco da Gama Saf/RJ",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Desaprovar com palavras e gestos as decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": "TC"
+  },
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "2T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": null,
+   "pessoa": "MÔNICA PATRÍCIA LEDEZMA SALSE",
+   "equipe": "Sport Recife/PE",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Desaprovar com palavras e gestos as decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": "AT"
+  },
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 17,
+   "pessoa": "Fernanda Féu",
+   "equipe": "Sport Recife/PE",
+   "motivo": "A1.11. Golpear um adversário de maneira temerária na disputa da bola - Golpear um adversário de maneira temerária durante uma disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "26:00",
+    "periodo": "2T",
+    "minuto": 26,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 1,
+   "pessoa": "Renata Gabriele Rodrigues",
+   "equipe": "Vasco da Gama Saf/RJ",
+   "motivo": "A1.14. Atuar de maneira a mostrar desrespeito ao jogo - Atuar de maneira a mostrar desrespeito ao jogo.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "44:00",
+    "periodo": "2T",
+    "minuto": 44,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 60,
+   "pessoa": "Layza Alves Narcizo Brum",
+   "equipe": "Vasco da Gama Saf/RJ",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Dar um calço atingindo um adversário de forma temerária durante uma disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "2T",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Jullyana Morais da Rocha",
+   "equipe": "Vasco da Gama Saf/RJ",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Dar um calço atingindo um adversário de forma temerária durante uma disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "1T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "equipe": "Sport Recife/PE",
+   "entrou_numero": 10,
+   "entrou": "Mirelly Vitoria Cadete de Melo",
+   "saiu_numero": 8,
+   "saiu": "Lamis Oliveira Bueno"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Sport Recife/PE",
+   "entrou_numero": 17,
+   "entrou": "Fernanda Féu",
+   "saiu_numero": 19,
+   "saiu": "Isabella Cabral Santana"
+  },
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "equipe": "Sport Recife/PE",
+   "entrou_numero": 13,
+   "entrou": "Alessandra Silva dos Santos",
+   "saiu_numero": 9,
+   "saiu": "Leticia Melo Andrade de Oliv..."
+  },
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "equipe": "Vasco da Gama Saf/RJ",
+   "entrou_numero": 8,
+   "entrou": "Emilly dos Santos Souza",
+   "saiu_numero": 25,
+   "saiu": "Rayane Raquel Rodrigues dos ..."
+  },
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "equipe": "Vasco da Gama Saf/RJ",
+   "entrou_numero": 20,
+   "entrou": "Esterfany Maria dos Santos",
+   "saiu_numero": 77,
+   "saiu": "Nayara Virginia de Couto"
+  },
+  {
+   "momento": {
+    "tempo": "26:00",
+    "periodo": "2T",
+    "minuto": 26,
+    "acrescimo": null
+   },
+   "equipe": "Vasco da Gama Saf/RJ",
+   "entrou_numero": 12,
+   "entrou": "Maria Alyce da Silva Ferreira",
+   "saiu_numero": 1,
+   "saiu": "Renata Gabriele Rodrigues"
+  },
+  {
+   "momento": {
+    "tempo": "26:00",
+    "periodo": "2T",
+    "minuto": 26,
+    "acrescimo": null
+   },
+   "equipe": "Vasco da Gama Saf/RJ",
+   "entrou_numero": 2,
+   "entrou": "Mayara Christina Costa Nogue...",
+   "saiu_numero": 16,
+   "saiu": "Nathalia Leticia Silva Branco"
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "equipe": "Sport Recife/PE",
+   "entrou_numero": 11,
+   "entrou": "Isabelly Gabriele Marques de...",
+   "saiu_numero": 2,
+   "saiu": "Evelin Salustiano da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "41:00",
+    "periodo": "2T",
+    "minuto": 41,
+    "acrescimo": null
+   },
+   "equipe": "Vasco da Gama Saf/RJ",
+   "entrou_numero": 15,
+   "entrou": "Juliana Santos Cardoso",
+   "saiu_numero": 41,
+   "saiu": "Ana Vitoria Silva Santos"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal",
+ "motivo_atraso_acrescimos": "Não houve atraso no início de jogo.\nnão houve atraso no reinício de jogo.\nacrescentei 04’ ( quatro) minutos no primeiro tempo e 06’ ( seis) minutos no segundo tempo devido a parada para hidratação, atendimento médico e\nsubstituições.\nantes do início da partida, foi respeitado 01’ ( um) minuto de silêncio em homenagem póstuma ao sr. oscar schmidt, lenda do basquete brasileiro e mundial.",
+ "observacoes_eventuais": "Nada houve de anormal",
+ "relatorio_assistente": "Nada a declarar.",
+ "publicacao": "18/04/2026 17:49",
+ "emissao": "18/04/2026 17:49",
+ "avisos": []
+}

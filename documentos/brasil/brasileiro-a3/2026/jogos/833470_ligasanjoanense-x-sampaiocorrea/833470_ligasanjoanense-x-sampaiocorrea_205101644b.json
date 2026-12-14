@@ -1,0 +1,102 @@
+{
+ "arquivo": "833470_ligasanjoanense-x-sampaiocorrea_205101644b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "19405",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "LIGA SANJOANENSE - PI X SAMPAIO CORRÊA - MA",
+ "mandante": "LIGA SANJOANENSE - PI",
+ "visitante": "SAMPAIO CORRÊA - MA",
+ "data": "2026-04-04",
+ "horario": "16:00",
+ "rodada": "3",
+ "num_jogo": "44",
+ "estadio": "ARENA YTACOATIARA",
+ "cidade": "PIRIPIRI",
+ "estadio_uf": "PI",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 55,
+   "vendidos": 145,
+   "preco": "10.00",
+   "arrecadacao": "1450.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - CADEIRA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 177,
+   "vendidos": 23,
+   "preco": "20.00",
+   "arrecadacao": "460.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - CADEIRA - MEIA",
+   "disponivel": 100,
+   "devolvidos": 28,
+   "vendidos": 72,
+   "preco": "10.00",
+   "arrecadacao": "720.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 500,
+  "devolvidos": 260,
+  "vendidos": 240
+ },
+ "receita_bruta": "2630.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "7.68"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "12.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "131.50"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "19.68",
+  "B2": "131.50"
+ },
+ "total_despesas": "151.18",
+ "grupos_total_despesas": [
+  "B1",
+  "B2"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "2478.82",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "LIGA SANJOANENSE - PI",
+   "cnpj": "18.471.689/0001-06",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "2478.82"
+  },
+  {
+   "clube": "SAMPAIO CORRÊA - MA",
+   "cnpj": "06.048.870/0001-17",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/04/2026 16:18:21",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,127 @@
+{
+ "arquivo": "829240_juventude-rs-x-america-mg_16610166b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "17191",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "JUVENTUDE - RS X AMERICA SAF - MG",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "AMERICA SAF - MG",
+ "data": "2025-03-22",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "6",
+ "estadio": "MONTANHA DOS VINHEDOS",
+ "cidade": "BENTO GONCALVES",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA INTEIRA - INTEIRA",
+   "disponivel": 83,
+   "devolvidos": 0,
+   "vendidos": 83,
+   "preco": "10.00",
+   "arrecadacao": "830.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA VISITANTE INTEIRA - INTEIRA",
+   "disponivel": 15,
+   "devolvidos": 0,
+   "vendidos": 15,
+   "preco": "10.00",
+   "arrecadacao": "150.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 98,
+  "devolvidos": 0,
+  "vendidos": 98
+ },
+ "receita_bruta": "980.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.14"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "49.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "49.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "789.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3945.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "22003.17"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "6175.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.14",
+  "B2": "98.00",
+  "B3": "32912.57"
+ },
+ "total_despesas": "33013.71",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-32033.71",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "433.95"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "31.95"
+  }
+ ],
+ "total_descontos": "465.90",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-32033.71"
+  },
+  {
+   "clube": "AMERICA SAF - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/03/2025 17:26:09",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

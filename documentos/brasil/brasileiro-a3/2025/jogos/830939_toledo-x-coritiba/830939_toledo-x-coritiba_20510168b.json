@@ -1,0 +1,119 @@
+{
+ "arquivo": "830939_toledo-x-coritiba_20510168b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PR",
+ "federacao": "FEDERACAO PARANAENSE DE FUTEBOL",
+ "numero": "17504",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "TOLEDO - PR X CORITIBA S.A.F. - PR",
+ "mandante": "TOLEDO - PR",
+ "visitante": "CORITIBA S.A.F. - PR",
+ "data": "2025-04-27",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "8",
+ "estadio": "14 DE DEZEMBRO",
+ "cidade": "TOLEDO",
+ "estadio_uf": "PR",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "284.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM,AUXILIARES , 4°ARB .ANALISTA DE CAMPO, OUTROS",
+   "valor": "1420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D",
+   "valor": "1246.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D [CBF]",
+   "valor": "6261.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "850.00"
+  },
+  {
+   "grupo": "B4",
+   "descricao": "REEMBOLSO CBF",
+   "valor": "9218.16"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "10231.80",
+  "B4": "9218.16"
+ },
+ "total_despesas": "10231.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": "-10231.80",
+ "renda_liquida": "-19449.96",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "156.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "93.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "5.32"
+  }
+ ],
+ "total_descontos": "255.02",
+ "divisao": [
+  {
+   "clube": "TOLEDO - PR",
+   "cnpj": "06.088.675/0001-10",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "9218.16",
+   "liquido": "-19449.96"
+  },
+  {
+   "clube": "CORITIBA S.A.F. - PR",
+   "cnpj": "45.240.156/0001-88",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/05/2025 23:56:18",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

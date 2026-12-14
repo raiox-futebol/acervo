@@ -1,0 +1,114 @@
+{
+ "arquivo": "835255_atletico-pi-x-vascodagama_1671016130b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "21019",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "CAP - PI X VASCO DA GAMA SAF - RJ",
+ "mandante": "CAP - PI",
+ "visitante": "VASCO DA GAMA SAF - RJ",
+ "data": "2026-08-28",
+ "horario": "21:30",
+ "rodada": "1",
+ "num_jogo": "130",
+ "estadio": "LINDOLFO MONTEIRO",
+ "cidade": "TERESINA",
+ "estadio_uf": "PI",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 300,
+   "devolvidos": 77,
+   "vendidos": 223,
+   "preco": "10.00",
+   "arrecadacao": "2230.00"
+  },
+  {
+   "localizacao": "CADEIRA - CADEIRA - INTEIRA",
+   "disponivel": 150,
+   "devolvidos": 50,
+   "vendidos": 100,
+   "preco": "20.00",
+   "arrecadacao": "2000.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 24,
+   "vendidos": 76,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 550,
+  "devolvidos": 151,
+  "vendidos": 399
+ },
+ "receita_bruta": "4230.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "12.77"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "19.95"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "211.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PORTEIROS",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "32.72",
+  "B2": "211.50",
+  "B3": "600.00"
+ },
+ "total_despesas": "844.22",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "3385.78",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "CAP - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "3385.78"
+  },
+  {
+   "clube": "VASCO DA GAMA SAF - RJ",
+   "cnpj": "47.589.413/0001-17",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/10/2026 08:56:02",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

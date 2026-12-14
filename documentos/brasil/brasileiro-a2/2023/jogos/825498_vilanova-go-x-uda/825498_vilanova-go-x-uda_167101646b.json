@@ -1,0 +1,145 @@
+{
+ "arquivo": "825498_vilanova-go-x-uda_167101646b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "14425",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "VILA NOVA - GO X UDA - AL",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "UDA - AL",
+ "data": "2023-05-20",
+ "horario": "15:00",
+ "rodada": "6",
+ "num_jogo": "46",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - SETOR A - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "20.00",
+   "arrecadacao": "1000.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - SETOR A - MEIA",
+   "disponivel": 44,
+   "devolvidos": 0,
+   "vendidos": 44,
+   "preco": "10.00",
+   "arrecadacao": "440.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 65,
+   "devolvidos": 0,
+   "vendidos": 65,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 159,
+  "devolvidos": 0,
+  "vendidos": 159
+ },
+ "receita_bruta": "1440.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.36"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "72.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "72.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS DIARIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR, QUALITY MANAGER, TSE SEM COMPROVANTE",
+   "valor": "364.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS TAXA DE ARBITRAGENS, ASSISTENTES, ANALISTA CAMPO, VAR, QUALITY MANAGER E TSE",
+   "valor": "284.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "4175.74"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIARIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR, QUALITY MANAGER E TSE SEM COMPROVANTE",
+   "valor": "1820.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL BILHETEIRO, PORTEIRO E OPERADOR DE CATRACA) NOTA FS",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FS",
+   "valor": "1300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ARBITRAGENS, ASSISTENTES, ANALISTA CAMPO, VAR, QUALITY MANAGER E TSE",
+   "valor": "1420.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.36",
+  "B2": "144.00",
+  "B3": "9963.74"
+ },
+ "total_despesas": "10114.10",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8674.10",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "55.00"
+  }
+ ],
+ "total_descontos": "55.00",
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8674.10"
+  },
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/05/2023 12:11:17",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,131 @@
+{
+ "arquivo": "819474_pontepreta-x-brasildefarroupilha_167101617b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "17/2021",
+ "competicao": "BRASILEIRO FEMININO A-2 - Amador",
+ "jogo": "Ponte Preta x Serc Brasil (RS)",
+ "mandante": "Ponte Preta",
+ "visitante": "Serc Brasil (RS)",
+ "data": "2021-05-16",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Moisés Lucarelli",
+ "cidade": "Campinas",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "589.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "257.02"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "2945.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLADORES DE ACESSO",
+   "valor": "516.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, ARRECADADOR E SUPERVISOR",
+   "valor": "725.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E HIGIENIZAÇÃO",
+   "valor": "800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PRESTADORES DE SERVICOS",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DO CLUBE",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "720.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "589.08",
+  "B3": "8765.03"
+ },
+ "total_despesas": "9354.11",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9354.11",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "27.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ponte Preta",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-9344.11",
+   "desconto": null,
+   "liquido": "-9344.11"
+  },
+  {
+   "clube": "Serc Brasil (RS)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/05/2021 17:53",
+ "extras": {
+  "codigo_bf": "000376",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": [
+  "divisão: soma líquido+desconto -9344.11 != renda líquida -9354.11"
+ ]
+}

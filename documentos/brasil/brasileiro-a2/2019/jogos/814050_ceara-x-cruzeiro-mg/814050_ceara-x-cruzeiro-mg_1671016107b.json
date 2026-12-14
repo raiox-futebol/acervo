@@ -1,0 +1,127 @@
+{
+ "arquivo": "814050_ceara-x-cruzeiro-mg_1671016107b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "8774",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "CEARÁ - CE X CRUZEIRO - MG",
+ "mandante": "CEARÁ - CE",
+ "visitante": "CRUZEIRO - MG",
+ "data": "2019-07-13",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "107",
+ "estadio": "PRESIDENTE VARGAS",
+ "cidade": "FORTALEZA",
+ "estadio_uf": "CE",
+ "receitas": [
+  {
+   "localizacao": "SETOR CADEIRA - SOCIAL - INTEIRA",
+   "disponivel": 845,
+   "devolvidos": 67,
+   "vendidos": 778,
+   "preco": "4.00",
+   "arrecadacao": "3112.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - SOCIAL - MEIA",
+   "disponivel": 657,
+   "devolvidos": 157,
+   "vendidos": 500,
+   "preco": "2.00",
+   "arrecadacao": "1000.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1502,
+  "devolvidos": 224,
+  "vendidos": 1278
+ },
+ "receita_bruta": "4112.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "4000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "63.90"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "205.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "205.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "25.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "2640.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "125.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4063.90",
+  "B2": "411.20",
+  "B3": "4790.00"
+ },
+ "total_despesas": "9265.10",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5153.10",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "13.75"
+  }
+ ],
+ "total_descontos": "13.75",
+ "divisao": [
+  {
+   "clube": "CEARÁ - CE",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5153.10"
+  },
+  {
+   "clube": "CRUZEIRO - MG",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "14/07/2019 07:34:45",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

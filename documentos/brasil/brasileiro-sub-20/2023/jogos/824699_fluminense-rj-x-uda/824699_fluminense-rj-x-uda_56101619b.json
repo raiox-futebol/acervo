@@ -1,0 +1,125 @@
+{
+ "arquivo": "824699_fluminense-rj-x-uda_56101619b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "05",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO SUB 20 - 2023",
+ "jogo": "FLUMINENSE FC X UDA- AL",
+ "mandante": "FLUMINENSE FC",
+ "visitante": "UDA- AL",
+ "data": "2023-03-22",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "LARANJEIRAS",
+ "cidade": "RIO DE IANEIRO",
+ "estadio_uf": "RJ",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "2677.40"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "535.48"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DESPESA OPERACIONAL",
+   "valor": "40.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DELEGADO",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% St DELEGADO",
+   "valor": "70.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0.032)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "3872.88"
+ },
+ "total_despesas": "3872.88",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3872.88",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "131.93"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ OPERACIONAL",
+   "valor": "22.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ DELEGADO",
+   "valor": "38.50"
+  }
+ ],
+ "total_descontos": "192.43",
+ "divisao": [
+  {
+   "clube": "FLUMINENSE FC",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-3872.88",
+   "desconto": null,
+   "liquido": "-3872.88"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-3872.88"
+ },
+ "avisos": [
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=1433-1547): conferir",
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=1722-1837): conferir"
+ ],
+ "conferencia": []
+}

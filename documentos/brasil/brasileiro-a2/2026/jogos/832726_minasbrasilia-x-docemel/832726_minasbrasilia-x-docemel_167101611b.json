@@ -1,0 +1,123 @@
+{
+ "arquivo": "832726_minasbrasilia-x-docemel_167101611b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "19246",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "MINAS BRASÍLIA - DF X DOCE MEL - BA",
+ "mandante": "MINAS BRASÍLIA - DF",
+ "visitante": "DOCE MEL - BA",
+ "data": "2026-03-22",
+ "horario": "16:00",
+ "rodada": "2",
+ "num_jogo": "11",
+ "estadio": "VALMIR BEZERRA",
+ "cidade": "GAMA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "OESTE ARQUIBANCADA - IGRESSO PROMOCIONAL - MEIA",
+   "disponivel": 55,
+   "devolvidos": 0,
+   "vendidos": 55,
+   "preco": "5.00",
+   "arrecadacao": "275.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 55,
+  "devolvidos": 0,
+  "vendidos": 55
+ },
+ "receita_bruta": "275.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.76"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "13.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "13.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "326.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "80.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1630.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SUPERVISOR DE PROTOCOLO [CBF]",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1520.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.76",
+  "B2": "27.50",
+  "B3": "5156.00"
+ },
+ "total_despesas": "5185.26",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4910.26",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "MINAS BRASÍLIA - DF",
+   "cnpj": "00.039.248/0001-66",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4910.26"
+  },
+  {
+   "clube": "DOCE MEL - BA",
+   "cnpj": "13.651.450/0001-96",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "31/03/2026 14:33:34",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

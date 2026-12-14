@@ -1,0 +1,101 @@
+{
+ "arquivo": "833501_ligasanjoanense-x-remo_205101675b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "19711",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "LIGA SANJOANENSE - PI X REMO - PA",
+ "mandante": "LIGA SANJOANENSE - PI",
+ "visitante": "REMO - PA",
+ "data": "2026-04-25",
+ "horario": "16:00",
+ "rodada": "5",
+ "num_jogo": "75",
+ "estadio": "ARENA YTACOATIARA",
+ "cidade": "PIRIPIRI",
+ "estadio_uf": "PI",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 300,
+   "devolvidos": 52,
+   "vendidos": 248,
+   "preco": "10.00",
+   "arrecadacao": "2480.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 400,
+  "devolvidos": 52,
+  "vendidos": 348
+ },
+ "receita_bruta": "2480.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "11.14"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "17.40"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "124.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "1800.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "28.54",
+  "B2": "124.00",
+  "B3": "1800.00"
+ },
+ "total_despesas": "1952.54",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "527.46",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "LIGA SANJOANENSE - PI",
+   "cnpj": "18.471.689/0001-06",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "527.46"
+  },
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/04/2026 11:49:13",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

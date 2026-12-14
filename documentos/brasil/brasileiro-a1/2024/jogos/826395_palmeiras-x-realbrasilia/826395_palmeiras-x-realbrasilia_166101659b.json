@@ -1,0 +1,239 @@
+{
+ "arquivo": "826395_palmeiras-x-realbrasilia_166101659b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "59/2024",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Palmeiras x Real Brasília (DF)",
+ "mandante": "Palmeiras",
+ "visitante": "Real Brasília (DF)",
+ "data": "2024-05-01",
+ "horario": "10:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Jayme Pinheiro de Ulhoa Cintra",
+ "cidade": "Jundiaí",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA VISITANTE - Inteira",
+   "disponivel": 15,
+   "devolvidos": 0,
+   "vendidos": 15,
+   "preco": "20.00",
+   "arrecadacao": "300.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA VISITANTE - Meia",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "10.00",
+   "arrecadacao": "40.00"
+  },
+  {
+   "localizacao": "CADEIRA - Inteira",
+   "disponivel": 155,
+   "devolvidos": 0,
+   "vendidos": 155,
+   "preco": "30.00",
+   "arrecadacao": "4650.00"
+  },
+  {
+   "localizacao": "CADEIRA - Meia",
+   "disponivel": 171,
+   "devolvidos": 0,
+   "vendidos": 171,
+   "preco": "15.00",
+   "arrecadacao": "2565.00"
+  },
+  {
+   "localizacao": "CADEIRA - VENDA PROIBIDA",
+   "disponivel": 390,
+   "devolvidos": 0,
+   "vendidos": 390,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "CATIVA - Inteira",
+   "disponivel": 29,
+   "devolvidos": 0,
+   "vendidos": 29,
+   "preco": "30.00",
+   "arrecadacao": "870.00"
+  },
+  {
+   "localizacao": "CATIVA - Meia",
+   "disponivel": 69,
+   "devolvidos": 0,
+   "vendidos": 69,
+   "preco": "15.00",
+   "arrecadacao": "1035.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 833,
+  "devolvidos": 0,
+  "vendidos": 833
+ },
+ "receita_bruta": "9460.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "26.66"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1077.67"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Sobre Quadro Móvel - Clube",
+   "valor": "345.72"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "473.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "1935.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3021.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "1479.14"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5388.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "789.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Banheiros Químicos",
+   "valor": "750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Bilheteiros",
+   "valor": "1919.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "814.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "773.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "4590.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "2214.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel - Federação Local",
+   "valor": "2360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "1728.58"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "26.66",
+  "B2": "1896.39",
+  "B3": "30261.88"
+ },
+ "total_despesas": "32184.93",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-22724.93",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "592.72"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Palmeiras",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-22724.93",
+   "desconto": "0.00",
+   "liquido": "-22724.93"
+  },
+  {
+   "clube": "Real Brasília (DF)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/05/2024 15:02",
+ "extras": {
+  "codigo_bf": "013644"
+ },
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,147 @@
+{
+ "arquivo": "828311_vilanova-go-x-paraiso_205101641b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "15673",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "VILA NOVA - GO X PARAÍSO ESPORTE CLUBE - TO",
+ "mandante": "VILA NOVA - GO",
+ "visitante": "PARAÍSO ESPORTE CLUBE - TO",
+ "data": "2024-05-11",
+ "horario": "15:30",
+ "rodada": "2",
+ "num_jogo": "41",
+ "estadio": "ONÉSIO BRASILEIRO ALVARENGA",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - CONSELHEIROS - INTEIRA",
+   "disponivel": 17,
+   "devolvidos": 0,
+   "vendidos": 17,
+   "preco": "5.00",
+   "arrecadacao": "85.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - SETOR B - INTEIRA",
+   "disponivel": 21,
+   "devolvidos": 0,
+   "vendidos": 21,
+   "preco": "20.00",
+   "arrecadacao": "420.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - SETOR B - MEIA",
+   "disponivel": 43,
+   "devolvidos": 0,
+   "vendidos": 43,
+   "preco": "10.00",
+   "arrecadacao": "430.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 12,
+   "devolvidos": 0,
+   "vendidos": 12,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 93,
+  "devolvidos": 0,
+  "vendidos": 93
+ },
+ "receita_bruta": "935.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.98"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "46.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "46.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "278.08"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS DE TAXA DE ARBITRAGENS, ASSISTENTES, QUARTO ARBITRO E ANALISTA CAMPO",
+   "valor": "268.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE O QUADRO MÓVEL [FGF]",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS E TRANSPORTE ARBITRAGENS, ASSISTENTES E QUARTO ÁRBITRO.",
+   "valor": "1390.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MOVÉL [FGF]",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FISCAL",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ARBITRAGENS, ASSISTENTES, QUARTO ARBITRO E ANALISTA CAMPO",
+   "valor": "1340.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.98",
+  "B2": "93.50",
+  "B3": "3936.48"
+ },
+ "total_despesas": "4032.96",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3097.96",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3097.96"
+  },
+  {
+   "clube": "PARAÍSO ESPORTE CLUBE - TO",
+   "cnpj": "08.513.075/0001-88",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/05/2024 16:43:40",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

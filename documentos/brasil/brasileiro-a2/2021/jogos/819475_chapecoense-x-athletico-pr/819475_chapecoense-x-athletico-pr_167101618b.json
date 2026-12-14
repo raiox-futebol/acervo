@@ -1,0 +1,107 @@
+{
+ "arquivo": "819475_chapecoense-x-athletico-pr_167101618b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "11312",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "CHAPECOENSE - SC X ATHLETICO PARANAENSE - PR",
+ "mandante": "CHAPECOENSE - SC",
+ "visitante": "ATHLETICO PARANAENSE - PR",
+ "data": "2021-05-16",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "18",
+ "estadio": "ARENA CONDÁ",
+ "cidade": "CHAPECO",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 21,
+   "devolvidos": 0,
+   "vendidos": 21,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 21,
+  "devolvidos": 0,
+  "vendidos": 21
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "356.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1780.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "1000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1130.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.84",
+  "B3": "4266.00"
+ },
+ "total_despesas": "4266.84",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4266.84",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "168.30"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "27.50"
+  }
+ ],
+ "total_descontos": "195.80",
+ "divisao": [
+  {
+   "clube": "CHAPECOENSE - SC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4266.84"
+  },
+  {
+   "clube": "ATHLETICO PARANAENSE - PR",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/05/2021 14:48:33",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

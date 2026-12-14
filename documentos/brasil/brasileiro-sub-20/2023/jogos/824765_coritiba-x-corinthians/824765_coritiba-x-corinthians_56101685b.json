@@ -1,0 +1,102 @@
+{
+ "arquivo": "824765_coritiba-x-corinthians_56101685b.pdf",
+ "layout": "bordero_eletronico",
+ "uf": "PR",
+ "federacao": "FEDERAÇÃO PARANAENSE DE FUTEBOL",
+ "numero": "5.052",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO SUB 20- 2023",
+ "jogo": "CORITIBA FC x SPORT CLUB CORINTHIANS PAULISTA - SP",
+ "mandante": "CORITIBA FC",
+ "visitante": "SPORT CLUB CORINTHIANS PAULISTA - SP",
+ "data": "2023-05-24",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Octávio Silvio Nicco",
+ "cidade": "Curitiba/Mossunguê",
+ "estadio_uf": null,
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS QUADRO MOVEL FPF",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS 20% DA REMUNERACAO DA ARBITRAGEM E AUXILIARES",
+   "valor": "262.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERACAO QUADRO MOVEL FEDERACAO",
+   "valor": "850.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERACAO DA ARBITRAGEM E DOS AUXILIARES DE ARBITRAGEM, ASSESSOR",
+   "valor": "1310.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D - FPF",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D - CBF",
+   "valor": "2802.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0",
+  "B2": "432.00",
+  "B3": "5382.00"
+ },
+ "total_despesas": "5814.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5814.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração do Quadro Móvel Federação",
+   "valor": "93.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração da Arbitragem e Auxiliares da Arbitragem",
+   "valor": "144.10"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF da Arbitragem e Auxiliares da Arbitragem",
+   "valor": "5.80"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "CORITIBA FC",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-5814.00",
+   "desconto": "0.00",
+   "liquido": "-5814.00"
+  }
+ ],
+ "emissao": null,
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

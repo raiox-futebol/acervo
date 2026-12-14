@@ -1,0 +1,723 @@
+{
+ "arquivo": "822950_riobranco-ac-x-barcelona_205101616se.pdf",
+ "campeonato": "Brasileiro Feminino - A3/2022",
+ "rodada": "1",
+ "num_jogo": 16,
+ "data": "2022-06-11",
+ "horario": "17:00",
+ "estadio": "Antonio Aquino Lopes",
+ "cidade": "Rio Branco",
+ "mandante": {
+  "clube": {
+   "nome": "Rio Branco",
+   "uf": "AC"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "BRENDA",
+    "nome": "Brenda Fayane Lima Wesem",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "696013",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Samela",
+    "nome": "Samela Almeida da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "696022",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "LORENA",
+    "nome": "Lorena de Araújo Sousa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "709537",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "RAYNARA",
+    "nome": "Raynara Silva dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "615252",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Joiscylene",
+    "nome": "Joiscylene Rodrigues ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "430920",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Milena",
+    "nome": "Milena Gabrielly Sil ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "591293",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Samara",
+    "nome": "Samara Monteiro Soares",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "732593",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Isamara",
+    "nome": "Isamara Pereira da Costa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "520684",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "MARTA 10",
+    "nome": "Lilia Kailani Ramarê ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "709559",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "THAILA",
+    "nome": "Thaila Mendes da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "614436",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Neide",
+    "nome": "Francerneide Santos Rêgo",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "403040",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "LAIRISSA",
+    "nome": "Larissa Silva Pinto",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "709543",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "ALICE",
+    "nome": "Alice da Costa Lopes",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "615248",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Bianca",
+    "nome": "Bianca Souza de Mattos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "731956",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Jéssica",
+    "nome": "Jéssica Maia da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "651780",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "ANA",
+    "nome": "Ana Claudia da Silva ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "712592",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "JEOVANA",
+    "nome": "Jeovana Crystina Rod ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "712593",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "TEREZINHA",
+    "nome": "Terezinha de Jesus d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "696023",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Kelry",
+    "nome": "Kelry Luanne Paula d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540673",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Tati",
+    "nome": "Taylane de Oliveira ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "362469",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Neila Maria Rosas Rodrigues"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Jeremias Pereira Do Couto"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Klowsbey Viegas Pereira"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Selsimar Maciel"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Jurcleide De Souza Lima"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Barcelona",
+   "uf": "RO"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "RAQUELLE",
+    "nome": "Raquelle do Carmo Lima",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "764660",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "GRAZY",
+    "nome": "Vitoria Graziele Rod ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "688370",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Sarah",
+    "nome": "Sarah Oliveira da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "696393",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "DAIANE",
+    "nome": "Daiane Jane Tome da ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "684481",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "ELEN",
+    "nome": "Elen Baptista Carval ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "673068",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "yasmin",
+    "nome": "Yasmin Custodio da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672940",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "marielle",
+    "nome": "Marielle Naely de Souza",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672905",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "STEFANNY",
+    "nome": "Stefanny Sousa Viana",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "707892",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "ILDELENE",
+    "nome": "Ildelene Gomes Mota",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "741204",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "ALINE",
+    "nome": "Aline Alencar dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747621",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Evila",
+    "nome": "Evila Vanessa Camara ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "541307",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "KAUANE",
+    "nome": "Kauane Anastacio de Souza",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "729076",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Ana Tassia ...",
+    "nome": "Ana Tassia Soares Castro",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "455441",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Pingo",
+    "nome": "Graciele Pereira dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "761321",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "jaja",
+    "nome": "Jairlene dos Santos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "728669",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "JACIARA",
+    "nome": "Jaciara Goncalves do ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "703727",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "JOSIMARY",
+    "nome": "Josimary Franca Freitas",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "761574",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Alessandro Braga"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Ciro Falcao Macedo Junior"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Altair Goncalves Araujo"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Viviane Almeida De Andrade"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Luiz Simplicio Rocha"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Webiner Paulino De Araujo"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Fabio Santos de Santana",
+   "categoria": "CD",
+   "uf": "AC"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Roseane Amorim da Silva",
+   "categoria": "CD",
+   "uf": "AC"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Veronica do Vale Severino",
+   "categoria": "CD",
+   "uf": "AC"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Jackson Rodrigues da Silva",
+   "categoria": "CD",
+   "uf": "AC"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Gilsomar Lopes da Silva",
+   "categoria": "CBF",
+   "uf": "AC"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "16:49",
+   "2T": "17:59"
+  },
+  "entrada_visitante": {
+   "1T": "16:49",
+   "2T": "17:59"
+  },
+  "inicio": {
+   "1T": "17:00",
+   "2T": "18:01"
+  },
+  "termino": {
+   "1T": "17:46",
+   "2T": "18:49"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "1 min",
+   "2T": "3 min"
+  },
+  "placar_1t": [
+   0,
+   2
+  ],
+  "placar_final": [
+   0,
+   4
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "1T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Ildelene Gomes Mota",
+   "equipe": "Barcelona/RO"
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "1T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Ildelene Gomes Mota",
+   "equipe": "Barcelona/RO"
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "numero": 19,
+   "tipo": "NR",
+   "jogadora": "Graciele Pereira dos Santos",
+   "equipe": "Barcelona/RO"
+  },
+  {
+   "momento": {
+    "tempo": "33:00",
+    "periodo": "2T",
+    "minuto": 33,
+    "acrescimo": null
+   },
+   "numero": 20,
+   "tipo": "NR",
+   "jogadora": "Jairlene dos Santos Coelho",
+   "equipe": "Barcelona/RO"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "12:00",
+    "periodo": "2T",
+    "minuto": 12,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 9,
+   "pessoa": "Ildelene Gomes Mota",
+   "equipe": "Barcelona/RO",
+   "motivo": "A3.3. Chutar a bola para longe ou carrega-la com as mãos depois de o árbitro ter paralisado o jogo - Por retardar chutando a bola para longe após a marcação de uma falta contra sua equipe.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "PJ",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "cor": "vermelho",
+   "numero": null,
+   "pessoa": "Jurgleide de Souza Lima",
+   "equipe": "Rio Branco/AC",
+   "motivo": "V2.8. Outro motivo (detalhar no campo expulsões) - Ao termino da partida a massagista dirigi-se até a equipe de arbitragem que estava no centro do campo e proferiu as seguintes palavras \" tem que apitar sem torcida porque tu gosta de se aparecer\" após aplaudiu de maneira irônica.",
+   "tipo_vermelho": "Cartão Vermelho Direto",
+   "comissao": "MG"
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Rio Branco/AC",
+   "entrou_numero": 13,
+   "entrou": "Alice da Costa Lopes",
+   "saiu_numero": 5,
+   "saiu": "Joiscylene Rodrigues de Souza"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Rio Branco/AC",
+   "entrou_numero": 12,
+   "entrou": "Larissa Silva Pinto",
+   "saiu_numero": 1,
+   "saiu": "Brenda Fayane Lima Wesem"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Barcelona/RO",
+   "entrou_numero": 19,
+   "entrou": "Graciele Pereira dos Santos",
+   "saiu_numero": 3,
+   "saiu": "Sarah Oliveira da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "31:00",
+    "periodo": "1T",
+    "minuto": 31,
+    "acrescimo": null
+   },
+   "equipe": "Rio Branco/AC",
+   "entrou_numero": 18,
+   "entrou": "Terezinha de Jesus da Silva ...",
+   "saiu_numero": 7,
+   "saiu": "Samara Monteiro Soares"
+  },
+  {
+   "momento": {
+    "tempo": "14:00",
+    "periodo": "2T",
+    "minuto": 14,
+    "acrescimo": null
+   },
+   "equipe": "Barcelona/RO",
+   "entrou_numero": 21,
+   "entrou": "Jaciara Goncalves dos Santos",
+   "saiu_numero": 10,
+   "saiu": "Aline Alencar dos Santos"
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "equipe": "Rio Branco/AC",
+   "entrou_numero": 20,
+   "entrou": "Taylane de Oliveira da Silva",
+   "saiu_numero": 9,
+   "saiu": "Lilia Kailani Ramarêz Caetano"
+  },
+  {
+   "momento": {
+    "tempo": "31:00",
+    "periodo": "2T",
+    "minuto": 31,
+    "acrescimo": null
+   },
+   "equipe": "Barcelona/RO",
+   "entrou_numero": 20,
+   "entrou": "Jairlene dos Santos Coelho",
+   "saiu_numero": 2,
+   "saiu": "Vitoria Graziele Rodrigues d..."
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "2T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "equipe": "Barcelona/RO",
+   "entrou_numero": 18,
+   "entrou": "Ana Tassia Soares Castro",
+   "saiu_numero": 7,
+   "saiu": "Marielle Naely de Souza"
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "2T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "equipe": "Barcelona/RO",
+   "entrou_numero": 22,
+   "entrou": "Josimary Franca Freitas",
+   "saiu_numero": 6,
+   "saiu": "Yasmin Custodio da Silva"
+  }
+ ],
+ "ocorrencias": "Informo que a atleta josimary franca freitas de numero 22 da equipe do barcelona futebol clube foi inserida manualmente a pedido do clube\natravés de oficio anexado a súmula.",
+ "motivo_atraso_acrescimos": "Acréscimos dados devido as substituições e atendimento de jogadores supostamente lesionados.foi dado um minuto de silencio em homenagem as vitimas do\ncovid19.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nada a relatar.",
+ "publicacao": "11/06/2022 20:14",
+ "emissao": "11/06/2022 20:15",
+ "avisos": []
+}

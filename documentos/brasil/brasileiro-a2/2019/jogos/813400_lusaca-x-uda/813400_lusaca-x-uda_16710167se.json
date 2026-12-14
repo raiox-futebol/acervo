@@ -1,0 +1,778 @@
+{
+ "arquivo": "813400_lusaca-x-uda_16710167se.pdf",
+ "campeonato": "Brasileiro Feminino A-2 - Feminino/2019",
+ "rodada": "Volta",
+ "num_jogo": 7,
+ "data": "2019-03-30",
+ "horario": "16:00",
+ "estadio": "Roberto Santos",
+ "cidade": "Salvador",
+ "mandante": {
+  "clube": {
+   "nome": "Lusaca",
+   "uf": "BA"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Mayara",
+    "nome": "Mayara Gonçalves Santana",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "457904",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Jamille de ...",
+    "nome": "Jamille de Souza Gar ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "458514",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Dany",
+    "nome": "Daniela dos Santos R ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "334007",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "LINDIANE",
+    "nome": "LINDIANE MARIA DO NA ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "591533",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Gabizinha",
+    "nome": "Gabriela Dias Sousa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "458233",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Ellen Sant ...",
+    "nome": "Ellen Santana Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "518535",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Geovana da ...",
+    "nome": "Geovana da Silva Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "458814",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Lais",
+    "nome": "Lais Cristina de Mel ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "586971",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Ednobrega ...",
+    "nome": "Ednobrega Almeida Ribeiro",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "515787",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Vany",
+    "nome": "Naedja Vanine Tavare ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "555441",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "VITORIA",
+    "nome": "VITORIA DE JESUS SAN ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "640205",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Camila",
+    "nome": "Camila Buisini Lima",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "568102",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Nainara",
+    "nome": "Nainara Lima Ferreira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "534493",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Lorraynne",
+    "nome": "Lorraynne Macedo Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "401365",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "ZAI",
+    "nome": "ZAILDES TEIXEIRA MATOS",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "591303",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Aila",
+    "nome": "Aila Santana Carneiro",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "539923",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "RHAEE",
+    "nome": "RAIANE RAMOS SILVA",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "643944",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Gabriela",
+    "nome": "Gabriela Brandao Borges",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "535400",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Tainara",
+    "nome": "Tainara Ferreira Nas ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "555851",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Yasmin",
+    "nome": "Yasmin Nascimento do ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "652820",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "Camilla Co ...",
+    "nome": "Camilla Conceicao da ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "454444",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Mauricio De Jesus Belo Meireles"
+   },
+   {
+    "funcao": "Auxiliar Técnico",
+    "nome": "Solange Santos Bastos"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Thiago Dantas Dias Dos Santos"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Antônio Luz De Jesus"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "ANTONIO RAIMUNDO SANTOS SOUSA"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Laudice De Oliveira Ramos"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Uda",
+   "uf": "AL"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Alice",
+    "nome": "Alice Anario de Fari...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "555782",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Raissa",
+    "nome": "Raissa Alexandre de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "633483",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Elizangela",
+    "nome": "Elizangela Maria dos...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "390242",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Grazyela",
+    "nome": "Grazyela Nattcha Cav...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "388799",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "CAMILA",
+    "nome": "CAMILA DOS SANTOS COSTA",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "614168",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "DEBORAH",
+    "nome": "DEBORAH SUYANE VIEIR...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "608052",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Maxciane",
+    "nome": "Maxciane Silva Costa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "395315",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Barbara",
+    "nome": "Maria Barbara Bezerr...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "546872",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Nine",
+    "nome": "Evelline Ferreira de Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "638503",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Aline",
+    "nome": "Aline dos Santos Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "388806",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "LETICIA",
+    "nome": "LETICIA GABRIELLE SI...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "644645",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Jessica do ...",
+    "nome": "Jessica dos Santos Moura",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "519083",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "GISELE",
+    "nome": "GISELE FERREIRA DA SILVA",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "639170",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Rafaela",
+    "nome": "Rafaela Guedes da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "395321",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Karol",
+    "nome": "Karoline Cardozo de ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "546882",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Erica Fern ...",
+    "nome": "Erica Fernand da Sil...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "519082",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "AVILA",
+    "nome": "AVILA SENA DA SILVA",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "614600",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Nay",
+    "nome": "Nayara Virginia de Couto",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "588146",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Jose Leandro Tavares Da Costa"
+   },
+   {
+    "funcao": "Auxiliar Técnico",
+    "nome": "Deyvys Lins De Campos"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Renivaldo Bruno Gomes Ferreira"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Leonardo Jose Saraiva Espindola"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Irinaldo Jorge dos Santos Silva",
+   "categoria": "CD",
+   "uf": "BA"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Marcos Welb Rocha de Amorim",
+   "categoria": "AB",
+   "uf": "BA"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Jose dos Santos Amador",
+   "categoria": "CD",
+   "uf": "BA"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Bruno Pereira Vasconcelos",
+   "categoria": "CD",
+   "uf": "BA"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Carlos Alberto Souza Vila Nova",
+   "categoria": "CBF",
+   "uf": "BA"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "15:50",
+   "2T": "17:00"
+  },
+  "entrada_visitante": {
+   "1T": "15:50",
+   "2T": "17:00"
+  },
+  "inicio": {
+   "1T": "16:00",
+   "2T": "17:02"
+  },
+  "termino": {
+   "1T": "16:47",
+   "2T": "17:51"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "02 min",
+   "2T": "04 min"
+  },
+  "placar_1t": [
+   2,
+   0
+  ],
+  "placar_final": [
+   3,
+   0
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "03:00",
+    "periodo": "1T",
+    "minuto": 3,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Lais Cristina de Melo Silva",
+   "equipe": "Lusaca/BA"
+  },
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "1T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "numero": 7,
+   "tipo": "NR",
+   "jogadora": "Ellen Santana Silva",
+   "equipe": "Lusaca/BA"
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "numero": 15,
+   "tipo": "PN",
+   "jogadora": "ZAILDES TEIXEIRA MATOS",
+   "equipe": "Lusaca/BA"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "05:00",
+    "periodo": "2T",
+    "minuto": 5,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 6,
+   "pessoa": "Gabriela Dias Sousa",
+   "equipe": "Lusaca/BA",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por a mesma ter cometido uma falta tática, impedindo um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "07:00",
+    "periodo": "2T",
+    "minuto": 7,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 2,
+   "pessoa": "Jamille de Souza Garcia Neves",
+   "equipe": "Lusaca/BA",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por a mesma ter cometido uma falta tática, impedindo um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 13,
+   "pessoa": "VITORIA DE JESUS SANTOS CALHAU",
+   "equipe": "Lusaca/BA",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por a mesma ter dado uma entrada contra a sua adversária, de forma temerária, na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "26:00",
+    "periodo": "2T",
+    "minuto": 26,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 15,
+   "pessoa": "ZAILDES TEIXEIRA MATOS",
+   "equipe": "Lusaca/BA",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Poa a mesma ter dado uma entrada contra a sua adversária, de forma temerária, na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 14,
+   "pessoa": "Evelline Ferreira de Lima",
+   "equipe": "Uda/AL",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por a mesma ter cometido uma falta tática, impedindo um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Grazyela Nattcha Cavalvante da Silva",
+   "equipe": "Uda/AL",
+   "motivo": "A1.5. Tocar a bola com a mão para impedir adversário tenha posse da mesma o desenvolva um ataque (exceto goleiro) - Por a mesma ter tocado com a mão, para impedir um ataque promissor, contra sua respectiva equipe.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "31:00",
+    "periodo": "2T",
+    "minuto": 31,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 1,
+   "pessoa": "Alice Anario de Farias Tosta",
+   "equipe": "Uda/AL",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por a mesma ter dado um calço, de forma temerária, na adversária, em uma disputa de bola, dentro da sua respectiva área penal.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+1:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "cor": "vermelho",
+   "numero": 14,
+   "pessoa": "Evelline Ferreira de Lima",
+   "equipe": "Uda/AL",
+   "motivo": "V2.7. Dar uma entrada contra um adversário com uso de força excessiva na disputa da bola - Expulsei aos 46(quarenta e seis) minutos no 2° tempo, de forma direta, a atleta n°14, sra. evelline ferreira de lima, da equipe união desportiva alagoana, por a mesma ter dado uma entrada, com uso de força excessiva, na disputa de bola, na atleta n°15, sra. zaildes teixeira matos, da equipe associação desportiva lusaca/bahia, na altura da tíbia. salientar que a atleta lesionada, foi medicada e consequentemente retornou a campo de jogo, e a atleta expulsa saiu sem nenhuma anormalidade.",
+   "tipo_vermelho": "Cartão Vermelho Direto",
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Uda/AL",
+   "entrou_numero": 11,
+   "entrou": "Karoline Cardozo de França",
+   "saiu_numero": 20,
+   "saiu": "Aline dos Santos Silva"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Lusaca/BA",
+   "entrou_numero": 20,
+   "entrou": "Yasmin Nascimento dos Santo",
+   "saiu_numero": 10,
+   "saiu": "Ednobrega Almeida Ribeiro"
+  },
+  {
+   "momento": {
+    "tempo": "14:00",
+    "periodo": "2T",
+    "minuto": 14,
+    "acrescimo": null
+   },
+   "equipe": "Lusaca/BA",
+   "entrou_numero": 15,
+   "entrou": "ZAILDES TEIXEIRA MATOS",
+   "saiu_numero": 2,
+   "saiu": "Jamille de Souza Garcia Neves"
+  },
+  {
+   "momento": {
+    "tempo": "14:00",
+    "periodo": "2T",
+    "minuto": 14,
+    "acrescimo": null
+   },
+   "equipe": "Lusaca/BA",
+   "entrou_numero": 19,
+   "entrou": "Tainara Ferreira Nascimento",
+   "saiu_numero": 8,
+   "saiu": "Geovana da Silva Lima"
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "equipe": "Uda/AL",
+   "entrou_numero": 7,
+   "entrou": "Rafaela Guedes da Silva",
+   "saiu_numero": 8,
+   "saiu": "DEBORAH SUYANE VIEIRA ALMEIDA"
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "equipe": "Uda/AL",
+   "entrou_numero": 16,
+   "entrou": "AVILA SENA DA SILVA",
+   "saiu_numero": 9,
+   "saiu": "Maxciane Silva Costa"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal.",
+ "motivo_atraso_acrescimos": "Houve acréscimo de 02(dois) minutos no 01° tempo; mais 04(quatro) minutos no 02° tempo, por motivos de substituições e atendimento médico em campo de\njogo.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "....",
+ "publicacao": "30/03/2019 20:20",
+ "emissao": "30/03/2019 20:20",
+ "avisos": []
+}

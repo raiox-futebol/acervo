@@ -1,0 +1,93 @@
+{
+ "arquivo": "833499_tiradentes-pa-x-ypiranga-ap_205101673b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "19770",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "TIRADENTES - PA X YPIRANGA CLUBE - AP",
+ "mandante": "TIRADENTES - PA",
+ "visitante": "YPIRANGA CLUBE - AP",
+ "data": "2026-04-25",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "73",
+ "estadio": "ESTÁDIO MUNICIPAL DE AUGUSTO CORRÊA - ESTRELÃO",
+ "cidade": "AUGUSTO CORREA",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "198.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "2150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "VAR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "VAR",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "2348.36"
+ },
+ "total_despesas": "2348.36",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2348.36",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "109.09"
+  }
+ ],
+ "total_descontos": "109.09",
+ "divisao": [
+  {
+   "clube": "TIRADENTES - PA",
+   "cnpj": "05.078.712/0001-47",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2348.36"
+  },
+  {
+   "clube": "YPIRANGA CLUBE - AP",
+   "cnpj": "05.985.056/0001-66",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/04/2026 15:52:59",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

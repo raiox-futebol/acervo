@@ -1,0 +1,108 @@
+{
+ "arquivo": "833465_coritiba-x-brasildefarroupilha_205101639b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PR",
+ "federacao": "FEDERACAO PARANAENSE DE FUTEBOL",
+ "numero": "19433",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CORITIBA SAF - PR X BRASIL DE FARROUPILHA - RS",
+ "mandante": "CORITIBA SAF - PR",
+ "visitante": "BRASIL DE FARROUPILHA - RS",
+ "data": "2026-04-04",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "39",
+ "estadio": "CT BAYARD OSNA",
+ "cidade": "COLOMBO",
+ "estadio_uf": "PR",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM,AUXILIARES , 4°ARB .ANALISTA DE CAMPO, OUTROS",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D",
+   "valor": "412.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D [CBF]",
+   "valor": "2495.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "850.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "5703.40"
+ },
+ "total_despesas": "5703.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5703.40",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "162.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "93.50"
+  }
+ ],
+ "total_descontos": "256.30",
+ "divisao": [
+  {
+   "clube": "CORITIBA SAF - PR",
+   "cnpj": "45.240.156/0001-88",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5703.40"
+  },
+  {
+   "clube": "BRASIL DE FARROUPILHA - RS",
+   "cnpj": "87.500.278/0001-06",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/04/2026 18:11:55",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

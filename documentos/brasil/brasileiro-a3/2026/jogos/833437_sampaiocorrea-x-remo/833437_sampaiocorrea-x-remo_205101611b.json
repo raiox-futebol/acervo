@@ -1,0 +1,175 @@
+{
+ "arquivo": "833437_sampaiocorrea-x-remo_205101611b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MA",
+ "federacao": "FEDERACAO MARANHENSE DE FUTEBOL",
+ "numero": "19234",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "SAMPAIO CORRÊA - MA X REMO - PA",
+ "mandante": "SAMPAIO CORRÊA - MA",
+ "visitante": "REMO - PA",
+ "data": "2026-03-22",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "11",
+ "estadio": "CASTELÃO",
+ "cidade": "SAO LUIS",
+ "estadio_uf": "MA",
+ "receitas": [
+  {
+   "localizacao": "SETOR CADEIRA - COBERTA - INTEIRA",
+   "disponivel": 105,
+   "devolvidos": 0,
+   "vendidos": 105,
+   "preco": "5.00",
+   "arrecadacao": "525.00"
+  },
+  {
+   "localizacao": "SÓCIOS SOCIAIS - - INTEIRA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "1.00",
+   "arrecadacao": "30.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 10,
+   "devolvidos": 0,
+   "vendidos": 10,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 145,
+  "devolvidos": 0,
+  "vendidos": 145
+ },
+ "receita_bruta": "555.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "16.76"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.64"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "27.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "7.5% FEDERAÇÃO",
+   "valor": "41.63"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "254.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ANALISTA DE CAMPO [CBF]",
+   "valor": "495.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1270.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "906.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "510.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2705.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "21.40",
+  "B2": "69.38",
+  "B3": "8740.00"
+ },
+ "total_despesas": "8830.78",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8275.78",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "56.10"
+  }
+ ],
+ "total_descontos": "56.10",
+ "divisao": [
+  {
+   "clube": "SAMPAIO CORRÊA - MA",
+   "cnpj": "06.048.870/0001-17",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8275.78"
+  },
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/03/2026 14:12:54",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

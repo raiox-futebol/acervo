@@ -1,0 +1,197 @@
+{
+ "arquivo": "826340_cruzeiro-mg-x-saopaulo_16610164b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "15351",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "CRUZEIRO SAF - MG X SÃO PAULO - SP",
+ "mandante": "CRUZEIRO SAF - MG",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2024-03-16",
+ "horario": "19:00",
+ "rodada": "1",
+ "num_jogo": "4",
+ "estadio": "CASTOR CIFUENTES",
+ "cidade": "NOVA LIMA",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 32,
+   "devolvidos": 0,
+   "vendidos": 32,
+   "preco": "5.00",
+   "arrecadacao": "160.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 64,
+   "devolvidos": 0,
+   "vendidos": 64,
+   "preco": "10.00",
+   "arrecadacao": "640.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - PLANO CRUZEIRO SEMPRE - INTEIRA",
+   "disponivel": 14,
+   "devolvidos": 0,
+   "vendidos": 14,
+   "preco": "5.00",
+   "arrecadacao": "70.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - PLANO MULTICAMPEAO - INTEIRA",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "5.00",
+   "arrecadacao": "20.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - PLANO TIME DO POVO - PACOTE",
+   "disponivel": 19,
+   "devolvidos": 0,
+   "vendidos": 19,
+   "preco": "0.00",
+   "arrecadacao": "92.50"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - SOCIO DO CRUZEIRO - INTEIRA",
+   "disponivel": 22,
+   "devolvidos": 0,
+   "vendidos": 22,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - TORCIDA ORGANIZADA CRUZEIRO - INTEIRA",
+   "disponivel": 78,
+   "devolvidos": 0,
+   "vendidos": 78,
+   "preco": "10.00",
+   "arrecadacao": "780.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 158,
+   "devolvidos": 0,
+   "vendidos": 158,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 391,
+  "devolvidos": 0,
+  "vendidos": 391
+ },
+ "receita_bruta": "1762.50",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "5220.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "12.51"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "88.13"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "732.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "417.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3661.79"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "3200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2088.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2134.51"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5232.51",
+  "B2": "88.13",
+  "B3": "12235.22"
+ },
+ "total_despesas": "17555.86",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-15793.36",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "275.55"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "229.76"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "326.33"
+  }
+ ],
+ "total_descontos": "831.64",
+ "divisao": [
+  {
+   "clube": "CRUZEIRO SAF - MG",
+   "cnpj": "44.490.706/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-15793.36"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": "60.517.984/0001-04",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "20/03/2024 15:33:01",
+ "extras": {},
+ "avisos": [],
+ "conferencia": [
+  "receita \"ARQUIBANCADA ARQUIBANCADA - PLANO TIME DO POVO - PACOTE\": 19 x 0.00 != 92.50"
+ ]
+}

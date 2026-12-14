@@ -1,0 +1,128 @@
+{
+ "arquivo": "832803_paysandu-x-uda_167101688b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "20246",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "PAYSANDU - PA X UDA - AL",
+ "mandante": "PAYSANDU - PA",
+ "visitante": "UDA - AL",
+ "data": "2026-05-24",
+ "horario": "15:30",
+ "rodada": "11",
+ "num_jogo": "88",
+ "estadio": "MODELÃO",
+ "cidade": "CASTANHAL",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "214.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA DO QUADRO MÓVEL TERCEIROS",
+   "valor": "240.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE",
+   "valor": "465.45"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "4580.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MÉDICOS,ENFERMEIROS E AMBULÂNCIA",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "1070.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA",
+   "valor": "4193.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DO QUADRO MÓVEL DE TERCEIROS",
+   "valor": "140.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "13802.45"
+ },
+ "total_despesas": "13802.45",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13802.45",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "117.70"
+  }
+ ],
+ "total_descontos": "337.70",
+ "divisao": [
+  {
+   "clube": "PAYSANDU - PA",
+   "cnpj": "04.982.484/0001-72",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13802.45"
+  },
+  {
+   "clube": "UDA - AL",
+   "cnpj": "13.884.338/0001-03",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/05/2026 11:45:19",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

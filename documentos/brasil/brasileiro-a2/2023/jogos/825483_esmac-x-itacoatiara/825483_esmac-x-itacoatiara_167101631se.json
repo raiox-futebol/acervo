@@ -1,0 +1,787 @@
+{
+ "arquivo": "825483_esmac-x-itacoatiara_167101631se.pdf",
+ "campeonato": "Brasileiro Feminino - A2/2023",
+ "rodada": "4",
+ "num_jogo": 31,
+ "data": "2023-05-06",
+ "horario": "15:00",
+ "estadio": "Francisco Vasques",
+ "cidade": "Belem",
+ "mandante": {
+  "clube": {
+   "nome": "A. A. Esmac",
+   "uf": "PA"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Emilli Maiana",
+    "nome": "Emilli Maiana Souza ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "707829",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "CAMILA BELEM",
+    "nome": "Camila Gabriele Brit ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "644933",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Nanda Silva",
+    "nome": "Fernanda Ariane da S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "707814",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "TAWANY",
+    "nome": "Tawany da Costa Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "697236",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "STEPHANY",
+    "nome": "Stephany Catharyne C ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672024",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Monica",
+    "nome": "Monica Jamile Baia Souza",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "641325",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "ANDREA",
+    "nome": "Andrea dos Santos Botelho",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "610678",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Adrilene",
+    "nome": "Adrilene de Oliveira ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "720484",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "VANUZA",
+    "nome": "Vanuza Sampaio Siqueira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "768027",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Perrote",
+    "nome": "Glazielli Perotes Go ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "334334",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "ANINHA",
+    "nome": "Ana Francisca de Sou ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671917",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Aiice",
+    "nome": "Alice Alves Ribeiro",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "767384",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Helayne",
+    "nome": "Helayne Cristina Bar ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "363137",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "FERNANDA",
+    "nome": "Fernanda Leal da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "767058",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "MARCELY",
+    "nome": "Marcely Vasconcelos Costa",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "788701",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "EDILEUSA",
+    "nome": "Edileusa de Sousa Canuto",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "755448",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "LAISE",
+    "nome": "Laise Pereira de Aquino",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "802918",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "HELOIZA",
+    "nome": "Maria Heloiza Evange ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "787762",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Heloisa",
+    "nome": "Heloisa de Kassia do ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "786166",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "VIVIANE",
+    "nome": "Viviane Maciel de Sousa",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "807676",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Ellen Samila Viana De Aviz"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Dhones Cley Oliveira De Assuncao"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Jaime Afonso Duarte Bastos"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Josieferson Dos Santos Silva"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Leonardo Costa De Sousa"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Jc Futebol Clube",
+   "uf": "AM"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Lia",
+    "nome": "Lia Nogueira da Silva",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "422337",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Vilma",
+    "nome": "Vilmara Braga da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "429766",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "JANAINA",
+    "nome": "Janaina Mickaely Lop ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "701636",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Lana",
+    "nome": "Lana Mara da Silva Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "535319",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Martinha",
+    "nome": "Marta Menezes Sabino",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "686603",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Jady",
+    "nome": "Jady Ferreira da Sil ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "305177",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Nathy",
+    "nome": "Nataniele Carvalho Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "609547",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Bia",
+    "nome": "Beatriz Pereira dos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "466662",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Emily",
+    "nome": "Emily Oliveira de Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "583774",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Bia",
+    "nome": "Fabiola Santos Pacheco",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "686009",
+    "nome_truncado": false
+   },
+   {
+    "numero": 30,
+    "apelido": "Edna",
+    "nome": "Edna Maria Silva dos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "335184",
+    "nome_truncado": true
+   },
+   {
+    "numero": 1,
+    "apelido": "SUYANE",
+    "nome": "Suyane da Costa Elia ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "603034",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Samhia Gra ...",
+    "nome": "Samhia Grasiele Pere ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "324802",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "ANA",
+    "nome": "Ana Paula Gama de Castro",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "606674",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "TEREZA",
+    "nome": "Tereza Farias da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "686030",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Leone",
+    "nome": "Isabelle Monique Leone",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "526046",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "TAYNA",
+    "nome": "Tayna Gabrielle Toma ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "757733",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "HELENA",
+    "nome": "Helena de Oliveira N ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "705270",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Erivelton Gomes Viana"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Luis Henrique Almeida Rodrigues"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Jhoandri Ranniel Zacarias Lara"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Jaime Nunes Alves Rafael"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Rodson Da Costa Cunha"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Olivaldo Jose Alves Moraes",
+   "categoria": "CD",
+   "uf": "PA"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Luis Diego Nascimento Lopes",
+   "categoria": "AB",
+   "uf": "PA"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Carlos Eduardo Galeno Benevides",
+   "categoria": "BAS",
+   "uf": "PA"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Wanbelton Lisboa Valente",
+   "categoria": "BAS",
+   "uf": "PA"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Fernando Jose de Castro Rodrigues",
+   "categoria": "CBF",
+   "uf": "PA"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:01"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:01"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:04"
+  },
+  "termino": {
+   "1T": "15:49",
+   "2T": "16:53"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "4 min",
+   "2T": "4 min"
+  },
+  "placar_1t": [
+   0,
+   3
+  ],
+  "placar_final": [
+   0,
+   4
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "1T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "numero": 19,
+   "tipo": "NR",
+   "jogadora": "Fabiola Santos Pacheco",
+   "equipe": "Jc Futebol Clube/AM"
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "1T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "numero": 7,
+   "tipo": "NR",
+   "jogadora": "Jady Ferreira da Silva Campos",
+   "equipe": "Jc Futebol Clube/AM"
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "1T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "numero": 19,
+   "tipo": "NR",
+   "jogadora": "Fabiola Santos Pacheco",
+   "equipe": "Jc Futebol Clube/AM"
+  },
+  {
+   "momento": {
+    "tempo": "+3",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 3
+   },
+   "numero": 9,
+   "tipo": "PN",
+   "jogadora": "Samhia Grasiele Pereira Simao",
+   "equipe": "Jc Futebol Clube/AM"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "1T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 6,
+   "pessoa": "Monica Jamile Baia Souza",
+   "equipe": "A. A. Esmac/PA",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar sua adversária de forma temerária na disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "1T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Stephany Catharyne Cordeiro de Oliveira",
+   "equipe": "A. A. Esmac/PA",
+   "motivo": "A1.1. Dar ou tentar dar um pontapé (chute) em um adversário de maneira temerária na disputa da bola - Por dar um pontapé em sua adversária de forma temerária na disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "2T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 13,
+   "pessoa": "Helayne Cristina Barra do Espirito Santo",
+   "equipe": "A. A. Esmac/PA",
+   "motivo": "A1.1. Dar ou tentar dar um pontapé (chute) em um adversário de maneira temerária na disputa da bola - Por dar um pontapé em sua adversária de forma temerária na disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "39:00",
+    "periodo": "1T",
+    "minuto": 39,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 13,
+   "pessoa": "Emily Oliveira de Lima",
+   "equipe": "Jc Futebol Clube/AM",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar sua adversária de forma temerária na disputa de bola",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+3:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 3
+   },
+   "cor": "vermelho",
+   "numero": 13,
+   "pessoa": "Helayne Cristina Barra do Espirito Santo",
+   "equipe": "A. A. Esmac/PA",
+   "motivo": "V2.8. Outro motivo (detalhar no campo expulsões) - Expulsei de forma direta por se dirigir a este arbitro e proferir as seguintes palavras \" vai te fuder porra com esse teu pênalti, não foi nada caralho'' . a atleta expulsa saiu de campo normalmente.",
+   "tipo_vermelho": "Cartão Vermelho Direto",
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "36:00",
+    "periodo": "1T",
+    "minuto": 36,
+    "acrescimo": null
+   },
+   "equipe": "A. A. Esmac/PA",
+   "entrou_numero": 13,
+   "entrou": "Helayne Cristina Barra do Es...",
+   "saiu_numero": 8,
+   "saiu": "Adrilene de Oliveira Ramos"
+  },
+  {
+   "momento": {
+    "tempo": "09:00",
+    "periodo": "2T",
+    "minuto": 9,
+    "acrescimo": null
+   },
+   "equipe": "A. A. Esmac/PA",
+   "entrou_numero": 15,
+   "entrou": "Marcely Vasconcelos Costa",
+   "saiu_numero": 7,
+   "saiu": "Andrea dos Santos Botelho"
+  },
+  {
+   "momento": {
+    "tempo": "09:00",
+    "periodo": "2T",
+    "minuto": 9,
+    "acrescimo": null
+   },
+   "equipe": "A. A. Esmac/PA",
+   "entrou_numero": 16,
+   "entrou": "Edileusa de Sousa Canuto",
+   "saiu_numero": 11,
+   "saiu": "Ana Francisca de Souza Morais"
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "2T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "equipe": "Jc Futebol Clube/AM",
+   "entrou_numero": 9,
+   "entrou": "Samhia Grasiele Pereira Simao",
+   "saiu_numero": 19,
+   "saiu": "Fabiola Santos Pacheco"
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "2T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "equipe": "A. A. Esmac/PA",
+   "entrou_numero": 20,
+   "entrou": "Viviane Maciel de Sousa",
+   "saiu_numero": 6,
+   "saiu": "Monica Jamile Baia Souza"
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "2T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "equipe": "Jc Futebol Clube/AM",
+   "entrou_numero": 16,
+   "entrou": "Isabelle Monique Leone",
+   "saiu_numero": 10,
+   "saiu": "Beatriz Pereira dos Santos"
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "2T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "equipe": "Jc Futebol Clube/AM",
+   "entrou_numero": 15,
+   "entrou": "Tereza Farias da Silva",
+   "saiu_numero": 8,
+   "saiu": "Nataniele Carvalho Silva"
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "2T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "equipe": "A. A. Esmac/PA",
+   "entrou_numero": 17,
+   "entrou": "Laise Pereira de Aquino",
+   "saiu_numero": 9,
+   "saiu": "Vanuza Sampaio Siqueira"
+  },
+  {
+   "momento": {
+    "tempo": "43:00",
+    "periodo": "2T",
+    "minuto": 43,
+    "acrescimo": null
+   },
+   "equipe": "Jc Futebol Clube/AM",
+   "entrou_numero": 14,
+   "entrou": "Ana Paula Gama de Castro",
+   "saiu_numero": 7,
+   "saiu": "Jady Ferreira da Silva Campos"
+  },
+  {
+   "momento": {
+    "tempo": "43:00",
+    "periodo": "2T",
+    "minuto": 43,
+    "acrescimo": null
+   },
+   "equipe": "Jc Futebol Clube/AM",
+   "entrou_numero": 18,
+   "entrou": "Helena de Oliveira Nogueira",
+   "saiu_numero": 30,
+   "saiu": "Edna Maria Silva dos Santos"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal",
+ "motivo_atraso_acrescimos": "Não houveram atrasos na partida. acréscimos devido parada para resfriamento, atendimento a jogadoras e substituições.",
+ "observacoes_eventuais": "Nada houve de anormal",
+ "relatorio_assistente": "Nada a relatar.",
+ "publicacao": "06/05/2023 18:27",
+ "emissao": "06/05/2023 18:27",
+ "avisos": []
+}

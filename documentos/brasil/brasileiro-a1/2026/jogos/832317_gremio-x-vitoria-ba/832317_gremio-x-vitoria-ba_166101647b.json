@@ -1,0 +1,153 @@
+{
+ "arquivo": "832317_gremio-x-vitoria-ba_166101647b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "19364",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "GRÊMIO - RS X VITÓRIA - BA",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "VITÓRIA - BA",
+ "data": "2026-04-03",
+ "horario": "19:00",
+ "rodada": "6",
+ "num_jogo": "47",
+ "estadio": "FRANCISCO NOVELLETTO",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 46,
+   "devolvidos": 0,
+   "vendidos": 46,
+   "preco": "20.00",
+   "arrecadacao": "920.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 38,
+   "devolvidos": 0,
+   "vendidos": 38,
+   "preco": "10.00",
+   "arrecadacao": "380.00"
+  },
+  {
+   "localizacao": "SÓCIO - SÓCIOS - INTEIRA",
+   "disponivel": 113,
+   "devolvidos": 0,
+   "vendidos": 113,
+   "preco": "10.00",
+   "arrecadacao": "1130.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 77,
+   "devolvidos": 0,
+   "vendidos": 77,
+   "preco": "10.00",
+   "arrecadacao": "770.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 274,
+  "devolvidos": 0,
+  "vendidos": 274
+ },
+ "receita_bruta": "3200.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "6000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "8.77"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "160.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "940.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "62.34"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "8948.66"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ILUMINAÇÃO",
+   "valor": "96.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3871.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6008.77",
+  "B2": "320.00",
+  "B3": "18618.20"
+ },
+ "total_despesas": "24946.97",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-21746.97",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "551.28"
+  }
+ ],
+ "total_descontos": "551.28",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-21746.97"
+  },
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": "15.217.003/0001-59",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/04/2026 15:31:23",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

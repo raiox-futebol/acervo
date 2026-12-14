@@ -1,0 +1,98 @@
+{
+ "arquivo": "819503_atletico-go-x-criciuma_167101646b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "11424",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ATLÉTICO - GO X CRICIÚMA - SC",
+ "mandante": "ATLÉTICO - GO",
+ "visitante": "CRICIÚMA - SC",
+ "data": "2021-05-30",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "46",
+ "estadio": "CT DO DRAGÃO",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "344.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ARBITRAGEM, ASSISTENTES E OBSERVADOR",
+   "valor": "1720.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "2424.00"
+ },
+ "total_despesas": "2424.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2424.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "27.50"
+  }
+ ],
+ "total_descontos": "27.50",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO - GO",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2424.00"
+  },
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "07/06/2021 12:19:44",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

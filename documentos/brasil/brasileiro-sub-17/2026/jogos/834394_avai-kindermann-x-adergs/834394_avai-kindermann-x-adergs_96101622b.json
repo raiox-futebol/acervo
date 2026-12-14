@@ -1,0 +1,87 @@
+{
+ "arquivo": "834394_avai-kindermann-x-adergs_96101622b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "20429",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "AVAÍ-KINDERMANN - SC X ADERGS - RS",
+ "mandante": "AVAÍ-KINDERMANN - SC",
+ "visitante": "ADERGS - RS",
+ "data": "2026-06-07",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "22",
+ "estadio": "CT AVAI",
+ "cidade": "FLORIANOPOLIS",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 45,
+   "devolvidos": 0,
+   "vendidos": 45,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 45,
+  "devolvidos": 0,
+  "vendidos": 45
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.44"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "350.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.44",
+  "B3": "350.00"
+ },
+ "total_despesas": "351.44",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-351.44",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "35.20"
+  }
+ ],
+ "total_descontos": "35.20",
+ "divisao": [
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-351.44"
+  },
+  {
+   "clube": "ADERGS - RS",
+   "cnpj": "16.844.760/0001-15",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/06/2026 17:59:48",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

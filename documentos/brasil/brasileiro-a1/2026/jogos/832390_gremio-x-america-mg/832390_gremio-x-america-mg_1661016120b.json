@@ -1,0 +1,156 @@
+{
+ "arquivo": "832390_gremio-x-america-mg_1661016120b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "20823",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "GRÊMIO - RS X AMÉRICA - MG",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "AMÉRICA - MG",
+ "data": "2026-08-01",
+ "horario": "16:00",
+ "rodada": "14",
+ "num_jogo": "120",
+ "estadio": "FRANCISCO NOVELLETTO",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 24,
+   "devolvidos": 0,
+   "vendidos": 24,
+   "preco": "20.00",
+   "arrecadacao": "480.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 23,
+   "devolvidos": 0,
+   "vendidos": 23,
+   "preco": "10.00",
+   "arrecadacao": "230.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA ADV - MEIA",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "10.00",
+   "arrecadacao": "10.00"
+  },
+  {
+   "localizacao": "SÓCIO - SÓCIOS - INTEIRA",
+   "disponivel": 40,
+   "devolvidos": 0,
+   "vendidos": 40,
+   "preco": "10.00",
+   "arrecadacao": "400.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 33,
+   "devolvidos": 0,
+   "vendidos": 33,
+   "preco": "10.00",
+   "arrecadacao": "330.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 121,
+  "devolvidos": 0,
+  "vendidos": 121
+ },
+ "receita_bruta": "1450.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "12000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.87"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "72.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "72.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "715.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3575.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "11338.66"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ILUMINAÇÃO",
+   "valor": "43.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2165.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "12003.87",
+  "B2": "145.00",
+  "B3": "17837.96"
+ },
+ "total_despesas": "29986.83",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-28536.83",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "393.25"
+  }
+ ],
+ "total_descontos": "393.25",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-28536.83"
+  },
+  {
+   "clube": "AMÉRICA - MG",
+   "cnpj": "43.574.008/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "03/08/2026 14:31:35",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

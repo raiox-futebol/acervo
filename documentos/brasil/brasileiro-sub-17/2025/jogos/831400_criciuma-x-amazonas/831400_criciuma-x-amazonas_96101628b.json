@@ -1,0 +1,87 @@
+{
+ "arquivo": "831400_criciuma-x-amazonas_96101628b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "18146",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "CRICIÚMA - SC X AMAZONIA FUTEBOL CLUBE - AM",
+ "mandante": "CRICIÚMA - SC",
+ "visitante": "AMAZONIA FUTEBOL CLUBE - AM",
+ "data": "2025-06-29",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "28",
+ "estadio": "CT DO CRICIÚMA 1",
+ "cidade": "CRICIUMA",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 26,
+   "devolvidos": 0,
+   "vendidos": 26,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 26,
+  "devolvidos": 0,
+  "vendidos": 26
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.83"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.83",
+  "B3": "1200.00"
+ },
+ "total_despesas": "1200.83",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1200.83",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "141.90"
+  }
+ ],
+ "total_descontos": "141.90",
+ "divisao": [
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1200.83"
+  },
+  {
+   "clube": "AMAZONIA FUTEBOL CLUBE - AM",
+   "cnpj": "55.675.131/0001-60",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "30/06/2025 15:35:24",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

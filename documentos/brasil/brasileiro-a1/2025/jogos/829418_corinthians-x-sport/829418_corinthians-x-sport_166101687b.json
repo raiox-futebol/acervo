@@ -1,0 +1,233 @@
+{
+ "arquivo": "829418_corinthians-x-sport_166101687b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "87/2025",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Corinthians x Sport Recife (PE)",
+ "mandante": "Corinthians",
+ "visitante": "Sport Recife (PE)",
+ "data": "2025-05-17",
+ "horario": "21:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Pref. José Liberatti",
+ "cidade": "Osasco",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA LESTE - Inteira",
+   "disponivel": 21,
+   "devolvidos": 0,
+   "vendidos": 21,
+   "preco": "35.00",
+   "arrecadacao": "735.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA LESTE - Meia",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "17.50",
+   "arrecadacao": "17.50"
+  },
+  {
+   "localizacao": "ARQUIBANCADA LESTE - VENDA PROIBIDA",
+   "disponivel": 647,
+   "devolvidos": 0,
+   "vendidos": 647,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA LESTE - Fiel Torcedor",
+   "disponivel": 1517,
+   "devolvidos": 0,
+   "vendidos": 1517,
+   "preco": "28.00",
+   "arrecadacao": "42476.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA NORTE - VISITANTE - Visitante - Inteira",
+   "disponivel": 7,
+   "devolvidos": 0,
+   "vendidos": 7,
+   "preco": "23.00",
+   "arrecadacao": "161.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA NORTE - VISITANTE - VENDA PROIBIDA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA SUL - Inteira",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "23.00",
+   "arrecadacao": "138.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA SUL - VENDA PROIBIDA",
+   "disponivel": 240,
+   "devolvidos": 0,
+   "vendidos": 240,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA SUL - Fiel Torcedor",
+   "disponivel": 3262,
+   "devolvidos": 0,
+   "vendidos": 3262,
+   "preco": "18.00",
+   "arrecadacao": "58716.00"
+  },
+  {
+   "localizacao": "CAMAROTE/TRIBUNA - VENDA PROIBIDA",
+   "disponivel": 44,
+   "devolvidos": 0,
+   "vendidos": 44,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 5775,
+  "devolvidos": 0,
+  "vendidos": 5775
+ },
+ "receita_bruta": "102243.50",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "184.80"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "774.93"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "5112.18"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3301.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "172.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "7211.64"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "774.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Emissão de Ingressos",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "729.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "3042.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "10200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "184.80",
+  "B2": "5887.11",
+  "B3": "29289.80"
+ },
+ "total_despesas": "35361.71",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "66881.79",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "84.25"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "66881.79",
+   "desconto": "0.00",
+   "liquido": "66881.79"
+  },
+  {
+   "clube": "Sport Recife (PE)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/05/2025 14:35",
+ "extras": {
+  "codigo_bf": "021316"
+ },
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,134 @@
+{
+ "arquivo": "813362_saofrancisco-x-minasbrasilia_166101689b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "8835",
+ "competicao": "BRASILEIRO FEMININO A-1 FEMININO",
+ "jogo": "SÃO FRANCISCO - BA X MINAS ICESP - DF",
+ "mandante": "SÃO FRANCISCO - BA",
+ "visitante": "MINAS ICESP - DF",
+ "data": "2019-07-17",
+ "horario": "15:00",
+ "rodada": "12",
+ "num_jogo": "89",
+ "estadio": "JUNQUEIRA AYRES",
+ "cidade": "SAO FRANCISCO DO CONDE",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - PROMOCIONAL - INTEIRA",
+   "disponivel": 55,
+   "devolvidos": 0,
+   "vendidos": 55,
+   "preco": "1.00",
+   "arrecadacao": "55.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 55,
+  "devolvidos": 0,
+  "vendidos": 55
+ },
+ "receita_bruta": "55.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "2.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "2.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "2.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "747.01"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3735.05"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "274.92"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL + DESPESAS",
+   "valor": "1044.50"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.75",
+  "B2": "8.25",
+  "B3": "5901.48"
+ },
+ "total_despesas": "5912.48",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5857.48",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "55.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "98.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "25.00"
+  }
+ ],
+ "total_descontos": "178.50",
+ "divisao": [
+  {
+   "clube": "SÃO FRANCISCO - BA",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5857.48"
+  },
+  {
+   "clube": "MINAS ICESP - DF",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "19/07/2019 22:06:12",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

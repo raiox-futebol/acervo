@@ -1,0 +1,109 @@
+{
+ "arquivo": "828240_tiradentes-pi-x-iape_205101628b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "15663",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "TIRADENTES - PI X IAPE - MA",
+ "mandante": "TIRADENTES - PI",
+ "visitante": "IAPE - MA",
+ "data": "2024-04-29",
+ "horario": "16:00",
+ "rodada": "2",
+ "num_jogo": "28",
+ "estadio": "LINDOLFO MONTEIRO",
+ "cidade": "TERESINA",
+ "estadio_uf": "PI",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "TAXA FFP",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "8836.73"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES , DELEGADOS , FISCAIS",
+   "valor": "2615.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BILHETEIROS / PORTEIROS",
+   "valor": "750.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "1636.85"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "13988.58"
+ },
+ "total_despesas": "13988.58",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13988.58",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "TIRADENTES - PI",
+   "cnpj": "06.525.554/0001-99",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13988.58"
+  },
+  {
+   "clube": "IAPE - MA",
+   "cnpj": "07.232.132/0001-98",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/05/2024 13:38:22",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,118 @@
+{
+ "arquivo": "830966_cresspom-x-operario-ms_205101635b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": null,
+ "numero": "17618",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CRESSPOM - DF X OPERÁRIO - MS",
+ "mandante": "CRESSPOM - DF",
+ "visitante": "OPERÁRIO - MS",
+ "data": "2025-05-10",
+ "horario": "15:30",
+ "rodada": "3",
+ "num_jogo": "35",
+ "estadio": "DEFELÊ",
+ "cidade": "BRASILIA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MEIA - MEIA",
+   "disponivel": 84,
+   "devolvidos": 62,
+   "vendidos": 22,
+   "preco": "5.00",
+   "arrecadacao": "110.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 84,
+  "devolvidos": 62,
+  "vendidos": 22
+ },
+ "receita_bruta": "110.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.70"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "5.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "5.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "284.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "900.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1579.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.70",
+  "B2": "11.00",
+  "B3": "6413.20"
+ },
+ "total_despesas": "6424.90",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6314.90",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "CRESSPOM - DF",
+   "cnpj": "00.097.386/0001-00",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6314.90"
+  },
+  {
+   "clube": "OPERÁRIO - MS",
+   "cnpj": "03.124.229/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "12/05/2025 16:47:44",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

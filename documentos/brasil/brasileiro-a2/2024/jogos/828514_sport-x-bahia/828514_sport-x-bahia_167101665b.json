@@ -1,0 +1,173 @@
+{
+ "arquivo": "828514_sport-x-bahia_167101665b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "16318",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "SPORT - PE X BAHIA - BA",
+ "mandante": "SPORT - PE",
+ "visitante": "BAHIA - BA",
+ "data": "2024-07-13",
+ "horario": "20:30",
+ "rodada": "1",
+ "num_jogo": "65",
+ "estadio": "ARENA PERNAMBUCO",
+ "cidade": "SÃO LOURENÇO DA MATA",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "CAMPO DIVERSOS - CREDENCIAMENTO - INTEIRA",
+   "disponivel": 51,
+   "devolvidos": 0,
+   "vendidos": 51,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "NORTE INFERIOR ASSENTO - - INTEIRA",
+   "disponivel": 24,
+   "devolvidos": 0,
+   "vendidos": 24,
+   "preco": "10.00",
+   "arrecadacao": "240.00"
+  },
+  {
+   "localizacao": "NORTE INFERIOR ASSENTO - MANDANTE - MEIA",
+   "disponivel": 77,
+   "devolvidos": 0,
+   "vendidos": 77,
+   "preco": "10.00",
+   "arrecadacao": "770.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 430,
+   "devolvidos": 0,
+   "vendidos": 430,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 582,
+  "devolvidos": 0,
+  "vendidos": 582
+ },
+ "receita_bruta": "1010.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "8883.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "18.62"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "50.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "50.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "296.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "1150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BRIGADA DE INCÊNDIO",
+   "valor": "1886.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE ORIENTADORES",
+   "valor": "2985.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1684.21"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "4085.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "15500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1559.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8901.62",
+  "B2": "101.00",
+  "B3": "31125.21"
+ },
+ "total_despesas": "40127.83",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-39117.83",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "103.95"
+  }
+ ],
+ "total_descontos": "103.95",
+ "divisao": [
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-39117.83"
+  },
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/07/2024 08:50:20",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,255 @@
+{
+ "arquivo": "832355_corinthians-x-saopaulo_166101685b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "85/2026",
+ "competicao": "Brasileiro Feminino A-1 - Amador",
+ "jogo": "Corinthians x São Paulo",
+ "mandante": "Corinthians",
+ "visitante": "São Paulo",
+ "data": "2026-05-11",
+ "horario": "21:30",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Alfredo Schürig",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "SETOR NORTE - Inteira",
+   "disponivel": 66,
+   "devolvidos": 0,
+   "vendidos": 66,
+   "preco": "35.00",
+   "arrecadacao": "2310.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Meia",
+   "disponivel": 5,
+   "devolvidos": 0,
+   "vendidos": 5,
+   "preco": "17.50",
+   "arrecadacao": "87.50"
+  },
+  {
+   "localizacao": "SETOR NORTE - Promoção - Inteira",
+   "disponivel": 1,
+   "devolvidos": 0,
+   "vendidos": 1,
+   "preco": "28.00",
+   "arrecadacao": "28.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - VENDA PROIBIDA",
+   "disponivel": 1010,
+   "devolvidos": 0,
+   "vendidos": 1010,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Fiel Torcedor",
+   "disponivel": 65,
+   "devolvidos": 0,
+   "vendidos": 65,
+   "preco": "28.00",
+   "arrecadacao": "1820.00"
+  },
+  {
+   "localizacao": "SETOR SUL - Inteira",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "23.00",
+   "arrecadacao": "690.00"
+  },
+  {
+   "localizacao": "SETOR SUL - Meia",
+   "disponivel": 3,
+   "devolvidos": 0,
+   "vendidos": 3,
+   "preco": "11.50",
+   "arrecadacao": "34.50"
+  },
+  {
+   "localizacao": "SETOR SUL - VENDA PROIBIDA",
+   "disponivel": 241,
+   "devolvidos": 0,
+   "vendidos": 241,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR SUL - Fiel Torcedor",
+   "disponivel": 1699,
+   "devolvidos": 0,
+   "vendidos": 1699,
+   "preco": "18.00",
+   "arrecadacao": "30582.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 3120,
+  "devolvidos": 0,
+  "vendidos": 3120
+ },
+ "receita_bruta": "35552.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "99.84"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2% ISS",
+   "valor": "711.04"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "142.40"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "1777.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "5398.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3160.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5706.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arrecadador",
+   "valor": "742.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "769.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "3033.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "1040.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "3480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "4972.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "1950.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "550.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "2599.38"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "750.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "99.84",
+  "B2": "2631.04",
+  "B3": "34551.08"
+ },
+ "total_despesas": "37281.96",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1729.96",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-1729.96",
+   "desconto": "0.00",
+   "liquido": "-1729.96"
+  },
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "12/05/2026 14:55",
+ "extras": {
+  "codigo_bf": "030554"
+ },
+ "avisos": [],
+ "conferencia": []
+}

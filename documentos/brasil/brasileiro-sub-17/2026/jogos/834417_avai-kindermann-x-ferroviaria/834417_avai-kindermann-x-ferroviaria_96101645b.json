@@ -1,0 +1,87 @@
+{
+ "arquivo": "834417_avai-kindermann-x-ferroviaria_96101645b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "20573",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "AVAÍ-KINDERMANN - SC X FERROVIÁRIA - SP",
+ "mandante": "AVAÍ-KINDERMANN - SC",
+ "visitante": "FERROVIÁRIA - SP",
+ "data": "2026-06-22",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "45",
+ "estadio": "CT AVAI",
+ "cidade": "FLORIANOPOLIS",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 26,
+   "devolvidos": 0,
+   "vendidos": 26,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 26,
+  "devolvidos": 0,
+  "vendidos": 26
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.83"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "350.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.83",
+  "B3": "350.00"
+ },
+ "total_despesas": "350.83",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-350.83",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "18.70"
+  }
+ ],
+ "total_descontos": "18.70",
+ "divisao": [
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-350.83"
+  },
+  {
+   "clube": "FERROVIÁRIA - SP",
+   "cnpj": "06.020.811/0001-30",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/06/2026 16:20:37",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

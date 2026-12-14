@@ -1,0 +1,93 @@
+{
+ "arquivo": "815008_atletico-go-x-vge_167101628b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "10467",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ATLÉTICO - GO X OPERÁRIO - MT",
+ "mandante": "ATLÉTICO - GO",
+ "visitante": "OPERÁRIO - MT",
+ "data": "2020-10-26",
+ "horario": "16:00",
+ "rodada": "2",
+ "num_jogo": "28",
+ "estadio": "CT DO DRAGÃO",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE A TAXA DE ARBITRAGEM, ASSISTENTES E OBSERVADOR",
+   "valor": "327.28"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ARBITRAGEM, ASSISTENTES E OBSERVADOR",
+   "valor": "1636.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "2323.68"
+ },
+ "total_despesas": "2323.68",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2323.68",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "52.80"
+  }
+ ],
+ "total_descontos": "52.80",
+ "divisao": [
+  {
+   "clube": "ATLÉTICO - GO",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2323.68"
+  },
+  {
+   "clube": "OPERÁRIO - MT",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/10/2020 12:27:24",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

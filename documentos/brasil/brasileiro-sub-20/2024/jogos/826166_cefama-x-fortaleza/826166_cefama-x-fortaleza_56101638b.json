@@ -1,0 +1,162 @@
+{
+ "arquivo": "826166_cefama-x-fortaleza_56101638b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MA",
+ "federacao": "FEDERACAO MARANHENSE DE FUTEBOL",
+ "numero": "15362",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "CEFAMA - MA X FORTALEZA - CE",
+ "mandante": "CEFAMA - MA",
+ "visitante": "FORTALEZA - CE",
+ "data": "2024-03-20",
+ "horario": "15:30",
+ "rodada": "4",
+ "num_jogo": "38",
+ "estadio": "NHOZINHO SANTOS",
+ "cidade": "SAO LUIS",
+ "estadio_uf": "MA",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA INTEIRA - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 85,
+   "vendidos": 15,
+   "preco": "10.00",
+   "arrecadacao": "150.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA MEIA - MEIA",
+   "disponivel": 50,
+   "devolvidos": 38,
+   "vendidos": 12,
+   "preco": "5.00",
+   "arrecadacao": "60.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 150,
+  "devolvidos": 123,
+  "vendidos": 27
+ },
+ "receita_bruta": "210.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO (SEM COBRANÇA PELOS ENTES PÚBLICOS)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "16.76"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.35"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.86"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO VISITANTE",
+   "valor": "10.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS - 5% SOBRE A RENDA BRUTA",
+   "valor": "10.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "496.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "84.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA E SERVIÇO MÉDICO",
+   "valor": "950.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ANALISTA DE CAMPO [CBF]",
+   "valor": "505.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "355.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "1296.55"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL (CLUBE)",
+   "valor": "420.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "18.97",
+  "B2": "21.00",
+  "B3": "6586.55"
+ },
+ "total_despesas": "6626.52",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6416.52",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [CLUBE]",
+   "valor": "46.22"
+  }
+ ],
+ "total_descontos": "46.22",
+ "divisao": [
+  {
+   "clube": "CEFAMA - MA",
+   "cnpj": "15.063.252/0001-37",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6416.52"
+  },
+  {
+   "clube": "FORTALEZA - CE",
+   "cnpj": "07.319.551/0001-61",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/03/2024 16:26:18",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,132 @@
+{
+ "arquivo": "832308_juventude-rs-x-flamengo-rj_166101638b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "19275",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "JUVENTUDE - RS X FLAMENGO - RJ",
+ "mandante": "JUVENTUDE - RS",
+ "visitante": "FLAMENGO - RJ",
+ "data": "2026-03-26",
+ "horario": "21:00",
+ "rodada": "5",
+ "num_jogo": "38",
+ "estadio": "ALFREDO JACONI",
+ "cidade": "CAXIAS DO SUL",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "DESCOBERTA ARQUIBANCADA - - INTEIRA",
+   "disponivel": 171,
+   "devolvidos": 0,
+   "vendidos": 171,
+   "preco": "10.00",
+   "arrecadacao": "1710.00"
+  },
+  {
+   "localizacao": "DESCOBERTA ARQUIBANCADA - VISITANTE - INTEIRA",
+   "disponivel": 16,
+   "devolvidos": 0,
+   "vendidos": 16,
+   "preco": "10.00",
+   "arrecadacao": "160.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 187,
+  "devolvidos": 0,
+  "vendidos": 187
+ },
+ "receita_bruta": "1870.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.98"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "93.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "93.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "890.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "80.32"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "4450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "6705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "6599.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.98",
+  "B2": "187.00",
+  "B3": "18724.32"
+ },
+ "total_despesas": "18917.30",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-17047.30",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "533.68"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "171.05"
+  }
+ ],
+ "total_descontos": "704.73",
+ "divisao": [
+  {
+   "clube": "JUVENTUDE - RS",
+   "cnpj": "88.661.939/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-17047.30"
+  },
+  {
+   "clube": "FLAMENGO - RJ",
+   "cnpj": "33.649.575/0001-99",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/03/2026 14:49:09",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

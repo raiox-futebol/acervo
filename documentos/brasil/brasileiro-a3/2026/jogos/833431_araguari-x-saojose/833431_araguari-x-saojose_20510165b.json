@@ -1,0 +1,108 @@
+{
+ "arquivo": "833431_araguari-x-saojose_20510165b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "19237",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ARAGUARI A.C. - MG X SÃO JOSE ESPORTE CLUBE SAF - SP",
+ "mandante": "ARAGUARI A.C. - MG",
+ "visitante": "SÃO JOSE ESPORTE CLUBE SAF - SP",
+ "data": "2026-03-20",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "5",
+ "estadio": "ARENA FRIMISA",
+ "cidade": "SANTA LUZIA",
+ "estadio_uf": "MG",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "473.06"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "453.28"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2365.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2266.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "539.70"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "6097.74"
+ },
+ "total_despesas": "6097.74",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6097.74",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "260.18"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "191.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "45.73"
+  }
+ ],
+ "total_descontos": "497.11",
+ "divisao": [
+  {
+   "clube": "ARAGUARI A.C. - MG",
+   "cnpj": "16.830.010/0001-94",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6097.74"
+  },
+  {
+   "clube": "SÃO JOSE ESPORTE CLUBE SAF - SP",
+   "cnpj": "48.888.578/0001-52",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/03/2026 16:00:54",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

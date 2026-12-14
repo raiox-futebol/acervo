@@ -1,0 +1,129 @@
+{
+ "arquivo": "832406_fluminense-rj-x-america-mg_1661016136b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": null,
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO At - 2026",
+ "jogo": "FLUMINENSE FC X AMÉRICA MG",
+ "mandante": "FLUMINENSE FC",
+ "visitante": "AMÉRICA MG",
+ "data": "2026-08-15",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Luso Brasileiro",
+ "cidade": "Rio de Janeiro",
+ "estadio_uf": "Rj",
+ "receitas": [
+  {
+   "localizacao": "Arquibancada - Venda proibida",
+   "disponivel": 60,
+   "devolvidos": 0,
+   "vendidos": 60,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 60,
+  "vendidos": 60
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "4829.20"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DIÁRIA E REEMBOLSO PASSAGEM ARBITRAGEM",
+   "valor": "1279.60"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL E DELEGADO",
+   "valor": "1210.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO DO PÚBLICO PRESENTE (0,032)",
+   "valor": "1.92"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO VENDA E PRÉ VENDA DE INGRESSOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INGRESSO PROMOCIONAL",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "7540.72"
+ },
+ "total_despesas": "7540.72",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7540.72",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "121.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "121.00",
+ "divisao": [
+  {
+   "clube": "FLUMINENSE FC",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-7540.72",
+   "desconto": null,
+   "liquido": "-7540.72"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "arrecadação das receitas = 0",
+  "ocr_ajustes": "receita Arquibancada - Venda proibida preco: 8.00 -> 0.00"
+ },
+ "avisos": [],
+ "conferencia": []
+}

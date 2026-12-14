@@ -1,0 +1,782 @@
+{
+ "arquivo": "830814_acao-x-itacoatiara_167101638se.pdf",
+ "campeonato": "Brasileiro Feminino - A2/2025",
+ "rodada": "5",
+ "num_jogo": 38,
+ "data": "2025-05-24",
+ "horario": "16:00",
+ "estadio": "Benedito Laurindo de Souza",
+ "cidade": "Varzea Grande",
+ "mandante": {
+  "clube": {
+   "nome": "Ação",
+   "uf": "MT"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Rosany",
+    "nome": "Rosany Rodrigues Pinto",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "389870",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Índia",
+    "nome": "Joseane Bandeira da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "615292",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Julia",
+    "nome": "Julia Elias Macena",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "457603",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Cristielle ...",
+    "nome": "Cristiellen Vitoria ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "518986",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Regiane Sa ...",
+    "nome": "Regiane Barbosa Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "593564",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Gislaine",
+    "nome": "Gislaine Lacerda Ferreira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "680567",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Geisiane",
+    "nome": "Geisiane de Oliveira ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "555097",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Thayna",
+    "nome": "Thayna Monique da Si ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "420872",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Ana Jessica",
+    "nome": "Ana Jessica Araujo R ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "526104",
+    "nome_truncado": true
+   },
+   {
+    "numero": 28,
+    "apelido": "Perolla",
+    "nome": "Wellistifany Perolla ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "613419",
+    "nome_truncado": true
+   },
+   {
+    "numero": 30,
+    "apelido": "Doroty",
+    "nome": "Doroty Nicoly Lima S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672276",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Isabela",
+    "nome": "Isabela Cristina de Paulo",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "651551",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "ANNE",
+    "nome": "Anne Livia Ferreira ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "712750",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Patrycia A ...",
+    "nome": "Patrycia Ferreira Alves",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "840879",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Magna",
+    "nome": "Magna Monaria Duarte ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "522403",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Natasha",
+    "nome": "Natasha do Nascimento",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "556471",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Jessica Ma ...",
+    "nome": "Jessica da Silva Marafon",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "738814",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Duda Silva",
+    "nome": "Maria Eduarda Soares ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "694401",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Lidiane",
+    "nome": "Lidiane de Oliveira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "685608",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Thai",
+    "nome": "Thaicyane Vivian da ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "609674",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "Marcia",
+    "nome": "Marcia Eduarda Neris ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "701092",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "Joysinha",
+    "nome": "Joyce Moreira de Souza",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "678544",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Welington Souza De Miranda"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Heverton Henrique Gomes Pereira"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Joao Vitor Attilio Caporossi"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Goncalo Batista"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Carlos De Amorim Neto"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Sergiomar Vieira"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Itacoatiara Futebol Clube",
+   "uf": "AM"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "ALEXA",
+    "nome": "Alexa Gabriela Santa ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "902071",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Josy",
+    "nome": "Josilene Pinto Rodrigues",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "685958",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "ANA",
+    "nome": "Ana Paula Gama de Castro",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "606674",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Andiara",
+    "nome": "Andiara Correia Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "190566",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Beatriz",
+    "nome": "Beatriz da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "417287",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "TEREZA",
+    "nome": "Tereza Farias da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "686030",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Evila",
+    "nome": "Evila Vanessa Camara ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "541307",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Martinha",
+    "nome": "Marta Menezes Sabino",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "686603",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "BELEN",
+    "nome": "Belen Stefania Spenig",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "902070",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Tefa",
+    "nome": "Stefani Cabral",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304823",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "HELENA",
+    "nome": "Helena de Oliveira N ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "705270",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Claudice",
+    "nome": "Maria Claudice dos S ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "587162",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "TAMIRES",
+    "nome": "Tamires Lorraine Nar ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "615469",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "RUTE",
+    "nome": "Rute Amaral Cruz",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "906431",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "ILDELENE",
+    "nome": "Ildelene Gomes Mota",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "741204",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "TAYNA",
+    "nome": "Tayna Gabrielle Toma ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "757733",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Isabela",
+    "nome": "Isabela Pereira do N ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357445",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "ANA",
+    "nome": "Ana Beatriz Oliveira ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "718753",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Jose Fernando Barreto Lage"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Rogeria Aranha Peixoto Lima"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Fabiana Oliveira Da Silva"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Rodson Da Costa Cunha"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Jean Marcel Latorraca Ferreira",
+   "categoria": "CD",
+   "uf": "MT"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Eduardo Teodoro Rodrigues",
+   "categoria": "CD",
+   "uf": "MT"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Marcos Aurelio de Souza Alves",
+   "categoria": "BAS",
+   "uf": "MT"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Eleniel Benedito da Silva",
+   "categoria": "BAS",
+   "uf": "MT"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "15:50",
+   "2T": "17:00"
+  },
+  "entrada_visitante": {
+   "1T": "15:50",
+   "2T": "17:01"
+  },
+  "inicio": {
+   "1T": "16:00",
+   "2T": "17:04"
+  },
+  "termino": {
+   "1T": "16:49",
+   "2T": "17:55"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "4 min",
+   "2T": "6 min"
+  },
+  "placar_1t": [
+   2,
+   1
+  ],
+  "placar_final": [
+   3,
+   3
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "1T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "numero": 10,
+   "tipo": "NR",
+   "jogadora": "Stefani Cabral",
+   "equipe": "Itacoatiara Futebol Clube/AM"
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "1T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "numero": 18,
+   "tipo": "NR",
+   "jogadora": "Ana Jessica Araujo Rodrigues",
+   "equipe": "Ação/MT"
+  },
+  {
+   "momento": {
+    "tempo": "+1",
+    "periodo": "1T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "numero": 28,
+   "tipo": "NR",
+   "jogadora": "Wellistifany Perolla da Silva",
+   "equipe": "Ação/MT"
+  },
+  {
+   "momento": {
+    "tempo": "03:00",
+    "periodo": "2T",
+    "minuto": 3,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Belen Stefania Spenig",
+   "equipe": "Itacoatiara Futebol Clube/AM"
+  },
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "2T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "numero": 11,
+   "tipo": "NR",
+   "jogadora": "Helena de Oliveira Nogueira",
+   "equipe": "Itacoatiara Futebol Clube/AM"
+  },
+  {
+   "momento": {
+    "tempo": "26:00",
+    "periodo": "2T",
+    "minuto": 26,
+    "acrescimo": null
+   },
+   "numero": 8,
+   "tipo": "NR",
+   "jogadora": "Patrycia Ferreira Alves",
+   "equipe": "Ação/MT"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "12:00",
+    "periodo": "2T",
+    "minuto": 12,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 3,
+   "pessoa": "Ana Paula Gama de Castro",
+   "equipe": "Itacoatiara Futebol Clube/AM",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por segurar seu adversário de forma tática",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+02:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 2
+   },
+   "cor": "amarelo",
+   "numero": 30,
+   "pessoa": "Doroty Nicoly Lima Sepulvida",
+   "equipe": "Ação/MT",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Calçar seu adversário",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+01:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Beatriz da Silva",
+   "equipe": "Itacoatiara Futebol Clube/AM",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Dar um calço em seu adversário",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "1T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "equipe": "Ação/MT",
+   "entrou_numero": 10,
+   "entrou": "Magna Monaria Duarte da Silva",
+   "saiu_numero": 7,
+   "saiu": "Gislaine Lacerda Ferreira"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Itacoatiara Futebol Clube/AM",
+   "entrou_numero": 20,
+   "entrou": "Ana Beatriz Oliveira Silva",
+   "saiu_numero": 4,
+   "saiu": "Andiara Correia Silva"
+  },
+  {
+   "momento": {
+    "tempo": "11:00",
+    "periodo": "2T",
+    "minuto": 11,
+    "acrescimo": null
+   },
+   "equipe": "Ação/MT",
+   "entrou_numero": 8,
+   "entrou": "Patrycia Ferreira Alves",
+   "saiu_numero": 4,
+   "saiu": "Cristiellen Vitoria Ribeiro ..."
+  },
+  {
+   "momento": {
+    "tempo": "11:00",
+    "periodo": "2T",
+    "minuto": 11,
+    "acrescimo": null
+   },
+   "equipe": "Ação/MT",
+   "entrou_numero": 11,
+   "entrou": "Natasha do Nascimento",
+   "saiu_numero": 18,
+   "saiu": "Ana Jessica Araujo Rodrigues"
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "2T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "equipe": "Ação/MT",
+   "entrou_numero": 20,
+   "entrou": "Thaicyane Vivian da Rocha Br...",
+   "saiu_numero": 10,
+   "saiu": "Magna Monaria Duarte da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "2T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "equipe": "Ação/MT",
+   "entrou_numero": 5,
+   "entrou": "Anne Livia Ferreira da Luz",
+   "saiu_numero": 3,
+   "saiu": "Julia Elias Macena"
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "2T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "equipe": "Itacoatiara Futebol Clube/AM",
+   "entrou_numero": 16,
+   "entrou": "Ildelene Gomes Mota",
+   "saiu_numero": 11,
+   "saiu": "Helena de Oliveira Nogueira"
+  },
+  {
+   "momento": {
+    "tempo": "33:00",
+    "periodo": "2T",
+    "minuto": 33,
+    "acrescimo": null
+   },
+   "equipe": "Itacoatiara Futebol Clube/AM",
+   "entrou_numero": 17,
+   "entrou": "Tayna Gabrielle Tomas dos Sa...",
+   "saiu_numero": 9,
+   "saiu": "Belen Stefania Spenig"
+  },
+  {
+   "momento": {
+    "tempo": "33:00",
+    "periodo": "2T",
+    "minuto": 33,
+    "acrescimo": null
+   },
+   "equipe": "Itacoatiara Futebol Clube/AM",
+   "entrou_numero": 18,
+   "entrou": "Isabela Pereira do Nascimento",
+   "saiu_numero": 8,
+   "saiu": "Marta Menezes Sabino"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal",
+ "motivo_atraso_acrescimos": "Acresci 3 minutos no primeiro tempo e 6 no segundo tempo, para recuperar tempo perdido parada para hidratação, substituições e atendimento a atletas\nsupostamente lesionados.",
+ "observacoes_eventuais": "Nada houve de anormal",
+ "relatorio_assistente": "Nada a relatar",
+ "publicacao": "24/05/2025 19:09",
+ "emissao": "24/05/2025 19:09",
+ "avisos": []
+}

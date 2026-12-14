@@ -1,0 +1,133 @@
+{
+ "arquivo": "832826_vascodagama-x-minasbrasilia_1671016111b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": null,
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO AZ - 2026",
+ "jogo": "VASCO DA GAMA SAF X MINAS BRASÍLIA - DF",
+ "mandante": "VASCO DA GAMA SAF",
+ "visitante": "MINAS BRASÍLIA - DF",
+ "data": "2026-08-01",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Nivaldo Pereira",
+ "cidade": "Nova Iguaçu",
+ "estadio_uf": "BR",
+ "receitas": [
+  {
+   "localizacao": "Arquibancada - Venda proibida",
+   "disponivel": 25,
+   "devolvidos": null,
+   "vendidos": 25,
+   "preco": null,
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 25,
+  "devolvidos": 0,
+  "vendidos": 25
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FER]",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "NUNS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "3661.80"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DIÁRIA E REEMBOLSO PASSAGEM ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL E DELEGADO",
+   "valor": "1430.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO DO PÚBLICO PRESENTE (0,032)",
+   "valor": "0.80"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO VENDA E PRÉ VENDA DE INGRESSOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INGRESSO PROMOCIONAL",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "2092.60"
+ },
+ "total_despesas": "2092.60",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5092.60",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "0.00",
+ "divisao": [
+  {
+   "clube": "VASCO DA GAMA SAF",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-5092.60",
+   "desconto": null,
+   "liquido": "-5092.60"
+  }
+ ],
+ "emissao": null,
+ "extras": {},
+ "avisos": [
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 5092.60 != total 2092.60",
+  "despesas: soma 5092.60 != total 2092.60",
+  "renda líquida: 0.00 - 2092.60 - 0 != -5092.60"
+ ]
+}

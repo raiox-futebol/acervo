@@ -1,0 +1,203 @@
+{
+ "arquivo": "824685_corinthians-x-internacional_5610165b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "5/2023",
+ "competicao": "BRASILEIRO FEMININO SUB 20 - Amador",
+ "jogo": "Corinthians x Internacional (RS)",
+ "mandante": "Corinthians",
+ "visitante": "Internacional (RS)",
+ "data": "2023-03-16",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Francisco Ribeiro Nogueira",
+ "cidade": "Mogi das Cruzes",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA COBERTA - Fiel Torcedor",
+   "disponivel": 230,
+   "devolvidos": 0,
+   "vendidos": 230,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR A - Inteira",
+   "disponivel": 34,
+   "devolvidos": 0,
+   "vendidos": 34,
+   "preco": "10.00",
+   "arrecadacao": "340.00"
+  },
+  {
+   "localizacao": "SETOR A - Meia",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "5.00",
+   "arrecadacao": "10.00"
+  },
+  {
+   "localizacao": "SETOR A - Fiel Torcedor",
+   "disponivel": 1106,
+   "devolvidos": 0,
+   "vendidos": 1106,
+   "preco": "0.00",
+   "arrecadacao": "8280.00"
+  },
+  {
+   "localizacao": "SETOR B - Fiel Torcedor",
+   "disponivel": 392,
+   "devolvidos": 0,
+   "vendidos": 392,
+   "preco": "0.00",
+   "arrecadacao": "1176.00"
+  },
+  {
+   "localizacao": "SETOR C - VISITANTE - VENDA PROIBIDA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1794,
+  "devolvidos": 0,
+  "vendidos": 1794
+ },
+ "receita_bruta": "9806.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "71.76"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "712.27"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "490.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "2017.57"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2255.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "361.23"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "3561.37"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "960.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "734.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "320.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "1930.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1440.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "71.76",
+  "B2": "1202.57",
+  "B3": "14129.57"
+ },
+ "total_despesas": "15403.90",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5597.90",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "274.84"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-5597.90",
+   "desconto": "7859.26",
+   "liquido": "-13457.16"
+  }
+ ],
+ "emissao": "17/03/2023 18:28",
+ "extras": {
+  "codigo_bf": "005977"
+ },
+ "avisos": [
+  "divisão: linha não reconhecida: Internacional (RS) - (%) 0,00 0,000 0,000 0,00"
+ ],
+ "conferencia": [
+  "receita \"SETOR A - Fiel Torcedor\": 1106 x 0.00 != 8280.00",
+  "receita \"SETOR B - Fiel Torcedor\": 392 x 0.00 != 1176.00"
+ ]
+}

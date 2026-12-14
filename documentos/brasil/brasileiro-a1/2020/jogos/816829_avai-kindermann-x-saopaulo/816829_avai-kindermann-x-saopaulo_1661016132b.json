@@ -1,0 +1,92 @@
+{
+ "arquivo": "816829_avai-kindermann-x-saopaulo_1661016132b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "10740",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "KINDERMANN - SC X SÃO PAULO - SP",
+ "mandante": "KINDERMANN - SC",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2020-11-14",
+ "horario": "14:00",
+ "rodada": "2",
+ "num_jogo": "132",
+ "estadio": "RESSACADA",
+ "cidade": "FLORIANOPOLIS",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 34,
+   "devolvidos": 0,
+   "vendidos": 34,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 34,
+  "devolvidos": 0,
+  "vendidos": 34
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "150.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "750.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.36",
+  "B3": "900.00"
+ },
+ "total_despesas": "901.36",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-901.36",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "55.00"
+  }
+ ],
+ "total_descontos": "55.00",
+ "divisao": [
+  {
+   "clube": "KINDERMANN - SC",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-901.36"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/11/2020 22:20:14",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

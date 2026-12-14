@@ -1,0 +1,111 @@
+{
+ "arquivo": "823106_sport-x-vf4_205101655b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "13519",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "SPORT - PE X VF4 - PB",
+ "mandante": "SPORT - PE",
+ "visitante": "VF4 - PB",
+ "data": "2022-07-23",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "55",
+ "estadio": "ILHA DO RETIRO",
+ "cidade": "RECIFE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "SOCIAIS SOCIAIS - - INTEIRA",
+   "disponivel": 525,
+   "devolvidos": 0,
+   "vendidos": 525,
+   "preco": "5.00",
+   "arrecadacao": "2625.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 555,
+  "devolvidos": 0,
+  "vendidos": 555
+ },
+ "receita_bruta": "2625.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "22.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "131.25"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "131.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "238.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1190.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1003.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "22.20",
+  "B2": "262.50",
+  "B3": "2431.00"
+ },
+ "total_despesas": "2715.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-90.70",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-90.70"
+  },
+  {
+   "clube": "VF4 - PB",
+   "cnpj": "29.753.151/0001-00",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/07/2022 16:22:55",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

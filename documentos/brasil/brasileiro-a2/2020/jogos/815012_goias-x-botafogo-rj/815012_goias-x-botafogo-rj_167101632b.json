@@ -1,0 +1,98 @@
+{
+ "arquivo": "815012_goias-x-botafogo-rj_167101632b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "10447",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "GOIÁS - GO X BOTAFOGO - RJ",
+ "mandante": "GOIÁS - GO",
+ "visitante": "BOTAFOGO - RJ",
+ "data": "2020-10-25",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "32",
+ "estadio": "CT EDIMO PINHEIRO",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "60.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE A TAXA DE ARBITRAGEM, ASSISTENTES E OBSERVADOR",
+   "valor": "348.36"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ARBITRAGEM, ASSISTENTES E OBSERVADOR",
+   "valor": "1741.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "2450.16"
+ },
+ "total_despesas": "2450.16",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2450.16",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "61.60"
+  }
+ ],
+ "total_descontos": "61.60",
+ "divisao": [
+  {
+   "clube": "GOIÁS - GO",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2450.16"
+  },
+  {
+   "clube": "BOTAFOGO - RJ",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/10/2020 13:47:39",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

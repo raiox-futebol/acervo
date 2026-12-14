@@ -1,0 +1,802 @@
+{
+ "arquivo": "833514_brasildefarroupilha-x-criciuma_205101688se.pdf",
+ "campeonato": "Brasileiro Feminino - A3/2026",
+ "rodada": "6",
+ "num_jogo": 88,
+ "data": "2026-05-02",
+ "horario": "15:00",
+ "estadio": "Castanheiras",
+ "cidade": "Farroupilha",
+ "mandante": {
+  "clube": {
+   "nome": "Brasil de Farroupilha",
+   "uf": "RS"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Braiely",
+    "nome": "Braiely Eduarda Brix ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "845877",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Carol Trezzi",
+    "nome": "Caroline Trezzi Schm ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672629",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Maria",
+    "nome": "Maria Fernanda Linar ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "779385",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "YASMIN",
+    "nome": "Yasmin Oliveira da Rosa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672340",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "MAJU",
+    "nome": "Maria Julia de Olive ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "823166",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Gabizinha",
+    "nome": "Gabriela Cristini de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "557625",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Karoline",
+    "nome": "Karoline de Oliveira ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "651688",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Heula",
+    "nome": "Heula Yasmin Sales Alves",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "778383",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Katry",
+    "nome": "Katriny Techio da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "691099",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Eduarda",
+    "nome": "Eduarda Paola Nunes Sales",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "938906",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "Duda Mattos",
+    "nome": "Eduarda Mattos Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "898035",
+    "nome_truncado": false
+   },
+   {
+    "numero": 1,
+    "apelido": "Dani Soares",
+    "nome": "Daniela Soares da Silva",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "438460",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Jú",
+    "nome": "Juliana de Goes Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "637000",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Almada",
+    "nome": "Iara Alejandra Almada",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "946628",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "NICOLE",
+    "nome": "Nicole Neres Batista",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "773266",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Gi Bet",
+    "nome": "Giovanna Beterincosto",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "715948",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Bianca",
+    "nome": "Biancca Macedo de Paula",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747558",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Julia",
+    "nome": "Julia Klug Arndt",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "869009",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Fabris",
+    "nome": "Isabela Salamon Fabris",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "938736",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "MARCELA",
+    "nome": "Marcela Paola Maciel",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "822461",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Tayla",
+    "nome": "Tayla Roncato",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "682493",
+    "nome_truncado": false
+   },
+   {
+    "numero": 22,
+    "apelido": "Lorena",
+    "nome": "Lorena Rodrigues Otoni",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "737331",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Leonardo Antunes De Moraes"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Odemir Paulo Motterle"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Matheus Oliveira Silvano"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Dionatan Rodrigues De Souza"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Vera Lucia Alves Da Silva"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Bianca De Castro Da Silva"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Criciúma",
+   "uf": "SC"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Stefani",
+    "nome": "Stéfani Eduarda Kowalski",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "651215",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "MARIA",
+    "nome": "Maria Clara Lacerda ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "835886",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Maria Heloisa",
+    "nome": "Maria Heloiza Possam ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "803455",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Samanta",
+    "nome": "Samanta Monteiro Sartor",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "814602",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Ana Julia",
+    "nome": "Ana Julia Staviacz d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "681264",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Nathália",
+    "nome": "Nathália Garcia da S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "845812",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Ana",
+    "nome": "Ana Francisca Velho",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "814597",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Hevellyn",
+    "nome": "Hevellyn Amaral de Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "934690",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Marielly",
+    "nome": "Marielly Bilar Dantas",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "845828",
+    "nome_truncado": false
+   },
+   {
+    "numero": 23,
+    "apelido": "Japa",
+    "nome": "Bruna Silva Carvalho",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "910073",
+    "nome_truncado": false
+   },
+   {
+    "numero": 33,
+    "apelido": "Ludmyla",
+    "nome": "Ludmyla de Souza Ramos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "869015",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Thamires",
+    "nome": "Thamires Caroline de ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "710216",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Milena",
+    "nome": "Milena Müller Cassemiro",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "794224",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "maria eduarda",
+    "nome": "Maria Eduarda Lopes ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "690824",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "GIGI",
+    "nome": "Giovanna Pacanhela Xavier",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "677430",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Taci",
+    "nome": "Taciana Evelyn de Me ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672862",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Greice",
+    "nome": "Greice Behm",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "459837",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Letícia",
+    "nome": "Letícia Mendes da Rosa",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "845816",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "Mirela",
+    "nome": "Mirela Machado Elizio",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "947534",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Sabrina Cassol"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Luane Do Prado Porta"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Vinicius Azevedo De Souza"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Luis Estevao Alves Macari"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Renata Rosalino Machado"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Bruna de Miranda Martins",
+   "categoria": "FEM",
+   "uf": "RS"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Luciane Rodrigues dos Santos",
+   "categoria": "CD",
+   "uf": "RS"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Mateus Oliverio Rocha",
+   "categoria": "CD",
+   "uf": "RS"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Eduardo Fernandes Bastos",
+   "categoria": "BAS",
+   "uf": "RS"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "16:00"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:03"
+  },
+  "termino": {
+   "1T": "15:48",
+   "2T": "16:53"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "3 min",
+   "2T": "5 min"
+  },
+  "placar_1t": [
+   0,
+   0
+  ],
+  "placar_final": [
+   3,
+   1
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "04:00",
+    "periodo": "2T",
+    "minuto": 4,
+    "acrescimo": null
+   },
+   "numero": 4,
+   "tipo": "NR",
+   "jogadora": "Caroline Trezzi Schmoeller",
+   "equipe": "Brasil de Farroupilha/RS"
+  },
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "2T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "numero": 14,
+   "tipo": "NR",
+   "jogadora": "Nathália Garcia da Silva Santos",
+   "equipe": "Criciúma/SC"
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "2T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "PN",
+   "jogadora": "Gabriela Cristini de Brito",
+   "equipe": "Brasil de Farroupilha/RS"
+  },
+  {
+   "momento": {
+    "tempo": "44:00",
+    "periodo": "2T",
+    "minuto": 44,
+    "acrescimo": null
+   },
+   "numero": 7,
+   "tipo": "NR",
+   "jogadora": "Nicole Neres Batista",
+   "equipe": "Brasil de Farroupilha/RS"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "1T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 11,
+   "pessoa": "Samanta Monteiro Sartor",
+   "equipe": "Criciúma/SC",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada de forma temerária na disputa da bola em sua adversária.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "04:00",
+    "periodo": "2T",
+    "minuto": 4,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 6,
+   "pessoa": "Maria Heloiza Possamai Demo",
+   "equipe": "Criciúma/SC",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Calcar sua adversária de forma imprudente, impedindo um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "12:00",
+    "periodo": "2T",
+    "minuto": 12,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 10,
+   "pessoa": "Greice Behm",
+   "equipe": "Criciúma/SC",
+   "motivo": "A6. Entrar ou retornar ao campo de jogo sem a permissão do árbitro - Entrar no campo de jogo, com o jogo paralisado, sem autorização da arbitragem, em um principio de confusão.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "12:00",
+    "periodo": "2T",
+    "minuto": 12,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 9,
+   "pessoa": "Gabriela Cristini de Brito",
+   "equipe": "Brasil de Farroupilha/RS",
+   "motivo": "A1.14. Atuar de maneira a mostrar desrespeito ao jogo - Trocar xingamentos com sua adversário, com o jogo paralisado.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "36:00",
+    "periodo": "2T",
+    "minuto": 36,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 11,
+   "pessoa": "Giovanna Beterincosto",
+   "equipe": "Brasil de Farroupilha/RS",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar uma entrada de forma temerária na disputa da bola, em sua adversária.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "equipe": "Brasil de Farroupilha/RS",
+   "entrou_numero": 7,
+   "entrou": "Nicole Neres Batista",
+   "saiu_numero": 20,
+   "saiu": "Eduarda Paola Nunes Sales"
+  },
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "equipe": "Criciúma/SC",
+   "entrou_numero": 21,
+   "entrou": "Mirela Machado Elizio",
+   "saiu_numero": 33,
+   "saiu": "Ludmyla de Souza Ramos"
+  },
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "equipe": "Criciúma/SC",
+   "entrou_numero": 4,
+   "entrou": "Milena Müller Cassemiro",
+   "saiu_numero": 6,
+   "saiu": "Maria Heloiza Possamai Demo"
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "equipe": "Brasil de Farroupilha/RS",
+   "entrou_numero": 22,
+   "entrou": "Lorena Rodrigues Otoni",
+   "saiu_numero": 21,
+   "saiu": "Eduarda Mattos Lima"
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "equipe": "Brasil de Farroupilha/RS",
+   "entrou_numero": 15,
+   "entrou": "Julia Klug Arndt",
+   "saiu_numero": 14,
+   "saiu": "Heula Yasmin Sales Alves"
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "equipe": "Criciúma/SC",
+   "entrou_numero": 17,
+   "entrou": "Letícia Mendes da Rosa",
+   "saiu_numero": 23,
+   "saiu": "Bruna Silva Carvalho"
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "equipe": "Criciúma/SC",
+   "entrou_numero": 7,
+   "entrou": "Giovanna Pacanhela Xavier",
+   "saiu_numero": 16,
+   "saiu": "Ana Francisca Velho"
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "2T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "equipe": "Brasil de Farroupilha/RS",
+   "entrou_numero": 11,
+   "entrou": "Giovanna Beterincosto",
+   "saiu_numero": 9,
+   "saiu": "Gabriela Cristini de Brito"
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "2T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "equipe": "Brasil de Farroupilha/RS",
+   "entrou_numero": 19,
+   "entrou": "Tayla Roncato",
+   "saiu_numero": 10,
+   "saiu": "Karoline de Oliveira Pinheiro"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal.",
+ "motivo_atraso_acrescimos": "Acréscimos devido as substituições comemorações dos gols e atendimento as atletas , das duas equipes.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nada a relatar.",
+ "publicacao": "02/05/2026 18:13",
+ "emissao": "02/05/2026 18:13",
+ "avisos": []
+}

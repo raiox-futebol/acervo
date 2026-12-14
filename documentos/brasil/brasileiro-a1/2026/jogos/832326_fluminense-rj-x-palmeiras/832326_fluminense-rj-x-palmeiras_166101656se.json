@@ -1,0 +1,857 @@
+{
+ "arquivo": "832326_fluminense-rj-x-palmeiras_166101656se.pdf",
+ "campeonato": "Brasileiro Feminino - A1/2026",
+ "rodada": "7",
+ "num_jogo": 56,
+ "data": "2026-04-21",
+ "horario": "16:00",
+ "estadio": "Luso Brasileiro",
+ "cidade": "Rio de Janeiro",
+ "mandante": {
+  "clube": {
+   "nome": "Fluminense",
+   "uf": "RJ"
+  },
+  "jogadoras": [
+   {
+    "numero": 99,
+    "apelido": "Kemelli",
+    "nome": "Kemelli Trugilho Fir ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "535930",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Gislaine",
+    "nome": "Gislaine Cristina So ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357206",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Kah",
+    "nome": "Karina Thamiris Pere ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "530237",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Sochor",
+    "nome": "Patricia da Silva Sochor",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "305219",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Kamilla",
+    "nome": "Kamilla Morais Sotero",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "422254",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Sorriso",
+    "nome": "Debora Oliveira dos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "368700",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Kathleen L ...",
+    "nome": "Kathleen Luane da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "515004",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "LELÊ",
+    "nome": "Letícia Silva Amador",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "362420",
+    "nome_truncado": false
+   },
+   {
+    "numero": 26,
+    "apelido": "CRIS",
+    "nome": "Crisciane Souza Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "397962",
+    "nome_truncado": false
+   },
+   {
+    "numero": 33,
+    "apelido": "Bruna",
+    "nome": "Bruna Cotrim Martins",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "438445",
+    "nome_truncado": false
+   },
+   {
+    "numero": 35,
+    "apelido": "Driely",
+    "nome": "Driely Severino Ferreira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304989",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Leticia Bu ...",
+    "nome": "Leticia Bussatto",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "374273",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Nathalia",
+    "nome": "Nathalia Goncalves R ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "536214",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Claudinha",
+    "nome": "Claudia Regina Matos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "649933",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Altamires",
+    "nome": "Altamires de Mattos Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "397496",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "PELÉ",
+    "nome": "Bruna de Souza Gomes",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "567211",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Carina",
+    "nome": "Carina Gomes Fernandes",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191053",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Maria Luisa",
+    "nome": "Maria Luisa Guimarãe ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "738989",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Camila",
+    "nome": "Camila Cristina de O ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191338",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "Thaina",
+    "nome": "Thaina Battestin Marques",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746963",
+    "nome_truncado": false
+   },
+   {
+    "numero": 41,
+    "apelido": "Gabi",
+    "nome": "Gabrielly Carvalho L ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "602399",
+    "nome_truncado": true
+   },
+   {
+    "numero": 77,
+    "apelido": "Raquel",
+    "nome": "Raquel Fernandes dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304844",
+    "nome_truncado": true
+   },
+   {
+    "numero": 97,
+    "apelido": "Daniela",
+    "nome": "Daniela Medeiros Ven ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "535501",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Saulo De Almeida Silva"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Paulo Cesar Rodrigues Da Silva"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Eduardo Martinez Rodriguez Hanke"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Fernando Benvindo De Lima E Sousa"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Flavio Da Silva Oliveira"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Gabriela De Souza Louza"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Palmeiras",
+   "uf": "SP"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Taina",
+    "nome": "Taina Suelen Borges ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "431394",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Poliana",
+    "nome": "Poliana Barbosa Medeiros",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "334467",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Fe Palermo",
+    "nome": "Fernanda Palermo Licen",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "431110",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Brena",
+    "nome": "Brena Carolina Viann ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "429272",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Glaucia",
+    "nome": "Glaucia Suelen Silva ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357031",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Bia Zaneratto",
+    "nome": "Beatriz Zaneratto Joao",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "310048",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Duda Santos",
+    "nome": "Eduarda Aparecida da ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "515729",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Andressinha",
+    "nome": "Andressa Cavalari Machry",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "354148",
+    "nome_truncado": false
+   },
+   {
+    "numero": 33,
+    "apelido": "Lorena",
+    "nome": "Flavia Lorena Benitez",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "794900",
+    "nome_truncado": false
+   },
+   {
+    "numero": 34,
+    "apelido": "Bahia",
+    "nome": "Raissa Soares Carval ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "727427",
+    "nome_truncado": true
+   },
+   {
+    "numero": 77,
+    "apelido": "Rhayanna",
+    "nome": "Rhayanna Mayara do N ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "353719",
+    "nome_truncado": true
+   },
+   {
+    "numero": 25,
+    "apelido": "Kate Tapia",
+    "nome": "Luz Katherine Tapia ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "794844",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "ANA",
+    "nome": "Ana Maria Guzman Zapata",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "926818",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Ingryd",
+    "nome": "Ingryd Fernanda Silv ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "395660",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Diany",
+    "nome": "Diany Aparecida Mart ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "326084",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "T. Maranhao",
+    "nome": "Taina Jose Lopes",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "681323",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Patricia",
+    "nome": "Patricia Dewes Maldaner",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671132",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Emily",
+    "nome": "Emily Assis de Carvalho",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "640098",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "Carla",
+    "nome": "Carla Tays da Silva ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "708546",
+    "nome_truncado": true
+   },
+   {
+    "numero": 24,
+    "apelido": "Greicy Lan ...",
+    "nome": "Greicy Adriana Landa ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "899326",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Rosana Dos Santos Augusto"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Bruno Bernardes Proton"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Debora Borowiak Reiss"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Michel Recorti Viola"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Lucas Antonio Sales Velasco Rosa"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Thiago Campos Andrade"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Charly Wendy Straub Deretti",
+   "categoria": "FIFA-PRO",
+   "uf": "SC"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Beatriz Geraldini de Sousa",
+   "categoria": "FEM",
+   "uf": "RJ"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Karolaynne da Conceicao Martins Garcia",
+   "categoria": "FEM",
+   "uf": "RJ"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Thiago da Silva Ludugerio",
+   "categoria": "BAS",
+   "uf": "RJ"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "15:50",
+   "2T": "17:00"
+  },
+  "entrada_visitante": {
+   "1T": "15:50",
+   "2T": "17:00"
+  },
+  "inicio": {
+   "1T": "16:00",
+   "2T": "17:04"
+  },
+  "termino": {
+   "1T": "16:49",
+   "2T": "17:55"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "04 min",
+   "2T": "06 min"
+  },
+  "placar_1t": [
+   1,
+   1
+  ],
+  "placar_final": [
+   1,
+   2
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "1T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "numero": 33,
+   "tipo": "NR",
+   "jogadora": "Bruna Cotrim Martins",
+   "equipe": "Fluminense/RJ"
+  },
+  {
+   "momento": {
+    "tempo": "25:00",
+    "periodo": "1T",
+    "minuto": 25,
+    "acrescimo": null
+   },
+   "numero": 10,
+   "tipo": "PN",
+   "jogadora": "Beatriz Zaneratto Joao",
+   "equipe": "Palmeiras/SP"
+  },
+  {
+   "momento": {
+    "tempo": "+5",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 5
+   },
+   "numero": 11,
+   "tipo": "NR",
+   "jogadora": "Taina Jose Lopes",
+   "equipe": "Palmeiras/SP"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "1T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 77,
+   "pessoa": "Rhayanna Mayara do Nascimento",
+   "equipe": "Palmeiras/SP",
+   "motivo": "A1.14. Atuar de maneira a mostrar desrespeito ao jogo - Atuar de maneira a mostrar desrespeito ao jogo.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "39:00",
+    "periodo": "1T",
+    "minuto": 39,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 15,
+   "pessoa": "Debora Oliveira dos Santos",
+   "equipe": "Fluminense/RJ",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por atingir de maneira temerária sua adversária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+01:00",
+    "periodo": "1T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "cor": "amarelo",
+   "numero": 3,
+   "pessoa": "Gislaine Cristina Souza da Silva",
+   "equipe": "Fluminense/RJ",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Cometer uma falta tática impedindo um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "14:00",
+    "periodo": "2T",
+    "minuto": 14,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 10,
+   "pessoa": "Patricia da Silva Sochor",
+   "equipe": "Fluminense/RJ",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Dar um calço de maneira temerária durante a disputa de bola, atingindo sua adversária.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "2T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 12,
+   "pessoa": "Eduarda Aparecida da Silva dos Santos",
+   "equipe": "Palmeiras/SP",
+   "motivo": "A4. Infringir persistentemente as regras do jogo - Infringir persistentemente as regras do jogo.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": null,
+   "pessoa": "Michel Recorti Viola",
+   "equipe": "Palmeiras/SP",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Desaprovar com palavras e gestos as decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": "TG"
+  },
+  {
+   "momento": {
+    "tempo": "28:00",
+    "periodo": "2T",
+    "minuto": 28,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 34,
+   "pessoa": "Raissa Soares Carvalho da Paz",
+   "equipe": "Palmeiras/SP",
+   "motivo": "A4. Infringir persistentemente as regras do jogo - Infringir persistentemente as regras do jogo.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Palmeiras/SP",
+   "entrou_numero": 2,
+   "entrou": "Ana Maria Guzman Zapata",
+   "saiu_numero": 77,
+   "saiu": "Rhayanna Mayara do Nascimento"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Fluminense/RJ",
+   "entrou_numero": 7,
+   "entrou": "Bruna de Souza Gomes",
+   "saiu_numero": 15,
+   "saiu": "Debora Oliveira dos Santos"
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "equipe": "Palmeiras/SP",
+   "entrou_numero": 5,
+   "entrou": "Ingryd Fernanda Silva de Lima",
+   "saiu_numero": 20,
+   "saiu": "Andressa Cavalari Machry"
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "equipe": "Palmeiras/SP",
+   "entrou_numero": 11,
+   "entrou": "Taina Jose Lopes",
+   "saiu_numero": 9,
+   "saiu": "Glaucia Suelen Silva Cristiano"
+  },
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "2T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "equipe": "Fluminense/RJ",
+   "entrou_numero": 77,
+   "entrou": "Raquel Fernandes dos Santos",
+   "saiu_numero": 21,
+   "saiu": "Letícia Silva Amador"
+  },
+  {
+   "momento": {
+    "tempo": "28:00",
+    "periodo": "2T",
+    "minuto": 28,
+    "acrescimo": null
+   },
+   "equipe": "Palmeiras/SP",
+   "entrou_numero": 8,
+   "entrou": "Diany Aparecida Martins Xavier",
+   "saiu_numero": 12,
+   "saiu": "Eduarda Aparecida da Silva d..."
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "2T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "equipe": "Palmeiras/SP",
+   "entrou_numero": 24,
+   "entrou": "Greicy Adriana Landazury Gon...",
+   "saiu_numero": 10,
+   "saiu": "Beatriz Zaneratto Joao"
+  },
+  {
+   "momento": {
+    "tempo": "36:00",
+    "periodo": "2T",
+    "minuto": 36,
+    "acrescimo": null
+   },
+   "equipe": "Fluminense/RJ",
+   "entrou_numero": 97,
+   "entrou": "Daniela Medeiros Venturini",
+   "saiu_numero": 35,
+   "saiu": "Driely Severino Ferreira"
+  },
+  {
+   "momento": {
+    "tempo": "36:00",
+    "periodo": "2T",
+    "minuto": 36,
+    "acrescimo": null
+   },
+   "equipe": "Fluminense/RJ",
+   "entrou_numero": 17,
+   "entrou": "Maria Luisa Guimarães da Sil...",
+   "saiu_numero": 10,
+   "saiu": "Patricia da Silva Sochor"
+  },
+  {
+   "momento": {
+    "tempo": "+1:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "equipe": "Fluminense/RJ",
+   "entrou_numero": 18,
+   "entrou": "Camila Cristina de Oliveira ...",
+   "saiu_numero": 8,
+   "saiu": "Karina Thamiris Pereira da S..."
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal.",
+ "motivo_atraso_acrescimos": "Não houve atraso.\nacrescentei 04’ ( quatro) minutos no primeiro tempo e 06’ ( seis) minutos no segundo tempo, devido atendimento médico, substituições e reposição do tempo de\njogo perdido.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nada a declarar.",
+ "publicacao": "21/04/2026 19:01",
+ "emissao": "21/04/2026 19:01",
+ "avisos": []
+}

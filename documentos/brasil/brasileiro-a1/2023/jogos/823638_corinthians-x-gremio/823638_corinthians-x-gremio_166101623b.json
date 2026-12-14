@@ -1,0 +1,214 @@
+{
+ "arquivo": "823638_corinthians-x-gremio_166101623b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "23/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Corinthians x Grêmio (RS)",
+ "mandante": "Corinthians",
+ "visitante": "Grêmio (RS)",
+ "data": "2023-03-13",
+ "horario": "20:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Dr. Oswaldo Teixeira Duarte",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - Inteira",
+   "disponivel": 160,
+   "devolvidos": 0,
+   "vendidos": 160,
+   "preco": "20.00",
+   "arrecadacao": "3200.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - Meia",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "10.00",
+   "arrecadacao": "40.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - Fiel Torcedor",
+   "disponivel": 6693,
+   "devolvidos": 0,
+   "vendidos": 6693,
+   "preco": "0.00",
+   "arrecadacao": "90244.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA VISITANTE - Inteira",
+   "disponivel": 5,
+   "devolvidos": 0,
+   "vendidos": 5,
+   "preco": "20.00",
+   "arrecadacao": "100.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA VISITANTE - VENDA PROIBIDA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "NUMERADA COBERTA - Inteira",
+   "disponivel": 144,
+   "devolvidos": 0,
+   "vendidos": 144,
+   "preco": "25.00",
+   "arrecadacao": "3600.00"
+  },
+  {
+   "localizacao": "NUMERADA COBERTA - Meia",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "12.50",
+   "arrecadacao": "75.00"
+  },
+  {
+   "localizacao": "NUMERADA COBERTA - Fiel Torcedor",
+   "disponivel": 770,
+   "devolvidos": 0,
+   "vendidos": 770,
+   "preco": "0.00",
+   "arrecadacao": "5757.50"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 7812,
+  "devolvidos": 0,
+  "vendidos": 7812
+ },
+ "receita_bruta": "103016.50",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "312.48"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "954.58"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "5150.83"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3298.47"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2255.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "183.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4772.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "662.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "6920.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL CANINDÉ",
+   "valor": "9200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "590.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "312.48",
+  "B2": "6105.41",
+  "B3": "29007.27"
+ },
+ "total_despesas": "35425.16",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "67591.34",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "525.02"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "67591.34",
+   "desconto": "22516.22",
+   "liquido": "45075.12"
+  }
+ ],
+ "emissao": "14/03/2023 17:24",
+ "extras": {
+  "codigo_bf": "005943"
+ },
+ "avisos": [
+  "divisão: linha não reconhecida: Grêmio (RS) - (%) 0,00 0,000 0,000 0,00"
+ ],
+ "conferencia": [
+  "receita \"ARQUIBANCADA - Fiel Torcedor\": 6693 x 0.00 != 90244.00",
+  "receita \"NUMERADA COBERTA - Fiel Torcedor\": 770 x 0.00 != 5757.50"
+ ]
+}

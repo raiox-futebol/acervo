@@ -1,0 +1,629 @@
+{
+ "arquivo": "811217_ferroviaria-x-saofrancisco_166101634se.pdf",
+ "campeonato": "Brasileiro Feminino - A1/2018",
+ "rodada": "5",
+ "num_jogo": 34,
+ "data": "2018-05-23",
+ "horario": "18:30",
+ "estadio": "Ademar Pereira de Barros",
+ "cidade": "Araraquara",
+ "mandante": {
+  "clube": {
+   "nome": "Ferroviaria S.a.f.",
+   "uf": "SP"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Luciana",
+    "nome": "Luciana Maria Dionizio",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "305247",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Ana Carolina",
+    "nome": "Ana Carolina Machado ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "378094",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Nicoly",
+    "nome": "Nicoly Aprigio da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "411799",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Barrinha",
+    "nome": "Ana Maria Barrinha",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "356762",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Ludmila",
+    "nome": "Ludmila Barbosa da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304856",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Raquel",
+    "nome": "Raquel Fernandes dos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304844",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Rafinha",
+    "nome": "Rafaela de Miranda T ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191230",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Carolina",
+    "nome": "Carolina Tavares Vieira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "559189",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Monica",
+    "nome": "Monica Bitencourt",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357256",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Rafa Mineira",
+    "nome": "Rafaela Cristina Sil ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "378242",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Gessica",
+    "nome": "Gessica do Nascimento",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357431",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Jeane",
+    "nome": "Jeane Bueno da Cruz",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "549275",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Esquerdinha",
+    "nome": "Larissa Guimaraes Co ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "457607",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Thaynara",
+    "nome": "Thaynara Elias Oliveira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "566990",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Vitoria",
+    "nome": "Vitoria Maria Cardozo",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "609676",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Pat",
+    "nome": "Patricia Llanos Paduim",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "305134",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Thaini",
+    "nome": "Thaini Nunes Dias",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "462216",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Luana",
+    "nome": "Luana Sartório Menegardo",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "522144",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Dandara",
+    "nome": "Dandara Lauriele de ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "607583",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Lu",
+    "nome": "Lucilene Firmino Meireles",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "190789",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Celso Boffa Junior"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Waldemar Paschoalino Junior"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Nathalia Arnosti Vieira"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Diego José Argenton Telarolli"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "São Francisco",
+   "uf": "BA"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Nagila",
+    "nome": "Nagila dos Santos Fr ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "535374",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Franciele",
+    "nome": "Franciele Cristina S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "402870",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Jajá",
+    "nome": "Jaini Teixeira Amorim",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "414125",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Lais",
+    "nome": "Lais Elena da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "397408",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Andreza",
+    "nome": "Andreza Aparecida de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "393048",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Jumaria",
+    "nome": "Jumaria Barbosa de S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "523101",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "JOSEFA",
+    "nome": "Josefa Victoria da S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "457524",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Itacaré",
+    "nome": "Gabrielle da Silva Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "615160",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "MONICA",
+    "nome": "Monica Lima dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "593919",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Érica",
+    "nome": "Érica Gomes da Silva ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "431028",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Dany",
+    "nome": "Daniela dos Santos R ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "334007",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Mirian Sil ...",
+    "nome": "Mirian Silva da Paixao",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "190790",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Elizangela",
+    "nome": "Elizangela Maria dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "390242",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Yana",
+    "nome": "Yana Santos de Carvalho",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "523081",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "VANESSA",
+    "nome": "Vanessa dos Santos d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "616648",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Maria Patr ...",
+    "nome": "Maria Patricia da Si ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "396453",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Aline",
+    "nome": "Aline dos Santos Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "388806",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Macarena Deichler Celedon"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Jairo Borges Teixeira Dos Santos"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Lucian Dos Santos Guedes"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Lucas Canetto Bellote",
+   "categoria": "CD",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Fabio Rogerio Baesteiro",
+   "categoria": "AB",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Veridiana Contiliani Bisco",
+   "categoria": "CD",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Thiago Luis Scarascati",
+   "categoria": "AB",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Luiz Vanderlei Martinucho",
+   "categoria": "CBF",
+   "uf": "SP"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "18:20",
+   "2T": "19:30"
+  },
+  "entrada_visitante": {
+   "1T": "18:20",
+   "2T": "19:33"
+  },
+  "inicio": {
+   "1T": "18:30",
+   "2T": "19:35"
+  },
+  "termino": {
+   "1T": "19:17",
+   "2T": "20:23"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "3 min",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "3 min"
+  },
+  "acrescimo": {
+   "1T": "2 min",
+   "2T": "3 min"
+  },
+  "placar_1t": [
+   0,
+   0
+  ],
+  "placar_final": [
+   2,
+   0
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "02:00",
+    "periodo": "2T",
+    "minuto": 2,
+    "acrescimo": null
+   },
+   "numero": 10,
+   "tipo": "NR",
+   "jogadora": "Raquel Fernandes dos Santos",
+   "equipe": "Ferroviaria S.a.f./SP"
+  },
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "numero": 17,
+   "tipo": "FT",
+   "jogadora": "Rafaela Cristina Silva Pereira",
+   "equipe": "Ferroviaria S.a.f./SP"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "2T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 2,
+   "pessoa": "Franciele Cristina Soares Cupertino",
+   "equipe": "São Francisco/BA",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Por calçar a sua adversária de forma temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "São Francisco/BA",
+   "entrou_numero": 15,
+   "entrou": "Elizangela Maria dos Santos",
+   "saiu_numero": 6,
+   "saiu": "Andreza Aparecida de Souza"
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "1T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "equipe": "Ferroviaria S.a.f./SP",
+   "entrou_numero": 4,
+   "entrou": "Thaynara Elias Oliveira",
+   "saiu_numero": 19,
+   "saiu": "Gessica do Nascimento"
+  },
+  {
+   "momento": {
+    "tempo": "15:00",
+    "periodo": "2T",
+    "minuto": 15,
+    "acrescimo": null
+   },
+   "equipe": "São Francisco/BA",
+   "entrou_numero": 19,
+   "entrou": "Aline dos Santos Silva",
+   "saiu_numero": 5,
+   "saiu": "Lais Elena da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "27:00",
+    "periodo": "2T",
+    "minuto": 27,
+    "acrescimo": null
+   },
+   "equipe": "São Francisco/BA",
+   "entrou_numero": 16,
+   "entrou": "Yana Santos de Carvalho",
+   "saiu_numero": 7,
+   "saiu": "Jumaria Barbosa de Santana"
+  },
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "2T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "equipe": "Ferroviaria S.a.f./SP",
+   "entrou_numero": 8,
+   "entrou": "Patricia Llanos Paduim",
+   "saiu_numero": 17,
+   "saiu": "Rafaela Cristina Silva Pereira"
+  },
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "2T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "equipe": "Ferroviaria S.a.f./SP",
+   "entrou_numero": 20,
+   "entrou": "Lucilene Firmino Meireles",
+   "saiu_numero": 9,
+   "saiu": "Ludmila Barbosa da Silva"
+  }
+ ],
+ "ocorrencias": "Informo que o nome da técnica da equipe são francisco do conde e. c. é macarena anora deichler celedon, porém esta cadastrado como,\nmacarena deichler celedon, e não conseguimos realizar a mudança no sistema.\ninformo que o nome do fisioterapeuta da equipe são francisco do conde e. c. é lucian dos santos guedes, porém esta cadastrado como, lucian\ndos santos gomes, e não conseguimos realizar a mudança no sistema.",
+ "motivo_atraso_acrescimos": "Atraso no reinício de jogo devido ao tempo de retorno para o campo de jogo da equipe a. a. são francisco.\nacréscimos de 2 minutos no primeiro tempo e 3 minutos no segundo tempo devido à paralisações, substituições e remoção de atletas lesionados.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nada a relatar.",
+ "publicacao": "05/23/2018 18:30",
+ "emissao": "05/23/2018 18:30",
+ "avisos": []
+}

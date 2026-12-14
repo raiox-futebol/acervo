@@ -1,0 +1,202 @@
+{
+ "arquivo": "823399_saopaulo-x-internacional_1661016132b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "132/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "São Paulo x Internacional (RS)",
+ "mandante": "São Paulo",
+ "visitante": "Internacional (RS)",
+ "data": "2022-09-12",
+ "horario": "17:30",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Cícero Pompeu de Toledo",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Arquibancada - Laranja (sul) -",
+   "disponivel": 344,
+   "devolvidos": 0,
+   "vendidos": 344,
+   "preco": "10.00",
+   "arrecadacao": "3440.00"
+  },
+  {
+   "localizacao": "Arquibancada - Laranja (sul) -",
+   "disponivel": 1462,
+   "devolvidos": 0,
+   "vendidos": 1462,
+   "preco": "5.00",
+   "arrecadacao": "7310.00"
+  },
+  {
+   "localizacao": "Arquibancada - Visitante (oeste) -",
+   "disponivel": 51,
+   "devolvidos": 0,
+   "vendidos": 51,
+   "preco": "10.00",
+   "arrecadacao": "510.00"
+  },
+  {
+   "localizacao": "Arquibancada - Visitante (oeste) -",
+   "disponivel": 71,
+   "devolvidos": 0,
+   "vendidos": 71,
+   "preco": "5.00",
+   "arrecadacao": "355.00"
+  },
+  {
+   "localizacao": "Cadeira - Azul (leste) -",
+   "disponivel": 511,
+   "devolvidos": 0,
+   "vendidos": 511,
+   "preco": "12.00",
+   "arrecadacao": "6132.00"
+  },
+  {
+   "localizacao": "Cadeira - Azul (leste) -",
+   "disponivel": 498,
+   "devolvidos": 0,
+   "vendidos": 498,
+   "preco": "6.00",
+   "arrecadacao": "2988.00"
+  },
+  {
+   "localizacao": "Cadeira Térrea - Pcd (oeste) -",
+   "disponivel": 5,
+   "devolvidos": 0,
+   "vendidos": 5,
+   "preco": "5.00",
+   "arrecadacao": "25.00"
+  },
+  {
+   "localizacao": "Camarote/tribuna - Vermelho (oeste) -",
+   "disponivel": 96,
+   "devolvidos": 0,
+   "vendidos": 96,
+   "preco": "5.00",
+   "arrecadacao": "480.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 3038,
+  "devolvidos": 0,
+  "vendidos": 3038
+ },
+ "receita_bruta": "21240.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "121.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "4495.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "720.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CET",
+   "valor": "434.26"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "639.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1354.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "24202.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gradeamento",
+   "valor": "675.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "12550.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "2500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "121.52",
+  "B2": "0.00",
+  "B3": "47569.26"
+ },
+ "total_despesas": "47690.78",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-26450.78",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-26450.78",
+   "desconto": null,
+   "liquido": "-26450.78"
+  },
+  {
+   "clube": "Internacional (RS)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "13/09/2022 14:20",
+ "extras": {
+  "codigo_bf": "012045"
+ },
+ "avisos": [],
+ "conferencia": []
+}

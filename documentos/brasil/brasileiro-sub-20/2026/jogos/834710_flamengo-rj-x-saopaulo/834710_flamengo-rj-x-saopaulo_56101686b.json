@@ -1,0 +1,127 @@
+{
+ "arquivo": "834710_flamengo-rj-x-saopaulo_56101686b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": null,
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO SUB-20 - 2026",
+ "jogo": "CR FLAMENGO X SÃO PAULO FC",
+ "mandante": "CR FLAMENGO",
+ "visitante": "SÃO PAULO FC",
+ "data": "2026-05-29",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Luso Brasileiro",
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [
+  {
+   "localizacao": "Arquibancada - Venda proibida",
+   "disponivel": 744,
+   "devolvidos": 0,
+   "vendidos": 744,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 744,
+  "devolvidos": 0,
+  "vendidos": 744
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FER)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "9301.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "346.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DIÁRIA E REEMBOLSO PASSAGEM ARBITRAGEM",
+   "valor": "3819.60"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL E DELEGADO",
+   "valor": "880.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO DO PÚBLICO PRESENTE (0,032)",
+   "valor": "23.81"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO VENDA E PRÉ VENDA DE INGRESSOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INGRESSO PROMOCIONAL",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "14370.41"
+ },
+ "total_despesas": "14370.41",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14370.41",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "190.30"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM .",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "190.30",
+ "divisao": [
+  {
+   "clube": "ESRAMENDO",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-14370.41",
+   "desconto": null,
+   "liquido": "-14370.41"
+  }
+ ],
+ "emissao": null,
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

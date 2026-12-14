@@ -1,0 +1,72 @@
+{
+ "arquivo": "833504_r4-x-mixto-pb_205101678b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "19714",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "R4 - CE X MIXTO - PB",
+ "mandante": "R4 - CE",
+ "visitante": "MIXTO - PB",
+ "data": "2026-04-24",
+ "horario": "17:00",
+ "rodada": "5",
+ "num_jogo": "78",
+ "estadio": "MAURO SAMPAIO",
+ "cidade": "JUAZEIRO DO NORTE",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "12283.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "12283.60"
+ },
+ "total_despesas": "12283.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12283.60",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "R4 - CE",
+   "cnpj": "49.465.464/0001-62",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-12283.60"
+  },
+  {
+   "clube": "MIXTO - PB",
+   "cnpj": "21.423.953/0001-32",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/04/2026 13:32:17",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,140 @@
+{
+ "arquivo": "826228_cefama-x-flamengo-rj_561016100b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MA",
+ "federacao": "FEDERACAO MARANHENSE DE FUTEBOL",
+ "numero": "16157",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "CEFAMA - MA X FLAMENGO - RJ",
+ "mandante": "CEFAMA - MA",
+ "visitante": "FLAMENGO - RJ",
+ "data": "2024-06-26",
+ "horario": "15:00",
+ "rodada": "10",
+ "num_jogo": "100",
+ "estadio": "NHOZINHO SANTOS",
+ "cidade": "SAO LUIS",
+ "estadio_uf": "MA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO (SEM COBRANÇA PELOS ENTES PÚBLICOS)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO ARBITRAGEM",
+   "valor": "16.76"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS - 5% SOBRE A RENDA BRUTA",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "496.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA E SERVIÇO MÉDICO",
+   "valor": "950.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ANALISTA DE CAMPO [CBF]",
+   "valor": "505.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "355.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INSS - 20% SOBRE QUADRO MÓVEL (CLUBE)",
+   "valor": "96.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "5554.14"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL (CLUBE)",
+   "valor": "480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2190.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "16.76",
+  "B2": "0.00",
+  "B3": "13106.14"
+ },
+ "total_despesas": "13122.90",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13122.90",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "52.80"
+  }
+ ],
+ "total_descontos": "52.80",
+ "divisao": [
+  {
+   "clube": "CEFAMA - MA",
+   "cnpj": "15.063.252/0001-37",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13122.90"
+  },
+  {
+   "clube": "FLAMENGO - RJ",
+   "cnpj": "33.649.575/0001-99",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/06/2024 16:51:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

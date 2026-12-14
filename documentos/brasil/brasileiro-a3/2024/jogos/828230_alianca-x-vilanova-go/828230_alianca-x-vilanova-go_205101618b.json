@@ -1,0 +1,103 @@
+{
+ "arquivo": "828230_alianca-x-vilanova-go_205101618b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "15523",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ALIANÇA - GO X VILA NOVA - GO",
+ "mandante": "ALIANÇA - GO",
+ "visitante": "VILA NOVA - GO",
+ "data": "2024-04-27",
+ "horario": "15:30",
+ "rodada": "2",
+ "num_jogo": "18",
+ "estadio": "OLÍMPICO PEDRO LUDOVICO",
+ "cidade": "GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS DIÁRIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR E QUALITY MANAGER SEM COMPROVANTE",
+   "valor": "183.49"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS TAXA DE ARBITRAGENS, ASSISTENTES, ANALISTA CAMPO, VAR, QUALITY MANAGER E TSE",
+   "valor": "268.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIARIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR E QUALITY MANAGER COM COMPROVANTE",
+   "valor": "357.54"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIARIAS E TRANSPORTE ARBITRAGENS, ANALISTA CAMPO, VAR E QUALITY MANAGER SEM COMPROVANTE",
+   "valor": "917.46"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVICOS DE TERCEIROS (APOIO OPERACIONAL) NOTA FISCAL",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TAXA DE ARBITRAGENS, ASSISTENTES, ANALISTA CAMPO, VAR E QUALITY MANAGER",
+   "valor": "1340.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "3666.49"
+ },
+ "total_despesas": "3666.49",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3666.49",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - SOBRE ARBITRAGENS, ASSISTENTES, ANALISTA CAMPO, VAR E QUALITY MANAGER",
+   "valor": "115.22"
+  }
+ ],
+ "total_descontos": "115.22",
+ "divisao": [
+  {
+   "clube": "ALIANÇA - GO",
+   "cnpj": "00.167.460/0001-09",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3666.49"
+  },
+  {
+   "clube": "VILA NOVA - GO",
+   "cnpj": "01.669.316/0001-33",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/04/2024 14:59:56",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

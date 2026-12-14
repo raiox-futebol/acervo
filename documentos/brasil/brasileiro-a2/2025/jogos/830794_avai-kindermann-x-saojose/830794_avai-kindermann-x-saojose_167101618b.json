@@ -1,0 +1,118 @@
+{
+ "arquivo": "830794_avai-kindermann-x-saojose_167101618b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "17576",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "AVAÍ-KINDERMANN - SC X SÃO JOSE ESPORTE CLUBE SAF - SP",
+ "mandante": "AVAÍ-KINDERMANN - SC",
+ "visitante": "SÃO JOSE ESPORTE CLUBE SAF - SP",
+ "data": "2025-05-03",
+ "horario": "15:00",
+ "rodada": "3",
+ "num_jogo": "18",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 16,
+   "devolvidos": 0,
+   "vendidos": 16,
+   "preco": "20.00",
+   "arrecadacao": "320.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 108,
+   "devolvidos": 0,
+   "vendidos": 108,
+   "preco": "10.00",
+   "arrecadacao": "1080.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MENORES - INTEIRA",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 18,
+   "devolvidos": 0,
+   "vendidos": 18,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 162,
+  "devolvidos": 0,
+  "vendidos": 162
+ },
+ "receita_bruta": "1400.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "5.18"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "70.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1920.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5.18",
+  "B2": "70.00",
+  "B3": "1920.00"
+ },
+ "total_despesas": "1995.18",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-595.18",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "150.70"
+  }
+ ],
+ "total_descontos": "150.70",
+ "divisao": [
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-595.18"
+  },
+  {
+   "clube": "SÃO JOSE ESPORTE CLUBE SAF - SP",
+   "cnpj": "48.888.578/0001-52",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/05/2025 15:50:02",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

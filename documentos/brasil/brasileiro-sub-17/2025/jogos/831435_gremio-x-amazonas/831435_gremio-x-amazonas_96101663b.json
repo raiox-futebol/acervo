@@ -1,0 +1,119 @@
+{
+ "arquivo": "831435_gremio-x-amazonas_96101663b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "18394",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "GRÊMIO - RS X AMAZONIA FUTEBOL CLUBE - AM",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "AMAZONIA FUTEBOL CLUBE - AM",
+ "data": "2025-07-19",
+ "horario": "16:00",
+ "rodada": "6",
+ "num_jogo": "63",
+ "estadio": "AIRTON FERREIRA DA SILVA",
+ "cidade": "ELDORADO DO SUL",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 29,
+   "devolvidos": 0,
+   "vendidos": 29,
+   "preco": "5.00",
+   "arrecadacao": "145.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 29,
+  "devolvidos": 0,
+  "vendidos": 29
+ },
+ "receita_bruta": "145.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.93"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "7.25"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "7.25"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "603.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DIÁRIAS E TRANSPORTES NÃO COMPROVADOS DA ARBITRAGEM",
+   "valor": "32.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3015.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "3018.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.93",
+  "B2": "14.50",
+  "B3": "6668.20"
+ },
+ "total_despesas": "6683.63",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6538.63",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "259.05"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "24.00"
+  }
+ ],
+ "total_descontos": "283.05",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6538.63"
+  },
+  {
+   "clube": "AMAZONIA FUTEBOL CLUBE - AM",
+   "cnpj": "55.675.131/0001-60",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/07/2025 14:25:05",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

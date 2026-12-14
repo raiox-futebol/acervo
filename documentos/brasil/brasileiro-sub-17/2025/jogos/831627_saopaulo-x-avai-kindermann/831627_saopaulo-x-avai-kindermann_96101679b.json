@@ -1,0 +1,136 @@
+{
+ "arquivo": "831627_saopaulo-x-avai-kindermann_96101679b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "79/2025",
+ "competicao": "BRASILEIRO FEMININO SUB 17 - Amador",
+ "jogo": "São Paulo x A.E. Kindermann (SC)",
+ "mandante": "São Paulo",
+ "visitante": "A.E. Kindermann (SC)",
+ "data": "2025-08-02",
+ "horario": "19:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Pref. José Liberatti",
+ "cidade": "Osasco",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA OESTE - VENDA PROIBIDA",
+   "disponivel": 87,
+   "devolvidos": 0,
+   "vendidos": 87,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 87,
+  "devolvidos": 0,
+  "vendidos": 87
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Aluguel de Campo",
+   "valor": "4300.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "2.78"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "453.72"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "680.74"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "3400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "603.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "3718.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "774.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "734.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4302.78",
+  "B2": "453.72",
+  "B3": "9910.34"
+ },
+ "total_despesas": "14666.84",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14666.84",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "99.94"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São Paulo",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-14666.84",
+   "desconto": "0.00",
+   "liquido": "-14666.84"
+  },
+  {
+   "clube": "A.E. Kindermann (SC)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "08/08/2025 15:46",
+ "extras": {
+  "codigo_bf": "025180"
+ },
+ "avisos": [],
+ "conferencia": []
+}

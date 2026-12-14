@@ -1,0 +1,192 @@
+{
+ "arquivo": "823642_ferroviaria-x-corinthians_166101627b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "27/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Ferroviária x Corinthians",
+ "mandante": "Ferroviária",
+ "visitante": "Corinthians",
+ "data": "2023-03-20",
+ "horario": "20:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Fonte Luminosa",
+ "cidade": "Araraquara",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - - - Inteira",
+   "disponivel": 438,
+   "devolvidos": 0,
+   "vendidos": 438,
+   "preco": "10.00",
+   "arrecadacao": "4380.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 03 - VISITANTE - - - Meia",
+   "disponivel": 232,
+   "devolvidos": 0,
+   "vendidos": 232,
+   "preco": "5.00",
+   "arrecadacao": "1160.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - - - Inteira",
+   "disponivel": 385,
+   "devolvidos": 0,
+   "vendidos": 385,
+   "preco": "10.00",
+   "arrecadacao": "3850.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - - - Meia",
+   "disponivel": 228,
+   "devolvidos": 0,
+   "vendidos": 228,
+   "preco": "5.00",
+   "arrecadacao": "1140.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 04 - - - Sócio",
+   "disponivel": 2344,
+   "devolvidos": 0,
+   "vendidos": 2344,
+   "preco": "5.00",
+   "arrecadacao": "11720.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 3627,
+  "devolvidos": 0,
+  "vendidos": 3627
+ },
+ "receita_bruta": "22250.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "145.08"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "1143.91"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "1112.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulatório",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "823.95"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "5719.56"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Controladores de Acesso",
+   "valor": "967.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "1030.55"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "3890.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "650.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Locação de Equipamentos e Manutenção",
+   "valor": "180.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "160.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "145.08",
+  "B2": "2256.41",
+  "B3": "16021.06"
+ },
+ "total_despesas": "18422.55",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "3827.45",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "629.15"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Ferroviária",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "3827.45",
+   "desconto": "0.00",
+   "liquido": "3827.45"
+  }
+ ],
+ "emissao": "21/03/2023 16:14",
+ "extras": {
+  "codigo_bf": "005998"
+ },
+ "avisos": [
+  "divisão: linha não reconhecida: Corinthians - (%) 0,00 0,000 0,000 0,00"
+ ],
+ "conferencia": []
+}

@@ -1,0 +1,119 @@
+{
+ "arquivo": "830820_saojose-x-santos_167101644b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "44/2025",
+ "competicao": "BRASILEIRO FEMININO A-2 - Amador",
+ "jogo": "São José EC SAF x Santos",
+ "mandante": "São José EC SAF",
+ "visitante": "Santos",
+ "data": "2025-06-08",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "João do Pulo",
+ "cidade": "José dos Campos",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "912.91"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "6376.24"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO/DIRETOR DE JOGO",
+   "valor": "777.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Prestadores de Serviços - Diária, Alimentação e Transporte",
+   "valor": "915.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Quadro Móvel do Clube",
+   "valor": "2000.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "912.91",
+  "B3": "12969.59"
+ },
+ "total_despesas": "13882.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13882.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "São José EC SAF",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-13882.50",
+   "desconto": "0.00",
+   "liquido": "-13882.50"
+  },
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/06/2025 10:31",
+ "extras": {
+  "codigo_bf": "022512",
+  "receita_bruta": "inferida: sem linha TOTAIS, sem receitas e renda = -despesas"
+ },
+ "avisos": [],
+ "conferencia": []
+}

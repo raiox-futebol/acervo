@@ -1,0 +1,129 @@
+{
+ "arquivo": "819504_fluminense-rj-x-rbbragantino_167101647b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "03",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A2 - 2021",
+ "jogo": "FLUMINENSE FC X RED BULL BRAGANTINO",
+ "mandante": "FLUMINENSE FC",
+ "visitante": "RED BULL BRAGANTINO",
+ "data": "2021-05-30",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "LARANJEIRAS",
+ "cidade": "RIO E ical",
+ "estadio_uf": "RJ",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM =",
+   "valor": "455.04"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL",
+   "valor": "150.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ DESPESA OPERACIONAL",
+   "valor": "30.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DELEGADO =",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "IINSS 20% S/ DELEGADO",
+   "valor": "70.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,05)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TESTE CoviD",
+   "valor": "120.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "3450.24"
+ },
+ "total_despesas": "3450.24",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3450.24",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "113.30"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ OPERACIONAL",
+   "valor": "16.50"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ DELEGADO o",
+   "valor": "38.50"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "168.30",
+ "divisao": [
+  {
+   "clube": "FLUMINENSE FC",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-3450.24",
+   "desconto": null,
+   "liquido": "-3450.24"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-3450.24"
+ },
+ "avisos": [
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=974-1077): conferir",
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=1291-1396): conferir",
+  "OCR: somas não fecham e 0 leituras ambíguas (1 combinações): revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 1175.04 != total 3450.24",
+  "despesas: soma 1175.04 != total 3450.24"
+ ]
+}

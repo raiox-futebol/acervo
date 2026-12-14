@@ -1,0 +1,98 @@
+{
+ "arquivo": "815005_uda-x-cruzeiro-rn_167101625b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AL",
+ "federacao": "FEDERACAO ALAGOANA DE FUTEBOL",
+ "numero": "10502",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "UDA - AL X CRUZEIRO FUTEBOL CLUBE - RN",
+ "mandante": "UDA - AL",
+ "visitante": "CRUZEIRO FUTEBOL CLUBE - RN",
+ "data": "2020-10-28",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "25",
+ "estadio": "REI PELÉ",
+ "cidade": "MACEIO",
+ "estadio_uf": "AL",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "5300.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "320.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA ADMINISTRATIVA",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "5300.00",
+  "B3": "3620.00"
+ },
+ "total_despesas": "8920.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8920.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "103.40"
+  }
+ ],
+ "total_descontos": "103.40",
+ "divisao": [
+  {
+   "clube": "UDA - AL",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8920.00"
+  },
+  {
+   "clube": "CRUZEIRO FUTEBOL CLUBE - RN",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/10/2020 16:18:49",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

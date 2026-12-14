@@ -1,0 +1,108 @@
+{
+ "arquivo": "829332_fluminense-rj-x-cruzeiro-mg_166101616b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "02",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A1 2025",
+ "jogo": "FLUMINENSE FC X CRUZEIRO EC SAF",
+ "mandante": "FLUMINENSE FC",
+ "visitante": "CRUZEIRO EC SAF",
+ "data": "2025-03-26",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Moça Bonita",
+ "cidade": "Rio de Janeiro",
+ "estadio_uf": "RJ",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA FERJ",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 5% DECRETO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TAXA DE ARBITRAGEM",
+   "valor": "5735.35"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "635.27"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL E DELEGADO",
+   "valor": "990.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,032)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "7360.62"
+ },
+ "total_despesas": "7360.62",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7360.62",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "184.80"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "184.80",
+ "divisao": [
+  {
+   "clube": "FLUMINENSE FC",
+   "cnpj": null,
+   "percentual": null,
+   "valor": "-7360.62",
+   "desconto": null,
+   "liquido": "-7360.62"
+  }
+ ],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-7360.62",
+  "ocr_ajustes": "total retenções: 134.80 -> 184.80"
+ },
+ "avisos": [],
+ "conferencia": []
+}

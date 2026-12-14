@@ -1,0 +1,140 @@
+{
+ "arquivo": "825711_uberlandia-x-mixto-mt_205101649b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "14395",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "UBERLÂNDIA - MG X MIXTO - MT",
+ "mandante": "UBERLÂNDIA - MG",
+ "visitante": "MIXTO - MT",
+ "data": "2023-05-20",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "49",
+ "estadio": "PARQUE DO SABIÁ",
+ "cidade": "UBERLANDIA",
+ "estadio_uf": "MG",
+ "receitas": [
+  {
+   "localizacao": "CATIVA CADEIRA - CONVÊNIO - INTEIRA",
+   "disponivel": 500,
+   "devolvidos": 36,
+   "vendidos": 464,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 500,
+   "devolvidos": 410,
+   "vendidos": 90,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1000,
+  "devolvidos": 446,
+  "vendidos": 554
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "22.16"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "720.42"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "1388.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "3602.11"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "490.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "6940.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE [FEDERAÇÃO]",
+   "valor": "65.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1487.89"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "22.16",
+  "B3": "14693.42"
+ },
+ "total_despesas": "14715.58",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14715.58",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "287.77"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "122.09"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "715.39"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "1678.17"
+  }
+ ],
+ "total_descontos": "2803.42",
+ "divisao": [
+  {
+   "clube": "UBERLÂNDIA - MG",
+   "cnpj": "25.651.936/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-14715.58"
+  },
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/05/2023 15:55:07",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

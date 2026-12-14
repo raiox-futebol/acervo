@@ -1,0 +1,271 @@
+{
+ "arquivo": "823621_corinthians-x-ceara_16610166b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "6/2023",
+ "competicao": null,
+ "jogo": "Corinthians x Ceará (CE)",
+ "mandante": "Corinthians",
+ "visitante": "Ceará (CE)",
+ "data": "2023-02-25",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Francisco Ribeiro Nogueira",
+ "cidade": "Mogi das Cruzes",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA COBERTA - Inteira",
+   "disponivel": 63,
+   "devolvidos": 0,
+   "vendidos": 63,
+   "preco": "20.00",
+   "arrecadacao": "1260.00"
+  },
+  {
+   "localizacao": "CADEIRA COBERTA - Meia",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "10.00",
+   "arrecadacao": "20.00"
+  },
+  {
+   "localizacao": "CADEIRA COBERTA - Fiel Torcedor",
+   "disponivel": 634,
+   "devolvidos": 0,
+   "vendidos": 634,
+   "preco": "0.00",
+   "arrecadacao": "7152.00"
+  },
+  {
+   "localizacao": "SETOR A - Inteira",
+   "disponivel": 409,
+   "devolvidos": 0,
+   "vendidos": 409,
+   "preco": "15.00",
+   "arrecadacao": "6135.00"
+  },
+  {
+   "localizacao": "SETOR A - Meia",
+   "disponivel": 13,
+   "devolvidos": 0,
+   "vendidos": 13,
+   "preco": "7.50",
+   "arrecadacao": "97.50"
+  },
+  {
+   "localizacao": "SETOR A - Fiel Torcedor",
+   "disponivel": 1959,
+   "devolvidos": 0,
+   "vendidos": 1959,
+   "preco": "0.00",
+   "arrecadacao": "20676.00"
+  },
+  {
+   "localizacao": "SETOR B - Inteira",
+   "disponivel": 95,
+   "devolvidos": 0,
+   "vendidos": 95,
+   "preco": "15.00",
+   "arrecadacao": "1425.00"
+  },
+  {
+   "localizacao": "SETOR B - Meia",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "7.50",
+   "arrecadacao": "15.00"
+  },
+  {
+   "localizacao": "SETOR B - Fiel Torcedor",
+   "disponivel": 2019,
+   "devolvidos": 0,
+   "vendidos": 2019,
+   "preco": "0.00",
+   "arrecadacao": "21964.50"
+  },
+  {
+   "localizacao": "SETOR C - MANDANTE - Inteira",
+   "disponivel": 90,
+   "devolvidos": 0,
+   "vendidos": 90,
+   "preco": "15.00",
+   "arrecadacao": "1350.00"
+  },
+  {
+   "localizacao": "SETOR C - MANDANTE - Meia",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "7.50",
+   "arrecadacao": "15.00"
+  },
+  {
+   "localizacao": "SETOR C - MANDANTE - Fiel Torcedor",
+   "disponivel": 1407,
+   "devolvidos": 0,
+   "vendidos": 1407,
+   "preco": "0.00",
+   "arrecadacao": "14484.00"
+  },
+  {
+   "localizacao": "SETOR C - VISITANTE - VENDA PROIBIDA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 6725,
+  "devolvidos": 0,
+  "vendidos": 6725
+ },
+ "receita_bruta": "74594.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "269.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "988.16"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "3729.70"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "5878.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2255.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4940.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Controladores de Acesso",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "1152.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Funcionários",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Geradores",
+   "valor": "2200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "1937.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "3075.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "350.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "269.00",
+  "B2": "4717.86",
+  "B3": "23863.40"
+ },
+ "total_despesas": "28850.26",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "45743.74",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "78.76"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "45743.74",
+   "desconto": "9513.43",
+   "liquido": "36230.31"
+  }
+ ],
+ "emissao": "28/02/2023 15:07",
+ "extras": {
+  "codigo_bf": "005835"
+ },
+ "avisos": [
+  "divisão: linha não reconhecida: Ceará (CE) - (%) 0,00 0,000 0,000 0,00"
+ ],
+ "conferencia": [
+  "receita \"CADEIRA COBERTA - Fiel Torcedor\": 634 x 0.00 != 7152.00",
+  "receita \"SETOR A - Fiel Torcedor\": 1959 x 0.00 != 20676.00",
+  "receita \"SETOR B - Fiel Torcedor\": 2019 x 0.00 != 21964.50",
+  "receita \"SETOR C - MANDANTE - Fiel Torcedor\": 1407 x 0.00 != 14484.00"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "arquivo": "830796_vascodagama-x-botafogo-rj_167101620b.pdf",
+ "layout": "ferj_rj",
+ "uf": "RJ",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO ESTADO DO RIO DE JANEIRO",
+ "numero": "03",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A2 - 2025",
+ "jogo": "VASCO DA GAMA SAF X SAF BOTAFOGO",
+ "mandante": "VASCO DA GAMA SAF",
+ "visitante": "SAF BOTAFOGO",
+ "data": "2025-05-04",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "NIVALDO PEREIRA",
+ "cidade": "NOVA IGUACU",
+ "estadio_uf": "RJ",
+ "receitas": [
+  {
+   "localizacao": "GRATUIDADES POR FORÇA DE LEI",
+   "disponivel": 2,
+   "devolvidos": null,
+   "vendidos": null,
+   "preco": null,
+   "arrecadacao": null
+  }
+ ],
+ "total_publico": {},
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "DESPESAS",
+   "descricao": "INSS 20% S/ ARBITRAGEM",
+   "valor": "118.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "DESPESA OPERACIONAL E DELEGADO",
+   "valor": "990.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "TRANSPORTE QUADRO OPERACIONAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONTROLE E EXAME DE DOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "SEGURO PÚBLICO PRESENTE (0,032)",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESPESAS",
+   "descricao": "CONFECÇÃO DE INGRESSOS",
+   "valor": "0.00"
+  }
+ ],
+ "totais_grupos": {
+  "DESPESAS": "4175.50"
+ },
+ "total_despesas": "4175.50",
+ "grupos_total_despesas": [
+  "DESPESAS"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4175.50",
+ "descontos": [
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "INSS 11% S/ ARBITRAGEM",
+   "valor": "35.20"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "IRRF S/ ARBITRAGEM",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "RETENÇÕES",
+   "descricao": "oww",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": "35.20",
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "receita_inferida": "sem venda de ingressos",
+  "resultado_final": "-4175.50"
+ },
+ "avisos": [
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=1629-1848): conferir",
+  "OCR: itens de DESPESAS lidos de bloco sem grade (faixa y=1849-2233): conferir",
+  "OCR: nenhuma combinação de leituras fecha as somas: revisar"
+ ],
+ "conferencia": [
+  "grupo DESPESAS: soma 1108.00 != total 4175.50",
+  "despesas: soma 1108.00 != total 4175.50"
+ ]
+}

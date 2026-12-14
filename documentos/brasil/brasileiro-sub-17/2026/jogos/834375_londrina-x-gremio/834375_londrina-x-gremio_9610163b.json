@@ -1,0 +1,119 @@
+{
+ "arquivo": "834375_londrina-x-gremio_9610163b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PR",
+ "federacao": "FEDERACAO PARANAENSE DE FUTEBOL",
+ "numero": "20384",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "LONDRINA SAF - PR X GRÊMIO - RS",
+ "mandante": "LONDRINA SAF - PR",
+ "visitante": "GRÊMIO - RS",
+ "data": "2026-05-30",
+ "horario": "20:00",
+ "rodada": "1",
+ "num_jogo": "3",
+ "estadio": "DO CAFÉ",
+ "cidade": "LONDRINA",
+ "estadio_uf": "PR",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "34.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM,AUXILIARES , 4°ARB .ANALISTA DE CAMPO, OUTROS",
+   "valor": "170.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D",
+   "valor": "340.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "MODELO D [CBF]",
+   "valor": "1375.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "850.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERAÇÃO ARBITRAGEM PJ",
+   "valor": "7307.00"
+  },
+  {
+   "grupo": "B4",
+   "descricao": "REEMBOLSO CBF",
+   "valor": "8886.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "10246.40",
+  "B4": "8886.40"
+ },
+ "total_despesas": "10246.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": "-10246.40",
+ "renda_liquida": "-19132.80",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "18.70"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "93.50"
+  }
+ ],
+ "total_descontos": "112.20",
+ "divisao": [
+  {
+   "clube": "LONDRINA SAF - PR",
+   "cnpj": "54.564.029/0001-25",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "8886.40",
+   "liquido": "-19132.80"
+  },
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": "92.797.901/0001-74",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "02/06/2026 17:47:25",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

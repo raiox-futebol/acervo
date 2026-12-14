@@ -1,0 +1,113 @@
+{
+ "arquivo": "825612_uberlandia-x-vilanova-es_20510164b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "14143",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "UBERLÂNDIA - MG X VILA NOVA F. C. - ES",
+ "mandante": "UBERLÂNDIA - MG",
+ "visitante": "VILA NOVA F. C. - ES",
+ "data": "2023-04-22",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "4",
+ "estadio": "PARQUE DO SABIÁ",
+ "cidade": "UBERLANDIA",
+ "estadio_uf": "MG",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "896.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "1388.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "4482.59"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "6940.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "518.01"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "14225.12"
+ },
+ "total_despesas": "14225.12",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-14225.12",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "449.02"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "763.40"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "283.35"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE O QUADRO MÓVEL [FEDERAÇÃO]",
+   "valor": "233.61"
+  }
+ ],
+ "total_descontos": "1729.38",
+ "divisao": [
+  {
+   "clube": "UBERLÂNDIA - MG",
+   "cnpj": "25.651.936/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-14225.12"
+  },
+  {
+   "clube": "VILA NOVA F. C. - ES",
+   "cnpj": "11.911.462/0001-87",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/04/2023 16:44:07",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,209 @@
+{
+ "arquivo": "832346_bahia-x-palmeiras_166101676b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "19833",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "BAHIA - BA X PALMEIRAS - SP",
+ "mandante": "BAHIA - BA",
+ "visitante": "PALMEIRAS - SP",
+ "data": "2026-05-02",
+ "horario": "16:00",
+ "rodada": "9",
+ "num_jogo": "76",
+ "estadio": "ARENA FONTE NOVA",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "CORPORATIVO CADEIRA - - INTEIRA",
+   "disponivel": 108,
+   "devolvidos": 0,
+   "vendidos": 108,
+   "preco": "1.00",
+   "arrecadacao": "108.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - ESPECIAL INFERIOR - INTEIRA",
+   "disponivel": 307,
+   "devolvidos": 0,
+   "vendidos": 307,
+   "preco": "20.00",
+   "arrecadacao": "6140.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - ESPECIAL INFERIOR - MEIA",
+   "disponivel": 97,
+   "devolvidos": 0,
+   "vendidos": 97,
+   "preco": "10.00",
+   "arrecadacao": "970.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - ESPECIAL INFERIOR SÓCIO - INTEIRA",
+   "disponivel": 383,
+   "devolvidos": 0,
+   "vendidos": 383,
+   "preco": "10.00",
+   "arrecadacao": "3830.00"
+  },
+  {
+   "localizacao": "VISITANTE CADEIRA - INFERIOR - INTEIRA",
+   "disponivel": 19,
+   "devolvidos": 0,
+   "vendidos": 19,
+   "preco": "20.00",
+   "arrecadacao": "380.00"
+  },
+  {
+   "localizacao": "VISITANTE CADEIRA - INFERIOR - MEIA",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "10.00",
+   "arrecadacao": "60.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 920,
+  "devolvidos": 0,
+  "vendidos": 920
+ },
+ "receita_bruta": "11488.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "29.44"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "287.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL SOBRE RENDA BRUTA",
+   "valor": "574.40"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ABCD",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ARFOC",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1527.28"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "840.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "7636.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "19871.28"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM MÃO DE OBRA DO EXAME ANTIDOPING",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "902.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS ESTÁDIO",
+   "valor": "67713.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "2288.52"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "9973.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "4200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "29.44",
+  "B2": "861.60",
+  "B3": "114951.98"
+ },
+ "total_despesas": "115843.02",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-104355.02",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "462.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "148.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "210.00"
+  }
+ ],
+ "total_descontos": "820.00",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-104355.02"
+  },
+  {
+   "clube": "PALMEIRAS - SP",
+   "cnpj": "61.750.345/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/05/2026 11:27:04",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

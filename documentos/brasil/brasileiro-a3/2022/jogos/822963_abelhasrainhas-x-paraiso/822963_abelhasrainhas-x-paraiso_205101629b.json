@@ -1,0 +1,131 @@
+{
+ "arquivo": "822963_abelhasrainhas-x-paraiso_205101629b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "13229",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ABELHAS RAINHAS - PI X PARAÍSO ESPORTE CLUBE - TO",
+ "mandante": "ABELHAS RAINHAS - PI",
+ "visitante": "PARAÍSO ESPORTE CLUBE - TO",
+ "data": "2022-06-18",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "29",
+ "estadio": "LINDOLFO MONTEIRO",
+ "cidade": "TERESINA",
+ "estadio_uf": "PI",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 150,
+   "devolvidos": 135,
+   "vendidos": 15,
+   "preco": "10.00",
+   "arrecadacao": "150.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 40,
+   "devolvidos": 0,
+   "vendidos": 40,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 190,
+  "devolvidos": 135,
+  "vendidos": 55
+ },
+ "receita_bruta": "150.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.20"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "7.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "TAXA FFP",
+   "valor": "7.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES , DELEGADOS , FISCAIS",
+   "valor": "1030.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BILHETEIROS / PORTEIROS",
+   "valor": "870.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS DIARIA DA ARBITRAGEM",
+   "valor": "500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "INGRESSO PROMOCIONAL",
+   "valor": "100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.20",
+  "B2": "15.00",
+  "B3": "3000.00"
+ },
+ "total_despesas": "3017.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2867.20",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ABELHAS RAINHAS - PI",
+   "cnpj": "20.863.873/0001-35",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2867.20"
+  },
+  {
+   "clube": "PARAÍSO ESPORTE CLUBE - TO",
+   "cnpj": "26.752.964/0001-80",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/06/2022 14:59:46",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

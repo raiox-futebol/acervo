@@ -1,0 +1,836 @@
+{
+ "arquivo": "832399_corinthians-x-santos_1661016129se.pdf",
+ "campeonato": "Brasileiro Feminino - A1/2026",
+ "rodada": "15",
+ "num_jogo": 129,
+ "data": "2026-08-09",
+ "horario": "16:00",
+ "estadio": "Oswaldo Teixeira Duarte",
+ "cidade": "Sao Paulo",
+ "mandante": {
+  "clube": {
+   "nome": "Corinthians",
+   "uf": "SP"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Nicole",
+    "nome": "Nicole Ramos",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "555419",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Thais Regina",
+    "nome": "Thais Regina da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "459923",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Thais Fer ...",
+    "nome": "Thais Cristiane da S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "412300",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Jhonson",
+    "nome": "Ingrid Aparecida Bor ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "700685",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Gabi Zanotti",
+    "nome": "Gabriela Maria Zanot ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "378090",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Victoria",
+    "nome": "Victoria Kristine Al ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "414055",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "Fernandes",
+    "nome": "Giovanna Fernandes Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "670771",
+    "nome_truncado": false
+   },
+   {
+    "numero": 25,
+    "apelido": "Belen",
+    "nome": "Belen Aquino Moreira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "793987",
+    "nome_truncado": false
+   },
+   {
+    "numero": 27,
+    "apelido": "Duda Sampaio",
+    "nome": "Maria Eduarda Ferrei ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "589400",
+    "nome_truncado": true
+   },
+   {
+    "numero": 30,
+    "apelido": "Jaqueline",
+    "nome": "Jaqueline Ribeiro do ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540858",
+    "nome_truncado": true
+   },
+   {
+    "numero": 37,
+    "apelido": "Tamires Ca ...",
+    "nome": "Tamires Cassia Dias Gomes",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "190707",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Leticia",
+    "nome": "Leticia Izidoro Lima ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "338010",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Leticia Teles",
+    "nome": "Leticia Teles da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "549817",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Gisela",
+    "nome": "Gisela Robledo Gil",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "884479",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Ariel",
+    "nome": "Ariel Rodrigues Godoi",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "377963",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Ivana",
+    "nome": "Ivana Fuso",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "926951",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Leticia",
+    "nome": "Leticia Gabrielle Si ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "644645",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Paola",
+    "nome": "Paola Andrea Garcia ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "943754",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "Juju",
+    "nome": "Juliete Silva de Oliveira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357577",
+    "nome_truncado": false
+   },
+   {
+    "numero": 29,
+    "apelido": "Rhaizza",
+    "nome": "Rhaizza Sthefani Lui ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "649962",
+    "nome_truncado": true
+   },
+   {
+    "numero": 33,
+    "apelido": "Duda Mineira",
+    "nome": "Maria Eduarda Cordei ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671732",
+    "nome_truncado": true
+   },
+   {
+    "numero": 77,
+    "apelido": "Carol",
+    "nome": "Ana Caroline Nogueir ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "321108",
+    "nome_truncado": true
+   },
+   {
+    "numero": 99,
+    "apelido": "Erika",
+    "nome": "Erika Cristiano dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "190708",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Emily Alves Da Cunha Lima"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Jaqueline Bispo Ucella"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Paula Cardoso Benayon"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Joe Jose Montero Cuadros"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Liliane Simoes Da Cruz"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Renan Amaral Leite Junior"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Santos FC",
+   "uf": "SP"
+  },
+  "jogadoras": [
+   {
+    "numero": 31,
+    "apelido": "Taty Amaro",
+    "nome": "Tatyane Amaro Santos",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "428951",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Larissa Va ...",
+    "nome": "Larissa Vasconcelos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "669704",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "Rafaella",
+    "nome": "Rafaella Carmo Martins",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "567479",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Ana",
+    "nome": "Ana Alice Luciano da ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "378339",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Suzane",
+    "nome": "Suzane Lira Pires Cardozo",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "417278",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Carol Baiana",
+    "nome": "Ana Caroline Martins ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357420",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Larissa",
+    "nome": "Larissa Pereira da Cruz",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "305294",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Samara",
+    "nome": "Samara Venceslau Carneiro",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "740546",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Analuyza",
+    "nome": "Analuyza Oliveira Franca",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "616632",
+    "nome_truncado": false
+   },
+   {
+    "numero": 34,
+    "apelido": "Evelin",
+    "nome": "Evelin Bonifacio Nas ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "820124",
+    "nome_truncado": true
+   },
+   {
+    "numero": 97,
+    "apelido": "Katrine",
+    "nome": "Katrine da Silva Costa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "380407",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "May",
+    "nome": "Mayara Nabosne Harendt",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "638238",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Natalia",
+    "nome": "Natalia Carvalho da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "430909",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Isabela",
+    "nome": "Isabela Martins Cardoso",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "544795",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Ketlen",
+    "nome": "Ketlen Wiggers",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "190696",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Leticia Sa ...",
+    "nome": "Leticia Santos de Ol ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357243",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Mariana La ...",
+    "nome": "Mariana Valeria Larr ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "943760",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "Guyd",
+    "nome": "Ingryd Avancini",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540882",
+    "nome_truncado": false
+   },
+   {
+    "numero": 25,
+    "apelido": "Vivian",
+    "nome": "Vivian Cardoso dos Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "526972",
+    "nome_truncado": false
+   },
+   {
+    "numero": 27,
+    "apelido": "Carol Lara",
+    "nome": "Caroliny Lara da Sil ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "680582",
+    "nome_truncado": true
+   },
+   {
+    "numero": 29,
+    "apelido": "CURY",
+    "nome": "Anna Julia Lopes Cury",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "705361",
+    "nome_truncado": false
+   },
+   {
+    "numero": 35,
+    "apelido": "Luiza Saia",
+    "nome": "Luiza Maria Oliveira Saia",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "720944",
+    "nome_truncado": false
+   },
+   {
+    "numero": 70,
+    "apelido": "Yoreli",
+    "nome": "Hazleydi Yorely Rinc ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "411887",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Marcelo Maria Frigerio"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Bruno Barbosa Da Encarnacao"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "ABDEL SHADID EID VARGAS"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Erisvan Oliveira Correia"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Celso Antonio Da Silva Dos Santos"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Paulo Cesar Da Silva Rodrigues"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Francielly Fernanda Lima de Castro",
+   "categoria": "FEM",
+   "uf": "MG"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Veridiana Contiliani Bisco",
+   "categoria": "CD",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Anna Beatriz Scagnolato",
+   "categoria": "FEM",
+   "uf": "SP"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Talita Ximenes de Freitas",
+   "categoria": "FEM",
+   "uf": "SP"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "15:50",
+   "2T": "17:05"
+  },
+  "entrada_visitante": {
+   "1T": "15:50",
+   "2T": "17:03"
+  },
+  "inicio": {
+   "1T": "16:00",
+   "2T": "17:06"
+  },
+  "termino": {
+   "1T": "16:50",
+   "2T": "17:55"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "2 min",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "1 min"
+  },
+  "acrescimo": {
+   "1T": "5 min",
+   "2T": "4 min"
+  },
+  "placar_1t": [
+   2,
+   0
+  ],
+  "placar_final": [
+   4,
+   1
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "11:00",
+    "periodo": "1T",
+    "minuto": 11,
+    "acrescimo": null
+   },
+   "numero": 25,
+   "tipo": "NR",
+   "jogadora": "Belen Aquino Moreira",
+   "equipe": "Corinthians/SP"
+  },
+  {
+   "momento": {
+    "tempo": "+1",
+    "periodo": "1T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "numero": 5,
+   "tipo": "NR",
+   "jogadora": "Thais Cristiane da Silva Ferreira",
+   "equipe": "Corinthians/SP"
+  },
+  {
+   "momento": {
+    "tempo": "31:00",
+    "periodo": "2T",
+    "minuto": 31,
+    "acrescimo": null
+   },
+   "numero": 7,
+   "tipo": "NR",
+   "jogadora": "Gisela Robledo Gil",
+   "equipe": "Corinthians/SP"
+  },
+  {
+   "momento": {
+    "tempo": "33:00",
+    "periodo": "2T",
+    "minuto": 33,
+    "acrescimo": null
+   },
+   "numero": 7,
+   "tipo": "NR",
+   "jogadora": "Ketlen Wiggers",
+   "equipe": "Santos FC/SP"
+  },
+  {
+   "momento": {
+    "tempo": "+3",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 3
+   },
+   "numero": 29,
+   "tipo": "NR",
+   "jogadora": "Rhaizza Sthefani Luiz Cabral",
+   "equipe": "Corinthians/SP"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "05:00",
+    "periodo": "2T",
+    "minuto": 5,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 17,
+   "pessoa": "Victoria Kristine Albuquerque de Miranda",
+   "equipe": "Corinthians/SP",
+   "motivo": "A1.11. Golpear um adversário de maneira temerária na disputa da bola - Por golpear com o uso dos braços o rosto de uma adversária de maneira temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+01:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "cor": "amarelo",
+   "numero": 17,
+   "pessoa": "Analuyza Oliveira Franca",
+   "equipe": "Santos FC/SP",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Calçar uma adversária de maneira temerária na disputa da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Santos FC/SP",
+   "entrou_numero": 5,
+   "entrou": "Natalia Carvalho da Silva",
+   "saiu_numero": 8,
+   "saiu": "Suzane Lira Pires Cardozo"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Corinthians/SP",
+   "entrou_numero": 7,
+   "entrou": "Gisela Robledo Gil",
+   "saiu_numero": 9,
+   "saiu": "Ingrid Aparecida Borges de M..."
+  },
+  {
+   "momento": {
+    "tempo": "06:00",
+    "periodo": "2T",
+    "minuto": 6,
+    "acrescimo": null
+   },
+   "equipe": "Santos FC/SP",
+   "entrou_numero": 7,
+   "entrou": "Ketlen Wiggers",
+   "saiu_numero": 9,
+   "saiu": "Ana Caroline Martins Rodrigues"
+  },
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "equipe": "Corinthians/SP",
+   "entrou_numero": 29,
+   "entrou": "Rhaizza Sthefani Luiz Cabral",
+   "saiu_numero": 30,
+   "saiu": "Jaqueline Ribeiro dos Santos..."
+  },
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "equipe": "Corinthians/SP",
+   "entrou_numero": 13,
+   "entrou": "Ivana Fuso",
+   "saiu_numero": 23,
+   "saiu": "Giovanna Fernandes Silva"
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "equipe": "Corinthians/SP",
+   "entrou_numero": 19,
+   "entrou": "Leticia Gabrielle Silva Mont...",
+   "saiu_numero": 17,
+   "saiu": "Victoria Kristine Albuquerqu..."
+  },
+  {
+   "momento": {
+    "tempo": "25:00",
+    "periodo": "2T",
+    "minuto": 25,
+    "acrescimo": null
+   },
+   "equipe": "Santos FC/SP",
+   "entrou_numero": 18,
+   "entrou": "Leticia Santos de Oliveira",
+   "saiu_numero": 11,
+   "saiu": "Larissa Pereira da Cruz"
+  },
+  {
+   "momento": {
+    "tempo": "25:00",
+    "periodo": "2T",
+    "minuto": 25,
+    "acrescimo": null
+   },
+   "equipe": "Santos FC/SP",
+   "entrou_numero": 70,
+   "entrou": "Hazleydi Yorely Rincon Torres",
+   "saiu_numero": 97,
+   "saiu": "Katrine da Silva Costa"
+  },
+  {
+   "momento": {
+    "tempo": "25:00",
+    "periodo": "2T",
+    "minuto": 25,
+    "acrescimo": null
+   },
+   "equipe": "Santos FC/SP",
+   "entrou_numero": 19,
+   "entrou": "Mariana Valeria Larroquette",
+   "saiu_numero": 34,
+   "saiu": "Evelin Bonifacio Nascimento"
+  },
+  {
+   "momento": {
+    "tempo": "27:00",
+    "periodo": "2T",
+    "minuto": 27,
+    "acrescimo": null
+   },
+   "equipe": "Corinthians/SP",
+   "entrou_numero": 11,
+   "entrou": "Ariel Rodrigues Godoi",
+   "saiu_numero": 25,
+   "saiu": "Belen Aquino Moreira"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal.",
+ "motivo_atraso_acrescimos": "Atraso no reinício de jogo devido ao retorno tardio da equipe mandante.\nacréscimos devido aos atendimentos médico as atletas lesionadas e substituições.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "",
+ "publicacao": "09/08/2026 19:15",
+ "emissao": "09/08/2026 19:15",
+ "avisos": []
+}

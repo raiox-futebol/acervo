@@ -1,0 +1,136 @@
+{
+ "arquivo": "829432_realbrasilia-x-palmeiras_166101698b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "17940",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "REAL BRASÍLIA - DF X PALMEIRAS - SP",
+ "mandante": "REAL BRASÍLIA - DF",
+ "visitante": "PALMEIRAS - SP",
+ "data": "2025-06-07",
+ "horario": "21:00",
+ "rodada": "13",
+ "num_jogo": "98",
+ "estadio": "VALMIR BEZERRA",
+ "cidade": "GAMA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "OESTE ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 98,
+   "devolvidos": 0,
+   "vendidos": 98,
+   "preco": "20.00",
+   "arrecadacao": "1960.00"
+  },
+  {
+   "localizacao": "OESTE ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 39,
+   "devolvidos": 0,
+   "vendidos": 39,
+   "preco": "40.00",
+   "arrecadacao": "1560.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 137,
+  "devolvidos": 0,
+  "vendidos": 137
+ },
+ "receita_bruta": "3520.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.38"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "176.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "176.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS DESPESA SOBRE A REMUNERAÇÃO DO SUPERVISOR DE PROTOCOLO CBF",
+   "valor": "80.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "304.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1520.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM ARBITRAGEM SEM IMPOSTO",
+   "valor": "1390.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SUPERVISOR DE PROTOCOLO [CBF]",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2428.90"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.38",
+  "B2": "352.00",
+  "B3": "7442.90"
+ },
+ "total_despesas": "7799.28",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4279.28",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "REAL BRASÍLIA - DF",
+   "cnpj": "00.069.949/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4279.28"
+  },
+  {
+   "clube": "PALMEIRAS - SP",
+   "cnpj": "61.750.345/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/06/2025 13:59:18",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

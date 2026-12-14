@@ -1,0 +1,129 @@
+{
+ "arquivo": "830782_rionegro-x-vitoria-ba_16710166b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RR",
+ "federacao": "FEDERACAO RORAIMENSE DE FUTEBOL",
+ "numero": "17469",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ATLETICO RIO NEGRO CLUBE - RR X VITÓRIA - BA",
+ "mandante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "visitante": "VITÓRIA - BA",
+ "data": "2025-04-20",
+ "horario": "18:00",
+ "rodada": "1",
+ "num_jogo": "6",
+ "estadio": "CANARINHO",
+ "cidade": "BOA VISTA",
+ "estadio_uf": "RR",
+ "receitas": [
+  {
+   "localizacao": "CADEIRAS ARQUIBANCADA - ARQUIBANCADA CADEIRAS - INTEIRA",
+   "disponivel": 1000,
+   "devolvidos": 1000,
+   "vendidos": 0,
+   "preco": "20.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - AQUIBANCADA - MEIA",
+   "disponivel": 500,
+   "devolvidos": 372,
+   "vendidos": 128,
+   "preco": "10.00",
+   "arrecadacao": "1280.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1500,
+  "devolvidos": 1372,
+  "vendidos": 128
+ },
+ "receita_bruta": "1280.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "624.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BILHETEIROS / PORTEIROS",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "3123.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "480.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SONORIZAÇÃO / LOCUÇÃO / FOTO / FILMAGEM",
+   "valor": "1200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.10",
+  "B3": "9647.60"
+ },
+ "total_despesas": "9651.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8371.70",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8371.70"
+  },
+  {
+   "clube": "VITÓRIA - BA",
+   "cnpj": "15.217.003/0001-59",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "29/04/2025 17:20:11",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

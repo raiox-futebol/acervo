@@ -1,0 +1,773 @@
+{
+ "arquivo": "819954_athletico-pr-x-uda_1671016100se.pdf",
+ "campeonato": "Brasileiro Feminino - A2/2021",
+ "rodada": "2",
+ "num_jogo": 100,
+ "data": "2021-07-03",
+ "horario": "15:00",
+ "estadio": "Centro Administrativo e Técnico Alfredo Gottardi",
+ "cidade": "Curitiba",
+ "mandante": {
+  "clube": {
+   "nome": "Athletico Paranaense",
+   "uf": "PR"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Renata",
+    "nome": "Renata Gabriele Rodrigues",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "526001",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Bruna",
+    "nome": "Bruna Ferreira de Miranda",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304925",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Nayara",
+    "nome": "Nayara Rodrigues Pereira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "605753",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Lele",
+    "nome": "Leticia Cassiano Miranda",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "356888",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Paloma",
+    "nome": "Paloma Maciel",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "602933",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Milena",
+    "nome": "Milena Monteiro de A ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "582354",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Kembelly",
+    "nome": "Kembelly Felicio Campos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "588652",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Juliana",
+    "nome": "Juliana Souza de Oliveira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "543532",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "LETICIA PIRES",
+    "nome": "Leticia Pires dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "617764",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Rafa",
+    "nome": "Rafaela da Silva de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "431103",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Jó",
+    "nome": "Joyce Amara Custódio",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "526105",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Pietra",
+    "nome": "Pietra Caroline Mota ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "633766",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Bia",
+    "nome": "Beatriz Teixeira da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "669696",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Isa Leone",
+    "nome": "Isabelle Monique Leone",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "526046",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "SABRINA",
+    "nome": "Sabrina Pradella Moreira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "599359",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Ale",
+    "nome": "Alessandra da Rocha ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672479",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Julia",
+    "nome": "Julia Correia dos Anjos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "693851",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Isa Momesso",
+    "nome": "Isabela da Silva Momesso",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "556048",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Taina",
+    "nome": "Taina Eduarda Rezend ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "466683",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "ZAI",
+    "nome": "Zaildes Teixeira Matos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "591303",
+    "nome_truncado": false
+   },
+   {
+    "numero": 22,
+    "apelido": "Giba",
+    "nome": "Gislaine Ribeiro dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "693847",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "LUANA",
+    "nome": "Luana Santos Gonçalves",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "458962",
+    "nome_truncado": false
+   },
+   {
+    "numero": 24,
+    "apelido": "Dani Soares",
+    "nome": "Daniela Soares da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "438460",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Rosana Dos Santos Augusto"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Breno Basso"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Angelo Tadayochi Hanai Bortoli"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Juliano Boscaro Marsaro"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Rafael Linhares Da Silva"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Gabriel De Souza"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Uda",
+   "uf": "AL"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Jessica do ...",
+    "nome": "Jessica dos Santos Moura",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "519083",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Francyellen",
+    "nome": "Francyellen Calisto ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "556685",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "MARIANA",
+    "nome": "Mariana Lima da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "605807",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Nay",
+    "nome": "Nayara Virginia de Couto",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "588146",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "MARILENE",
+    "nome": "Marilene de Sousa Pereira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "687884",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Tamara",
+    "nome": "Tamara Alves dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "564521",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Maxciane",
+    "nome": "Maxciane Silva Costa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "395315",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "GISELE",
+    "nome": "Gisele Ferreira da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "639170",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Elizangela",
+    "nome": "Elizangela Maria dos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "390242",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Apoliana",
+    "nome": "Apoliana Vitoria de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "613676",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Aline",
+    "nome": "Aline dos Santos Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "388806",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "ANDRESSA",
+    "nome": "Andressa Silva Nascimento",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "595999",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "JULIA",
+    "nome": "Julia Leticia Barros ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "687882",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "DALLAS",
+    "nome": "Priscila Dallas Frei ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "383313",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "EDIVANIA",
+    "nome": "Edivania Lima Rodrigues",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "638762",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "CAMILY",
+    "nome": "Camily Victória Sant ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "695717",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "JOSIELE",
+    "nome": "Josiele Silva da Con ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "716104",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Maria Juliana De Oliveira Romao Da Silva"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Adeilson Cassimiro Da Silva"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Guilherme Leal Da Rocha"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Gustavo Iwanko Veloso"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Joao Victor Pereira Barbosa"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Henrique Jose Da Silva"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Maria Luiza Brandelero dos Santos",
+   "categoria": "BAS",
+   "uf": "PR"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Andrey Luiz de Freitas",
+   "categoria": "CD",
+   "uf": "PR"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Zacarias Chumlhak",
+   "categoria": "CD",
+   "uf": "PR"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Selma Rodrigues Medeiros",
+   "categoria": "FEM",
+   "uf": "PR"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Antonio Marcos Camargo de Andrade",
+   "categoria": "CBF",
+   "uf": "PR"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:55",
+   "2T": "16:03"
+  },
+  "entrada_visitante": {
+   "1T": "14:56",
+   "2T": "16:04"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:05"
+  },
+  "termino": {
+   "1T": "15:50",
+   "2T": "16:56"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "5 min",
+   "2T": "6 min"
+  },
+  "placar_1t": [
+   1,
+   0
+  ],
+  "placar_final": [
+   3,
+   0
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "+2",
+    "periodo": "1T",
+    "minuto": null,
+    "acrescimo": 2
+   },
+   "numero": 17,
+   "tipo": "NR",
+   "jogadora": "Joyce Amara Custódio",
+   "equipe": "Athletico Paranaense/PR"
+  },
+  {
+   "momento": {
+    "tempo": "25:00",
+    "periodo": "2T",
+    "minuto": 25,
+    "acrescimo": null
+   },
+   "numero": 7,
+   "tipo": "NR",
+   "jogadora": "Milena Monteiro de Almeida Rodrigues dos Santos",
+   "equipe": "Athletico Paranaense/PR"
+  },
+  {
+   "momento": {
+    "tempo": "44:00",
+    "periodo": "2T",
+    "minuto": 44,
+    "acrescimo": null
+   },
+   "numero": 19,
+   "tipo": "NR",
+   "jogadora": "Taina Eduarda Rezende Pereira",
+   "equipe": "Athletico Paranaense/PR"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "2T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Leticia Cassiano Miranda",
+   "equipe": "Athletico Paranaense/PR",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por dar uma entrada temerária contra uma adversária, na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "43:00",
+    "periodo": "1T",
+    "minuto": 43,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 14,
+   "pessoa": "Leticia Pires dos Santos",
+   "equipe": "Athletico Paranaense/PR",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Por dar uma entrada temerária contra uma adversária, na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "1T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 18,
+   "pessoa": "Elizangela Maria dos Santos",
+   "equipe": "Uda/AL",
+   "motivo": "A1.24. Outro motivo (somente neste caso, abriria um campo livre para o árbitro digitar o que quiser) - Por obstruir a passagem da adversária de forma temerária, na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "+4:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 4
+   },
+   "equipe": "Uda/AL",
+   "entrou_numero": 16,
+   "entrou": "Camily Victória Santos Silva",
+   "saiu_numero": 21,
+   "saiu": "Josiele Silva da Conceição"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Athletico Paranaense/PR",
+   "entrou_numero": 22,
+   "entrou": "Gislaine Ribeiro dos Santos ...",
+   "saiu_numero": 10,
+   "saiu": "Juliana Souza de Oliveira"
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "equipe": "Athletico Paranaense/PR",
+   "entrou_numero": 18,
+   "entrou": "Isabela da Silva Momesso",
+   "saiu_numero": 16,
+   "saiu": "Rafaela da Silva de Vargas"
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "equipe": "Athletico Paranaense/PR",
+   "entrou_numero": 20,
+   "entrou": "Zaildes Teixeira Matos",
+   "saiu_numero": 9,
+   "saiu": "Kembelly Felicio Campos"
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "equipe": "Athletico Paranaense/PR",
+   "entrou_numero": 8,
+   "entrou": "Isabelle Monique Leone",
+   "saiu_numero": 2,
+   "saiu": "Bruna Ferreira de Miranda"
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "2T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "equipe": "Uda/AL",
+   "entrou_numero": 21,
+   "entrou": "Josiele Silva da Conceição",
+   "saiu_numero": 11,
+   "saiu": "Maxciane Silva Costa"
+  },
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "2T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "equipe": "Uda/AL",
+   "entrou_numero": 10,
+   "entrou": "Priscila Dallas Freitas do N...",
+   "saiu_numero": 8,
+   "saiu": "Marilene de Sousa Pereira"
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "equipe": "Athletico Paranaense/PR",
+   "entrou_numero": 13,
+   "entrou": "Alessandra da Rocha Cordeiro...",
+   "saiu_numero": 6,
+   "saiu": "Paloma Maciel"
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "equipe": "Athletico Paranaense/PR",
+   "entrou_numero": 19,
+   "entrou": "Taina Eduarda Rezende Pereira",
+   "saiu_numero": 14,
+   "saiu": "Leticia Pires dos Santos"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "2T",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Uda/AL",
+   "entrou_numero": 3,
+   "entrou": "Andressa Silva Nascimento",
+   "saiu_numero": 2,
+   "saiu": "Francyellen Calisto de Araujo"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal.",
+ "motivo_atraso_acrescimos": "Houve um minuto de silencio devido as vitimas do covid 19, acréscimos devido a atendimento médico de atletas supostamente lesionadas e substituições.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nao houve.",
+ "publicacao": "03/07/2021 18:15",
+ "emissao": "03/07/2021 18:15",
+ "avisos": []
+}

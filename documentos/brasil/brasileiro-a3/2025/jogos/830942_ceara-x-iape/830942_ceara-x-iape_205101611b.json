@@ -1,0 +1,85 @@
+{
+ "arquivo": "830942_ceara-x-iape_205101611b.pdf",
+ "layout": "sistema_comum",
+ "uf": "CE",
+ "federacao": "FEDERACAO CEARENSE DE FUTEBOL",
+ "numero": "17414",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CEARÁ - CE X IAPE - MA",
+ "mandante": "CEARÁ - CE",
+ "visitante": "IAPE - MA",
+ "data": "2025-04-26",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "11",
+ "estadio": "CIDADE VOZÃO",
+ "cidade": "ITAITINGA",
+ "estadio_uf": "CE",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "8% - FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS",
+   "valor": "9587.20"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "9587.20"
+ },
+ "total_despesas": "9587.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9587.20",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "52.80"
+  }
+ ],
+ "total_descontos": "52.80",
+ "divisao": [
+  {
+   "clube": "CEARÁ - CE",
+   "cnpj": "07.369.226/0001-03",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9587.20"
+  },
+  {
+   "clube": "IAPE - MA",
+   "cnpj": "07.232.132/0001-98",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/04/2025 19:38:04",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

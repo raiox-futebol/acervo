@@ -1,0 +1,257 @@
+{
+ "arquivo": "823702_corinthians-x-santos_166101687b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "87/2023",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Corinthians x Santos",
+ "mandante": "Corinthians",
+ "visitante": "Santos",
+ "data": "2023-05-14",
+ "horario": "11:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Alfredo Schürig",
+ "cidade": "São Paulo",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "SETOR LESTE - Inteira",
+   "disponivel": 60,
+   "devolvidos": 0,
+   "vendidos": 60,
+   "preco": "20.00",
+   "arrecadacao": "1200.00"
+  },
+  {
+   "localizacao": "SETOR LESTE - Meia",
+   "disponivel": 3,
+   "devolvidos": 0,
+   "vendidos": 3,
+   "preco": "10.00",
+   "arrecadacao": "30.00"
+  },
+  {
+   "localizacao": "SETOR LESTE - Fiel Torcedor",
+   "disponivel": 512,
+   "devolvidos": 0,
+   "vendidos": 512,
+   "preco": "0.00",
+   "arrecadacao": "6896.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Inteira",
+   "disponivel": 283,
+   "devolvidos": 0,
+   "vendidos": 283,
+   "preco": "30.00",
+   "arrecadacao": "8490.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Meia",
+   "disponivel": 22,
+   "devolvidos": 0,
+   "vendidos": 22,
+   "preco": "15.00",
+   "arrecadacao": "330.00"
+  },
+  {
+   "localizacao": "SETOR NORTE - Fiel Torcedor",
+   "disponivel": 2935,
+   "devolvidos": 0,
+   "vendidos": 2935,
+   "preco": "0.00",
+   "arrecadacao": "53709.00"
+  },
+  {
+   "localizacao": "SETOR SUL - Inteira",
+   "disponivel": 112,
+   "devolvidos": 0,
+   "vendidos": 112,
+   "preco": "20.00",
+   "arrecadacao": "2240.00"
+  },
+  {
+   "localizacao": "SETOR SUL - Meia",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "10.00",
+   "arrecadacao": "60.00"
+  },
+  {
+   "localizacao": "SETOR SUL - Fiel Torcedor",
+   "disponivel": 543,
+   "devolvidos": 0,
+   "vendidos": 543,
+   "preco": "0.00",
+   "arrecadacao": "4848.00"
+  },
+  {
+   "localizacao": "TRIBUNA - Fiel Torcedor",
+   "disponivel": 137,
+   "devolvidos": 0,
+   "vendidos": 137,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 4613,
+  "devolvidos": 0,
+  "vendidos": 4613
+ },
+ "receita_bruta": "77803.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "147.62"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "901.26"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "3890.15"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "3386.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2255.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "183.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "4506.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "705.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "662.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ingressos e Controle de Acesso",
+   "valor": "6856.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Limpeza, Higienização e Sanitização",
+   "valor": "320.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Orientadores",
+   "valor": "320.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Prestadores de Serviços",
+   "valor": "50.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "2624.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "147.62",
+  "B2": "4791.41",
+  "B3": "22788.60"
+ },
+ "total_despesas": "27727.63",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "50075.37",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "314.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "50075.37",
+   "desconto": "2640.94",
+   "liquido": "47434.43"
+  },
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "0.000",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/05/2023 17:03",
+ "extras": {
+  "codigo_bf": "007193"
+ },
+ "avisos": [],
+ "conferencia": [
+  "receita \"SETOR LESTE - Fiel Torcedor\": 512 x 0.00 != 6896.00",
+  "receita \"SETOR NORTE - Fiel Torcedor\": 2935 x 0.00 != 53709.00",
+  "receita \"SETOR SUL - Fiel Torcedor\": 543 x 0.00 != 4848.00"
+ ]
+}

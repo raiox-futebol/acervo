@@ -1,0 +1,88 @@
+{
+ "arquivo": "813319_internacional-x-sport_166101646b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "8050",
+ "competicao": "BRASILEIRO FEMININO A-1 FEMININO",
+ "jogo": "INTERNACIONAL - RS X SPORT - PE",
+ "mandante": "INTERNACIONAL - RS",
+ "visitante": "SPORT - PE",
+ "data": "2019-04-27",
+ "horario": "14:00",
+ "rodada": "6",
+ "num_jogo": "46",
+ "estadio": "UNIVERSITÁRIO DA PUCRS",
+ "cidade": "PORTO ALEGRE",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "455.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2276.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1505.50"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "4236.70"
+ },
+ "total_despesas": "4236.70",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-4236.70",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "250.36"
+  }
+ ],
+ "total_descontos": "250.36",
+ "divisao": [
+  {
+   "clube": "INTERNACIONAL - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-4236.70"
+  },
+  {
+   "clube": "SPORT - PE",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/05/2019 14:47:53",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

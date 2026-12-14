@@ -1,0 +1,209 @@
+{
+ "arquivo": "824695_corinthians-x-coritiba_56101615b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "15/2023",
+ "competicao": "BRASILEIRO FEMININO SUB 20 - Amador",
+ "jogo": "Corinthians x Coritiba (PR)",
+ "mandante": "Corinthians",
+ "visitante": "Coritiba (PR)",
+ "data": "2023-03-22",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Francisco Ribeiro Nogueira",
+ "cidade": "Mogi das Cruzes",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA COBERTA - Fiel Torcedor",
+   "disponivel": 230,
+   "devolvidos": 0,
+   "vendidos": 230,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR A - Inteira",
+   "disponivel": 18,
+   "devolvidos": 0,
+   "vendidos": 18,
+   "preco": "10.00",
+   "arrecadacao": "180.00"
+  },
+  {
+   "localizacao": "SETOR A - Fiel Torcedor",
+   "disponivel": 1554,
+   "devolvidos": 0,
+   "vendidos": 1554,
+   "preco": "0.00",
+   "arrecadacao": "11872.00"
+  },
+  {
+   "localizacao": "SETOR B - Fiel Torcedor",
+   "disponivel": 297,
+   "devolvidos": 0,
+   "vendidos": 297,
+   "preco": "0.00",
+   "arrecadacao": "432.00"
+  },
+  {
+   "localizacao": "SETOR C - MANDANTE - Fiel Torcedor",
+   "disponivel": 34,
+   "devolvidos": 0,
+   "vendidos": 34,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "SETOR C - VISITANTE - VENDA PROIBIDA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 2163,
+  "devolvidos": 0,
+  "vendidos": 2163
+ },
+ "receita_bruta": "12484.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "Seguro Público Pagante - CBF",
+   "valor": "64.89"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "688.16"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS Renda Bruta",
+   "valor": "624.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Alimentação / Prest. Serviço / Staff / Policiamento",
+   "valor": "2010.42"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Ambulância",
+   "valor": "2255.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "449.44"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "3440.76"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Brigada de Incêndio - Bombeiro",
+   "valor": "250.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Controladores de Acesso",
+   "valor": "1620.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Delegado",
+   "valor": "777.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Equipe de Apoio",
+   "valor": "943.10"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Gandulas e Maqueiros",
+   "valor": "320.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Segurança Privada",
+   "valor": "1640.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Sonorização",
+   "valor": "300.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "64.89",
+  "B2": "1312.36",
+  "B3": "14005.82"
+ },
+ "total_despesas": "15383.07",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2899.07",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "321.85"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Corinthians",
+   "cnpj": null,
+   "percentual": "100.000",
+   "valor": "-2899.07",
+   "desconto": "745.10",
+   "liquido": "-3644.17"
+  },
+  {
+   "clube": "Coritiba (PR)",
+   "cnpj": null,
+   "percentual": "0.000",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "23/03/2023 14:31",
+ "extras": {
+  "codigo_bf": "006013"
+ },
+ "avisos": [],
+ "conferencia": [
+  "receita \"SETOR A - Fiel Torcedor\": 1554 x 0.00 != 11872.00",
+  "receita \"SETOR B - Fiel Torcedor\": 297 x 0.00 != 432.00"
+ ]
+}

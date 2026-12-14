@@ -1,0 +1,126 @@
+{
+ "arquivo": "829237_realbrasilia-x-corinthians_16610163b.pdf",
+ "layout": "sistema_comum",
+ "uf": "DF",
+ "federacao": "FEDERAÇÃO DE FUTEBOL DO DISTRITO FEDERAL",
+ "numero": "17230",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "REAL BRASÍLIA - DF X CORINTHIANS - SP",
+ "mandante": "REAL BRASÍLIA - DF",
+ "visitante": "CORINTHIANS - SP",
+ "data": "2025-03-24",
+ "horario": "19:00",
+ "rodada": "1",
+ "num_jogo": "3",
+ "estadio": "VALMIR BEZERRA",
+ "cidade": "GAMA",
+ "estadio_uf": "DF",
+ "receitas": [
+  {
+   "localizacao": "OESTE ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 299,
+   "devolvidos": 0,
+   "vendidos": 299,
+   "preco": "15.00",
+   "arrecadacao": "4485.00"
+  },
+  {
+   "localizacao": "OESTE ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 23,
+   "devolvidos": 0,
+   "vendidos": 23,
+   "preco": "30.00",
+   "arrecadacao": "690.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 322,
+  "devolvidos": 0,
+  "vendidos": 322
+ },
+ "receita_bruta": "5175.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "ALUGUEL DE CAMPO",
+   "valor": "2000.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "10.30"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "258.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "258.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "566.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2830.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1921.30"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2010.30",
+  "B2": "517.50",
+  "B3": "6637.30"
+ },
+ "total_despesas": "9165.10",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3990.10",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "REAL BRASÍLIA - DF",
+   "cnpj": "00.069.949/0001-48",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3990.10"
+  },
+  {
+   "clube": "CORINTHIANS - SP",
+   "cnpj": "61.902.722/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/04/2025 15:11:53",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

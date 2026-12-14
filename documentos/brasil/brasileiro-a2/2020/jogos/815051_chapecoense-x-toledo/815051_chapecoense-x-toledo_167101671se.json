@@ -1,0 +1,739 @@
+{
+ "arquivo": "815051_chapecoense-x-toledo_167101671se.pdf",
+ "campeonato": "Brasileiro Feminino - A2/2020",
+ "rodada": "4",
+ "num_jogo": 71,
+ "data": "2020-11-08",
+ "horario": "15:00",
+ "estadio": "Centro de Treinamento Água Amarela",
+ "cidade": "Chapeco",
+ "mandante": {
+  "clube": {
+   "nome": "Chapecoense",
+   "uf": "SC"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Leilane",
+    "nome": "Leilane Alves de Cas ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "679055",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Evelin",
+    "nome": "Evelin Luana Tosetto",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671135",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Caroline",
+    "nome": "Caroline dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "640105",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Patricia",
+    "nome": "Patricia Dewes Maldaner",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671132",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Bia",
+    "nome": "Beatriz Amaral Cardo ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "613052",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "LAIS",
+    "nome": "Lais Giacomel Sartori",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671123",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Giovana",
+    "nome": "Giovana Fernanda Soa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "682836",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Tati",
+    "nome": "Tatiane de Oliveira Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "600678",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "BRENDHA",
+    "nome": "Brendha Patricia Per ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671869",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "JOICE",
+    "nome": "Joice Eloise Assis Pires",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "644196",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Maiara",
+    "nome": "Maiara Carolina Niehues",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671614",
+    "nome_truncado": false
+   },
+   {
+    "numero": 1,
+    "apelido": "Jersia",
+    "nome": "Jersia Alves de Macedo",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "673785",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Ana",
+    "nome": "Ana Luiza Hansen Werlang",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "679087",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Estefhani",
+    "nome": "Estefhani Rita Guerrezi",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "696125",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Agatha",
+    "nome": "Agatha Allana Dadona",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "696120",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "Aline",
+    "nome": "Aline Pietrobiasi",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "696139",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Leticia",
+    "nome": "Leticia da Silva Caitano",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "696136",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Naiane",
+    "nome": "Naiane Gavineski Batista",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671622",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "CARIN",
+    "nome": "Carin Valesca de Qua ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "696124",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Nataliê",
+    "nome": "Nataliê Rodrigues",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "535846",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Auxiliar Técnico",
+    "nome": "Joao Romeu De Almeida Filho"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "ALEXANDRE GUARNIERI SCHNEIDER"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Francisco Douglas Peters"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Keyth Yagoh Da Silva Dos Santos"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Sinara Busatto Matana"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Toledo",
+   "uf": "PR"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "CLAUDIA",
+    "nome": "Claudia Luana de Oliveira",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "647792",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "VANDRESSA",
+    "nome": "Vandressa Carneiro",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "700677",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "KETLIN",
+    "nome": "Ketlin Rayne da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "651273",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "ANDRESSA",
+    "nome": "Andressa Naiara Frag ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "595656",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "BRUNA",
+    "nome": "Bruna Lisandra Tenut ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "638963",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "ANDRESSA",
+    "nome": "Andressa Aparecida M ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "613031",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "MAIARA",
+    "nome": "Maiara Fraga de Paula",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "595686",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "INGRID",
+    "nome": "Ingrid Aparecida Bor ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "700685",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "THAIS",
+    "nome": "Thais Cristina da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "614681",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "BRUNA",
+    "nome": "Bruna Mezalira Agostini",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "595662",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "ANDRESSA",
+    "nome": "Andressa Arno Pasin",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "636999",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "JULIANA",
+    "nome": "Juliana de Goes Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "637000",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "TATIANE",
+    "nome": "Tatiane Ganin Fernandes",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "637517",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "INGRID",
+    "nome": "Ingrid Mylena Mello ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "613035",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Shirley",
+    "nome": "Shirley Hamara Kuiav ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "638688",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "BEATRIZ",
+    "nome": "Beatriz Santos de Souza",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "700633",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "GRAZIELE",
+    "nome": "Graziele Aparecida d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "613544",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "VANESSA",
+    "nome": "Vanessa Arnaboldi",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "657210",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "JOYCE",
+    "nome": "Joyce Caroline Ferre ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "701644",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "Yasmin",
+    "nome": "Yasmin Fernandes de Matos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "679589",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Jaime Lira Leal Filho"
+   },
+   {
+    "funcao": "Auxiliar Técnico",
+    "nome": "Vania Possan Dulaba"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Ana Luiza Corazza Mendes"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Dilva Janning De Souza"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Richard Werner Floter",
+   "categoria": "CD",
+   "uf": "SC"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Alexandre Bittencourt",
+   "categoria": "CD",
+   "uf": "SC"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Jennifer Cassiane Soares",
+   "categoria": "FEM",
+   "uf": "SC"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Celio Amorim",
+   "categoria": "CD",
+   "uf": "SC"
+  },
+  {
+   "funcao": "Delegado Local",
+   "nome": "Sidinei Dal Piva",
+   "categoria": null,
+   "uf": null
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Marco Antônio Martins",
+   "categoria": "CBF",
+   "uf": "SC"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:52",
+   "2T": "16:00"
+  },
+  "entrada_visitante": {
+   "1T": "14:52",
+   "2T": "16:00"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:05"
+  },
+  "termino": {
+   "1T": "15:50",
+   "2T": "16:54"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "5 min",
+   "2T": "4 min"
+  },
+  "placar_1t": [
+   1,
+   1
+  ],
+  "placar_final": [
+   2,
+   3
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "22:00",
+    "periodo": "1T",
+    "minuto": 22,
+    "acrescimo": null
+   },
+   "numero": 13,
+   "tipo": "NR",
+   "jogadora": "Ingrid Aparecida Borges de Morais",
+   "equipe": "Toledo/PR"
+  },
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "1T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "numero": 3,
+   "tipo": "NR",
+   "jogadora": "Caroline dos Santos",
+   "equipe": "Chapecoense/SC"
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "2T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "numero": 7,
+   "tipo": "NR",
+   "jogadora": "Giovana Fernanda Soares dos Santos",
+   "equipe": "Chapecoense/SC"
+  },
+  {
+   "momento": {
+    "tempo": "40:00",
+    "periodo": "2T",
+    "minuto": 40,
+    "acrescimo": null
+   },
+   "numero": 14,
+   "tipo": "NR",
+   "jogadora": "Thais Cristina da Silva",
+   "equipe": "Toledo/PR"
+  },
+  {
+   "momento": {
+    "tempo": "44:00",
+    "periodo": "2T",
+    "minuto": 44,
+    "acrescimo": null
+   },
+   "numero": 21,
+   "tipo": "NR",
+   "jogadora": "Joyce Caroline Ferreira Manfio",
+   "equipe": "Toledo/PR"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "1T",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 2,
+   "pessoa": "Evelin Luana Tosetto",
+   "equipe": "Chapecoense/SC",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Calçar atleta adversario na disputa da bola de maneira temeraria.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "1T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 20,
+   "pessoa": "Andressa Arno Pasin",
+   "equipe": "Toledo/PR",
+   "motivo": "A1. Praticar uma das seguintes ações - Colocar a mão na bola na marcação do gol da equipe adversária.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "+01:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "cor": "amarelo",
+   "numero": 11,
+   "pessoa": "Maiara Fraga de Paula",
+   "equipe": "Toledo/PR",
+   "motivo": "A1.2. Dar ou tentar dar uma rasteira ou um calço em um adversário de maneira temerária na disputa da bola - Calçar atleta adversario na disputa da bola de maneira temeraria.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "+2:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 2
+   },
+   "equipe": "Chapecoense/SC",
+   "entrou_numero": 19,
+   "entrou": "Carin Valesca de Quadros do ...",
+   "saiu_numero": 2,
+   "saiu": "Evelin Luana Tosetto"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Toledo/PR",
+   "entrou_numero": 16,
+   "entrou": "Beatriz Santos de Souza",
+   "saiu_numero": 10,
+   "saiu": "Andressa Aparecida Martins"
+  },
+  {
+   "momento": {
+    "tempo": "13:00",
+    "periodo": "2T",
+    "minuto": 13,
+    "acrescimo": null
+   },
+   "equipe": "Chapecoense/SC",
+   "entrou_numero": 13,
+   "entrou": "Ana Luiza Hansen Werlang",
+   "saiu_numero": 5,
+   "saiu": "Beatriz Amaral Cardoso Pereira"
+  },
+  {
+   "momento": {
+    "tempo": "14:00",
+    "periodo": "2T",
+    "minuto": 14,
+    "acrescimo": null
+   },
+   "equipe": "Toledo/PR",
+   "entrou_numero": 21,
+   "entrou": "Joyce Caroline Ferreira Manfio",
+   "saiu_numero": 13,
+   "saiu": "Ingrid Aparecida Borges de M..."
+  },
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "2T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "equipe": "Chapecoense/SC",
+   "entrou_numero": 18,
+   "entrou": "Naiane Gavineski Batista",
+   "saiu_numero": 10,
+   "saiu": "Joice Eloise Assis Pires"
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "equipe": "Toledo/PR",
+   "entrou_numero": 23,
+   "entrou": "Yasmin Fernandes de Matos",
+   "saiu_numero": 16,
+   "saiu": "Beatriz Santos de Souza"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal.",
+ "motivo_atraso_acrescimos": "Acréscimos devido a substituições e retirada de atletas supostamente lesionados. foi respeitado ( hum ) minuto de silêncio em respeito as vitimas covid 19.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nada a relatar.",
+ "publicacao": "08/11/2020 17:36",
+ "emissao": "08/11/2020 17:36",
+ "avisos": []
+}

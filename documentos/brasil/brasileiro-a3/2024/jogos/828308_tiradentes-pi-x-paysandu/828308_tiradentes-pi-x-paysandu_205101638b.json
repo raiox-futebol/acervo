@@ -1,0 +1,114 @@
+{
+ "arquivo": "828308_tiradentes-pi-x-paysandu_205101638b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "15828",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "TIRADENTES - PI X PAYSANDU - PA",
+ "mandante": "TIRADENTES - PI",
+ "visitante": "PAYSANDU - PA",
+ "data": "2024-05-06",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "38",
+ "estadio": "LINDOLFO MONTEIRO",
+ "cidade": "TERESINA",
+ "estadio_uf": "PI",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "TAXA FFP",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO / LANCHE",
+   "valor": "4028.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES , DELEGADOS , FISCAIS",
+   "valor": "2915.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS QUADRO MÓVEL [F]",
+   "valor": "2943.14"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "PORTEIROS",
+   "valor": "1723.99"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "500.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "0.00",
+  "B3": "13210.13"
+ },
+ "total_despesas": "13210.13",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13210.13",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "TIRADENTES - PI",
+   "cnpj": "06.525.554/0001-99",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13210.13"
+  },
+  {
+   "clube": "PAYSANDU - PA",
+   "cnpj": "04.982.484/0001-72",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/05/2024 15:15:28",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

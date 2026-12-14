@@ -1,0 +1,243 @@
+{
+ "arquivo": "822484_santos-x-gremio_166101650b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "50/2022",
+ "competicao": "BRASILEIRO FEMININO A-1 - Amador",
+ "jogo": "Santos x Grêmio (RS)",
+ "mandante": "Santos",
+ "visitante": "Grêmio (RS)",
+ "data": "2022-04-25",
+ "horario": "20:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Urbano Caldeira",
+ "cidade": "Santos",
+ "estadio_uf": "SP",
+ "receitas": [
+  {
+   "localizacao": "Arquibancada Princesa Isabel/visitante - Inteira",
+   "disponivel": 9,
+   "devolvidos": 0,
+   "vendidos": 9,
+   "preco": "0.00",
+   "arrecadacao": "90.00"
+  },
+  {
+   "localizacao": "Arquibancada Princesa Isabel/visitante - Meia",
+   "disponivel": 2,
+   "devolvidos": 0,
+   "vendidos": 2,
+   "preco": "0.00",
+   "arrecadacao": "10.00"
+  },
+  {
+   "localizacao": "Arquibancada Tiradentes - Inteira",
+   "disponivel": 79,
+   "devolvidos": 0,
+   "vendidos": 79,
+   "preco": "0.00",
+   "arrecadacao": "790.00"
+  },
+  {
+   "localizacao": "Arquibancada Tiradentes - Meia",
+   "disponivel": 96,
+   "devolvidos": 0,
+   "vendidos": 96,
+   "preco": "0.00",
+   "arrecadacao": "480.00"
+  },
+  {
+   "localizacao": "Arquibancada Tiradentes - Sócio",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "0.00",
+   "arrecadacao": "100.00"
+  },
+  {
+   "localizacao": "Arquibancada Tiradentes - Pacote Smart",
+   "disponivel": 55,
+   "devolvidos": 0,
+   "vendidos": 55,
+   "preco": "0.00",
+   "arrecadacao": "275.00"
+  },
+  {
+   "localizacao": "Cadeira Cativa/esp. Princesa Isabel - Meia",
+   "disponivel": 213,
+   "devolvidos": 0,
+   "vendidos": 213,
+   "preco": "0.00",
+   "arrecadacao": "1065.00"
+  },
+  {
+   "localizacao": "Cadeira Social Dom Pedro - Inteira",
+   "disponivel": 182,
+   "devolvidos": 0,
+   "vendidos": 182,
+   "preco": "0.00",
+   "arrecadacao": "1820.00"
+  },
+  {
+   "localizacao": "Cadeira Social Dom Pedro - Meia",
+   "disponivel": 118,
+   "devolvidos": 0,
+   "vendidos": 118,
+   "preco": "0.00",
+   "arrecadacao": "590.00"
+  },
+  {
+   "localizacao": "Cadeira Social Dom Pedro - Sócio",
+   "disponivel": 61,
+   "devolvidos": 0,
+   "vendidos": 61,
+   "preco": "0.00",
+   "arrecadacao": "305.00"
+  },
+  {
+   "localizacao": "Cadeira Social Dom Pedro - Pacote Smart",
+   "disponivel": 130,
+   "devolvidos": 0,
+   "vendidos": 130,
+   "preco": "0.00",
+   "arrecadacao": "650.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 965,
+  "devolvidos": 0,
+  "vendidos": 965
+ },
+ "receita_bruta": "6175.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO PÚBLICO PAGANTE - CBF",
+   "valor": "38.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS ARBITRAGEM",
+   "valor": "980.98"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ALIMENTAÇÃO-PREST.SERVIÇOS/STAFF/POLICIAMENTO",
+   "valor": "2999.65"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "AMBULÂNCIA",
+   "valor": "3700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM",
+   "valor": "4904.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLADORES DE ACESSO",
+   "valor": "6075.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO",
+   "valor": "639.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EMISSÃO DE INGRESSOS",
+   "valor": "426.30"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "495.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "GERADORES",
+   "valor": "8395.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "5145.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "38.60",
+  "B2": "980.98",
+  "B3": "32779.85"
+ },
+ "total_despesas": "33799.43",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-27624.43",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS - QUADRO MOVEL FEDERAÇÃO LOCAL",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS EQUIPE DE ARBITRAGEM",
+   "valor": "257.38"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS PRESTADORES DE SERVIÇOS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS QUADRO MÓVEL CLUBE",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Santos",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": "-27624.43",
+   "desconto": "1150.00",
+   "liquido": "-28774.43"
+  },
+  {
+   "clube": "Grêmio (RS)",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": "0.00",
+   "desconto": null,
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "26/04/2022 12:30",
+ "extras": {
+  "codigo_bf": "000920"
+ },
+ "avisos": [],
+ "conferencia": [
+  "receita \"Arquibancada Princesa Isabel/visitante - Inteira\": 9 x 0.00 != 90.00",
+  "receita \"Arquibancada Princesa Isabel/visitante - Meia\": 2 x 0.00 != 10.00",
+  "receita \"Arquibancada Tiradentes - Inteira\": 79 x 0.00 != 790.00",
+  "receita \"Arquibancada Tiradentes - Meia\": 96 x 0.00 != 480.00",
+  "receita \"Arquibancada Tiradentes - Sócio\": 20 x 0.00 != 100.00",
+  "receita \"Arquibancada Tiradentes - Pacote Smart\": 55 x 0.00 != 275.00",
+  "receita \"Cadeira Cativa/esp. Princesa Isabel - Meia\": 213 x 0.00 != 1065.00",
+  "receita \"Cadeira Social Dom Pedro - Inteira\": 182 x 0.00 != 1820.00",
+  "receita \"Cadeira Social Dom Pedro - Meia\": 118 x 0.00 != 590.00",
+  "receita \"Cadeira Social Dom Pedro - Sócio\": 61 x 0.00 != 305.00",
+  "receita \"Cadeira Social Dom Pedro - Pacote Smart\": 130 x 0.00 != 650.00"
+ ]
+}

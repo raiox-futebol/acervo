@@ -1,0 +1,97 @@
+{
+ "arquivo": "826144_sport-x-cuiaba_56101616b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "15224",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "SPORT - PE X CUIABÁ SAF - MT",
+ "mandante": "SPORT - PE",
+ "visitante": "CUIABÁ SAF - MT",
+ "data": "2024-02-14",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "16",
+ "estadio": "BARBOSÃO",
+ "cidade": "CHÃ GRANDE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA CENTRAL ARQUIBANCADA - CREDENCIAMENTO - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 0,
+   "vendidos": 100,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 100,
+  "devolvidos": 0,
+  "vendidos": 100
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "3.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "566.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2830.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1724.86"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "3.20",
+  "B3": "5120.86"
+ },
+ "total_despesas": "5124.06",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5124.06",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "55.50"
+  }
+ ],
+ "total_descontos": "55.50",
+ "divisao": [
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5124.06"
+  },
+  {
+   "clube": "CUIABÁ SAF - MT",
+   "cnpj": "04.847.144/0001-39",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "16/02/2024 08:58:40",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

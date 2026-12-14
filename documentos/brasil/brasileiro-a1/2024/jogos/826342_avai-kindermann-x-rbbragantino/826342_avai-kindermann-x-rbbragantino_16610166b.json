@@ -1,0 +1,125 @@
+{
+ "arquivo": "826342_avai-kindermann-x-rbbragantino_16610166b.pdf",
+ "layout": "bordero_eletronico",
+ "uf": "SC",
+ "federacao": "FEDERAÇÃO CATARINENSE DE FUTEBOL",
+ "numero": "27.642",
+ "competicao": "CAMPEONATO BRASILEIRO FEMININO A1",
+ "jogo": "AVAÍ/KINDERMANN x RED BULL BRAGANTINO",
+ "mandante": "AVAÍ/KINDERMANN",
+ "visitante": "RED BULL BRAGANTINO",
+ "data": "2024-03-16",
+ "horario": null,
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": null,
+ "cidade": null,
+ "estadio_uf": null,
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA",
+   "disponivel": 40,
+   "devolvidos": 0,
+   "vendidos": 40,
+   "preco": "20.00",
+   "arrecadacao": "800.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - MEIA",
+   "disponivel": 109,
+   "devolvidos": 0,
+   "vendidos": 109,
+   "preco": "10.00",
+   "arrecadacao": "1090.00"
+  },
+  {
+   "localizacao": "MENORES",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  },
+  {
+   "localizacao": "NAO PAGANTES",
+   "disponivel": 60,
+   "devolvidos": 0,
+   "vendidos": 60,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 239,
+  "devolvidos": 0,
+  "vendidos": 239
+ },
+ "receita_bruta": "1890.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO DO PUBLICO PAGANTE NAC/INT",
+   "valor": "9.56"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS 5% SOBRE RECEITA BRUTA",
+   "valor": "94.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "SC CLUBES 1% DA RECEITA BRUTA",
+   "valor": "18.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "REMUNERACAO DO QUADRO MOVEL FCF - PJ",
+   "valor": "1920.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "9.56",
+  "B2": "113.40",
+  "B3": "1920.00"
+ },
+ "total_despesas": "2042.96",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-152.96",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração do Quadro Móvel Federação",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração do Quadro Móvel Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração da Arbitragem e Auxiliares da Arbitragem",
+   "valor": "297.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "INSS - 11% de desconto sobre a remuneração da mão de obra do Exame Anti-Doping",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [],
+ "emissao": null,
+ "extras": {
+  "jogo_prefixo": "1",
+  "cnpj_mandante": "01.661.916/0001-55",
+  "observacao": "ESTE BORDERO POSSUI PROFISSIONAIS ISENTOS"
+ },
+ "avisos": [],
+ "conferencia": []
+}

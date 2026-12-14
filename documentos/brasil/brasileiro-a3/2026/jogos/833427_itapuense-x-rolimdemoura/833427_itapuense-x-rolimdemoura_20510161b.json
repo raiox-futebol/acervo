@@ -1,0 +1,103 @@
+{
+ "arquivo": "833427_itapuense-x-rolimdemoura_20510161b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RO",
+ "federacao": "FEDERACAO DE FUTEBOL DO ESTADO DE RONDONIA",
+ "numero": "19330",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "DESPORTIVA ITAPUENSE - RO X ROLIM DE MOURA - RO",
+ "mandante": "DESPORTIVA ITAPUENSE - RO",
+ "visitante": "ROLIM DE MOURA - RO",
+ "data": "2026-03-22",
+ "horario": "17:00",
+ "rodada": "1",
+ "num_jogo": "1",
+ "estadio": "ALUIZIO FERREIRA",
+ "cidade": "PORTO VELHO",
+ "estadio_uf": "RO",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1364.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "140.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "6824.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "700.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "9028.80"
+ },
+ "total_despesas": "9028.80",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-9028.80",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "164.45"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "38.50"
+  }
+ ],
+ "total_descontos": "202.95",
+ "divisao": [
+  {
+   "clube": "DESPORTIVA ITAPUENSE - RO",
+   "cnpj": "60.498.274/0001-84",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-9028.80"
+  },
+  {
+   "clube": "ROLIM DE MOURA - RO",
+   "cnpj": "06.116.374/0001-53",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/04/2026 12:12:39",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

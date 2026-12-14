@@ -1,0 +1,773 @@
+{
+ "arquivo": "826157_cuiaba-x-cefama_56101629se.pdf",
+ "campeonato": "Brasileiro Feminino - Sub-20/2024",
+ "rodada": "3",
+ "num_jogo": 29,
+ "data": "2024-03-12",
+ "horario": "16:00",
+ "estadio": "Centro de Treinamento Manoel Dresch",
+ "cidade": "Cuiaba",
+ "mandante": {
+  "clube": {
+   "nome": "Cuiabá Saf",
+   "uf": "MT"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "Karol",
+    "nome": "Karolaine de Jesus S ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "721599",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "COSTINHA",
+    "nome": "Maria Clara Costa Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746458",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Leticia",
+    "nome": "Leticia dos Santos F ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "721592",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "ANNE",
+    "nome": "Anne Livia Ferreira ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "712750",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Julia Gabr ...",
+    "nome": "Julia Gabrielly Font ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "721557",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "ALANA",
+    "nome": "Alana Vivian de Oliv ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "721904",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Alysse",
+    "nome": "Alysse Andrielly Isi ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "800955",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "Marianna",
+    "nome": "Marianna Batista da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "699724",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Lethicia",
+    "nome": "Lethicia Livia Dias ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "709984",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "KELLY",
+    "nome": "Kelly Cristinny Pere ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "777399",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Elisa",
+    "nome": "Elisa Evilin Costa d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "721590",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "LARA COSTA",
+    "nome": "Lara Costa Gomes",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "817379",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "LAYSA",
+    "nome": "Laysa Ketilly Azeved ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "770754",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "mariana",
+    "nome": "Mariana Lins Araujo",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "745615",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Naomi",
+    "nome": "Naomi Marques Franz",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "745143",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "SHAYANE",
+    "nome": "Shayane Monick Feito ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "738494",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "Isa",
+    "nome": "Izabelly Souza Menes ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "783705",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "ANA CLARA",
+    "nome": "Ana Clara Moura da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "837923",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "ANA JULIA",
+    "nome": "Ana Julia Moura da Silva",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "837924",
+    "nome_truncado": false
+   },
+   {
+    "numero": 30,
+    "apelido": "ANNE",
+    "nome": "Anne Vitoria Lautens ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "776822",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Nildo Dantas Da Silva"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Luciano Alves Berte"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Thiago Emanoel Barbosa"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Carlos De Amorim Neto"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Paulo Cesar Da Silva Rodrigues"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Cefama",
+   "uf": "MA"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "JASMIM",
+    "nome": "Jasmim Viegas da Silva",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "778060",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "STEFANNY",
+    "nome": "Stefanny Geovana Rod ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "750770",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "ROSE",
+    "nome": "Rose Maria Ferreira Nunes",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749560",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "IZADORA",
+    "nome": "Izadora Stefany Sant ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749298",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Jadiane",
+    "nome": "Jadiane Lisboa Alves",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "762321",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "YASMIM",
+    "nome": "Yasmim de Jesus Pereira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749441",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "MARIA EUNICE",
+    "nome": "Maria Eunice do Patr ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "837419",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "DARLIANE",
+    "nome": "Darliane Ribeiro Serra",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "687776",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "TAMIRES",
+    "nome": "Tamires Rodrigues Pavao",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "816508",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "FRANCIELE",
+    "nome": "Franciele dos Reis d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "745195",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "KESLEM",
+    "nome": "Keslem Kawanny Ribei ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "818726",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "RAYLANE",
+    "nome": "Raylane da Silva Martins",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "816084",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "EDNA MONICK",
+    "nome": "Edna Monick Froz Serra",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "840164",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "Nathaly",
+    "nome": "Nathaly Cecilia Pinh ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "766018",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "AMANDA",
+    "nome": "Amanda Victoria Cruz ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "609117",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Maria Vitoria",
+    "nome": "Maria Vitoria Olivei ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "740889",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "ANA",
+    "nome": "Ana Beatriz Sarges Lucena",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "791057",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Naylana",
+    "nome": "Naylana Silmara de F ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "795882",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "EMILLY",
+    "nome": "Emilly Celine Dester ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "749295",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "LETICIA",
+    "nome": "Leticia Crislane Pai ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "836957",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Ary Ferreira De Sousa"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Francienne Pereira De Sousa"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Adelson De Souza Lopes"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Alessandra Oliveira Da Silva"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Luiz Paulo de Moura Pinheiro",
+   "categoria": "AB",
+   "uf": "MT"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Renan Antonio Angelim Rodrigues",
+   "categoria": "AB",
+   "uf": "MT"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Gustavo Anibal Silva Ribeiro Taques",
+   "categoria": "BAS",
+   "uf": "MT"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Jean Marcel Latorraca Ferreira",
+   "categoria": "CD",
+   "uf": "MT"
+  },
+  {
+   "funcao": "Delegado Local",
+   "nome": "Luiz Carlos Dorileo de Carvalho",
+   "categoria": null,
+   "uf": "MT"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Paulo Cesar Silva Faria",
+   "categoria": "CBF",
+   "uf": "MT"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "15:50",
+   "2T": "17:02"
+  },
+  "entrada_visitante": {
+   "1T": "15:50",
+   "2T": "17:02"
+  },
+  "inicio": {
+   "1T": "16:00",
+   "2T": "17:05"
+  },
+  "termino": {
+   "1T": "16:50",
+   "2T": "18:02"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "5 min",
+   "2T": "12 min"
+  },
+  "placar_1t": [
+   0,
+   1
+  ],
+  "placar_final": [
+   0,
+   1
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "10:00",
+    "periodo": "1T",
+    "minuto": 10,
+    "acrescimo": null
+   },
+   "numero": 7,
+   "tipo": "NR",
+   "jogadora": "Maria Eunice do Patrocinio Silva",
+   "equipe": "Cefama/MA"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "06:00",
+    "periodo": "2T",
+    "minuto": 6,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 16,
+   "pessoa": "Shayane Monick Feitosa de Lima",
+   "equipe": "Cuiabá Saf/MT",
+   "motivo": "A1.14. Atuar de maneira a mostrar desrespeito ao jogo - Por agarrar sua adversaria de maneira acintosa mostrando desrespeito ao jogo.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "08:00",
+    "periodo": "1T",
+    "minuto": 8,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 8,
+   "pessoa": "Marianna Batista da Silva",
+   "equipe": "Cuiabá Saf/MT",
+   "motivo": "A1.14. Atuar de maneira a mostrar desrespeito ao jogo - Por agarrar sua adversaria de maneira acintosa mostrando desrespeito ao jogo.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "07:00",
+    "periodo": "1T",
+    "minuto": 7,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 2,
+   "pessoa": "Stefanny Geovana Rodrigues Gonçalves",
+   "equipe": "Cefama/MA",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por agarrar sua adversaria impedindo um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "1T",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Jadiane Lisboa Alves",
+   "equipe": "Cefama/MA",
+   "motivo": "A1.14. Atuar de maneira a mostrar desrespeito ao jogo - Por agarrar sua adversaria de maneira acintosa mostrando desrespeito ao jogo.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "43:00",
+    "periodo": "2T",
+    "minuto": 43,
+    "acrescimo": null
+   },
+   "cor": "vermelho",
+   "numero": 4,
+   "pessoa": "Anne Livia Ferreira da Luz",
+   "equipe": "Cuiabá Saf/MT",
+   "motivo": "V1.7. Dar uma entrada contra um adversário com uso de força excessiva na disputa da bola CD V1.8. outro motivo (detalhar no campo expulsões) - Por dar um carrinho frontal, atingindo com as travas a perna de sua adversaria na disputa de bola, utilizando de força excessiva. a atleta recebeu atendimento medico e continou na partida, a atleta exulsa deixou o campo de jogo normalmente.",
+   "tipo_vermelho": "Cartão Vermelho Direto",
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Cuiabá Saf/MT",
+   "entrou_numero": 16,
+   "entrou": "Shayane Monick Feitosa de Lima",
+   "saiu_numero": 5,
+   "saiu": "Julia Gabrielly Fontes de So..."
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "1T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 17,
+   "entrou": "Ana Beatriz Sarges Lucena",
+   "saiu_numero": 11,
+   "saiu": "Keslem Kawanny Ribeiro da Si..."
+  },
+  {
+   "momento": {
+    "tempo": "28:00",
+    "periodo": "1T",
+    "minuto": 28,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 15,
+   "entrou": "Amanda Victoria Cruz dos San...",
+   "saiu_numero": 7,
+   "saiu": "Maria Eunice do Patrocinio S..."
+  },
+  {
+   "momento": {
+    "tempo": "08:00",
+    "periodo": "2T",
+    "minuto": 8,
+    "acrescimo": null
+   },
+   "equipe": "Cuiabá Saf/MT",
+   "entrou_numero": 17,
+   "entrou": "Izabelly Souza Meneses Leite - Stefanny Geovana Rodrigues G...",
+   "saiu_numero": null,
+   "saiu": ""
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "equipe": "Cuiabá Saf/MT",
+   "entrou_numero": 14,
+   "entrou": "Mariana Lins Araujo",
+   "saiu_numero": 3,
+   "saiu": "Leticia dos Santos Freitas"
+  },
+  {
+   "momento": {
+    "tempo": "21:00",
+    "periodo": "2T",
+    "minuto": 21,
+    "acrescimo": null
+   },
+   "equipe": "Cuiabá Saf/MT",
+   "entrou_numero": 15,
+   "entrou": "Naomi Marques Franz",
+   "saiu_numero": 7,
+   "saiu": "Alysse Andrielly Isidoro da ..."
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 14,
+   "entrou": "Nathaly Cecilia Pinheiro Pes...",
+   "saiu_numero": 9,
+   "saiu": "Tamires Rodrigues Pavao"
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 16,
+   "entrou": "Maria Vitoria Oliveira Cardoso",
+   "saiu_numero": 6,
+   "saiu": "Yasmim de Jesus Pereira"
+  },
+  {
+   "momento": {
+    "tempo": "24:00",
+    "periodo": "2T",
+    "minuto": 24,
+    "acrescimo": null
+   },
+   "equipe": "Cefama/MA",
+   "entrou_numero": 18,
+   "entrou": "Naylana Silmara de Freitas R...",
+   "saiu_numero": 17,
+   "saiu": "Ana Beatriz Sarges Lucena"
+  },
+  {
+   "momento": {
+    "tempo": "42:00",
+    "periodo": "2T",
+    "minuto": 42,
+    "acrescimo": null
+   },
+   "equipe": "Cuiabá Saf/MT",
+   "entrou_numero": 13,
+   "entrou": "Laysa Ketilly Azevedo Santos",
+   "saiu_numero": 8,
+   "saiu": "Marianna Batista da Silva"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal.",
+ "motivo_atraso_acrescimos": "Nao houve atrasos. acrescimos cedidos para repor tempo gasto com parada para hidratação (1º tempo), alem de substituições, atendimento medico a atletas\nsupostamente lesionadas e entrada da maca para remoção de atletas.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nada houve de anormal.",
+ "publicacao": "12/03/2024 20:33",
+ "emissao": "12/03/2024 20:33",
+ "avisos": []
+}

@@ -1,0 +1,98 @@
+{
+ "arquivo": "834882_realidadejovem-x-coritiba_2051016118b.pdf",
+ "layout": "fpf_sp",
+ "uf": "SP",
+ "federacao": "Federação Paulista de Futebol",
+ "numero": "118/2026",
+ "competicao": "Brasileiro Feminino A-3 - Amador",
+ "jogo": "Realidade Jovem x Coritiba SAF (PR)",
+ "mandante": "Realidade Jovem",
+ "visitante": "Coritiba SAF (PR)",
+ "data": "2026-08-08",
+ "horario": "15:00",
+ "rodada": null,
+ "num_jogo": null,
+ "estadio": "Benedito Teixeira",
+ "cidade": "José do Rio Preto",
+ "estadio_uf": "SP",
+ "receitas": [],
+ "total_publico": {},
+ "receita_bruta": "0",
+ "despesas": [
+  {
+   "grupo": "B2",
+   "descricao": "20% INSS Arbitragem",
+   "valor": "42.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem - Diária / Transporte",
+   "valor": "1961.60"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "Arbitragem, Assistentes e Delegados",
+   "valor": "10451.90"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B2": "42.00",
+  "B3": "12413.50"
+ },
+ "total_despesas": "12455.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-12455.50",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Equipe de Arbitragem",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Prestadores de Serviços",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Clube",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS Quadro Móvel - Federação Local",
+   "valor": "0.00"
+  }
+ ],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "Realidade Jovem",
+   "cnpj": null,
+   "percentual": "100",
+   "valor": "-12455.50",
+   "desconto": "0.00",
+   "liquido": "-12455.50"
+  },
+  {
+   "clube": "Coritiba SAF (PR)",
+   "cnpj": null,
+   "percentual": "0",
+   "valor": "0.00",
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "10/08/2026 12:21",
+ "extras": {
+  "codigo_bf": "034509"
+ },
+ "avisos": [],
+ "conferencia": []
+}

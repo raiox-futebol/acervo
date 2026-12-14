@@ -1,0 +1,108 @@
+{
+ "arquivo": "833496_araguari-x-realidadejovem_205101670b.pdf",
+ "layout": "sistema_comum",
+ "uf": "MG",
+ "federacao": "FEDERACAO MINEIRA DE FUTEBOL",
+ "numero": "19739",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "ARAGUARI A.C. - MG X REALIDADE JOVEM - SP",
+ "mandante": "ARAGUARI A.C. - MG",
+ "visitante": "REALIDADE JOVEM - SP",
+ "data": "2026-04-24",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "70",
+ "estadio": "ARENA FRIMISA",
+ "cidade": "SANTA LUZIA",
+ "estadio_uf": "MG",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "335.84"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "451.02"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM - PJ",
+   "valor": "1034.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1679.20"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "2255.12"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "730.80"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "6486.18"
+ },
+ "total_despesas": "6486.18",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6486.18",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "184.71"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "248.06"
+  }
+ ],
+ "total_descontos": "432.77",
+ "divisao": [
+  {
+   "clube": "ARAGUARI A.C. - MG",
+   "cnpj": "16.830.010/0001-94",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6486.18"
+  },
+  {
+   "clube": "REALIDADE JOVEM - SP",
+   "cnpj": "21.655.809/0001-21",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/04/2026 16:32:25",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

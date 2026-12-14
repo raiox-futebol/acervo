@@ -1,0 +1,116 @@
+{
+ "arquivo": "831381_rionegro-x-ferroviaria_9610169b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RR",
+ "federacao": "FEDERACAO RORAIMENSE DE FUTEBOL",
+ "numero": "18100",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "ATLETICO RIO NEGRO CLUBE - RR X FERROVIÁRIA - SP",
+ "mandante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "visitante": "FERROVIÁRIA - SP",
+ "data": "2025-06-15",
+ "horario": "17:00",
+ "rodada": "1",
+ "num_jogo": "9",
+ "estadio": "CANARINHO",
+ "cidade": "BOA VISTA",
+ "estadio_uf": "RR",
+ "receitas": [
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - CORTESIA - PACOTE",
+   "disponivel": 500,
+   "devolvidos": 220,
+   "vendidos": 280,
+   "preco": "0.00",
+   "arrecadacao": "0.01"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 500,
+  "devolvidos": 220,
+  "vendidos": 280
+ },
+ "receita_bruta": "0.01",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "8.96"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "560.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA CLUBE [MANDANTE]",
+   "valor": "2800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "EQUIPE DE APOIO",
+   "valor": "200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "220.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "460.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "1500.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "420.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "8.96",
+  "B3": "6360.00"
+ },
+ "total_despesas": "6368.96",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6368.95",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6368.95"
+  },
+  {
+   "clube": "FERROVIÁRIA - SP",
+   "cnpj": "06.020.811/0001-30",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/06/2025 11:18:11",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

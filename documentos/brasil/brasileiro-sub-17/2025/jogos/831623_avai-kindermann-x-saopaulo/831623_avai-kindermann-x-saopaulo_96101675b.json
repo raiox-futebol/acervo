@@ -1,0 +1,81 @@
+{
+ "arquivo": "831623_avai-kindermann-x-saopaulo_96101675b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "18447",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "AVAÍ-KINDERMANN - SC X SÃO PAULO - SP",
+ "mandante": "AVAÍ-KINDERMANN - SC",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2025-07-26",
+ "horario": "15:00",
+ "rodada": "1",
+ "num_jogo": "75",
+ "estadio": "CARLOS ALBERTO COSTA NEVES",
+ "cidade": "CACADOR",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 69,
+   "devolvidos": 0,
+   "vendidos": 69,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 69,
+  "devolvidos": 0,
+  "vendidos": 69
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.21"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "400.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.21",
+  "B3": "400.00"
+ },
+ "total_despesas": "402.21",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-402.21",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-402.21"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": "60.517.984/0001-04",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/07/2025 14:35:52",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

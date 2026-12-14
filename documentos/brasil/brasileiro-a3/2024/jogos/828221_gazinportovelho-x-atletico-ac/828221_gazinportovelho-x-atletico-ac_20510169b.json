@@ -1,0 +1,147 @@
+{
+ "arquivo": "828221_gazinportovelho-x-atletico-ac_20510169b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RO",
+ "federacao": "FEDERACAO DE FUTEBOL DO ESTADO DE RONDONIA",
+ "numero": "15492",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PORTO VELHO - RO X ATLÉTICO - AC",
+ "mandante": "PORTO VELHO - RO",
+ "visitante": "ATLÉTICO - AC",
+ "data": "2024-04-15",
+ "horario": "16:00",
+ "rodada": "1",
+ "num_jogo": "9",
+ "estadio": "ALUIZIO FERREIRA",
+ "cidade": "PORTO VELHO",
+ "estadio_uf": "RO",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - INTEIRAS - INTEIRA",
+   "disponivel": 30,
+   "devolvidos": 0,
+   "vendidos": 30,
+   "preco": "10.00",
+   "arrecadacao": "300.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - MEIA ENTRADA - MEIA",
+   "disponivel": 20,
+   "devolvidos": 0,
+   "vendidos": 20,
+   "preco": "5.00",
+   "arrecadacao": "100.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 50,
+  "devolvidos": 0,
+  "vendidos": 50
+ },
+ "receita_bruta": "400.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "20.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "20.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "ISS [RENDA BRUTA]",
+   "valor": "16.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "268.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "198.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1340.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "990.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA ADMINISTRATIVA",
+   "valor": "25.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "5561.40"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.60",
+  "B2": "56.00",
+  "B3": "8382.40"
+ },
+ "total_despesas": "8440.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-8040.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "57.20"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "108.90"
+  }
+ ],
+ "total_descontos": "166.10",
+ "divisao": [
+  {
+   "clube": "PORTO VELHO - RO",
+   "cnpj": "30.636.194/0001-87",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-8040.00"
+  },
+  {
+   "clube": "ATLÉTICO - AC",
+   "cnpj": "04.044.236/0001-80",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/04/2024 13:29:14",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

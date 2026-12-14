@@ -1,0 +1,237 @@
+{
+ "arquivo": "835302_bahia-x-corinthians_1661016163b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "21136",
+ "competicao": "BRASILEIRO FEMININO A1",
+ "jogo": "BAHIA - BA X CORINTHIANS - SP",
+ "mandante": "BAHIA - BA",
+ "visitante": "CORINTHIANS - SP",
+ "data": "2026-09-15",
+ "horario": "21:30",
+ "rodada": "1",
+ "num_jogo": "163",
+ "estadio": "ARENA FONTE NOVA",
+ "cidade": "SALVADOR",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "CADEIRA LESTE CADEIRA - CADEIRA LESTE SÓCIO TORCEDOR - INTEIRA",
+   "disponivel": 3098,
+   "devolvidos": 0,
+   "vendidos": 3098,
+   "preco": "20.00",
+   "arrecadacao": "61960.00"
+  },
+  {
+   "localizacao": "CORPORATIVO CADEIRA - - INTEIRA",
+   "disponivel": 327,
+   "devolvidos": 0,
+   "vendidos": 327,
+   "preco": "1.00",
+   "arrecadacao": "327.00"
+  },
+  {
+   "localizacao": "INFERIOR CADEIRA - CADEIRA ESPECIAL INFERIOR INTEIRA PROMOCIONAL - INTEIRA",
+   "disponivel": 1578,
+   "devolvidos": 0,
+   "vendidos": 1578,
+   "preco": "20.00",
+   "arrecadacao": "31560.00"
+  },
+  {
+   "localizacao": "INFERIOR ESPECIAL CADEIRA - CADEIRA ESPECIAL INFERIOR MEIA ENTRADA PROMOCIONAL - MEIA",
+   "disponivel": 321,
+   "devolvidos": 0,
+   "vendidos": 321,
+   "preco": "10.00",
+   "arrecadacao": "3210.00"
+  },
+  {
+   "localizacao": "INFERIOR ESPECIAL CADEIRA - CADEIRA ESPECIAL INFERIOR SOCIO 50% - MEIA",
+   "disponivel": 158,
+   "devolvidos": 0,
+   "vendidos": 158,
+   "preco": "5.00",
+   "arrecadacao": "790.00"
+  },
+  {
+   "localizacao": "VISITANTE CADEIRA - INFERIOR - INTEIRA",
+   "disponivel": 225,
+   "devolvidos": 0,
+   "vendidos": 225,
+   "preco": "20.00",
+   "arrecadacao": "4500.00"
+  },
+  {
+   "localizacao": "VISITANTE CADEIRA - INFERIOR - MEIA",
+   "disponivel": 51,
+   "devolvidos": 0,
+   "vendidos": 51,
+   "preco": "10.00",
+   "arrecadacao": "510.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 5758,
+  "devolvidos": 0,
+  "vendidos": 5758
+ },
+ "receita_bruta": "102857.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "184.26"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "2,5% - ISS [RENDA BRUTA]",
+   "valor": "2571.43"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "5142.85"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1894.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE DESIGNAÇÃO OFICIAL DA CBF/FBF (COORDENADORES E SUPERVISORES",
+   "valor": "410.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "1360.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "9470.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "17121.71"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESIGNAÇÃO OFICIAL DA CBF (COORDENADORES E SUPERVISORES)",
+   "valor": "2050.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA COM DESIGNAÇÃO OFICIAL DA CBF (COORDENADORES E SUPERVISORES)",
+   "valor": "328.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM LOGISTICAS DE ABITRAGEM",
+   "valor": "19591.80"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "1318.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS ESTÁDIO",
+   "valor": "48299.35"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "8910.86"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "11066.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "6800.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "184.26",
+  "B2": "7714.28",
+  "B3": "128619.72"
+ },
+ "total_despesas": "136518.26",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-33661.26",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "949.30"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A REMUNERAÇÃO DO(S) DESIGNADOS DA CBF/FBF",
+   "valor": "225.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "748.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "473.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A REMUNERAÇÃO DO(S) DESIGNADOS DA CBF/FBF",
+   "valor": "102.50"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "340.00"
+  }
+ ],
+ "total_descontos": "2838.80",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "49.723.699/0001-07",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-33661.26"
+  },
+  {
+   "clube": "CORINTHIANS - SP",
+   "cnpj": "61.902.722/0001-26",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "21/09/2026 10:33:25",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

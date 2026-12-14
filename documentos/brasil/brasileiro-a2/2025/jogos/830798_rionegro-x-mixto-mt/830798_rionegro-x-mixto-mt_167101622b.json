@@ -1,0 +1,137 @@
+{
+ "arquivo": "830798_rionegro-x-mixto-mt_167101622b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RR",
+ "federacao": "FEDERACAO RORAIMENSE DE FUTEBOL",
+ "numero": "17581",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "ATLETICO RIO NEGRO CLUBE - RR X MIXTO - MT",
+ "mandante": "ATLETICO RIO NEGRO CLUBE - RR",
+ "visitante": "MIXTO - MT",
+ "data": "2025-05-04",
+ "horario": "18:00",
+ "rodada": "3",
+ "num_jogo": "22",
+ "estadio": "CANARINHO",
+ "cidade": "BOA VISTA",
+ "estadio_uf": "RR",
+ "receitas": [
+  {
+   "localizacao": "CADEIRAS ARQUIBANCADA - ARQUIBANCADA CADEIRAS - INTEIRA",
+   "disponivel": 1000,
+   "devolvidos": 988,
+   "vendidos": 12,
+   "preco": "20.00",
+   "arrecadacao": "240.00"
+  },
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - AQUIBANCADA - MEIA",
+   "disponivel": 800,
+   "devolvidos": 731,
+   "vendidos": 69,
+   "preco": "10.00",
+   "arrecadacao": "690.00"
+  },
+  {
+   "localizacao": "GERAL CADEIRAS ARQUIBANCADA - CORTESIA - PACOTE",
+   "disponivel": 100,
+   "devolvidos": 40,
+   "vendidos": 60,
+   "preco": "0.00",
+   "arrecadacao": "0.01"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1900,
+  "devolvidos": 1759,
+  "vendidos": 141
+ },
+ "receita_bruta": "930.01",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "4.51"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "584.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BILHETEIROS / PORTEIROS",
+   "valor": "120.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS OPERACIONAIS",
+   "valor": "2920.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LIMPEZA E CONSERVAÇÃO",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POSTO MÉDICO, EQUIPE MÉDICA E AMBULÂNCIA",
+   "valor": "2100.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [CLUBE]",
+   "valor": "560.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "400.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "4.51",
+  "B3": "7684.00"
+ },
+ "total_despesas": "7688.51",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6758.50",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "ATLETICO RIO NEGRO CLUBE - RR",
+   "cnpj": "05.945.811/0001-89",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6758.50"
+  },
+  {
+   "clube": "MIXTO - MT",
+   "cnpj": "03.483.120/0001-85",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "09/05/2025 10:19:58",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

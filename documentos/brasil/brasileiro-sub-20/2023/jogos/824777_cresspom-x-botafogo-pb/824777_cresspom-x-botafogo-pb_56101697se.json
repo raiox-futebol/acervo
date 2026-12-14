@@ -1,0 +1,654 @@
+{
+ "arquivo": "824777_cresspom-x-botafogo-pb_56101697se.pdf",
+ "campeonato": "Brasileiro Feminino - Sub-20/2023",
+ "rodada": "10",
+ "num_jogo": 97,
+ "data": "2023-05-31",
+ "horario": "15:00",
+ "estadio": "Mª de Lourdes Abadia",
+ "cidade": "Ceilândia",
+ "mandante": {
+  "clube": {
+   "nome": "Cresspom",
+   "uf": "DF"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "CLARICE",
+    "nome": "Clarice Moreira Martins",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "754841",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Alice",
+    "nome": "Alice dos Santos Vieira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "676459",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Pamela",
+    "nome": "Pamela Eduarda Silva ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "710831",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "LUANA",
+    "nome": "Luana de Souza Ferrage",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "703424",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "THAINA",
+    "nome": "Thaina Soares dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "703044",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "MARIA",
+    "nome": "Maria Clara da Silva ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "806017",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "KEMILYN",
+    "nome": "Kemilyn Cristini da ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "676029",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "MYLENE",
+    "nome": "Mylene Maria Tereza ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "747500",
+    "nome_truncado": true
+   },
+   {
+    "numero": 40,
+    "apelido": "Rayane",
+    "nome": "Rayane Camille dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "721022",
+    "nome_truncado": false
+   },
+   {
+    "numero": 44,
+    "apelido": "Andreia",
+    "nome": "Andreia Barbosa de O ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "686469",
+    "nome_truncado": true
+   },
+   {
+    "numero": 99,
+    "apelido": "MI",
+    "nome": "Micheli Marques Assu ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "708266",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "JULIANA",
+    "nome": "Juliana Bispo Borges",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "799578",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "ALLANE",
+    "nome": "Allane de Araujo da Gama",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "761251",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "KETELLIN",
+    "nome": "Ketellin Christine d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "733357",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "RAFAELA",
+    "nome": "Rafaela Jamile da Co ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "708244",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Amanda",
+    "nome": "Amanda Gabriela dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "688905",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "THAMIRYS",
+    "nome": "Thamirys Bandiera de ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "716323",
+    "nome_truncado": true
+   },
+   {
+    "numero": 24,
+    "apelido": "MARIA",
+    "nome": "Maria Clara Ferreira ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "754915",
+    "nome_truncado": true
+   },
+   {
+    "numero": 41,
+    "apelido": "THALYA",
+    "nome": "Thalya Nascimento de ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "801819",
+    "nome_truncado": true
+   },
+   {
+    "numero": 45,
+    "apelido": "CARLA",
+    "nome": "Carla Rodrigues Samp ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "754250",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Jose Alcidio De Faria Resende"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Adao De Jesus Pereira"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Walter Rios Zambrana"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Silvio Furtado Gomes"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Álvaro De Cassio Campos Moreira"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Botafogo",
+   "uf": "PB"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Nanda",
+    "nome": "Fernanda Santos Freitas",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "631600",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "GABRIELA",
+    "nome": "Gabriela dos Santos ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "607875",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "MARIA LUIZA",
+    "nome": "Maria Luiza Ferreira ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "788542",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "MARIA DA GUIA",
+    "nome": "Maria da Guia Gomes ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "686305",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "KATIELE SA ...",
+    "nome": "Katiele Silva Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "644251",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "THAMIRES",
+    "nome": "Thamires Valeria de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "761232",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "fernanda",
+    "nome": "Maria Fernanda da Si ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "723018",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Tallia",
+    "nome": "Tallia dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "676241",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "ANDRESSA",
+    "nome": "Andressa Kewrem da S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746510",
+    "nome_truncado": true
+   },
+   {
+    "numero": 19,
+    "apelido": "Aissa",
+    "nome": "Aissa Santos de Farias",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672813",
+    "nome_truncado": false
+   },
+   {
+    "numero": 22,
+    "apelido": "JANIELY",
+    "nome": "Janiely Bernarda Lop ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "746785",
+    "nome_truncado": true
+   },
+   {
+    "numero": 1,
+    "apelido": "GRAZI",
+    "nome": "Grazielle Santos Goes",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "710524",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "GISLENE",
+    "nome": "Gislene Lopes dos Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "788527",
+    "nome_truncado": false
+   },
+   {
+    "numero": 14,
+    "apelido": "EDILEUZA",
+    "nome": "Edileuza Nascimento ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "796616",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "GRAZY",
+    "nome": "Grazielly dos Santos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "684225",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "RAYSSA",
+    "nome": "Rayssa Bernardo de Lima",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "805890",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "LUANA",
+    "nome": "Luana Noronha Dias F ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "796639",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "Jakeline",
+    "nome": "Jakeline da Silva Ro ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "745344",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "RAFAELLA",
+    "nome": "Rafaella do Nascimen ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "788536",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "MILLA",
+    "nome": "Camila Vitória da Si ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "796623",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Gleide Maria Costa Do Nascimento"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Leonardo Jose Saraiva Espindola"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Igor Borges Paulino Silva"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Matheus Paulo Andre Albuquerque Silva"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Evandro Gomes Da Silva"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Marcello Ruda Neves Ramos da Costa",
+   "categoria": "CD",
+   "uf": "DF"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "David Sousa Santana",
+   "categoria": "CD",
+   "uf": "DF"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Renato Gomes Tolentino",
+   "categoria": "AB",
+   "uf": "DF"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Matheus de Moraes Silva",
+   "categoria": "BAS",
+   "uf": "DF"
+  },
+  {
+   "funcao": "Delegado Local",
+   "nome": "Fabio Alves Ribeiro",
+   "categoria": "FD",
+   "uf": "DF"
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Jamir Carlos Garcez",
+   "categoria": "CBF",
+   "uf": "DF"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:50",
+   "2T": "15:58"
+  },
+  "entrada_visitante": {
+   "1T": "14:50",
+   "2T": "15:58"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:01"
+  },
+  "termino": {
+   "1T": "15:46",
+   "2T": "16:51"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "01 min",
+   "2T": "05 min"
+  },
+  "placar_1t": [
+   0,
+   0
+  ],
+  "placar_final": [
+   0,
+   0
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "26:00",
+    "periodo": "2T",
+    "minuto": 26,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Katiele Silva Santos",
+   "equipe": "Botafogo/PB",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Desaprovar com palavras as decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "1T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 2,
+   "pessoa": "Gabriela dos Santos Barreto",
+   "equipe": "Botafogo/PB",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Desaprovar com palavras as decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "INT",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "equipe": "Cresspom/DF",
+   "entrou_numero": 19,
+   "entrou": "Rafaela Jamile da Costa More...",
+   "saiu_numero": 23,
+   "saiu": "Mylene Maria Tereza Almeida"
+  },
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "equipe": "Cresspom/DF",
+   "entrou_numero": 24,
+   "entrou": "Maria Clara Ferreira Pinheiro",
+   "saiu_numero": 44,
+   "saiu": "Andreia Barbosa de Oliveira"
+  },
+  {
+   "momento": {
+    "tempo": "28:00",
+    "periodo": "2T",
+    "minuto": 28,
+    "acrescimo": null
+   },
+   "equipe": "Botafogo/PB",
+   "entrou_numero": 6,
+   "entrou": "Gislene Lopes dos Santos",
+   "saiu_numero": 3,
+   "saiu": "Maria Luiza Ferreira de Sousa"
+  },
+  {
+   "momento": {
+    "tempo": "28:00",
+    "periodo": "2T",
+    "minuto": 28,
+    "acrescimo": null
+   },
+   "equipe": "Botafogo/PB",
+   "entrou_numero": 18,
+   "entrou": "Jakeline da Silva Rodrigues",
+   "saiu_numero": 8,
+   "saiu": "Maria Fernanda da Silva Bern..."
+  },
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "2T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "equipe": "Cresspom/DF",
+   "entrou_numero": 14,
+   "entrou": "Ketellin Christine de Souza ...",
+   "saiu_numero": 19,
+   "saiu": "Rafaela Jamile da Costa More..."
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal.",
+ "motivo_atraso_acrescimos": "Acréscimos devido a avaliação de atletas, substituições e recuperação do tempo perdido com a bola fora de jogo.",
+ "observacoes_eventuais": "Nada houve de anormal.",
+ "relatorio_assistente": "Nada a relatar.",
+ "publicacao": "31/05/2023 17:55",
+ "emissao": "31/05/2023 17:55",
+ "avisos": []
+}

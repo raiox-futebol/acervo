@@ -1,0 +1,87 @@
+{
+ "arquivo": "833497_criciuma-x-coritiba_205101671b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "19723",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CRICIÚMA - SC X CORITIBA SAF - PR",
+ "mandante": "CRICIÚMA - SC",
+ "visitante": "CORITIBA SAF - PR",
+ "data": "2026-04-26",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "71",
+ "estadio": "CT ANTENOR ANGELONI (CRICIÚMA/SC)",
+ "cidade": "CURITIBA",
+ "estadio_uf": "PR",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 28,
+   "devolvidos": 0,
+   "vendidos": 28,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 28,
+  "devolvidos": 0,
+  "vendidos": 28
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.90",
+  "B3": "1200.00"
+ },
+ "total_despesas": "1200.90",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1200.90",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "116.60"
+  }
+ ],
+ "total_descontos": "116.60",
+ "divisao": [
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1200.90"
+  },
+  {
+   "clube": "CORITIBA SAF - PR",
+   "cnpj": "45.240.156/0001-88",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/04/2026 14:50:42",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

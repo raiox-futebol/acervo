@@ -1,0 +1,87 @@
+{
+ "arquivo": "834628_criciuma-x-realidadejovem_205101699b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "20152",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "CRICIÚMA - SC X REALIDADE JOVEM - SP",
+ "mandante": "CRICIÚMA - SC",
+ "visitante": "REALIDADE JOVEM - SP",
+ "data": "2026-05-18",
+ "horario": "18:00",
+ "rodada": "1",
+ "num_jogo": "99",
+ "estadio": "ESTÁDIO DA MONTANHA",
+ "cidade": "NOVA VENEZA",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 83,
+   "devolvidos": 0,
+   "vendidos": 83,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 83,
+  "devolvidos": 0,
+  "vendidos": 83
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.66"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1350.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.66",
+  "B3": "1350.00"
+ },
+ "total_despesas": "1352.66",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1352.66",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "55.00"
+  }
+ ],
+ "total_descontos": "55.00",
+ "divisao": [
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1352.66"
+  },
+  {
+   "clube": "REALIDADE JOVEM - SP",
+   "cnpj": "21.655.809/0001-21",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "18/05/2026 19:00:16",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

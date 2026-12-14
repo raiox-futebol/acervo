@@ -1,0 +1,88 @@
+{
+ "arquivo": "814055_gremio-x-america-mg_1671016112b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "8852",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "GRÊMIO - RS X AMERICA FC - MG",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "AMERICA FC - MG",
+ "data": "2019-07-20",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "112",
+ "estadio": "VIEIRÃO",
+ "cidade": "GRAVATAI",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "265.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "1325.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1435.15"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "3025.15"
+ },
+ "total_despesas": "3025.15",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3025.15",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "106.15"
+  }
+ ],
+ "total_descontos": "106.15",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3025.15"
+  },
+  {
+   "clube": "AMERICA FC - MG",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/07/2019 15:46:25",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

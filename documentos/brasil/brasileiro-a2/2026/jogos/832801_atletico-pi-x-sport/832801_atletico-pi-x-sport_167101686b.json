@@ -1,0 +1,137 @@
+{
+ "arquivo": "832801_atletico-pi-x-sport_167101686b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "20238",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "C.A.P. - PI X SPORT RECIFE - PE",
+ "mandante": "C.A.P. - PI",
+ "visitante": "SPORT RECIFE - PE",
+ "data": "2026-05-24",
+ "horario": "16:00",
+ "rodada": "11",
+ "num_jogo": "86",
+ "estadio": "LINDOLFO MONTEIRO",
+ "cidade": "TERESINA",
+ "estadio_uf": "PI",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 185,
+   "vendidos": 15,
+   "preco": "20.00",
+   "arrecadacao": "300.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 200,
+   "devolvidos": 32,
+   "vendidos": 168,
+   "preco": "10.00",
+   "arrecadacao": "1680.00"
+  },
+  {
+   "localizacao": "CADEIRA - CADEIRA - INTEIRA",
+   "disponivel": 100,
+   "devolvidos": 98,
+   "vendidos": 2,
+   "preco": "40.00",
+   "arrecadacao": "80.00"
+  },
+  {
+   "localizacao": "CADEIRA - CADEIRA - MEIA",
+   "disponivel": 100,
+   "devolvidos": 96,
+   "vendidos": 4,
+   "preco": "20.00",
+   "arrecadacao": "80.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 600,
+  "devolvidos": 411,
+  "vendidos": 189
+ },
+ "receita_bruta": "2140.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.05"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "9.45"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "107.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "TAXA FFP",
+   "valor": "107.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "COORDENADORES / ORGANIZADORES",
+   "valor": "700.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "350.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS QUADRO MÓVEL [F]",
+   "valor": "780.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "800.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "15.50",
+  "B2": "214.00",
+  "B3": "2630.00"
+ },
+ "total_despesas": "2859.50",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-719.50",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "C.A.P. - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-719.50"
+  },
+  {
+   "clube": "SPORT RECIFE - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "25/05/2026 16:22:35",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

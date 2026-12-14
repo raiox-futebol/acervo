@@ -1,0 +1,816 @@
+{
+ "arquivo": "823720_avai-kindermann-x-athletico-pr_1661016105se.pdf",
+ "campeonato": "Brasileiro Feminino - A1/2023",
+ "rodada": "14",
+ "num_jogo": 105,
+ "data": "2023-06-03",
+ "horario": "15:00",
+ "estadio": "Carlos Alberto Costa Neves",
+ "cidade": "Cacador",
+ "mandante": {
+  "clube": {
+   "nome": "Kindermann",
+   "uf": "SC"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "CATA",
+    "nome": "Catalina Perez Jaramillo",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "800540",
+    "nome_truncado": false
+   },
+   {
+    "numero": 2,
+    "apelido": "Raquel",
+    "nome": "Raquel dos Santos Sa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304928",
+    "nome_truncado": true
+   },
+   {
+    "numero": 3,
+    "apelido": "LIMPIA",
+    "nome": "Limpia Concepcion Fr ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "794104",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Veronica",
+    "nome": "Hilda Veronica River ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "447053",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Kamila",
+    "nome": "Kamila Santos de Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "326564",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "Rafaela",
+    "nome": "Rafaela Marques da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "338413",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Ximena",
+    "nome": "Ximena Daiana Velazc ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "714769",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Annaysa",
+    "nome": "Annaysa Cristyna Afo ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "526379",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "PAMELA",
+    "nome": "Pamela Santos dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "716312",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Simeia",
+    "nome": "Simeia Alves da Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "191047",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "BRENDHA",
+    "nome": "Brendha Patricia Per ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671869",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Beatriz",
+    "nome": "Beatriz Bueno Nicoleti",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "556052",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Tayane",
+    "nome": "Tayane Fabiano Belarmino",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "519922",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Thai",
+    "nome": "Thaicyane Vivian da ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "609674",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Luciene Ba ...",
+    "nome": "Luciene Nogueira da ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "459812",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "KAILA",
+    "nome": "Kaila Gomes Freire",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "683670",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Daniela",
+    "nome": "Daniela Medeiros Ven ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "535501",
+    "nome_truncado": true
+   },
+   {
+    "numero": 17,
+    "apelido": "LOURDES",
+    "nome": "Lourdes Adriana Gonz ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "794242",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "MIRIAM",
+    "nome": "Miriam Thais Werle",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "647345",
+    "nome_truncado": false
+   },
+   {
+    "numero": 25,
+    "apelido": "Lucilene",
+    "nome": "Lucilene Rodrigues d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "617963",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Carine Marla Bosetti"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Augusto Mattos Spinato"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Nabil Elias Bittar"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Mauricio Dos Santos"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Bianca Bernardes Blanger"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Liandra Mauryeli Chaves"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Athletico Paranaense",
+   "uf": "PR"
+  },
+  "jogadoras": [
+   {
+    "numero": 12,
+    "apelido": "Thais Helena",
+    "nome": "Thais Helena da Silva",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "191269",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "Nay",
+    "nome": "Nayara Rodrigues Pereira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "605753",
+    "nome_truncado": false
+   },
+   {
+    "numero": 5,
+    "apelido": "Paloma",
+    "nome": "Paloma Maciel",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "602933",
+    "nome_truncado": false
+   },
+   {
+    "numero": 6,
+    "apelido": "Thais",
+    "nome": "Thais Fernanda dos S ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "545791",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Rafinha",
+    "nome": "Ana Rafaela Hermes d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "544812",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Camila Pini",
+    "nome": "Camila Pini Caldas M ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "373527",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Thayslane",
+    "nome": "Thayslane Gomes Ferreira",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "650145",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Maiara",
+    "nome": "Maiara Fraga de Paula",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "595686",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Lilian",
+    "nome": "Lilian Ribeiro de Souza",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "390832",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Taina",
+    "nome": "Taina Eduarda Rezend ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "466683",
+    "nome_truncado": true
+   },
+   {
+    "numero": 20,
+    "apelido": "Joyce",
+    "nome": "Joyce de Andrade Sim ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "608566",
+    "nome_truncado": true
+   },
+   {
+    "numero": 24,
+    "apelido": "Yasmin Souza",
+    "nome": "Yasmin de Souza Batista",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "755675",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Nat",
+    "nome": "Nathalia Rodrigues Lopes",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "304853",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Veronica",
+    "nome": "Veronica Martins Marques",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "384518",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Hilary",
+    "nome": "Hillary Anaika Verga ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "648264",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Ellen",
+    "nome": "Ellen Nogueira Pereira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "388113",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Eduarda Tosti",
+    "nome": "Eduarda Tosti da Silveira",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "669699",
+    "nome_truncado": false
+   },
+   {
+    "numero": 21,
+    "apelido": "Jojo",
+    "nome": "Giovanna Gabriely Fe ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "605691",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "Iasmyn",
+    "nome": "Iasmyn Vitória Rosa ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "710479",
+    "nome_truncado": true
+   },
+   {
+    "numero": 23,
+    "apelido": "Dedê",
+    "nome": "Andressa dos Santos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "357074",
+    "nome_truncado": true
+   },
+   {
+    "numero": 26,
+    "apelido": "Isabela",
+    "nome": "Isabela Martins Cardoso",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "544795",
+    "nome_truncado": false
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Breno Basso"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Mateus Peres De Souza"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "Guilherme David Packer Rodrigues"
+   },
+   {
+    "funcao": "Treinador De Goleiros",
+    "nome": "Juliano Boscaro Marsaro"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Luiz Tiago Matias De Souza"
+   },
+   {
+    "funcao": "Fisioterapeuta",
+    "nome": "Luan Matheus Dos Santos Ferraz"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Jaqueline Blasius",
+   "categoria": "FEM",
+   "uf": "SC"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Dandara Jeane Gallon",
+   "categoria": "BAS",
+   "uf": "SC"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Raira Taciane Libardi Matana",
+   "categoria": "FEM",
+   "uf": "SC"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Julio Cesar Pfleger",
+   "categoria": "BAS",
+   "uf": "SC"
+  },
+  {
+   "funcao": "Delegado Local",
+   "nome": "Eliete Squerzzato",
+   "categoria": null,
+   "uf": null
+  },
+  {
+   "funcao": "Analista de Campo",
+   "nome": "Carlos Eduardo Vieira Areas",
+   "categoria": "CBF",
+   "uf": "SC"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "14:47",
+   "2T": "16:00"
+  },
+  "entrada_visitante": {
+   "1T": "14:47",
+   "2T": "16:00"
+  },
+  "inicio": {
+   "1T": "15:00",
+   "2T": "16:02"
+  },
+  "termino": {
+   "1T": "15:47",
+   "2T": "16:53"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "2 min",
+   "2T": "6 min"
+  },
+  "placar_1t": [
+   0,
+   0
+  ],
+  "placar_final": [
+   4,
+   0
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "09:00",
+    "periodo": "2T",
+    "minuto": 9,
+    "acrescimo": null
+   },
+   "numero": 20,
+   "tipo": "NR",
+   "jogadora": "Brendha Patricia Pereira dos Santos",
+   "equipe": "Kindermann/SC"
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "2T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "numero": 13,
+   "tipo": "NR",
+   "jogadora": "Pamela Santos dos Santos",
+   "equipe": "Kindermann/SC"
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "numero": 11,
+   "tipo": "PN",
+   "jogadora": "Annaysa Cristyna Afonso Silva",
+   "equipe": "Kindermann/SC"
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "2T",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "numero": 9,
+   "tipo": "NR",
+   "jogadora": "Thaicyane Vivian da Rocha Brant",
+   "equipe": "Kindermann/SC"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "17:00",
+    "periodo": "2T",
+    "minuto": 17,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 4,
+   "pessoa": "Nayara Rodrigues Pereira",
+   "equipe": "Athletico Paranaense/PR",
+   "motivo": "A1.12 Tentar golpear um adversário de maneira temerária na disputa da bola - Tentar golpear um adversário de maneira temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "2T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 18,
+   "pessoa": "Lilian Ribeiro de Souza",
+   "equipe": "Athletico Paranaense/PR",
+   "motivo": "A1.13. Dar uma entrada contra um adversário de maneira temerária na disputa da bola - Dar um entrada de maneira temerária contra um adversário na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "1T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 6,
+   "pessoa": "Thais Fernanda dos Santos Prado",
+   "equipe": "Athletico Paranaense/PR",
+   "motivo": "A1.4. Segurar um adversário por motivo tático para afastá-lo da bola - Por segurar um adversário em um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "1T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 7,
+   "pessoa": "Rafaela Marques da Silva",
+   "equipe": "Kindermann/SC",
+   "motivo": "A1.12 Tentar golpear um adversário de maneira temerária na disputa da bola - Tentar golpear um adversário de maneira temerária na disputa de bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "+1:00",
+    "periodo": "2T",
+    "minuto": null,
+    "acrescimo": 1
+   },
+   "equipe": "Kindermann/SC",
+   "entrou_numero": 6,
+   "entrou": "Tayane Fabiano Belarmino",
+   "saiu_numero": 4,
+   "saiu": "Hilda Veronica Riveros Izqui..."
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "1T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "equipe": "Athletico Paranaense/PR",
+   "entrou_numero": 26,
+   "entrou": "Isabela Martins Cardoso",
+   "saiu_numero": 7,
+   "saiu": "Ana Rafaela Hermes da Silva"
+  },
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "equipe": "Athletico Paranaense/PR",
+   "entrou_numero": 8,
+   "entrou": "Nathalia Rodrigues Lopes",
+   "saiu_numero": 11,
+   "saiu": "Thayslane Gomes Ferreira"
+  },
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "2T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "equipe": "Athletico Paranaense/PR",
+   "entrou_numero": 23,
+   "entrou": "Andressa dos Santos Soares",
+   "saiu_numero": 19,
+   "saiu": "Taina Eduarda Rezende Pereira"
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "equipe": "Kindermann/SC",
+   "entrou_numero": 17,
+   "entrou": "Lourdes Adriana Gonzalez Oli...",
+   "saiu_numero": 11,
+   "saiu": "Annaysa Cristyna Afonso Silva"
+  },
+  {
+   "momento": {
+    "tempo": "30:00",
+    "periodo": "2T",
+    "minuto": 30,
+    "acrescimo": null
+   },
+   "equipe": "Kindermann/SC",
+   "entrou_numero": 15,
+   "entrou": "Daniela Medeiros Venturini",
+   "saiu_numero": 5,
+   "saiu": "Kamila Santos de Lima"
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "2T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "equipe": "Athletico Paranaense/PR",
+   "entrou_numero": 22,
+   "entrou": "Iasmyn Vitória Rosa dos Sant...",
+   "saiu_numero": 18,
+   "saiu": "Lilian Ribeiro de Souza"
+  },
+  {
+   "momento": {
+    "tempo": "35:00",
+    "periodo": "2T",
+    "minuto": 35,
+    "acrescimo": null
+   },
+   "equipe": "Athletico Paranaense/PR",
+   "entrou_numero": 16,
+   "entrou": "Ellen Nogueira Pereira",
+   "saiu_numero": 20,
+   "saiu": "Joyce de Andrade Simao da Si..."
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "equipe": "Kindermann/SC",
+   "entrou_numero": 9,
+   "entrou": "Thaicyane Vivian da Rocha Br...",
+   "saiu_numero": 20,
+   "saiu": "Brendha Patricia Pereira dos..."
+  },
+  {
+   "momento": {
+    "tempo": "37:00",
+    "periodo": "2T",
+    "minuto": 37,
+    "acrescimo": null
+   },
+   "equipe": "Kindermann/SC",
+   "entrou_numero": 14,
+   "entrou": "Kaila Gomes Freire",
+   "saiu_numero": 13,
+   "saiu": "Pamela Santos dos Santos"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal.",
+ "motivo_atraso_acrescimos": "Acréscimos em função de atendimento a atletas supostamente lesionados, entrada da maca e substituições realizadas por ambas as equipes.",
+ "observacoes_eventuais": "Nada houve de anormal",
+ "relatorio_assistente": "",
+ "publicacao": "03/06/2023 17:27",
+ "emissao": "03/06/2023 17:27",
+ "avisos": []
+}

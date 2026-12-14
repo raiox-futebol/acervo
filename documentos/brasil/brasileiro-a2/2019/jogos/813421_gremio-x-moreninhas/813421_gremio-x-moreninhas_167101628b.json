@@ -1,0 +1,88 @@
+{
+ "arquivo": "813421_gremio-x-moreninhas_167101628b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "8060",
+ "competicao": "BRASILEIRO FEMININO A-2 FEMININO",
+ "jogo": "GRÊMIO - RS X MORENINHAS - MS",
+ "mandante": "GRÊMIO - RS",
+ "visitante": "MORENINHAS - MS",
+ "data": "2019-04-13",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "28",
+ "estadio": "VIEIRÃO",
+ "cidade": "GRAVATAI",
+ "estadio_uf": "RS",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "269.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "1345.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "1546.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "3160.60"
+ },
+ "total_despesas": "3160.60",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-3160.60",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "147.95"
+  }
+ ],
+ "total_descontos": "147.95",
+ "divisao": [
+  {
+   "clube": "GRÊMIO - RS",
+   "cnpj": null,
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-3160.60"
+  },
+  {
+   "clube": "MORENINHAS - MS",
+   "cnpj": null,
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "06/05/2019 18:04:38",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

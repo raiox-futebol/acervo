@@ -1,0 +1,114 @@
+{
+ "arquivo": "831426_adergs-x-sport_96101654b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "18315",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "ADERGS - RS X SPORT - PE",
+ "mandante": "ADERGS - RS",
+ "visitante": "SPORT - PE",
+ "data": "2025-07-12",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "54",
+ "estadio": "CAMPO ATLÉTICO TAPEJARENSE",
+ "cidade": "TAPEJARA",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 15,
+   "devolvidos": 0,
+   "vendidos": 15,
+   "preco": "5.00",
+   "arrecadacao": "75.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 15,
+  "devolvidos": 0,
+  "vendidos": 15
+ },
+ "receita_bruta": "75.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.48"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "3.75"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "3.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "560.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "2800.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "8021.50"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.48",
+  "B2": "7.50",
+  "B3": "11381.50"
+ },
+ "total_despesas": "11389.48",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-11314.48",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "308.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "IRRF SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "55.21"
+  }
+ ],
+ "total_descontos": "363.21",
+ "divisao": [
+  {
+   "clube": "ADERGS - RS",
+   "cnpj": "16.844.760/0001-15",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-11314.48"
+  },
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "15/07/2025 13:48:39",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

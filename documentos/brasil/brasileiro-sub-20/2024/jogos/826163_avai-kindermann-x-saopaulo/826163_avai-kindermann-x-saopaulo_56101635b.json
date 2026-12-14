@@ -1,0 +1,102 @@
+{
+ "arquivo": "826163_avai-kindermann-x-saopaulo_56101635b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "15404",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "AVAÍ-KINDERMANN - SC X SÃO PAULO - SP",
+ "mandante": "AVAÍ-KINDERMANN - SC",
+ "visitante": "SÃO PAULO - SP",
+ "data": "2024-03-22",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "35",
+ "estadio": "JOÃO MARCATTO",
+ "cidade": "JARAGUA DO SUL",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 42,
+   "devolvidos": 0,
+   "vendidos": 42,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 42,
+  "devolvidos": 0,
+  "vendidos": 42
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.34"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "546.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "880.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "5884.60"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.34",
+  "B3": "10040.60"
+ },
+ "total_despesas": "10041.94",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-10041.94",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "300.30"
+  }
+ ],
+ "total_descontos": "300.30",
+ "divisao": [
+  {
+   "clube": "AVAÍ-KINDERMANN - SC",
+   "cnpj": "01.661.916/0001-55",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-10041.94"
+  },
+  {
+   "clube": "SÃO PAULO - SP",
+   "cnpj": "60.517.984/0001-04",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "01/04/2024 17:42:50",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

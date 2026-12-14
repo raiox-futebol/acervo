@@ -1,0 +1,114 @@
+{
+ "arquivo": "834418_adergs-x-remo_96101646b.pdf",
+ "layout": "sistema_comum",
+ "uf": "RS",
+ "federacao": "FEDERACAO GAUCHA DE FUTEBOL",
+ "numero": "20564",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "ADERGS - RS X REMO - PA",
+ "mandante": "ADERGS - RS",
+ "visitante": "REMO - PA",
+ "data": "2026-06-20",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "46",
+ "estadio": "CAMPO ATLÉTICO TAPEJARENSE",
+ "cidade": "TAPEJARA",
+ "estadio_uf": "RS",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 20,
+   "devolvidos": 6,
+   "vendidos": 14,
+   "preco": "5.00",
+   "arrecadacao": "70.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 20,
+  "devolvidos": 6,
+  "vendidos": 14
+ },
+ "receita_bruta": "70.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.45"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "3.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "3.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "615.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3075.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SERVIÇOS TERCEIRIZADOS",
+   "valor": "1107.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "8305.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.45",
+  "B2": "7.00",
+  "B3": "13102.00"
+ },
+ "total_despesas": "13109.45",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-13039.45",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "319.55"
+  }
+ ],
+ "total_descontos": "319.55",
+ "divisao": [
+  {
+   "clube": "ADERGS - RS",
+   "cnpj": "16.844.760/0001-15",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-13039.45"
+  },
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/06/2026 17:29:18",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

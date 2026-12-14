@@ -1,0 +1,114 @@
+{
+ "arquivo": "822960_sport-x-nautico_205101626b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "13287",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "SPORT - PE X NÁUTICO - PE",
+ "mandante": "SPORT - PE",
+ "visitante": "NÁUTICO - PE",
+ "data": "2022-06-26",
+ "horario": "15:00",
+ "rodada": "2",
+ "num_jogo": "26",
+ "estadio": "ILHA DO RETIRO",
+ "cidade": "RECIFE",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 500,
+   "devolvidos": 0,
+   "vendidos": 500,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 500,
+  "devolvidos": 0,
+  "vendidos": 500
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "20.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% INSS SOBRE RENDA BRUTA",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "TAXA FPF",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "218.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "1090.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "985.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "20.00",
+  "B2": "0.00",
+  "B3": "2293.00"
+ },
+ "total_despesas": "2313.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-2313.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "52.80"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "51.87"
+  }
+ ],
+ "total_descontos": "104.67",
+ "divisao": [
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-2313.00"
+  },
+  {
+   "clube": "NÁUTICO - PE",
+   "cnpj": "08.145.021/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "27/06/2022 17:41:41",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

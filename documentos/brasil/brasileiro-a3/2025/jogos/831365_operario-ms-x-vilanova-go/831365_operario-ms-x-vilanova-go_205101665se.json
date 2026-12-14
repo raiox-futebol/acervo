@@ -1,0 +1,805 @@
+{
+ "arquivo": "831365_operario-ms-x-vilanova-go_205101665se.pdf",
+ "campeonato": "Brasileiro Feminino - A3/2025",
+ "rodada": "1",
+ "num_jogo": 65,
+ "data": "2025-06-08",
+ "horario": "16:00",
+ "estadio": "Jacques da Luz",
+ "cidade": "Campo Grande",
+ "mandante": {
+  "clube": {
+   "nome": "Operário",
+   "uf": "MS"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "LORRAYNE",
+    "nome": "Lorrayne Moreira Lescaut",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "735191",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Ariane",
+    "nome": "Ariane Nunes Bonfim ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "458418",
+    "nome_truncado": true
+   },
+   {
+    "numero": 7,
+    "apelido": "Ronaldinha",
+    "nome": "Juliana Regina Lima ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "363806",
+    "nome_truncado": true
+   },
+   {
+    "numero": 8,
+    "apelido": "KAMILA",
+    "nome": "Kamila Heloisa Lerme ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "671637",
+    "nome_truncado": true
+   },
+   {
+    "numero": 9,
+    "apelido": "Aissa",
+    "nome": "Aissa Santos de Farias",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672813",
+    "nome_truncado": false
+   },
+   {
+    "numero": 13,
+    "apelido": "Carolaine",
+    "nome": "Carolaine Cristine d ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "649960",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Martinha",
+    "nome": "Marta da Silva Matos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "694719",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "Marielle",
+    "nome": "Marielle Naely de Souza",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672905",
+    "nome_truncado": false
+   },
+   {
+    "numero": 18,
+    "apelido": "Thafila",
+    "nome": "Thafila Alves Carneiro",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "450677",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "Kerol",
+    "nome": "Kerolayne Ketillen O ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "520941",
+    "nome_truncado": true
+   },
+   {
+    "numero": 22,
+    "apelido": "CAMILA BELEM",
+    "nome": "Camila Gabriele Brit ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "644933",
+    "nome_truncado": true
+   },
+   {
+    "numero": 12,
+    "apelido": "Barbara",
+    "nome": "Barbara Elizabeth da ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "637494",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "THIFANY",
+    "nome": "Thifany Beatriz Sanc ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "639654",
+    "nome_truncado": true
+   },
+   {
+    "numero": 4,
+    "apelido": "Kaillane",
+    "nome": "Kaillani Conceicao d ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672821",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Anna Alice",
+    "nome": "Anna Alice dos Santo ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "706735",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "Evelyn",
+    "nome": "Evelyn Gilmara da Co ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "540256",
+    "nome_truncado": true
+   },
+   {
+    "numero": 10,
+    "apelido": "Brenda",
+    "nome": "Brenda Andrade Marques",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "602434",
+    "nome_truncado": false
+   },
+   {
+    "numero": 11,
+    "apelido": "Alessandra",
+    "nome": "Alessandra de Sousa ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "388377",
+    "nome_truncado": true
+   },
+   {
+    "numero": 15,
+    "apelido": "Iza",
+    "nome": "Izabelly Souza Menes ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "783705",
+    "nome_truncado": true
+   },
+   {
+    "numero": 16,
+    "apelido": "Rivena",
+    "nome": "Rivena Maria Gomes Chaves",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "422678",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "Jessica Co ...",
+    "nome": "Jessica Ketllen da C ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "518595",
+    "nome_truncado": true
+   },
+   {
+    "numero": 21,
+    "apelido": "GEOVANA",
+    "nome": "Geovana Vitoria dos ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "890012",
+    "nome_truncado": true
+   },
+   {
+    "numero": 25,
+    "apelido": "ALANY",
+    "nome": "Alany Vicentina da C ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "891299",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Cesar Augusto Garcia Duarte"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Hackney Felipe Santos"
+   },
+   {
+    "funcao": "Médico",
+    "nome": "BEATRIZ DE OLIVEIRA GUIMARAES"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Olindo Jose Da Silva"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "José Carlos Berto"
+   }
+  ]
+ },
+ "visitante": {
+  "clube": {
+   "nome": "Vila Nova",
+   "uf": "GO"
+  },
+  "jogadoras": [
+   {
+    "numero": 1,
+    "apelido": "TETÉ",
+    "nome": "Stefane Jamisla Soar ...",
+    "titular": true,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "600564",
+    "nome_truncado": true
+   },
+   {
+    "numero": 2,
+    "apelido": "Naty",
+    "nome": "Natalia Diogo dos Santos",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "685142",
+    "nome_truncado": false
+   },
+   {
+    "numero": 3,
+    "apelido": "Rafaela",
+    "nome": "Rafaela Sousa Lima",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "556676",
+    "nome_truncado": false
+   },
+   {
+    "numero": 4,
+    "apelido": "ELEN",
+    "nome": "Elen Baptista Carval ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "673068",
+    "nome_truncado": true
+   },
+   {
+    "numero": 5,
+    "apelido": "Tete",
+    "nome": "Estefane Rossetto de ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "669249",
+    "nome_truncado": true
+   },
+   {
+    "numero": 6,
+    "apelido": "YASMIN",
+    "nome": "Yasmin Oliveira da Rosa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "672340",
+    "nome_truncado": false
+   },
+   {
+    "numero": 7,
+    "apelido": "ELISVANIA",
+    "nome": "Elisvania de Paz de Sousa",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "737324",
+    "nome_truncado": false
+   },
+   {
+    "numero": 8,
+    "apelido": "Idalana",
+    "nome": "Idalana Lima Silva",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "586592",
+    "nome_truncado": false
+   },
+   {
+    "numero": 9,
+    "apelido": "Naytielle",
+    "nome": "Naytielle Costa Correia",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "517683",
+    "nome_truncado": false
+   },
+   {
+    "numero": 10,
+    "apelido": "Samara",
+    "nome": "Samara Chaves dos Sa ...",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "400494",
+    "nome_truncado": true
+   },
+   {
+    "numero": 11,
+    "apelido": "Carioca",
+    "nome": "Amanda Gomes Helena",
+    "titular": true,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "650925",
+    "nome_truncado": false
+   },
+   {
+    "numero": 12,
+    "apelido": "Ana",
+    "nome": "Ana Carolina da Cunh ...",
+    "titular": false,
+    "goleira": true,
+    "profissional": true,
+    "cbf": "703580",
+    "nome_truncado": true
+   },
+   {
+    "numero": 13,
+    "apelido": "Lais",
+    "nome": "Lais Soares Alves Ca ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "653806",
+    "nome_truncado": true
+   },
+   {
+    "numero": 14,
+    "apelido": "Clara",
+    "nome": "Anna Clara Porto Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "616650",
+    "nome_truncado": false
+   },
+   {
+    "numero": 15,
+    "apelido": "Jhulian",
+    "nome": "Jhulian Alves de Faria",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "589231",
+    "nome_truncado": false
+   },
+   {
+    "numero": 16,
+    "apelido": "MANUELLA",
+    "nome": "Manuella Neves de Sousa",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "883532",
+    "nome_truncado": false
+   },
+   {
+    "numero": 17,
+    "apelido": "JOANA",
+    "nome": "Joana Mirelly Goncal ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "818255",
+    "nome_truncado": true
+   },
+   {
+    "numero": 18,
+    "apelido": "KAROLINY",
+    "nome": "Karoliny Silva dos Santos",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "873344",
+    "nome_truncado": false
+   },
+   {
+    "numero": 19,
+    "apelido": "K1",
+    "nome": "Karolyne Bolonini Baiense",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "820804",
+    "nome_truncado": false
+   },
+   {
+    "numero": 20,
+    "apelido": "SORRISO",
+    "nome": "Emily Alexandra Alve ...",
+    "titular": false,
+    "goleira": false,
+    "profissional": true,
+    "cbf": "678971",
+    "nome_truncado": true
+   }
+  ],
+  "comissao": [
+   {
+    "funcao": "Técnico",
+    "nome": "Robson Freitas Vieira"
+   },
+   {
+    "funcao": "Assistente Técnico",
+    "nome": "Pedro Henrique Vaz Ferreira"
+   },
+   {
+    "funcao": "Preparador Físico",
+    "nome": "Leyrielton Moura De Moraes"
+   },
+   {
+    "funcao": "Massagista",
+    "nome": "Marcos Felipe Ferreira E Souza"
+   }
+  ]
+ },
+ "arbitragem": [
+  {
+   "funcao": "Arbitro",
+   "nome": "Karina Carvalho Rocha",
+   "categoria": "FEM",
+   "uf": "MS"
+  },
+  {
+   "funcao": "Arbitro Assistente 1",
+   "nome": "Elita Maria Da Silva",
+   "categoria": "CD",
+   "uf": "MS"
+  },
+  {
+   "funcao": "Arbitro Assistente 2",
+   "nome": "Ana Paula Barbosa dos Santos",
+   "categoria": "FEM",
+   "uf": "MS"
+  },
+  {
+   "funcao": "Quarto Arbitro",
+   "nome": "Raphael de Souza Cosmo",
+   "categoria": "BAS",
+   "uf": "MS"
+  }
+ ],
+ "cronologia": {
+  "entrada_mandante": {
+   "1T": "15:45",
+   "2T": "16:58"
+  },
+  "entrada_visitante": {
+   "1T": "15:46",
+   "2T": "16:59"
+  },
+  "inicio": {
+   "1T": "16:00",
+   "2T": "17:02"
+  },
+  "termino": {
+   "1T": "16:47",
+   "2T": "17:52"
+  },
+  "atrasos": {
+   "entrada_mandante_1T": "Não Houve",
+   "entrada_mandante_2T": "Não Houve",
+   "entrada_visitante_1T": "Não Houve",
+   "entrada_visitante_2T": "Não Houve",
+   "inicio_1T": "Não Houve",
+   "inicio_2T": "Não Houve"
+  },
+  "acrescimo": {
+   "1T": "02 min",
+   "2T": "05 min"
+  },
+  "placar_1t": [
+   1,
+   0
+  ],
+  "placar_final": [
+   1,
+   1
+  ],
+  "placar_penaltis": null
+ },
+ "gols": [
+  {
+   "momento": {
+    "tempo": "23:00",
+    "periodo": "1T",
+    "minuto": 23,
+    "acrescimo": null
+   },
+   "numero": 19,
+   "tipo": "NR",
+   "jogadora": "Kerolayne Ketillen Oliveira Souza",
+   "equipe": "Operário/MS"
+  },
+  {
+   "momento": {
+    "tempo": "20:00",
+    "periodo": "2T",
+    "minuto": 20,
+    "acrescimo": null
+   },
+   "numero": 14,
+   "tipo": "NR",
+   "jogadora": "Anna Clara Porto Santos",
+   "equipe": "Vila Nova/GO"
+  }
+ ],
+ "cartoes": [
+  {
+   "momento": {
+    "tempo": "16:00",
+    "periodo": "1T",
+    "minuto": 16,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 6,
+   "pessoa": "Yasmin Oliveira da Rosa",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A1.3. Cometer uma falta tática para impedir um ataque promissor - Por cometer uma falta tática para impedir um ataque promissor.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "19:00",
+    "periodo": "1T",
+    "minuto": 19,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 5,
+   "pessoa": "Estefane Rossetto de Sousa",
+   "equipe": "Vila Nova/GO",
+   "motivo": "A1.4. Segurar um adversário por motivo tático para afastá-lo da bola - Por segurar uma adversária por tático para afastá-la da bola.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "38:00",
+    "periodo": "1T",
+    "minuto": 38,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 19,
+   "pessoa": "Kerolayne Ketillen Oliveira Souza",
+   "equipe": "Operário/MS",
+   "motivo": "A1.5. Tocar a bola com a mão para impedir adversário tenha posse da mesma o desenvolva um ataque (exceto goleiro) - Por tocar a bola com a mão para impedir que a adversária tenha a posse.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "42:00",
+    "periodo": "1T",
+    "minuto": 42,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 9,
+   "pessoa": "Aissa Santos de Farias",
+   "equipe": "Operário/MS",
+   "motivo": "A1.20. Distrair ou atrapalhar, de forma incorreta, o adversário executor de um arremesso lateral - Por atrapalhar a adversária de forma incorreta a execução da cobrança de lateral.",
+   "tipo_vermelho": null,
+   "comissao": null
+  },
+  {
+   "momento": {
+    "tempo": "45:00",
+    "periodo": "1T",
+    "minuto": 45,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": null,
+   "pessoa": "Cesar Augusto Garcia Duarte",
+   "equipe": "Operário/MS",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Por desaprovar com palavras as decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": "TC"
+  },
+  {
+   "momento": {
+    "tempo": "34:00",
+    "periodo": "2T",
+    "minuto": 34,
+    "acrescimo": null
+   },
+   "cor": "amarelo",
+   "numero": 7,
+   "pessoa": "Juliana Regina Lima da Silva",
+   "equipe": "Operário/MS",
+   "motivo": "A2. Desaprovar com palavras ou gestos as decisões da arbitragem - Por desaprovar com palavras as decisões da arbitragem.",
+   "tipo_vermelho": null,
+   "comissao": null
+  }
+ ],
+ "substituicoes": [
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 20,
+   "entrou": "Emily Alexandra Alves de Oli...",
+   "saiu_numero": 10,
+   "saiu": "Samara Chaves dos Santos Gui..."
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 14,
+   "entrou": "Anna Clara Porto Santos",
+   "saiu_numero": 5,
+   "saiu": "Estefane Rossetto de Sousa"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Operário/MS",
+   "entrou_numero": 11,
+   "entrou": "Alessandra de Sousa Nogueira",
+   "saiu_numero": 8,
+   "saiu": "Kamila Heloisa Lermen Konrad"
+  },
+  {
+   "momento": {
+    "tempo": "-",
+    "periodo": "INT",
+    "minuto": null,
+    "acrescimo": null
+   },
+   "equipe": "Operário/MS",
+   "entrou_numero": 10,
+   "entrou": "Brenda Andrade Marques",
+   "saiu_numero": 14,
+   "saiu": "Marta da Silva Matos"
+  },
+  {
+   "momento": {
+    "tempo": "26:00",
+    "periodo": "2T",
+    "minuto": 26,
+    "acrescimo": null
+   },
+   "equipe": "Operário/MS",
+   "entrou_numero": 2,
+   "entrou": "Thifany Beatriz Sanches Castro",
+   "saiu_numero": 17,
+   "saiu": "Marielle Naely de Souza"
+  },
+  {
+   "momento": {
+    "tempo": "26:00",
+    "periodo": "2T",
+    "minuto": 26,
+    "acrescimo": null
+   },
+   "equipe": "Operário/MS",
+   "entrou_numero": 6,
+   "entrou": "Evelyn Gilmara da Costa Conc...",
+   "saiu_numero": 19,
+   "saiu": "Kerolayne Ketillen Oliveira ..."
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "2T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 19,
+   "entrou": "Karolyne Bolonini Baiense",
+   "saiu_numero": 14,
+   "saiu": "Anna Clara Porto Santos"
+  },
+  {
+   "momento": {
+    "tempo": "32:00",
+    "periodo": "2T",
+    "minuto": 32,
+    "acrescimo": null
+   },
+   "equipe": "Vila Nova/GO",
+   "entrou_numero": 15,
+   "entrou": "Jhulian Alves de Faria",
+   "saiu_numero": 9,
+   "saiu": "Naytielle Costa Correia"
+  },
+  {
+   "momento": {
+    "tempo": "39:00",
+    "periodo": "2T",
+    "minuto": 39,
+    "acrescimo": null
+   },
+   "equipe": "Operário/MS",
+   "entrou_numero": 15,
+   "entrou": "Izabelly Souza Meneses Leite",
+   "saiu_numero": 13,
+   "saiu": "Carolaine Cristine da Silva"
+  }
+ ],
+ "ocorrencias": "Nada houve de anormal.",
+ "motivo_atraso_acrescimos": "Acréscimos devido as substituições e para atendimento das atletas possivelmente lesionadas. informo que a equipe do vila nova foi atendida pelo dr. gustavo\nborges moreira, inscrito no crm 14862/ms.",
+ "observacoes_eventuais": "Nada houve de anormal",
+ "relatorio_assistente": "Nada à relatar",
+ "publicacao": "08/06/2025 19:21",
+ "emissao": "08/06/2025 19:21",
+ "avisos": []
+}

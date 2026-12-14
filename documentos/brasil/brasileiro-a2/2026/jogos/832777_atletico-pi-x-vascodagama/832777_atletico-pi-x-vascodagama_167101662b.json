@@ -1,0 +1,150 @@
+{
+ "arquivo": "832777_atletico-pi-x-vascodagama_167101662b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PI",
+ "federacao": "FEDERACAO DE FUTEBOL DO PIAUI",
+ "numero": "20014",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "C.A.P. - PI X VASCO DA GAMA SAF - RJ",
+ "mandante": "C.A.P. - PI",
+ "visitante": "VASCO DA GAMA SAF - RJ",
+ "data": "2026-05-09",
+ "horario": "17:00",
+ "rodada": "8",
+ "num_jogo": "62",
+ "estadio": "LINDOLFO MONTEIRO",
+ "cidade": "TERESINA",
+ "estadio_uf": "PI",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 300,
+   "devolvidos": 210,
+   "vendidos": 90,
+   "preco": "20.00",
+   "arrecadacao": "1800.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA - ARQUIBANCADA - MEIA",
+   "disponivel": 200,
+   "devolvidos": 14,
+   "vendidos": 186,
+   "preco": "10.00",
+   "arrecadacao": "1860.00"
+  },
+  {
+   "localizacao": "CADEIRA - CADEIRA - INTEIRA",
+   "disponivel": 200,
+   "devolvidos": 170,
+   "vendidos": 30,
+   "preco": "40.00",
+   "arrecadacao": "1200.00"
+  },
+  {
+   "localizacao": "CADEIRA - CADEIRA - MEIA",
+   "disponivel": 200,
+   "devolvidos": 135,
+   "vendidos": 65,
+   "preco": "20.00",
+   "arrecadacao": "1300.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 881,
+   "devolvidos": 0,
+   "vendidos": 881,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 1781,
+  "devolvidos": 529,
+  "vendidos": 1252
+ },
+ "receita_bruta": "6160.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "40.06"
+  },
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "62.60"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "INSS",
+   "valor": "308.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "BILHETEIROS / PORTEIROS",
+   "valor": "450.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "COORDENADORES / ORGANIZADORES",
+   "valor": "600.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "400.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LANCHE POLICIAMENTO",
+   "valor": "300.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA PRIVADA",
+   "valor": "860.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "102.66",
+  "B2": "308.00",
+  "B3": "2610.00"
+ },
+ "total_despesas": "3020.66",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "3139.34",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "C.A.P. - PI",
+   "cnpj": "39.853.134/0001-90",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "3139.34"
+  },
+  {
+   "clube": "VASCO DA GAMA SAF - RJ",
+   "cnpj": "47.589.413/0001-17",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "12/05/2026 10:14:53",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

@@ -1,0 +1,81 @@
+{
+ "arquivo": "835252_planalto-x-juventude-se_2051016125b.pdf",
+ "layout": "sistema_comum",
+ "uf": "GO",
+ "federacao": "FEDERACAO GOIANA DE FUTEBOL",
+ "numero": "21015",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PLANALTO ESPORTE CLUBE - GO X JUVENTUDE - SE",
+ "mandante": "PLANALTO ESPORTE CLUBE - GO",
+ "visitante": "JUVENTUDE - SE",
+ "data": "2026-08-30",
+ "horario": "18:00",
+ "rodada": "1",
+ "num_jogo": "125",
+ "estadio": "ANIBAL BATISTA DE TOLEDO",
+ "cidade": "APARECIDA DE GOIANIA",
+ "estadio_uf": "GO",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 211,
+   "devolvidos": 0,
+   "vendidos": 211,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 211,
+  "devolvidos": 0,
+  "vendidos": 211
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "6.75"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL COM NOTA FISCAL",
+   "valor": "620.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "6.75",
+  "B3": "620.00"
+ },
+ "total_despesas": "626.75",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-626.75",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "PLANALTO ESPORTE CLUBE - GO",
+   "cnpj": "05.501.161/0001-82",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-626.75"
+  },
+  {
+   "clube": "JUVENTUDE - SE",
+   "cnpj": "04.663.729/0001-07",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "31/08/2026 10:02:46",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

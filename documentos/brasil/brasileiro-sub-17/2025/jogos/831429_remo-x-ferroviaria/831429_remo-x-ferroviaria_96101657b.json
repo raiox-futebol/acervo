@@ -1,0 +1,93 @@
+{
+ "arquivo": "831429_remo-x-ferroviaria_96101657b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "18730",
+ "competicao": "BRASILEIRO FEMININO SUB-17",
+ "jogo": "REMO - PA X FERROVIÁRIA - SP",
+ "mandante": "REMO - PA",
+ "visitante": "FERROVIÁRIA - SP",
+ "data": "2025-07-13",
+ "horario": "15:00",
+ "rodada": "5",
+ "num_jogo": "57",
+ "estadio": "COMPLEXO ESPORTIVO - CASTANHAL",
+ "cidade": "CASTANHAL",
+ "estadio_uf": "PA",
+ "receitas": [],
+ "total_publico": {
+  "disponivel": 0,
+  "devolvidos": 0,
+  "vendidos": 0
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "173.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIA DO QUADRO MÓVEL TERCEIROS",
+   "valor": "110.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL DE TERCEIROS",
+   "valor": "690.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE DO QUADRO MÓVEL DE TERCEIROS",
+   "valor": "165.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "0.00",
+  "B3": "1138.00"
+ },
+ "total_despesas": "1138.00",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1138.00",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% INSS SOBRE QUADRO MÓVEL DE TERCEIROS",
+   "valor": "95.15"
+  }
+ ],
+ "total_descontos": "95.15",
+ "divisao": [
+  {
+   "clube": "REMO - PA",
+   "cnpj": "04.887.097/0001-57",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1138.00"
+  },
+  {
+   "clube": "FERROVIÁRIA - SP",
+   "cnpj": "06.020.811/0001-30",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "04/09/2025 15:09:02",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

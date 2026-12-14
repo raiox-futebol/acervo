@@ -1,0 +1,87 @@
+{
+ "arquivo": "831500_criciuma-x-santos_56101656b.pdf",
+ "layout": "sistema_comum",
+ "uf": "SC",
+ "federacao": "FEDERACAO CATARINENSE DE FUTEBOL",
+ "numero": "18339",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "CRICIÚMA - SC X SANTOS FC - SP",
+ "mandante": "CRICIÚMA - SC",
+ "visitante": "SANTOS FC - SP",
+ "data": "2025-07-16",
+ "horario": "19:00",
+ "rodada": "5",
+ "num_jogo": "56",
+ "estadio": "ESTÁDIO DA MONTANHA",
+ "cidade": "NOVA VENEZA",
+ "estadio_uf": "SC",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 62,
+   "devolvidos": 0,
+   "vendidos": 62,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 62,
+  "devolvidos": 0,
+  "vendidos": 62
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.98"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "QUADRO MÓVEL [F]",
+   "valor": "1200.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.98",
+  "B3": "1200.00"
+ },
+ "total_despesas": "1201.98",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-1201.98",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "124.30"
+  }
+ ],
+ "total_descontos": "124.30",
+ "divisao": [
+  {
+   "clube": "CRICIÚMA - SC",
+   "cnpj": "83.663.781/0001-21",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-1201.98"
+  },
+  {
+   "clube": "SANTOS FC - SP",
+   "cnpj": "58.196.684/0001-29",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "17/07/2025 14:49:44",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

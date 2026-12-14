@@ -1,0 +1,205 @@
+{
+ "arquivo": "828518_paysandu-x-vascodagama_205101661b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PA",
+ "federacao": "FEDERACAO PARAENSE DE FUTEBOL",
+ "numero": "16408",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "PAYSANDU - PA X VASCO DA GAMA S.A.F. - RJ",
+ "mandante": "PAYSANDU - PA",
+ "visitante": "VASCO DA GAMA S.A.F. - RJ",
+ "data": "2024-07-21",
+ "horario": "21:00",
+ "rodada": "1",
+ "num_jogo": "61",
+ "estadio": "CURUZU",
+ "cidade": "BELEM",
+ "estadio_uf": "PA",
+ "receitas": [
+  {
+   "localizacao": "SETOR ARQUIBANCADA - ARQUIBANCADA CURUZU - INTEIRA",
+   "disponivel": 129,
+   "devolvidos": 0,
+   "vendidos": 129,
+   "preco": "20.00",
+   "arrecadacao": "2580.00"
+  },
+  {
+   "localizacao": "SETOR ARQUIBANCADA - ARQUIBANCADA MEIA - MEIA",
+   "disponivel": 3,
+   "devolvidos": 0,
+   "vendidos": 3,
+   "preco": "10.00",
+   "arrecadacao": "30.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - CADEIRA - INTEIRA",
+   "disponivel": 4,
+   "devolvidos": 0,
+   "vendidos": 4,
+   "preco": "40.00",
+   "arrecadacao": "160.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - CADEIRA MEIA - MEIA",
+   "disponivel": 8,
+   "devolvidos": 0,
+   "vendidos": 8,
+   "preco": "10.00",
+   "arrecadacao": "80.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - CADEIRA PROMOCIONAL - MEIA",
+   "disponivel": 113,
+   "devolvidos": 0,
+   "vendidos": 113,
+   "preco": "20.00",
+   "arrecadacao": "2260.00"
+  },
+  {
+   "localizacao": "SETOR CADEIRA - CADEIRA VISITANTE - INTEIRA",
+   "disponivel": 6,
+   "devolvidos": 0,
+   "vendidos": 6,
+   "preco": "20.00",
+   "arrecadacao": "120.00"
+  },
+  {
+   "localizacao": "SÓCIO ARQUIBANCADA - SOCIO BICOLOR - INTEIRA",
+   "disponivel": 68,
+   "devolvidos": 0,
+   "vendidos": 68,
+   "preco": "10.00",
+   "arrecadacao": "680.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 283,
+   "devolvidos": 0,
+   "vendidos": 283,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 614,
+  "devolvidos": 0,
+  "vendidos": 614
+ },
+ "receita_bruta": "5910.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "19.65"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "295.50"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "295.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2133.50"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "240.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, ASSISTENTES, ASSESSORES E INSPETORES",
+   "valor": "3720.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "471.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA FEDERAÇÃO [MANDANTE] ART.80, § UNÍCO, II (RGC)",
+   "valor": "1200.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DIÁRIAS DA ARBITRAGEM",
+   "valor": "6690.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "LOGÍSTICA DO JOGO",
+   "valor": "1036.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "RÁDIO E LANCHE",
+   "valor": "3698.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "SEGURANÇA E BOMBEIRO CIVIL",
+   "valor": "9430.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "4500.10"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "19.65",
+  "B2": "591.00",
+  "B3": "33118.60"
+ },
+ "total_despesas": "33729.25",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-27819.25",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "970.97"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "132.00"
+  }
+ ],
+ "total_descontos": "1102.97",
+ "divisao": [
+  {
+   "clube": "PAYSANDU - PA",
+   "cnpj": "04.982.484/0001-72",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-27819.25"
+  },
+  {
+   "clube": "VASCO DA GAMA S.A.F. - RJ",
+   "cnpj": "47.589.413/0001-17",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "22/07/2024 16:02:53",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

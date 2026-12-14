@@ -1,0 +1,97 @@
+{
+ "arquivo": "826207_sport-x-fluminense-rj_56101679b.pdf",
+ "layout": "sistema_comum",
+ "uf": "PE",
+ "federacao": "FEDERACAO PERNAMBUCANA DE FUTEBOL",
+ "numero": "15799",
+ "competicao": "BRASILEIRO FEMININO SUB-20",
+ "jogo": "SPORT - PE X FLUMINENSE - RJ",
+ "mandante": "SPORT - PE",
+ "visitante": "FLUMINENSE - RJ",
+ "data": "2024-05-23",
+ "horario": "15:00",
+ "rodada": "8",
+ "num_jogo": "79",
+ "estadio": "LACERDÃO",
+ "cidade": "CARUARU",
+ "estadio_uf": "PE",
+ "receitas": [
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 75,
+   "devolvidos": 0,
+   "vendidos": 75,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 75,
+  "devolvidos": 0,
+  "vendidos": 75
+ },
+ "receita_bruta": "0.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "546.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2730.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "TRANSPORTE E HOSPEDAGEM DA ARBITRAGEM",
+   "valor": "2356.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.40",
+  "B3": "5632.00"
+ },
+ "total_despesas": "5634.40",
+ "grupos_total_despesas": [
+  "B1",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-5634.40",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "136.50"
+  }
+ ],
+ "total_descontos": "136.50",
+ "divisao": [
+  {
+   "clube": "SPORT - PE",
+   "cnpj": "10.866.051/0001-54",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-5634.40"
+  },
+  {
+   "clube": "FLUMINENSE - RJ",
+   "cnpj": "33.647.553/0001-90",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "24/05/2024 17:02:04",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

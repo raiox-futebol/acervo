@@ -1,0 +1,139 @@
+{
+ "arquivo": "833444_galvez-x-itapuense_205101618b.pdf",
+ "layout": "sistema_comum",
+ "uf": "AC",
+ "federacao": "FEDERACAO DE FUTEBOL DO ACRE",
+ "numero": "19285",
+ "competicao": "BRASILEIRO FEMININO A3",
+ "jogo": "GALVEZ - AC X DESPORTIVA ITAPUENSE - RO",
+ "mandante": "GALVEZ - AC",
+ "visitante": "DESPORTIVA ITAPUENSE - RO",
+ "data": "2026-03-28",
+ "horario": "20:00",
+ "rodada": "2",
+ "num_jogo": "18",
+ "estadio": "FLORESTÃO",
+ "cidade": "RIO BRANCO",
+ "estadio_uf": "AC",
+ "receitas": [
+  {
+   "localizacao": "ARQUIBANCADA ARQUIBANCADA - ARQUIBANCADA - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 46,
+   "vendidos": 4,
+   "preco": "20.00",
+   "arrecadacao": "80.00"
+  },
+  {
+   "localizacao": "ARQUIBANCADA 1/2 ENTRADA ARQUIBANCADA ARQUIBANCADA MEIA - ARQUIBANCADA - MEIA",
+   "disponivel": 250,
+   "devolvidos": 244,
+   "vendidos": 6,
+   "preco": "10.00",
+   "arrecadacao": "60.00"
+  },
+  {
+   "localizacao": "- GRATUIDADE - INTEIRA",
+   "disponivel": 50,
+   "devolvidos": 0,
+   "vendidos": 50,
+   "preco": "0.00",
+   "arrecadacao": "0.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 350,
+  "devolvidos": 290,
+  "vendidos": 60
+ },
+ "receita_bruta": "140.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "1.92"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "7.00"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS [RENDA BRUTA]",
+   "valor": "7.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "581.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "0.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DO DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "297.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "2905.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "CONTROLE DE ACESSO, EMISSÃO E VENDA DE INGRESSOS",
+   "valor": "2060.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DELEGADO, SUPERVISOR, COORDENADOR E PROTOCOLO",
+   "valor": "1485.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESA COM ÁGUA PARA POLICIAMENTOS E BOMBEIROS",
+   "valor": "148.00"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "1.92",
+  "B2": "14.00",
+  "B3": "7476.00"
+ },
+ "total_despesas": "7491.92",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-7351.92",
+ "descontos": [],
+ "total_descontos": null,
+ "divisao": [
+  {
+   "clube": "GALVEZ - AC",
+   "cnpj": "16.807.105/0001-97",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-7351.92"
+  },
+  {
+   "clube": "DESPORTIVA ITAPUENSE - RO",
+   "cnpj": "60.498.274/0001-84",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "28/03/2026 21:06:05",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}

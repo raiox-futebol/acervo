@@ -1,0 +1,139 @@
+{
+ "arquivo": "822993_bahia-x-botafogo-rj_167101627b.pdf",
+ "layout": "sistema_comum",
+ "uf": "BA",
+ "federacao": "FEDERACAO BAHIANA DE FUTEBOL",
+ "numero": "13386",
+ "competicao": "BRASILEIRO FEMININO A2",
+ "jogo": "BAHIA - BA X BOTAFOGO - RJ",
+ "mandante": "BAHIA - BA",
+ "visitante": "BOTAFOGO - RJ",
+ "data": "2022-07-10",
+ "horario": "15:00",
+ "rodada": "4",
+ "num_jogo": "27",
+ "estadio": "CT EVARISTO DE MACEDO",
+ "cidade": "CAMACARI",
+ "estadio_uf": "BA",
+ "receitas": [
+  {
+   "localizacao": "AVULSO ARQUIBANCADA - ARQUIBANCA - MEIA",
+   "disponivel": 58,
+   "devolvidos": 0,
+   "vendidos": 58,
+   "preco": "1.00",
+   "arrecadacao": "58.00"
+  }
+ ],
+ "total_publico": {
+  "disponivel": 58,
+  "devolvidos": 0,
+  "vendidos": 58
+ },
+ "receita_bruta": "58.00",
+ "despesas": [
+  {
+   "grupo": "B1",
+   "descricao": "SEGURO TORCEDOR",
+   "valor": "2.32"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - FEDERAÇÃO LOCAL",
+   "valor": "2.90"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - INSS SOBRE RENDA BRUTA",
+   "valor": "2.90"
+  },
+  {
+   "grupo": "B2",
+   "descricao": "5% - ISS [RENDA BRUTA]",
+   "valor": "2.90"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE A REMUNERAÇÃO DA ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "745.59"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "20% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "138.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "ARBITRAGEM, AUXILIARES, DELEGADOS, FISCAIS",
+   "valor": "3727.96"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "DESPESAS COM QUADRO MÓVEL E MATERIAL UTILIZADO NA PARTIDA.",
+   "valor": "630.40"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "OUTRAS DESPESAS QUADRO MÓVEL [F]",
+   "valor": "690.00"
+  },
+  {
+   "grupo": "B3",
+   "descricao": "POLICIAMENTO",
+   "valor": "238.23"
+  }
+ ],
+ "totais_grupos": {
+  "B1": "2.32",
+  "B2": "8.70",
+  "B3": "6170.18"
+ },
+ "total_despesas": "6181.20",
+ "grupos_total_despesas": [
+  "B1",
+  "B2",
+  "B3"
+ ],
+ "resultado_parcial": null,
+ "renda_liquida": "-6123.20",
+ "descontos": [
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "11% - INSS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "75.90"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE A ARBITRAGEM, AUXILIARES E FISCAIS",
+   "valor": "59.00"
+  },
+  {
+   "grupo": "DESCONTOS",
+   "descricao": "5% - ISS SOBRE O QUADRO MÓVEL [F]",
+   "valor": "34.50"
+  }
+ ],
+ "total_descontos": "169.40",
+ "divisao": [
+  {
+   "clube": "BAHIA - BA",
+   "cnpj": "15.193.923/0001-84",
+   "percentual": "100.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "-6123.20"
+  },
+  {
+   "clube": "BOTAFOGO - RJ",
+   "cnpj": "44.705.141/0001-85",
+   "percentual": "0.00",
+   "valor": null,
+   "desconto": "0.00",
+   "liquido": "0.00"
+  }
+ ],
+ "emissao": "11/07/2022 11:37:23",
+ "extras": {},
+ "avisos": [],
+ "conferencia": []
+}
